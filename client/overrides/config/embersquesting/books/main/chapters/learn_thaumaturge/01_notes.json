@@ -1,0 +1,34 @@
+{
+  "title": "Open the Thaumonomicon",
+  "icon": "thaumaturge:thaumonomicon",
+  "x": -8.0,
+  "y": -2.08,
+  "description": [
+    "Open the Thaumonomicon and locate the research that introduces the thaumometer. Return to its entries for the recipes and research requirements as your base grows."
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "thaumaturge:thaumonomicon",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "subtitle": "Open the Thaumonomicon and locate the research that introduces the thaumometer.",
+  "shape": "diamond"
+}

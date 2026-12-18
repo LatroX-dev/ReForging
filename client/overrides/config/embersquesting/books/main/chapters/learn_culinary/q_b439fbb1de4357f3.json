@@ -1,0 +1,57 @@
+{
+  "title": "Heat, Ingredients, Containers",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Run a Cooking Pot continuously for one chosen meal.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Use the meal recipe to check the heat requirement and every ingredient.",
+    "2. Provide bowls or other containers where the recipe requires them.",
+    "3. Cook two batches and inspect the input and output slots; keep seeds and high-quality reserves out of bulk extraction.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Self-check: two planned batches cooked with containers supplied and products collected."
+  ],
+  "icon": "farmersdelight:cooking_pot",
+  "x": 1.22,
+  "y": -2.0,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "two planned batches cooked with containers supplied and products collected."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_culinary/q_38b4e80213a40e78"
+    ]
+  },
+  "subtitle": "Run a Cooking Pot continuously for one chosen meal."
+}

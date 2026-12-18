@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:peaches",
+    "minecraft:sugar",
+    "croptopia:cooking_pot"
+  ],
+  "result": {
+    "id": "croptopia:peach_jam"
+  }
+}

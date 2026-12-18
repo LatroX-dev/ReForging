@@ -1,0 +1,36 @@
+{
+  "title": "Bring the Result Home",
+  "description": [
+    "Point an Autocrafter with a processing pattern at a suitable machine input and arrange for the finished items to return to the storage network. An Importer is one straightforward return path.",
+    "Request one small batch and confirm it finishes. Check machine side settings, output space and the pattern's declared output if the job remains active after processing."
+  ],
+  "icon": "refinedstorage:importer",
+  "x": 7.88,
+  "y": 2.35,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "An RS processing request completed with its output returned"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_rs/q_36a067c6dbed5e89"
+    ]
+  },
+  "subtitle": "Point an Autocrafter with a processing pattern at a suitable machine input."
+}

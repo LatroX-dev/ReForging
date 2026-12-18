@@ -1,0 +1,62 @@
+{
+  "title": "Make a Conductive Alloy",
+  "description": [
+    "Build the Alloy Smelter, supply power and install its capacitor. Use the displayed conductive-alloy recipe to plan a first batch.",
+    "Keep recipe inputs distinct from finished ingots. Read the selected machine mode and output slot before enabling automatic extraction.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "enderio:alloy_smelter"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "recipe",
+      "recipe": "enderio:alloy_smelter",
+      "align": "center"
+    },
+    {
+      "type": "recipe",
+      "recipe": "enderio:alloy_smelting/conductive_alloy_ingot",
+      "align": "center"
+    }
+  ],
+  "icon": "enderio:alloy_smelter",
+  "x": 3.25,
+  "y": -2.08,
+  "size": 0.85,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "enderio:alloy_smelter",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_enderio/q_2b7c46287d3e7e75"
+    ]
+  },
+  "subtitle": "Build the Alloy Smelter, supply power and install its capacitor."
+}

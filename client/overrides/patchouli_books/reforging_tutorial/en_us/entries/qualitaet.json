@@ -1,0 +1,19 @@
+{
+  "name": "Better Ingredients",
+  "category": "patchouli:leben",
+  "icon": "minecraft:textures/item/diamond.png",
+  "sortnum": 15,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Iron, gold and diamond quality raise food value to 125 / 150 / 175 percent and saturation to 115 / 130 / 150 percent.$(br2)Keep quality grades separate when storing and cooking. Check the finished dish: some recipes may change its grade."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "quality_food_example",
+      "title": "Diamond Quality",
+      "item": "farmersdelight:chicken_sandwich[quality_food:quality={type:\"quality_food:diamond\",level:3}]",
+      "text": "Hover this Diamond Quality meal to inspect its food value, saturation and quality."
+    }
+  ]
+}

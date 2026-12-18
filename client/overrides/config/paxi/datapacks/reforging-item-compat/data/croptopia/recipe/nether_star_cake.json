@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "1": "minecraft:nether_star",
+    "2": "#reforging:ingredients/plain_dough",
+    "4": "minecraft:sugar"
+  },
+  "pattern": [
+    " 1 ",
+    "222",
+    "444"
+  ],
+  "result": {
+    "id": "croptopia:nether_star_cake"
+  }
+}

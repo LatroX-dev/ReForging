@@ -1,0 +1,33 @@
+{
+  "title": "Take a Closer Look",
+  "description": [
+    "Craft a Spyglass. Hold it up and keep an animal, monster or plant in view until the scan completes."
+  ],
+  "icon": "minecraft:spyglass",
+  "x": -6.5,
+  "y": 0.13,
+  "size": 0.88,
+  "shape": "heart",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "title": "A Spyglass",
+      "item": "minecraft:spyglass",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "subtitle": "Craft a Spyglass."
+}

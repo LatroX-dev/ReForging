@@ -1,0 +1,112 @@
+{
+  "title": "The ReForging ApeX",
+  "description": [
+    "Unite all nine discipline Keystones in a complete 3x3 crafting grid with ReMatter's Matter Keystone at the center. Every single Keystone offers multiple mod paths in EMI, so you can reach each discipline through the mods you enjoy most.",
+    "Display the ApeX in your base, expand your favorite factory and magic builds, or pick an endgame project in Beyond the ApeX.",
+    {
+      "type": "callout",
+      "kind": "tip",
+      "title": "Many Roads to Every Keystone",
+      "text": "Check EMI on any of the nine Keystones to compare all supported mod routes—from Mekanism, Oritech, Energized Power, and Colossal Reactors to Sushi Go Crafting, Thaumaturge, Botania, RPG Series, Stellaris, and Beyond Dimensions."
+    },
+    {
+      "type": "item",
+      "items": [
+        "kubejs:reforging_power_keystone",
+        "kubejs:reforging_automation_keystone",
+        "kubejs:reforging_life_keystone",
+        "kubejs:reforging_culinary_keystone",
+        "kubejs:reforging_matter_keystone",
+        "kubejs:reforging_arcane_keystone",
+        "kubejs:reforging_combat_keystone",
+        "kubejs:reforging_expedition_keystone",
+        "kubejs:reforging_cosmos_keystone"
+      ],
+      "size": 20,
+      "align": "center"
+    },
+    {
+      "type": "divider",
+      "style": "line",
+      "color": "#91C846"
+    },
+    {
+      "type": "label",
+      "text": "ApeX Crafting Recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "label",
+      "text": "Universal 3x3 ApeX Assembly",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:apex",
+      "align": "center"
+    }
+  ],
+  "icon": "kubejs:reforging_apex",
+  "x": -0.5,
+  "y": -0.5,
+  "size": 2.2,
+  "shape": "star",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "progression": "free",
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "kubejs:reforging_apex"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "kubejs:reforging_apex_trophy",
+      "count": 1,
+      "auto": "manual",
+      "team_reward": false,
+      "components": "{\"minecraft:item_name\": {\"text\": \"ReForging ApeX Trophy\", \"color\": \"#FFAA00\", \"italic\": false}}"
+    },
+    {
+      "type": "toast",
+      "title": "ReForging ApeX Forged!",
+      "text": "All nine disciplines united. The sandbox is truly yours.",
+      "icon": "kubejs:reforging_apex",
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 25,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "power/q_206c26272a4f5f8d",
+      "storage/q_0ecf4a1646fb4cd9",
+      "life/q_4da6883163408ea7",
+      "magic/q_6fca440f435d8f04",
+      "food/q_29251f25f4eecf5c",
+      "projects/q_7db726e2252c94da",
+      "learn_rematter/17_matter_matrix",
+      "learn_rpg/10_combat_matrix",
+      "cosmos/q_cosmos_matrix"
+    ]
+  },
+  "hints": [
+    {
+      "text": "Pin the ApeX recipe in EMI and craft all nine Keystones through whichever mod routes you prefer. Carrying the finished ApeX in your inventory also satisfies every Keystone milestone.",
+      "cost": 0
+    }
+  ],
+  "subtitle": "Unite all nine discipline Keystones in a complete 3x3 crafting grid."
+}

@@ -1,0 +1,48 @@
+{
+  "title": "Sift Pollen & Breed Trees",
+  "description": [
+    "Build a **Pollen Sifter** to extract pure tree pollen from leaves and direct mutations deliberately alongside your Productive Bees apiary.",
+    {
+      "type": "item",
+      "items": [
+        "productivetrees:pollen_sifter",
+        "productivetrees:pollen"
+      ],
+      "size": 20,
+      "align": "center"
+    }
+  ],
+  "icon": "productivetrees:pollen_sifter",
+  "x": -4.1,
+  "y": -1.63,
+  "shape": "heart",
+  "size": 1.0,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "productivetrees:pollen_sifter",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 3,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 35,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_productive_flora/01_tree_guide"
+    ]
+  },
+  "subtitle": "Build a **Pollen Sifter** to extract pure tree pollen from leaves and direct."
+}

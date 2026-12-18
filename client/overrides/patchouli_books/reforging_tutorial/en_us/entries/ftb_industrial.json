@@ -1,0 +1,63 @@
+{
+  "name": "FTB Industry",
+  "category": "patchouli:technik",
+  "icon": "ftbic:macerator",
+  "sortnum": 52,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "anchor": "start",
+      "title": "A Low-Voltage Setup",
+      "text": "Build a low-voltage FTB Industrial Contraptions base with a generator, Macerator, Powered Furnace and Battery Box.$(br2)Learn its power rules before moving to higher voltages.$(br2)Use the FTB Industrial Contraptions Guide for voltage and machine details.$(br2)$(c:/reforgingquests learn_ftbic)$(bold)$(underline)[ Open FTB Industrial quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "guide",
+      "title": "The Handbook",
+      "recipe": "ftbic:shapeless/guide",
+      "text": "Use the handbook for machine recipes and power rules."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "materials",
+      "title": "Machine Foundations",
+      "recipe": "ftbic:shaped/machine_block",
+      "text": "Use the guide and recipe browser to prepare rubber, plates, circuits and a machine block. Gather one setup's materials before scaling the base."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "generation",
+      "title": "Basic Generation",
+      "recipe": "ftbic:shaped/basic_generator",
+      "text": "The Basic Generator burns fuel and supplies zaps, FTBIC's energy unit."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "cables",
+      "title": "Respect Voltage Tiers",
+      "recipe": "ftbic:shaped/lv_cable",
+      "text": "Use LV cables for starter machines. Overvoltage can burn cables or machines. FTBIC can supply FE; receiving FE requires a rectifier."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "macerator",
+      "title": "Process a Sample",
+      "recipe": "ftbic:shaped/macerator",
+      "text": "Choose a supported raw material in the live recipe browser and process a small batch. Inspect the result before deciding which furnace or later refining step should receive it."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "furnace",
+      "title": "Finish the Batch",
+      "recipe": "ftbic:shaped/electric_furnace",
+      "text": "Feed the Macerator's supported outputs into the Powered Furnace."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "storage",
+      "title": "Observe a Buffer",
+      "recipe": "ftbic:shaped/lv_battery_box",
+      "text": "Charge an LV Battery Box to buffer power for your machines. Read about transformers and rectifiers before combining power systems or moving to a higher tier."
+    }
+  ]
+}

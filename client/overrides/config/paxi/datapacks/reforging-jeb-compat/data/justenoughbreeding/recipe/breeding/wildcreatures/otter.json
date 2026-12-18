@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "wildcreatures"
+    }
+  ],
+  "type": "justenoughbreeding:breeding",
+  "mod": "wildcreatures",
+  "input_entity": "wildcreatures:otter",
+  "inputs": "#minecraft:fishes",
+  "spawn_eggs": "wildcreatures:otter_spawn_egg"
+}

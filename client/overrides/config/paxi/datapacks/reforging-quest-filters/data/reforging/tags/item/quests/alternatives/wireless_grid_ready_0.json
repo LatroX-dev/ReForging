@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "refinedstorage:wireless_grid",
+    "refinedstorage_quartz_arsenal:wireless_crafting_grid",
+    "universalgrid:wireless_universal_grid"
+  ]
+}

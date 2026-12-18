@@ -1,0 +1,148 @@
+{
+  "name": "Agritech Farming",
+  "category": "patchouli:technik",
+  "icon": "agritechevolved:basic_planter",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Agritech (AT2)$() offers Raised Beds and collection Crates for a simple garden. $(bold)Agritech: Evolved (ATE)$() adds planters, biomass processing and powered farm equipment.$(br2)$(c:/reforgingquests learn_agritech_at2)$(bold)$(underline)[ Open Agritech AT2 quests ]$(/c)$()$(br)$(c:/reforgingquests learn_agritech_evolved)$(bold)$(underline)[ Open Agritech Evolved quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Choose a crop, its supported soil and somewhere for the harvest to go. Keep reserves of seeds, food and biomass.$(br2)The journal has separate AT2 and ATE farming paths."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "AT2 Raised Beds",
+      "recipe": "agritechtwo:oak_raised_bed",
+      "text": "Oak is one of twelve wood variants. Insert a compatible soil and crop. These beds grow automatically but drop the harvest into the world.",
+      "anchor": "at2_bed"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Soil and Sunlight",
+      "text": "AT2 Raised Beds gain a daylight bonus with sky access. Fertilize by hand and use a hoe on compatible soil.$(br2)Beds have no cloche or automated input. Their role is an inexpensive garden, not a powered planter. Catch the dropped harvest before it despawns.",
+      "anchor": "at2_growth"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "AT2 Collection Crates",
+      "recipe": "agritechtwo:oak_crate",
+      "text": "The crate provides 54 slots and a switchable nearby item pickup. Place it near the bed and enable collection in its GUI.",
+      "anchor": "at2_crate"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Prove Collection",
+      "text": "Enable the Crate's pickup and place it within reach of the bed. Its collection area is 5 by 5; leave free slots.$(br2)Use a hopper or item transport to feed your kitchen storage.",
+      "anchor": "at2_supply"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "ATE Basic Planters",
+      "recipe": "agritechevolved:basic_planter",
+      "text": "Basic Planters need no energy. Insert the supported planting item and soil, then give the planter an output inventory underneath.",
+      "anchor": "ate_planter"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "An ATE Cloche",
+      "recipe": "agritechevolved:cloche_dome",
+      "text": "Right-click an ATE planter to attach the dome. Shift-right-click empty-handed to remove it. This attachment helps growth and yield; it does not fit an AT2 Raised Bed.",
+      "anchor": "ate_cloche"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Compost the Surplus",
+      "recipe": "agritechevolved:composter",
+      "text": "This machine produces Biomass from supported organic inputs. It works without energy at a slower pace; supplying power speeds it up. Keep planting and meal reserves first.",
+      "anchor": "ate_composter"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Biomass Is a Resource",
+      "item": "agritechevolved:biomass",
+      "text": "Processed Biomass is useful as fertilizer, fuel and a crafting ingredient. Crude Biomass is separate starter fuel made by crafting. Check the exact ingredient before substituting one for the other.",
+      "anchor": "ate_biomass"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Compacting and Mulch",
+      "recipe": "agritechevolved:compacted_biomass",
+      "text": "Compact Biomass, then turn it into Mulch for soil improvements. Do not burn the entire reserve before preparing the next soil tier.",
+      "anchor": "ate_mulch",
+      "recipe2": "agritechevolved:mulch"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Infused Farmland",
+      "item": "agritechevolved:infused_farmland",
+      "text": "Combine Mulch with a hoe in its recipe, or till Mulch inside a planter. Check EMI for the tool-based conversion.$(br2)The selected crop must accept the resulting soil. Better growth modifiers do not bypass soil restrictions.",
+      "anchor": "ate_soil"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Power and Buffer",
+      "recipe": "agritechevolved:biomass_burner",
+      "text": "The Burner turns biomass fuels into energy. The Capacitor stores and distributes it. Compare real production and demand; a larger buffer cannot repair a continuous deficit.",
+      "anchor": "ate_power",
+      "recipe2": "agritechevolved:capacitor_tier1"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "The Advanced Planter",
+      "recipe": "agritechevolved:advanced_planter",
+      "text": "This planter needs energy and accepts performance modules. Supply power from ATE or another suitable generator.",
+      "anchor": "ate_advanced"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Measure Your Upgrades",
+      "recipe": "agritechevolved:sm_mk1",
+      "text": "Speed costs more power. Yield increases harvest but slows processing. Compare one module at a time and use Shift tooltips for the current values.",
+      "anchor": "ate_modules",
+      "recipe2": "agritechevolved:ym_mk1"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Gather and Distribute",
+      "recipe": "agritechevolved:silo",
+      "text": "Supply energy and check the target inventory. The Silo gathers ATE harvests; the Spreader supplies ATE fertilizer slots. Neither serves AT2 Raised Beds.",
+      "anchor": "ate_distribution",
+      "recipe2": "agritechevolved:fertilizer_spreader"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "A Working Range",
+      "recipe": "agritechevolved:rm_mk1",
+      "text": "Range modules extend Silo and Spreader coverage. Keep planters within range and supply energy and output space.",
+      "anchor": "ate_range"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "From Field to Meal",
+      "text": "Farmer's Delight rice produces panicles; Croptopia rice seeds produce raw rice. Prepare each harvest as its recipe requires, then cook meals for nutrition and quality bonuses.",
+      "anchor": "farm_to_food"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "productive_traits",
+      "title": "Better Seed Stock",
+      "text": "Productive Farming adds crop traits to supported crops, including crops grown in Agritech planters. Inspect harvested seeds and keep stronger stock for replanting.$(br2)Compatible modded seeds without a special improvement chance can still gain stats slowly. Improvement is gradual, so keep reserves while growing the next generation."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "productive_mutation",
+      "title": "Pollinate a New Crop",
+      "item": "productivefarming:chocolate_pear_tomato",
+      "text": "Use Pollen on a fully grown crop to try a mutation, or let bees cross-pollinate compatible crops. Check Crop Mutation in EMI for the target plant and pollen source.$(br2)For Chocolate Pear Tomatoes, pollinate a Cherry Tomato with beetroot pollen. Mutations are chance-based; keep both parent crops and repeat as needed."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "productive_controller",
+      "title": "Controllers and Troughs",
+      "text": "Productive Farming's Farm Controller harvests and replants compatible modded crops and ripe Productive Trees fruit directly into its storage, pausing while full instead of destroying overflow.$(br2)Feeding Troughs consume the food they feed during breeding, so keep feed reserves stocked."
+    }
+  ]
+}

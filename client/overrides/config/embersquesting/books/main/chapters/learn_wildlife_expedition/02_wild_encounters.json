@@ -1,0 +1,53 @@
+{
+  "title": "Backyard Wildlife & Safari",
+  "subtitle": "Attract hummingbirds to your garden and scout diverse biomes.",
+  "icon": "alexsmobs:hummingbird_feeder",
+  "x": -4.25,
+  "y": -0.5,
+  "size": 0.95,
+  "shape": "heart",
+  "deps": {
+    "all": [
+      "learn_wildlife_expedition/01_animal_dictionary"
+    ]
+  },
+  "description": [
+    "Hang a Hummingbird Feeder by your crops. Follow a river to spot ducks from Hybrid Birds, then head into the jungle to look for capybaras from Animal Garden and colourful parrots from Vibrant Parrots.",
+    "On the way home, look for a Friends&Foes Moobloom in a meadow. Take a photo of each sighting to plan your sanctuary.",
+    {
+      "type": "locate",
+      "kind": "biome",
+      "ref": "minecraft:jungle",
+      "radius": 4000,
+      "label": "Locate Nearest Jungle",
+      "coords": true,
+      "waypoint": true
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "alexsmobs:hummingbird_feeder",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 20,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

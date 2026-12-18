@@ -1,0 +1,18 @@
+Animal Weights recipe attribution
+Source: https://www.curseforge.com/minecraft/mc-mods/animal-weight/files/8974826
+Author: Project8gbDeRam / Leclowndu93150
+License: MIT, as declared by the original JAR and project page.
+https://www.curseforge.com/minecraft/mc-mods/animal-weight/license
+Only the crafting book category is corrected; all ingredients, output and quantities are unchanged.
+
+The project license page currently publishes the following unfilled notice verbatim:
+The MIT License
+Copyright (c) <year> <copyright holders>
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+Fruitful Fun: no upstream recipe, asset or class is included in this pack. An original metadata filter excludes only the inactive crafting fallback when this modpack uses the Farmer's Delight module. The actual FD cooking recipe and Quality Food integration are unchanged.

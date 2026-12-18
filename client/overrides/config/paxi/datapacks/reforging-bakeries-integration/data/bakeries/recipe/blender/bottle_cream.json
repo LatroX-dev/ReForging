@@ -1,0 +1,15 @@
+{
+  "type": "bakeries:blender",
+  "container": {
+    "count": 1,
+    "id": "minecraft:glass_bottle",
+    "components": {}
+  },
+  "ingredients": [
+    "#reforging:ingredients/bottled_milk"
+  ],
+  "result": {
+    "count": 1,
+    "id": "bakeries:bottle_cream"
+  }
+}

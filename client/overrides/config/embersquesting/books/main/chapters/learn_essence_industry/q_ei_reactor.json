@@ -1,0 +1,57 @@
+{
+  "title": "Start a Controlled Reactor",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Build and operate the Field Guide's 5 by 5 by 5 starter in Direct FE mode.",
+    {
+      "type": "label",
+      "text": "Build and try",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Use the guide or controller planner to build the complete shell and full-height fuel column, with an actuator above it. Verify the outside dimensions.",
+    "2. Set separate Item Ports to Input and Output, provide spent-fuel storage, and connect the Energy Port to a consumer or buffer.",
+    "3. Insert a tagged uranium ingot. Start with higher rod insertion, then adjust while watching heat and output. At 100% insertion the burn stops; a thermal trip needs cooling and a reset. Direct FE mode needs no water.",
+    {
+      "type": "recipe",
+      "recipe": "essenceindustry:reactor_controller",
+      "align": "center"
+    }
+  ],
+  "icon": "essenceindustry:reactor_controller",
+  "x": -2.38,
+  "y": 2.35,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "essenceindustry:reactor_controller",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 8,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_essence_industry/q_ei_components"
+    ]
+  },
+  "subtitle": "Build and operate the Field Guide's 5 by 5 by 5 starter in Direct FE mode."
+}

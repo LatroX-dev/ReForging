@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "resourceunified:salt_ore",
+    "resourceunified:deepslate_salt_ore",
+    "resourceunified:nether_salt_ore",
+    "resourceunified:end_salt_ore",
+    "resourceunified:other_salt_ore",
+    "croptopia:salt_ore"
+  ]
+}

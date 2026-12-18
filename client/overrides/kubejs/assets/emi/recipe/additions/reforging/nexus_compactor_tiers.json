@@ -1,0 +1,13 @@
+{
+  "type": "emi:info",
+  "stacks": [
+    "item:infinity_nexus_mod:tank",
+    "item:infinity_nexus_mod:compactor",
+    "item:infinity_nexus_mod:compactor_auto",
+    "item:infinity_nexus_core:reinforced_component"
+  ],
+  "text": [
+    "emi.info.reforging.nexus_compactor.layers",
+    "emi.info.reforging.nexus_compactor.tiers"
+  ]
+}

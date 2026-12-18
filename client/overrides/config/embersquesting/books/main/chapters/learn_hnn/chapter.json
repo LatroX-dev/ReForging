@@ -1,0 +1,234 @@
+{
+  "title": "Hostile Neural Networks",
+  "icon": "hostilenetworks:sim_chamber",
+  "order": 3,
+  "scope": "team",
+  "visibility": "visible",
+  "group": "learn_storage_and_automation",
+  "world_reveal": false,
+  "defaults": {
+    "progression": "flexible",
+    "hide_lock_icon": true,
+    "lines_in": "always",
+    "lines_out": "always"
+  },
+  "links": [],
+  "decorations": [
+    {
+      "x": -7.25,
+      "y": -5.82,
+      "width": 14.5,
+      "height": 2.2,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "image",
+        "texture": "reforging:textures/gui/chapter_header_cyan.png",
+        "width": 512,
+        "height": 96,
+        "align": "center",
+        "opacity": 1.0
+      }
+    },
+    {
+      "x": -6.55,
+      "y": -5.45,
+      "width": 13.1,
+      "height": 0.72,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§lHOSTILE NEURAL NETWORKS",
+        "align": "center",
+        "scale": 1.04,
+        "shadow": false,
+        "color": "#91C846"
+      }
+    },
+    {
+      "x": -6.55,
+      "y": -4.61,
+      "width": 13.1,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Follow the path starting top-left · Hover or click any node for details",
+        "align": "center",
+        "scale": 0.72,
+        "shadow": false,
+        "color": "#B9C8CF"
+      }
+    },
+    {
+      "x": -5.3,
+      "y": -0.93,
+      "width": 3.1,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§l▶ Deep Learner & Blank",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#C8F088"
+      }
+    },
+    {
+      "x": -1.57,
+      "y": -0.93,
+      "width": 3.15,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Stock Prediction Matrices",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 2.33,
+      "y": -2.77,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§b[3D] §rSimulation Chamber",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 2.66,
+      "y": 2.23,
+      "width": 2.17,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Loot Fabricator",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -1.42,
+      "y": 2.23,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Hellish &",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -5.33,
+      "y": 2.35,
+      "width": 3.15,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Scaled Neural Data Center",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -7.25,
+      "y": 3.69,
+      "width": 14.5,
+      "height": 0.3,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "divider",
+        "style": "line",
+        "color": "#3A5563"
+      }
+    },
+    {
+      "x": -6.15,
+      "y": 4.33,
+      "width": 7.02,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "storage"
+      },
+      "tooltip": [
+        "Open Automation & Storage Route"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Automation & Storage Route",
+            "icon": "kubejs:reforging_automation_keystone",
+            "click": {
+              "action": "open_chapter",
+              "value": "storage"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": 1.65,
+      "y": 4.33,
+      "width": 4.5,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "core"
+      },
+      "tooltip": [
+        "Open ReForging ApeX"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "ReForging ApeX",
+            "icon": "kubejs:reforging_apex",
+            "click": {
+              "action": "open_chapter",
+              "value": "core"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "world": "reforging:reforging_lab"
+}

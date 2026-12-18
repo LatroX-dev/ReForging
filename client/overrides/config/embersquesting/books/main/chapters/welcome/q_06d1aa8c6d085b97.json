@@ -1,0 +1,39 @@
+{
+  "title": "Your Adventure, Your Rules",
+  "description": [
+    "Welcome to LatroX's Xtreme Tech ReForging. Choose a project that interests you. Use the journal for ideas and progress tracking, or explore at your own pace.",
+    "The ReForging ApeX is a crafted milestone for an ambitious base, not the end of the game. Open-ended projects continue beyond it. The pack tutorial explains systems and controls; EMI shows the current recipes.",
+    "Carry the listed items to complete item tasks; you keep them. Your team shares progress, and each player can claim their own rewards once.",
+    {
+      "type": "button",
+      "buttons": [
+        {
+          "label": "Open ReForging Handbook",
+          "icon": "minecraft:book",
+          "click": {
+            "action": "run_command",
+            "value": "reforgingguide willkommen",
+            "permission": 0
+          }
+        }
+      ],
+      "align": "center"
+    }
+  ],
+  "icon": "minecraft:book",
+  "x": -6.12,
+  "y": -0.5,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "I understand that all quests are optional"
+    }
+  ],
+  "rewards": [],
+  "subtitle": "Welcome to LatroX's Xtreme Tech ReForging."
+}

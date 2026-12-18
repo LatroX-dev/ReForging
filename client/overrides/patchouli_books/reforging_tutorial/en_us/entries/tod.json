@@ -1,0 +1,18 @@
+{
+  "name": "After a Death",
+  "category": "patchouli:welt",
+  "icon": "minecraft:textures/item/bone.png",
+  "sortnum": 19,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Corpse keeps your inventory where you died. Use death history and the map to return.$(br2)Non-empty corpses do not expire or disappear in lava, and they cannot fall into the void.$(br2)Other players can access them, so respect one another's belongings."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "death_waypoints",
+      "title": "The Red Death Beam",
+      "text": "FTB Chunks marks your death location with a red beam. It clears when you return within four blocks, and stays cleared after leaving and rejoining.$(br2)The marker follows the location: collecting a corpse from farther away does not remove it. Your ordinary waypoints remain."
+    }
+  ]
+}

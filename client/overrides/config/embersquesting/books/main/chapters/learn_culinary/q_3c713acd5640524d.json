@@ -1,0 +1,97 @@
+{
+  "title": "Grow the Next Ingredient",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Connect cooking scraps and farm planning to a repeatable pantry.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Check the compost recipe and Rich Soil conversion conditions.",
+    "2. Prepare a small growing area and keep seeds or planting stock separate from the cooking supply.",
+    "3. Observe a full harvest and replant cycle before connecting automatic extraction.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Food progression starts with ingredients you can replace, not just a single finished feast.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "farmersdelight:organic_compost",
+        "farmersdelight:rich_soil"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "farmersdelight:organic_compost_from_tree_bark",
+      "align": "center"
+    }
+  ],
+  "icon": "farmersdelight:organic_compost",
+  "x": -5.68,
+  "y": -2.0,
+  "size": 0.88,
+  "shape": "heart",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "farmersdelight:organic_compost",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "farmersdelight:rich_soil",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 1,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_culinary/q_0f4c686928b19592"
+    ]
+  },
+  "subtitle": "Connect cooking scraps and farm planning to a repeatable pantry."
+}

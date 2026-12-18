@@ -1,0 +1,11 @@
+{
+  "type": "emi:info",
+  "stacks": [
+    "item:kubejs:reforging_power_trophy"
+  ],
+  "text": [
+    "emi.info.reforging.trophy_power.source",
+    "emi.info.reforging.trophy_power.location",
+    "emi.info.reforging.trophy_power.requirement"
+  ]
+}

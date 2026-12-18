@@ -1,0 +1,17 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "#reforging:ingredients/raw_garlic",
+    "#reforging:ingredients/raw_broccoli",
+    "#c:olive_oils",
+    "#c:soy_sauces",
+    "minecraft:carrot",
+    "minecraft:beef"
+  ],
+  "result": {
+    "id": "croptopia:beef_stir_fry",
+    "count": 1
+  }
+}

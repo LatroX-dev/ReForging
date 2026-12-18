@@ -1,0 +1,11 @@
+{
+  "name": "Финиковый пудинг с карамелью",
+  "icon": "croptopia:sticky_toffee_pudding",
+  "category": "croptopia:desserts",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:sticky_toffee_pudding"
+    }
+  ]
+}

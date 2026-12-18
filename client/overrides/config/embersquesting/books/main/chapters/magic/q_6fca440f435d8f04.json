@@ -1,0 +1,158 @@
+{
+  "title": "Arcane Keystone",
+  "description": [
+    "Craft a ReForging Arcane Keystone using one of the recipes in EMI. Save it for the ReForging ApeX.",
+    "Choose one complete recipe in EMI. Carry the finished Keystone or the ApeX to record this milestone.",
+    {
+      "type": "callout",
+      "kind": "tip",
+      "title": "7 Arcane Keystone Routes in EMI",
+      "text": "Craft the Arcane Keystone via Occultism, Forbidden & Arcanus, Pure Botania (Gaia & Terrasteel), Pure Thaumaturge, Convergence, Thaumic Infusion (Thaumaturge + Botania), or HexTale Arcane Engineering."
+    },
+    {
+      "type": "divider",
+      "style": "line",
+      "color": "#91C846"
+    },
+    {
+      "type": "label",
+      "text": "All Crafting Routes (7 alternative recipes)",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "label",
+      "text": "Route 1: Occultism",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:arcane_occultism",
+      "align": "center"
+    },
+    {
+      "type": "label",
+      "text": "Route 2: Forbidden & Arcanus",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:arcane_forbidden",
+      "align": "center"
+    },
+    {
+      "type": "label",
+      "text": "Route 3: Botania",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:arcane_botania",
+      "align": "center"
+    },
+    {
+      "type": "label",
+      "text": "Route 4: Thaumaturge",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:arcane_thaumaturge",
+      "align": "center"
+    },
+    {
+      "type": "label",
+      "text": "Route 5: Arcane Convergence (Occultism + Forbidden)",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:arcane_convergence",
+      "align": "center"
+    },
+    {
+      "type": "label",
+      "text": "Route 6: Thaumic Infusion (Thaumaturge + Botania)",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:arcane_infusion",
+      "align": "center"
+    },
+    {
+      "type": "label",
+      "text": "Route 7: HexTale Arcane Engineering",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:arcane_hextale",
+      "align": "center"
+    },
+    {
+      "type": "button",
+      "buttons": [
+        {
+          "label": "Open ReForging ApeX",
+          "icon": "kubejs:reforging_apex",
+          "click": {
+            "action": "open_chapter",
+            "value": "core"
+          }
+        }
+      ],
+      "align": "center"
+    }
+  ],
+  "icon": "kubejs:reforging_arcane_keystone",
+  "x": 8.25,
+  "y": -0.3,
+  "size": 1.5,
+  "shape": "star",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "progression": "free",
+  "tasks": [
+    {
+      "type": "item",
+      "title": "1x Arcane Keystone or ReForging ApeX",
+      "icon": "kubejs:reforging_arcane_keystone",
+      "count": 1,
+      "mode": "detect",
+      "tag": "reforging:quests/alternatives/arcane_keystone_0"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "kubejs:reforging_arcane_trophy",
+      "count": 1,
+      "auto": "manual",
+      "team_reward": false,
+      "components": "{\"minecraft:item_name\": {\"text\": \"Arcane Keystone Trophy\", \"color\": \"#D97BFF\", \"italic\": false}}"
+    }
+  ],
+  "deps": {
+    "any": [
+      "magic/q_43740232721f167a",
+      "magic/q_75659a67f0a95764",
+      "learn_hextale/q_hextale_hexcore"
+    ]
+  },
+  "hints": [
+    {
+      "text": "Compare the complete Arcane Keystone recipes in EMI and choose the one that fits your magic setup. For an unfamiliar ritual or ingredient, open that mod's guide from your collection of manuals.",
+      "cost": 0
+    }
+  ],
+  "subtitle": "Craft a ReForging Arcane Keystone using one of the recipes in EMI."
+}

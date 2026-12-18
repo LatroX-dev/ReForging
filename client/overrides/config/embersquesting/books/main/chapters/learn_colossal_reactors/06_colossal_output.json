@@ -1,0 +1,61 @@
+{
+  "title": "High-Conductivity Reactor Grid",
+  "subtitle": "Upgrade to a High-Conductivity Power Port and test bulk FE generation.",
+  "icon": "colossal_reactors:high_cond_power_port",
+  "x": 7.0,
+  "y": -0.5,
+  "size": 1.25,
+  "shape": "star",
+  "deps": {
+    "all": [
+      "learn_colossal_reactors/05_radiation_safety"
+    ]
+  },
+  "description": [
+    "Swap in a High-Conductivity Power Port when your reactor outgrows standard FE cables. Optionally feed 5,000,000 FE into an Ember's Questing Quest Port to benchmark your reactor live!",
+    {
+      "type": "recipe",
+      "recipe": "colossal_reactors:crafting/high_cond_power_port",
+      "align": "center"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "colossal_reactors:high_cond_power_port",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "energy",
+      "amount": 5000000,
+      "optional": true,
+      "title": "Bonus: Deliver 5M FE via Quest Port"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 40,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 6,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "table",
+      "table": "tech_supply_cache",
+      "mode": "random",
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

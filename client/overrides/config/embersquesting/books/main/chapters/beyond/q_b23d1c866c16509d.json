@@ -1,0 +1,84 @@
+{
+  "title": "Maintain What You Built",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Give the finished factory a maintenance routine.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Identify one failure that could stop each major production area.",
+    "2. Add a visible reserve, status display or manual shutdown plan where it helps.",
+    "3. Choose your next project and gather the materials to begin.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Self-check: I reviewed the base and chose a useful maintenance or expansion project.",
+    {
+      "type": "callout",
+      "kind": "tip",
+      "title": "Live ME Network Audit",
+      "text": "Place a Quest Port next to your AE2 network to complete live ME Network stock tasks directly from your drives."
+    }
+  ],
+  "icon": "minecraft:painting",
+  "x": 3.25,
+  "y": -0.5,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "I reviewed the base and chose a useful maintenance or expansion project."
+    },
+    {
+      "type": "network",
+      "tag": "c:ingots/iron",
+      "amount": 1024,
+      "mode": "detect",
+      "optional": true,
+      "title": "Bonus: Hold 1,024 Iron Ingots in ME storage"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 35,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 8,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "table",
+      "table": "rematter_reserve",
+      "mode": "random",
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "beyond/q_0f795c0b888e4fe9"
+    ]
+  },
+  "subtitle": "Give the finished factory a maintenance routine."
+}

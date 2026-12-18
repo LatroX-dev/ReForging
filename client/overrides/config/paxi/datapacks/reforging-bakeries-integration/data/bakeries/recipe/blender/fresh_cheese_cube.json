@@ -1,0 +1,14 @@
+{
+  "type": "bakeries:blender",
+  "ingredients": [
+    "#reforging:ingredients/plain_cheese",
+    "#reforging:ingredients/plain_cheese",
+    "#reforging:ingredients/plain_cheese",
+    "#reforging:ingredients/plain_cheese",
+    "bakeries:bottle_cream"
+  ],
+  "result": {
+    "count": 4,
+    "id": "bakeries:fresh_cheese_cube"
+  }
+}

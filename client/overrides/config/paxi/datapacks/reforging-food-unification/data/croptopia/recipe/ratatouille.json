@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "1": "croptopia:frying_pan",
+    "2": "#reforging:ingredients/raw_eggplant",
+    "3": "#c:tomatoes",
+    "4": "#c:squashes",
+    "5": "#reforging:ingredients/raw_zucchini",
+    "6": "#c:olive_oils",
+    "7": "#reforging:ingredients/raw_onion",
+    "8": "#c:bellpeppers",
+    "9": "#c:basil"
+  },
+  "pattern": [
+    "364",
+    "512",
+    "789"
+  ],
+  "result": {
+    "count": 2,
+    "id": "croptopia:ratatouille"
+  }
+}

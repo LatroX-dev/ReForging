@@ -1,0 +1,63 @@
+{
+  "title": "Finish the Nitro Components",
+  "description": [
+    "Craft a Nitro Capacitor from a Basic Large Capacitor, Nitro Crystals and Dielectric Paste. This gives the Keystone route its finished electrical component rather than only a pile of raw crystals.",
+    "Reserve Nitro Capacitors and crystal blocks for the Keystone recipe.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "powah:capacitor_nitro"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "powah:crafting/capacitor_nitro",
+      "align": "center"
+    }
+  ],
+  "icon": "powah:capacitor_nitro",
+  "x": -0.5,
+  "y": 1.07,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "powah:capacitor_nitro"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_powah/q_6a3bc9022a013709"
+    ]
+  },
+  "subtitle": "Craft a Nitro Capacitor from a Basic Large Capacitor."
+}

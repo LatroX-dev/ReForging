@@ -1,0 +1,44 @@
+{
+  "title": "Copy Settings with Configurator",
+  "description": [
+    "Use the **Flux Configurator** to Shift-Right-Click and copy network channel, priority, and transfer limits cleanly across dozens of Plugs and Points.",
+    {
+      "type": "recipe",
+      "recipe": "fluxnetworks:flux_configurator",
+      "align": "center"
+    }
+  ],
+  "icon": "fluxnetworks:flux_configurator",
+  "x": 3.25,
+  "y": 0.93,
+  "shape": "gear",
+  "size": 1.0,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "fluxnetworks:flux_configurator",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 3,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 35,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_flux/03_plug_and_point"
+    ]
+  },
+  "subtitle": "Use the **Flux Configurator** to Shift-Right-Click and copy network channel."
+}

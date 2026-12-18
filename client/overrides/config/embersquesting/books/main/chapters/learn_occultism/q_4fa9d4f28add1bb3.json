@@ -1,0 +1,95 @@
+{
+  "title": "Draw with Care",
+  "description": [
+    "Prepare White Chalk. Check the ritual's pattern, surroundings and ingredients in the Dictionary of Spirits. A missing block can matter as much as a missing ingredient.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "occultism:chalk_white"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "C WWW C",
+          " WP PW ",
+          "WP   PW",
+          "W  G  W",
+          "WP   PW",
+          " WP PW ",
+          "C WWW C"
+        ]
+      ],
+      "key": {
+        "G": "occultism:golden_sacrificial_bowl",
+        "W": "occultism:chalk_glyph_white",
+        "P": "occultism:chalk_glyph_purple",
+        "C": "minecraft:candle"
+      },
+      "height": 170,
+      "yaw": -135,
+      "pitch": 42,
+      "slice": "off",
+      "materials": true,
+      "world_preview": true,
+      "frame": true,
+      "controls": true,
+      "steps": [
+        {
+          "ticks": 50,
+          "caption": "Center the Golden Sacrificial Bowl inside the chalk pentacle."
+        },
+        {
+          "ticks": 50,
+          "caption": "Use the Dictionary of Spirits hologram for exact higher-tier pentacles; place Candles around the rim."
+        }
+      ]
+    }
+  ],
+  "icon": "occultism:chalk_white",
+  "x": -2.38,
+  "y": -3.65,
+  "size": 0.88,
+  "shape": "octagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "occultism:chalk_white"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 12,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 2
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_occultism/q_663a4374d570ee80"
+    ]
+  },
+  "subtitle": "Prepare White Chalk."
+}

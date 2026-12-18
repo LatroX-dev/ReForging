@@ -1,0 +1,57 @@
+{
+  "title": "Alloys Before Electricity",
+  "description": [
+    "The Alloy Furnace uses fuel to make alloys. Prepare one recipe, insert the ingredients and fuel, and collect the result before adding pipes.",
+    "Its fuel and ingredient insertion sides differ. Keep the first setup manual so you can identify each slot and avoid sending fuel into an ingredient input.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "energizedpower:alloy_furnace"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "recipe",
+      "recipe": "energizedpower:crafting/alloy_furnace",
+      "align": "center"
+    }
+  ],
+  "icon": "energizedpower:alloy_furnace",
+  "x": -0.5,
+  "y": -2.08,
+  "size": 0.85,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "energizedpower:alloy_furnace",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_energized_power/q_29c9e7e7c995c6f9"
+    ]
+  },
+  "subtitle": "The Alloy Furnace uses fuel to make alloys."
+}

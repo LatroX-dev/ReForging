@@ -1,0 +1,21 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  },
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "farmersdelight:tomato_sauce",
+    "minecraft:beetroot",
+    "minecraft:potato",
+    "minecraft:carrot",
+    "#croptopiadelight:cabbage_in_leaves",
+    "croptopia:water_bottle"
+  ],
+  "result": {
+    "id": "croptopia:borscht",
+    "count": 1
+  }
+}

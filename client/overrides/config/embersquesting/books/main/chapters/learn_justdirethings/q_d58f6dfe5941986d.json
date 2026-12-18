@@ -1,0 +1,62 @@
+{
+  "title": "Make a Working Tool",
+  "description": [
+    "Make a Ferricore Pickaxe and test it on a spare block. The original handbook explains tool settings and upgrade paths.",
+    "Craft the handbook with a book and Primogel Goo when wanted. It is not handed out on login. Keep a suitable tool available for the Simple Block Breaker.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "justdirethings:ferricore_pickaxe"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "recipe",
+      "recipe": "justdirethings:ferricore_pickaxe",
+      "align": "center"
+    },
+    {
+      "type": "recipe",
+      "recipe": "justdirethings:my_book_recipe_shapeless",
+      "align": "center"
+    }
+  ],
+  "icon": "justdirethings:ferricore_pickaxe",
+  "x": 3.25,
+  "y": -2.08,
+  "size": 0.85,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "justdirethings:ferricore_pickaxe",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_justdirethings/q_731efb188a9f634d"
+    ]
+  },
+  "subtitle": "Make a Ferricore Pickaxe and test it on a spare block."
+}

@@ -1,0 +1,228 @@
+{
+  "title": "Wildlife & Prehistoric Life",
+  "icon": "alexsmobs:animal_dictionary",
+  "order": 28,
+  "scope": "team",
+  "visibility": "visible",
+  "group": "learn_expedition",
+  "world": "reforging:reforging_botanic",
+  "world_reveal": false,
+  "defaults": {
+    "progression": "flexible",
+    "hide_lock_icon": true,
+    "lines_in": "always",
+    "lines_out": "always"
+  },
+  "links": [],
+  "decorations": [
+    {
+      "x": -10.75,
+      "y": -6.4,
+      "width": 21.5,
+      "height": 2.2,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "image",
+        "texture": "reforging:textures/gui/chapter_header_emerald.png",
+        "width": 512,
+        "height": 96,
+        "align": "center",
+        "opacity": 1.0
+      }
+    },
+    {
+      "x": -10.05,
+      "y": -6.02,
+      "width": 20.1,
+      "height": 0.72,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§lWILDLIFE & PREHISTORIC LIFE",
+        "align": "center",
+        "scale": 1.04,
+        "shadow": false,
+        "color": "#55C97B"
+      }
+    },
+    {
+      "x": -10.05,
+      "y": -5.2,
+      "width": 20.1,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Catalog Alex's Mobs creatures and resurrect prehistoric life with Embers of Extinction",
+        "align": "center",
+        "scale": 0.72,
+        "shadow": false,
+        "color": "#B9C8CF"
+      }
+    },
+    {
+      "x": -8.9,
+      "y": 0.65,
+      "width": 2.81,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§l▶ Animal Dictionary",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#C8F088"
+      }
+    },
+    {
+      "x": -5.03,
+      "y": 0.65,
+      "width": 2.55,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Wildlife Safari",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#DCE7EC"
+      }
+    },
+    {
+      "x": -1.15,
+      "y": 0.65,
+      "width": 2.29,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Specimen Prep",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#DCE7EC"
+      }
+    },
+    {
+      "x": 2.65,
+      "y": -0.95,
+      "width": 2.2,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§b[3D] §rGenetics Lab",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#E8EFF2"
+      }
+    },
+    {
+      "x": 2.48,
+      "y": 2.45,
+      "width": 2.55,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Genesis Chamber",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#DCE7EC"
+      }
+    },
+    {
+      "x": 6.4,
+      "y": 0.65,
+      "width": 2.2,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§l★ Sanctuary",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#FFE27A"
+      }
+    },
+    {
+      "x": -10.75,
+      "y": 3.65,
+      "width": 21.5,
+      "height": 0.3,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "divider",
+        "style": "line",
+        "color": "#374B56"
+      }
+    },
+    {
+      "x": -5.28,
+      "y": 4.3,
+      "width": 4.9,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "projects"
+      },
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Expedition Route",
+            "icon": "kubejs:reforging_expedition_keystone",
+            "click": {
+              "action": "open_chapter",
+              "value": "projects"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": 0.38,
+      "y": 4.3,
+      "width": 4.9,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "learn_field_bestiary"
+      },
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Field Guide",
+            "icon": "minecraft:spyglass",
+            "click": {
+              "action": "open_chapter",
+              "value": "learn_field_bestiary"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

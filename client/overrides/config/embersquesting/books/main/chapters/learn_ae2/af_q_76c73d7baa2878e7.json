@@ -1,0 +1,39 @@
+{
+  "title": "Follow a Small Batch",
+  "description": [
+    "Self-check: choose one material, let its production run, then request a small crafting batch that consumes it. Compare inflow, outflow and net in the same time window.",
+    "A positive net flow builds a reserve; a negative trend spends it. The graph describes movement through this network, not the location of every machine."
+  ],
+  "icon": "minecraft:paper",
+  "x": -2.12,
+  "y": -5.9,
+  "size": 0.88,
+  "shape": "circle",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Self-check: I can explain one resource's inflow, outflow and net"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 15,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_ae2/af_q_7edbab997ddb17ea"
+    ]
+  },
+  "aliases": [
+    "learn_analytics/q_76c73d7baa2878e7"
+  ],
+  "subtitle": "Self-check: choose one material."
+}

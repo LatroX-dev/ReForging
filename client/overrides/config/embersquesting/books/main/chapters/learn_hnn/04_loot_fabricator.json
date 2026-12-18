@@ -1,0 +1,44 @@
+{
+  "title": "Loot Fabricator",
+  "description": [
+    "Pipe mob Predictions from your Simulation Chamber into a **Loot Fabricator**, select the exact drop you want (Blaze Rods, Ender Pearls, Ghast Tears, Wither Skulls, or **Nether Stars**!), and enjoy lag-free automated mob farming.",
+    {
+      "type": "recipe",
+      "recipe": "hostilenetworks:loot_fabricator",
+      "align": "center"
+    }
+  ],
+  "icon": "hostilenetworks:loot_fabricator",
+  "x": 3.25,
+  "y": 1.07,
+  "shape": "hexagon",
+  "size": 1.0,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "hostilenetworks:loot_fabricator",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 55,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_hnn/03_sim_chamber"
+    ]
+  },
+  "subtitle": "Pipe mob Predictions from your Simulation Chamber into a **Loot Fabricator**."
+}

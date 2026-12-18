@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "refinedflowanalytics:flow_monitor",
+    "appliedflowanalytics:flow_monitor"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "title": "The First Disk",
+  "description": [
+    "Craft a 1k Storage Disk and a Grid. Add the controller, disk drive and connections shown by Refined Storage. You can follow this branch instead of the AE2 branch.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "refinedstorage:1k_storage_disk",
+        "refinedstorage:grid"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "refinedstorage:1k_storage_disk",
+      "align": "center"
+    }
+  ],
+  "icon": "refinedstorage:1k_storage_disk",
+  "x": -5.53,
+  "y": -2.02,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "refinedstorage:1k_storage_disk"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "refinedstorage:grid"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 20,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 2
+    }
+  ],
+  "deps": {
+    "all": [
+      "storage/q_6992a3334219e179",
+      "learn_rs/q_57c627de60415429"
+    ]
+  },
+  "subtitle": "Craft a 1k Storage Disk and a Grid."
+}

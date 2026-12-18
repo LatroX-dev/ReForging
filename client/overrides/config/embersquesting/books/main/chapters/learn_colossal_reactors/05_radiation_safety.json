@@ -1,0 +1,55 @@
+{
+  "title": "Melter & Reactor Builder",
+  "subtitle": "Liquefy exotic coolants in a Melter and speed up multiblock construction with a Reactor Builder.",
+  "icon": "colossal_reactors:melter",
+  "x": 3.25,
+  "y": -0.5,
+  "size": 0.95,
+  "shape": "gear",
+  "deps": {
+    "all": [
+      "learn_colossal_reactors/03_fuel_and_rods",
+      "learn_colossal_reactors/04_ports_and_coolants"
+    ]
+  },
+  "description": [
+    "The Melter liquefies exotic coolants like Gelid Breezium and Ender Goo, while the Reactor Builder assembles large multiblock reactor frames without manual block placement.",
+    {
+      "type": "recipe",
+      "recipe": "colossal_reactors:crafting/melter",
+      "align": "center"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "colossal_reactors:melter",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "colossal_reactors:reactor_builder",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 25,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 3,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

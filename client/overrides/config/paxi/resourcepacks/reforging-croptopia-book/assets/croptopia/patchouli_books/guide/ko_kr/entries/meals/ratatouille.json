@@ -1,0 +1,11 @@
+{
+  "name": "라따뚜이",
+  "icon": "croptopia:ratatouille",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:ratatouille"
+    }
+  ]
+}

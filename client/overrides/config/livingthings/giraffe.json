@@ -1,0 +1,25 @@
+{
+	"canAttack": true,
+	"health": 30.0,
+	"movementSpeed": 0.3,
+	"attackDamage": 4.0,
+	"temptRange": 10.0,
+	"maxSpawnedInChunk": 3,
+	"spawnBiomes": [
+		{
+			"weight": 9,
+			"minGroupSize": 2,
+			"maxGroupSize": 3,
+			"biomes": [
+				"minecraft:savanna",
+				"minecraft:savanna_plateau",
+				"minecraft:windswept_savanna"
+			]
+		}
+	],
+	"colorWeights": {
+		"color1Weight": 50,
+		"color2Weight": 50,
+		"colorAlbinoWeight": 1
+	}
+}

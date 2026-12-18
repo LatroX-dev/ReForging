@@ -1,0 +1,4 @@
+Colossal Reactors by Unfamily and Iskandert. Source: https://github.com/unfamily/Colossal-Reactors ; exact installed mod: colossal_reactors-2.5.0.0.0-neoforge-26.1.2.jar.
+The13 Synergy recipe overlays are derived from that MIT-licensed mod. The sole modification adds the missing NeoForge mod_loaded(synergy) condition. Recipe bodies remain unchanged.
+The grinder entry is an independently written disabled-recipe marker; the original Pulverizer recipe is not replaced.
+License text is preserved in THIRD_PARTY_LICENSES/Colossal-Reactors-MIT.txt from https://raw.githubusercontent.com/unfamily/Colossal-Reactors/1.21.1/LICENSE.md.

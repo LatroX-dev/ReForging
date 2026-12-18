@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABC",
+    "DSD",
+    "CBA"
+  ],
+  "key": {
+    "A": "energizedpower:quantum_processing_unit",
+    "B": "ftbic:iridium_circuit",
+    "C": "enderio:advanced_capacitor_bank",
+    "D": "colossal_reactors:turbine_controller",
+    "S": "fluxnetworks:gargantuan_flux_storage"
+  },
+  "result": {
+    "id": "kubejs:reforging_power_keystone",
+    "count": 1
+  }
+}

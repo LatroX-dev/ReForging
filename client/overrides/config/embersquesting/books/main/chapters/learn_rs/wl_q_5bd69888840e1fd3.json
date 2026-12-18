@@ -1,0 +1,66 @@
+{
+  "title": "A Deliberate Pickup Filter",
+  "description": [
+    "The Magnet upgrade can pick up nearby items and route allowed drops into the network. Its pickup and network-insert filters are separate.",
+    "Use it as a choice alongside backpack magnets. Check the destination and full-storage behavior before enabling multiple magnets on the same player.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "rsinsertexportupgrade:magnet_upgrade"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "rsinsertexportupgrade:magnet_upgrade",
+      "align": "center"
+    }
+  ],
+  "icon": "rsinsertexportupgrade:magnet_upgrade",
+  "x": 7.88,
+  "y": -3.35,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "rsinsertexportupgrade:magnet_upgrade"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 15,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_rs/wl_q_21d06a0813fda05b"
+    ]
+  },
+  "aliases": [
+    "learn_wireless/q_5bd69888840e1fd3"
+  ],
+  "subtitle": "The Magnet upgrade can pick up nearby items and route allowed drops."
+}

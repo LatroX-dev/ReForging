@@ -1,0 +1,29 @@
+ReForging guide compatibility overlay
+Modified2026-10-28: current recipe/item identifiers repaired without changing gameplay recipes.
+
+XP Obelisk by Meridanus
+Source: https://github.com/Meridanus/fabric_xp_storage_1.18
+Installed original: xp_obelisk-neoforge-0.6.0+26.1.2.jar
+Affected source: assets/xps/patchouli_books/xps_lexica/en_us/entries/info/xp_storage_info.json.
+MIT license reproduced below, fetched from the author's LICENSE file.
+
+Productive Trees by LobsterJonn
+Source: https://www.curseforge.com/minecraft/mc-mods/productivetrees
+The pollen-sieve replacement is independently written from functional item/recipe identifiers and mechanics; no original prose, texture or model geometry is bundled. Original items and recipes are provided by the installed mod.
+
+Copyright 2022 Meridanus
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software
+and associated documentation files (the "Software"), to deal in the Software without restriction,
+including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense,
+and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies
+or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE
+OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

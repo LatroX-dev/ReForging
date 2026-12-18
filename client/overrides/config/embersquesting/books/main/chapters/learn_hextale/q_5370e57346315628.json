@@ -1,0 +1,102 @@
+{
+  "title": "Materials before Machinery",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Build a repeatable material supply for the research lab.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Use the diary to identify sphalerite and smelt it for zinc.",
+    "2. Follow the Awakened Furnace brass recipe and its copper-to-zinc ratio.",
+    "3. Keep a small labeled stock. Check EMI to see which metal variants each recipe accepts.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "This is a Hextale material step, not a substitute for its research requirements.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "resourceunified:zinc_ingot",
+        "resourceunified:brass_ingot"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "hextale:zinc_ingot_from_nuggets",
+      "align": "center"
+    }
+  ],
+  "icon": "resourceunified:zinc_ingot",
+  "x": -2.25,
+  "y": -4.62,
+  "size": 0.88,
+  "shape": "diamond",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "tag": "reforging:interchangeable/ingots/zinc",
+      "icon": "resourceunified:zinc_ingot"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "tag": "reforging:interchangeable/ingots/brass",
+      "icon": "resourceunified:brass_ingot"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 1,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_hextale/q_2888241e91972e6c"
+    ]
+  },
+  "aliases": [
+    "magic/q_5370e57346315628"
+  ],
+  "subtitle": "Build a repeatable material supply for the research lab."
+}

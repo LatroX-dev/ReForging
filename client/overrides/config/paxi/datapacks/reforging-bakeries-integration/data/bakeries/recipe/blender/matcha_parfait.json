@@ -1,0 +1,18 @@
+{
+  "type": "bakeries:blender",
+  "container": {
+    "count": 1,
+    "id": "bakeries:drink_cup",
+    "components": {}
+  },
+  "ingredients": [
+    "minecraft:ice",
+    "#reforging:ingredients/bottled_milk",
+    "bakeries:bottle_cream",
+    "#c:matcha"
+  ],
+  "result": {
+    "count": 1,
+    "id": "bakeries:matcha_parfait"
+  }
+}

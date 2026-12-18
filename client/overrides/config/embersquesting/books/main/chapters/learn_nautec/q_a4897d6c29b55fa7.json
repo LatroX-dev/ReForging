@@ -1,0 +1,97 @@
+{
+  "title": "Identify a Culture",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Begin the optional biological side with a culture you understand.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Use the NauTec guide and EMI to find a suitable sample and its culture requirements.",
+    "2. Read the Analyzer results before placing a sample in the Incubator.",
+    "3. Keep your best colony as a template, work on spare colonies, and compare each result in the Analyzer before expanding production.",
+    "Electrolyte Algae Serum helps the Mutator succeed and can prevent individual stat losses. It does not guarantee an improvement or protect Colony Replicator copies.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "nautec:bacterial_analyzer",
+        "nautec:incubator"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "nautec:bacterial_analyzer",
+      "align": "center"
+    }
+  ],
+  "icon": "nautec:bacterial_analyzer",
+  "x": -0.5,
+  "y": 1.07,
+  "size": 0.88,
+  "shape": "pentagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "nautec:bacterial_analyzer",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "nautec:incubator",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 1,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_nautec/q_535de6235d9ded06"
+    ]
+  },
+  "subtitle": "Begin the optional biological side with a culture you understand."
+}

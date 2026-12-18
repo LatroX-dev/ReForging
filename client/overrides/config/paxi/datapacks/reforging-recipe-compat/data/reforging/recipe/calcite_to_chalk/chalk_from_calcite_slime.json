@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "minecraft:calcite",
+    "minecraft:slime_ball"
+  ],
+  "result": {
+    "id": "calcite_to_chalk:chalk",
+    "count": 1
+  }
+}

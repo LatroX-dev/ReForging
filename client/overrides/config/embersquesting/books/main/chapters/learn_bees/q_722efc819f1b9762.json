@@ -1,0 +1,63 @@
+{
+  "title": "The Advanced Upgrade",
+  "description": [
+    "The third Productivity Upgrade combines four second-tier upgrades with four Echo Shards around a Simulator Upgrade. Gather the exploration materials before committing your entire upgrade stock.",
+    "Keep your apiary upgrades in use and make spares for the Keystone recipe.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "productivelib:upgrade_productivity_3"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "productivelib:upgrades/productivity_3",
+      "align": "center"
+    }
+  ],
+  "icon": "productivelib:upgrade_productivity_3",
+  "x": -6.12,
+  "y": -0.5,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "productivelib:upgrade_productivity_3"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_bees/q_1d2660518090c2da"
+    ]
+  },
+  "subtitle": "The third Productivity Upgrade combines four second-tier upgrades with four."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Flux Networks",
+  "category": "patchouli:technik",
+  "icon": "fluxnetworks:flux_core",
+  "sortnum": 45,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "anchor": "start",
+      "title": "Wireless Dimensional Power",
+      "text": "Flux Networks sends Forge Energy wirelessly across any distance and dimension.$(br2)Make $(bold)Flux Dust$() by dropping Redstone on Bedrock or Obsidian, placing Obsidian two blocks above it (one-block gap), and left-clicking the upper Obsidian.$(br2)$(c:/reforgingquests learn_flux)$(bold)$(underline)[ Open Flux quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "core_plug",
+      "title": "Flux Core & Plug",
+      "recipe": "fluxnetworks:flux_core",
+      "recipe2": "fluxnetworks:flux_plug",
+      "text": "Attach a Flux Plug to generators or buffers to feed a named Flux Network."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "point_controller",
+      "title": "Points & Wireless Charging",
+      "recipe": "fluxnetworks:flux_point",
+      "recipe2": "fluxnetworks:flux_controller",
+      "text": "Pull power via Flux Points and recharge tools & Curios wirelessly with a Controller."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "storage_keystone",
+      "title": "Gargantuan Storage & Route",
+      "recipe": "fluxnetworks:gargantuan_flux_storage",
+      "recipe2": "reforging_milestones:power_grid",
+      "text": "Buffer huge energy spikes and unlock the Grid route to the Power Keystone."
+    }
+  ]
+}

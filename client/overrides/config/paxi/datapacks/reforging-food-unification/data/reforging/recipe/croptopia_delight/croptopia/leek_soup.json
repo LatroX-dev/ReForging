@@ -1,0 +1,18 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  },
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "#reforging:ingredients/raw_leek",
+    "#reforging:ingredients/bottled_milk",
+    "minecraft:potato"
+  ],
+  "result": {
+    "id": "croptopia:leek_soup",
+    "count": 1
+  }
+}

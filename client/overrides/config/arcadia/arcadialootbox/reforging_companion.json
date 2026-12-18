@@ -1,0 +1,81 @@
+{
+  "displayName": "LX Companion Cache",
+  "color": "lime",
+  "keyItem": "",
+  "openSound": "minecraft:block.chest.open",
+  "openMessage": "",
+  "lootTable": [
+    {
+      "item": "arcadia_pets:pet_treat",
+      "minCount": 4,
+      "maxCount": 4,
+      "chance": 0.75,
+      "rarity": "common",
+      "displayName": "4 Pet Treats",
+      "broadcast": false
+    },
+    {
+      "item": "arcadia_pets:pet_snack",
+      "minCount": 2,
+      "maxCount": 2,
+      "chance": 0.2,
+      "rarity": "uncommon",
+      "displayName": "2 Pet Snacks",
+      "broadcast": false
+    },
+    {
+      "item": "arcadia_pets:uncommon_pet_bag",
+      "minCount": 1,
+      "maxCount": 1,
+      "chance": 0.05,
+      "rarity": "rare",
+      "displayName": "Uncommon Pet Crate",
+      "broadcast": false
+    }
+  ],
+  "particles": [
+    "minecraft:happy_villager"
+  ],
+  "type": "guaranteed",
+  "guaranteedItem": "arcadia_pets:common_pet_bag",
+  "guaranteedMinCount": 1,
+  "guaranteedMaxCount": 1,
+  "rarity": "uncommon",
+  "broadcastRare": false,
+  "broadcastMessage": "",
+  "destroyOnOpen": true,
+  "maxUses": 1,
+  "permission": "",
+  "animation": {
+    "type": "burst",
+    "durationTicks": 20,
+    "particleCount": 12,
+    "particleSpeed": 0.1,
+    "particleRadius": 0.5,
+    "particleType": "minecraft:happy_villager",
+    "playTitleAnimation": true
+  },
+  "requireSneakToOpen": false,
+  "cooldownTicks": 20,
+  "closeSound": "",
+  "giveToInventoryOnly": false,
+  "openTitle": "LX Companion Cache",
+  "openSubtitle": "Guaranteed supplies + one bonus",
+  "commandRewards": [],
+  "experienceReward": 0,
+  "requiredBiome": "",
+  "requiredLevel": 0,
+  "logOpening": true,
+  "sortOrder": 100,
+  "displayNameFR": "LX Companion Cache",
+  "openMessageFR": "",
+  "openTitleFR": "LX Companion Cache",
+  "openSubtitleFR": "Guaranteed supplies + one bonus",
+  "freeEnabled": false,
+  "freeCooldownHours": 72,
+  "freePermission": "",
+  "freeReducedCooldownHours": 48,
+  "freeReducedPermission": "",
+  "migrateKeys": false,
+  "chestStyle": "uncommon"
+}

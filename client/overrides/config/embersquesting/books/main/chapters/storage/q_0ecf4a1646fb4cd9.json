@@ -1,0 +1,171 @@
+{
+  "title": "Automation Keystone",
+  "description": [
+    "Craft a ReForging Automation Keystone using an AE2, Refined Storage, ReMatter or mixed recipe from EMI. Keep your factory running while preparing the materials.",
+    "Choose one complete recipe in EMI. Carry the finished Keystone or the ApeX to record this milestone.",
+    {
+      "type": "callout",
+      "kind": "tip",
+      "title": "6 Automation Keystone Routes in EMI",
+      "text": "Craft the Automation Keystone via AE2, Refined Storage, ReMatter, Two Networks (AE2 + ExtendedAE + RS), Fieldbus Logistics (Integrated Dynamics + LaserIO + XNet + Ender IO), or Router & Drawer Logistics (Modular Routers + Pipez + LaserIO + Functional Storage + Ender IO)."
+    },
+    {
+      "type": "divider",
+      "style": "line",
+      "color": "#91C846"
+    },
+    {
+      "type": "label",
+      "text": "All Crafting Routes (6 alternative recipes)",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "label",
+      "text": "Route 1: Applied Energistics 2",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:automation_ae2",
+      "align": "center"
+    },
+    {
+      "type": "label",
+      "text": "Route 2: Refined Storage",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:automation_rs",
+      "align": "center"
+    },
+    {
+      "type": "label",
+      "text": "Route 3: Dual Network (AE2 + ExtendedAE + RS)",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:automation_two_networks",
+      "align": "center"
+    },
+    {
+      "type": "label",
+      "text": "Route 4: ReMatter",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:automation_rematter",
+      "align": "center"
+    },
+    {
+      "type": "label",
+      "text": "Route 5: Router & Drawer Logistics (Modular Routers + Pipez + LaserIO + Functional Storage)",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:automation_routers",
+      "align": "center"
+    },
+    {
+      "type": "label",
+      "text": "Route 6: Fieldbus (Integrated Dynamics + LaserIO + XNet + Ender IO)",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:automation_fieldbus",
+      "align": "center"
+    },
+    {
+      "type": "button",
+      "buttons": [
+        {
+          "label": "Open ReForging ApeX",
+          "icon": "kubejs:reforging_apex",
+          "click": {
+            "action": "open_chapter",
+            "value": "core"
+          }
+        }
+      ],
+      "align": "center"
+    }
+  ],
+  "icon": "kubejs:reforging_automation_keystone",
+  "x": 9.88,
+  "y": -1.3,
+  "size": 1.5,
+  "shape": "star",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "progression": "free",
+  "tasks": [
+    {
+      "type": "item",
+      "title": "1x Automation Keystone or ReForging ApeX",
+      "icon": "kubejs:reforging_automation_keystone",
+      "count": 1,
+      "mode": "detect",
+      "tag": "reforging:quests/alternatives/automation_keystone_0"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "kubejs:reforging_automation_trophy",
+      "count": 1,
+      "auto": "manual",
+      "team_reward": false,
+      "components": "{\"minecraft:item_name\": {\"text\": \"Automation Keystone Trophy\", \"color\": \"#D97BFF\", \"italic\": false}}"
+    }
+  ],
+  "deps": {
+    "any": [
+      "storage/q_6b00ae29e3644ca1",
+      "learn_rematter/15_industrial_scale",
+      "storage/q_59833e6b692754ef",
+      "storage/q_34547b0cd8511a86",
+      "storage/q_402e20d5d1f3649c",
+      "storage/q_95efedd984cc5989",
+      "storage/q_f764f720e4b95f94",
+      "learn_hnn/06_data_center",
+      "learn_drawers/07_network_bridge"
+    ]
+  },
+  "routes": {
+    "storage/q_6b00ae29e3644ca1": {
+      "points": [
+        {
+          "x": 2.08,
+          "y": 0.66,
+          "in": [
+            -1.8,
+            0.0
+          ],
+          "out": [
+            1.8,
+            0.0
+          ]
+        }
+      ]
+    }
+  },
+  "hints": [
+    {
+      "text": "Pick one complete AE2, Refined Storage, ReMatter or mixed recipe in EMI. Ingredients from different recipes cannot be mixed unless EMI lists them as alternatives in the same slot.",
+      "cost": 0
+    }
+  ],
+  "subtitle": "Craft a ReForging Automation Keystone using an AE2."
+}

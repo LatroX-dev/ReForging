@@ -1,0 +1,56 @@
+{
+  "title": "Orbital Desh Alloy Crate",
+  "description": [
+    "Deliver refined Desh Ingots to keep launch pad maintenance on schedule."
+  ],
+  "icon": "stellaris:desh_ingot",
+  "x": 7.62,
+  "y": 10.95,
+  "shape": "rsquare",
+  "size": 0.95,
+  "bounty": {
+    "weight": 8
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "stellaris:desh_ingot",
+      "count": 16,
+      "mode": "consume"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 8,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 60,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "reputation",
+      "id": "supply_guild",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "optional": true,
+  "story": false,
+  "visibility": "full",
+  "progression": "flexible",
+  "accept": true,
+  "abandon": true,
+  "repeat": {
+    "reset": "daily",
+    "time": "00:00",
+    "zone": "UTC"
+  },
+  "subtitle": "Deliver refined Desh Ingots to keep launch pad maintenance on schedule."
+}

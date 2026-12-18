@@ -1,0 +1,57 @@
+{
+  "title": "Test the Stack, Not Just the Count",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Check a representative special-data item before bulk migration.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Store a spare quality meal or another item with special properties.",
+    "2. Close and reopen the network, then retrieve that exact stack.",
+    "3. Compare the retrieved amount, quality and tooltip details before storing the rest of your collection.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Self-check: my representative stored item kept its relevant data after retrieval."
+  ],
+  "icon": "beyonddimensions:net_terminal_item",
+  "x": 5.73,
+  "y": -1.59,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "my representative stored item kept its relevant data after retrieval."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "storage/q_398090fa582f16b5"
+    ]
+  },
+  "subtitle": "Check a representative special-data item before bulk migration."
+}

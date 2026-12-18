@@ -1,0 +1,178 @@
+{
+  "title": "Journal",
+  "icon": "kubejs:reforging_apex",
+  "version": 2,
+  "key": true,
+  "opens_on_join": false,
+  "editor_permission": 2,
+  "world_toggle": true,
+  "item": {
+    "name": "LatroX's ReForging Journal",
+    "color": "#1B2A22",
+    "base": "angled",
+    "emblem": {
+      "texture": "reforging:textures/gui/quest_lx_badge.png"
+    },
+    "glint": true,
+    "glint_color": "#91C846",
+    "soulbound": true,
+    "lore": [
+      "Optional goals, mod guides, 3D previews and ReForging Coins.",
+      "Press J anytime to open."
+    ],
+    "spawn": {
+      "give": false,
+      "respawn": false
+    }
+  },
+  "inventory": {
+    "mode": "sidebar",
+    "anchor": "top_left",
+    "offset": [
+      4,
+      2
+    ],
+    "badge": true
+  },
+  "defaults": {
+    "auto": "manual",
+    "sequential": false,
+    "visibility": "full",
+    "hide_lock_icon": true,
+    "progression": "flexible",
+    "lines_in": "hover",
+    "lines_out": "hover"
+  },
+  "celebration": {
+    "count": 3,
+    "colors": [
+      "#91C846",
+      "#F0C44E",
+      "#E8EFF2"
+    ],
+    "shape": "star",
+    "trail": true,
+    "twinkle": true
+  },
+  "reputation": {
+    "supply_guild": {
+      "title": "Supply Guild",
+      "icon": "embersquesting:quest_port",
+      "min": 0,
+      "max": 500,
+      "start": 0,
+      "scope": "solo",
+      "ranks": [
+        {
+          "at": 0,
+          "title": "Courier",
+          "color": "#92A4AD"
+        },
+        {
+          "at": 25,
+          "title": "Supplier",
+          "color": "#91C846"
+        },
+        {
+          "at": 75,
+          "title": "Factor",
+          "color": "#45C7D8"
+        },
+        {
+          "at": 150,
+          "title": "Quartermaster",
+          "color": "#E6B34B"
+        },
+        {
+          "at": 300,
+          "title": "Master Logistician",
+          "color": "#FFE27A"
+        }
+      ]
+    },
+    "hunter_guild": {
+      "title": "Hunter's Guild",
+      "icon": "minecraft:netherite_sword",
+      "min": 0,
+      "max": 500,
+      "start": 0,
+      "scope": "solo",
+      "ranks": [
+        {
+          "at": 0,
+          "title": "Scout",
+          "color": "#92A4AD"
+        },
+        {
+          "at": 25,
+          "title": "Tracker",
+          "color": "#55C97B"
+        },
+        {
+          "at": 75,
+          "title": "Warden",
+          "color": "#E8A442"
+        },
+        {
+          "at": 150,
+          "title": "Vanguard",
+          "color": "#E35B63"
+        },
+        {
+          "at": 300,
+          "title": "Apex Slayer",
+          "color": "#FFE27A"
+        }
+      ]
+    }
+  },
+  "money": {
+    "prefix": "&f&r ",
+    "suffix": " RC",
+    "scope": "solo",
+    "color": "#91C846"
+  },
+  "groups": {
+    "matrix_routes": {
+      "title": "Keystone Routes",
+      "icon": "kubejs:reforging_apex",
+      "order": 3
+    },
+    "learn_power_and_processing": {
+      "title": "Power & Tech",
+      "icon": "mekanism:metallurgic_infuser",
+      "order": 10
+    },
+    "learn_storage_and_automation": {
+      "title": "Automation & Storage",
+      "icon": "ae2:inscriber",
+      "order": 11
+    },
+    "learn_living_resources": {
+      "title": "Life & Farming",
+      "icon": "productivebees:bee_cage",
+      "order": 12
+    },
+    "learn_magic": {
+      "title": "Arcane & Magic",
+      "icon": "thaumaturge:thaumonomicon",
+      "order": 13
+    },
+    "learn_cooking": {
+      "title": "Culinary",
+      "icon": "farmersdelight:cooking_pot",
+      "order": 14
+    },
+    "learn_expedition": {
+      "title": "Expedition & Cosmos",
+      "icon": "stellaris:rocket",
+      "order": 15
+    },
+    "learn_utility": {
+      "title": "Utility & World",
+      "icon": "camera:camera",
+      "order": 16
+    }
+  },
+  "style": "reforging:latrox"
+}

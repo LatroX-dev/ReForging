@@ -1,0 +1,61 @@
+{
+  "title": "Grand Banquet",
+  "description": [
+    "Design a varied menu of at least five finished dishes from the cooking mods you enjoy. Include a high-quality dish you produced yourself, check the nutrition mix, and build a kitchen that can restock the menu. Invite friends or prepare it for your next expedition.",
+    {
+      "type": "callout",
+      "kind": "tip",
+      "title": "Chef's Tasting Marathon",
+      "text": "Keep your culinary line producing Diamond-quality dishes from Farmer's Delight, Bakeries, Sushi Go Crafting, DrinkBeer, and Fruitful Fun."
+    }
+  ],
+  "icon": "bakeries:croissant",
+  "x": -0.5,
+  "y": 2.35,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "My kitchen can restock a five-dish menu"
+    },
+    {
+      "type": "eat",
+      "tag": "c:foods",
+      "count": 25,
+      "optional": true,
+      "title": "Bonus: Feast on 25 meals"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 35,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 8,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "table",
+      "table": "culinary_deluxe",
+      "mode": "random",
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "core/q_058f6babfe0847f3"
+    ]
+  },
+  "subtitle": "Design a varied menu of at least five finished dishes from the cooking mods."
+}

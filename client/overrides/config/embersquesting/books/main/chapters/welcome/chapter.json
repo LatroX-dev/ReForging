@@ -1,0 +1,340 @@
+{
+  "title": "Getting Started",
+  "icon": "minecraft:compass",
+  "order": 0,
+  "scope": "team",
+  "visibility": "visible",
+  "group": "",
+  "world_reveal": false,
+  "defaults": {
+    "progression": "flexible",
+    "hide_lock_icon": true,
+    "lines_in": "always",
+    "lines_out": "always"
+  },
+  "links": [],
+  "decorations": [
+    {
+      "x": -8.22,
+      "y": -8.53,
+      "width": 16.45,
+      "height": 2.2,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "image",
+        "texture": "reforging:textures/gui/chapter_header_frame.png",
+        "width": 512,
+        "height": 96,
+        "align": "center",
+        "opacity": 1.0
+      }
+    },
+    {
+      "x": -7.52,
+      "y": -8.15,
+      "width": 15.05,
+      "height": 0.72,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§lGETTING STARTED",
+        "align": "center",
+        "scale": 1.04,
+        "shadow": false,
+        "color": "#91C846"
+      }
+    },
+    {
+      "x": -7.52,
+      "y": -7.32,
+      "width": 15.05,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Follow the connected milestones left to right · Hover or click any node for details",
+        "align": "center",
+        "scale": 0.72,
+        "shadow": false,
+        "color": "#B9C8CF"
+      }
+    },
+    {
+      "x": -8.2,
+      "y": 0.69,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§l▶ Your Adventure",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#C8F088"
+      }
+    },
+    {
+      "x": -2.9,
+      "y": -3.98,
+      "width": 2.05,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Work Backwards",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 4.47,
+      "y": 0.59,
+      "width": 2.3,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Ready to Explore",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 0.46,
+      "y": -5.41,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "One Project at a Time",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 0.73,
+      "y": 2.01,
+      "width": 2.3,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Shared Materials",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -3.02,
+      "y": -1.13,
+      "width": 2.3,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "A Place to Start",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -3.21,
+      "y": 3.44,
+      "width": 2.67,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Choose Your Rewards",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 0.66,
+      "y": 4.87,
+      "width": 2.42,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "A Reliable Pantry",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 0.48,
+      "y": -2.55,
+      "width": 2.8,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Home, Marked and Lit",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -10.87,
+      "y": 6.21,
+      "width": 21.73,
+      "height": 0.3,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "divider",
+        "style": "line",
+        "color": "#3A5563"
+      }
+    },
+    {
+      "x": -10.46,
+      "y": 6.85,
+      "width": 4.5,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "core"
+      },
+      "tooltip": [
+        "Open ReForging ApeX"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "ReForging ApeX",
+            "icon": "kubejs:reforging_apex",
+            "click": {
+              "action": "open_chapter",
+              "value": "core"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": -5.18,
+      "y": 6.85,
+      "width": 4.69,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "beyond"
+      },
+      "tooltip": [
+        "Open Beyond the ApeX"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Beyond the ApeX",
+            "icon": "minecraft:painting",
+            "click": {
+              "action": "open_chapter",
+              "value": "beyond"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": 0.29,
+      "y": 6.85,
+      "width": 4.9,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "shop_daily"
+      },
+      "tooltip": [
+        "Open Daily Deals Shop"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Daily Deals Shop",
+            "icon": "minecraft:clock",
+            "click": {
+              "action": "open_chapter",
+              "value": "shop_daily"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": 5.97,
+      "y": 6.85,
+      "width": 4.5,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "supply_board"
+      },
+      "tooltip": [
+        "Open Supply Board"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Supply Board",
+            "icon": "embersquesting:bounty_board",
+            "click": {
+              "action": "open_chapter",
+              "value": "supply_board"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "world": "meadow"
+}

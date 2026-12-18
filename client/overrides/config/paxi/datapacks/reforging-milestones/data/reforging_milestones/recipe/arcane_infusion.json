@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABC",
+    "DSD",
+    "CBA"
+  ],
+  "key": {
+    "A": "thaumaturge:ingot_void",
+    "B": "thaumaturge:advanced_alchemical_construct",
+    "C": "botania:gaia_ingot",
+    "D": "botania:terrasteel_block",
+    "S": "thaumaturge:infusion_matrix"
+  },
+  "result": {
+    "id": "kubejs:reforging_arcane_keystone",
+    "count": 1
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#reforging:ingredients/raw_lemon",
+    "#c:chile_peppers",
+    "#c:tomatoes",
+    "#croptopia:chicken_replacements",
+    "croptopia:cooking_pot"
+  ],
+  "result": {
+    "id": "croptopia:lemon_chicken"
+  }
+}

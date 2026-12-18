@@ -1,0 +1,3444 @@
+{
+  "formatVersion": 2,
+  "activeProfileId": "reforging_default",
+  "profiles": [
+    {
+      "id": "reforging_default",
+      "displayName": "ReForging Controls",
+      "rootWheelId": "root",
+      "wheels": [
+        {
+          "id": "root",
+          "title": "ReForging Hub",
+          "description": "Master Hub (Mouse 5) - Cyan opens submenus, dark runs directly (G/K/L/R/P)",
+          "segmentCount": 8,
+          "active": true,
+          "entries": [
+            {
+              "id": "hub_storage",
+              "label": "Storage \u00bb",
+              "description": "[Submenu] Wireless terminals, grids, Beyond, bags & upgrades",
+              "icon": "rematter:matter_cell_4m",
+              "color": -13984369,
+              "guiColor": -16715521,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": true,
+              "shortcut": "G",
+              "action": {
+                "type": "open_wheel",
+                "value": "storage",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "hub_equipment",
+              "label": "Gear \u00bb",
+              "description": "[Submenu] ReMatter lens, Curios, NauTec, suits & Artifacts",
+              "icon": "ironjetpacks:jetpack",
+              "color": -1609903,
+              "guiColor": -16715521,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": true,
+              "shortcut": "K",
+              "action": {
+                "type": "open_wheel",
+                "value": "equipment",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "hub_world",
+              "label": "World \u00bb",
+              "description": "[Submenu] World Tier, FTB Claims & Teams, Death Log & Guides",
+              "icon": "minecraft:filled_map",
+              "color": -12342645,
+              "guiColor": -16715521,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": true,
+              "shortcut": "L",
+              "action": {
+                "type": "open_wheel",
+                "value": "world_rpg",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "hub_tools",
+              "label": "Tools \u00bb",
+              "description": "[Submenu] Building Gadgets, Just Dire, AE2 & mining tools",
+              "icon": "buildinggadgets2:gadget_building",
+              "color": -822740,
+              "guiColor": -16715521,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": true,
+              "shortcut": "R",
+              "action": {
+                "type": "open_wheel",
+                "value": "tools",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "hub_visuals",
+              "label": "Visuals \u00bb",
+              "description": "[Submenu] Shaders, Sound Muffler, HUDs, Pets & Familiars",
+              "icon": "minecraft:spyglass",
+              "color": -12020241,
+              "guiColor": -16715521,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": true,
+              "shortcut": "P",
+              "action": {
+                "type": "open_wheel",
+                "value": "visuals",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "hub_skills",
+              "label": "Skill Tree",
+              "description": "[Puffish Skills] Open RPG Skill Tree (Alt+K)",
+              "icon": "minecraft:experience_bottle",
+              "color": -11103566,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.puffish_skills.open",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "hub_quests",
+              "label": "Quests",
+              "description": "[Embers Questing] Open ReForging Quest Journal (J)",
+              "icon": "embersquesting:quest_book",
+              "color": -407729,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.embersquesting.open",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "hub_settings",
+              "label": "Settings \u00bb",
+              "description": "[Submenu] Xaero, Tooltip Overhaul, Chunk Loaders & Pack Sync",
+              "icon": "minecraft:anvil",
+              "color": -7497298,
+              "guiColor": -16715521,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "open_wheel",
+                "value": "settings",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "storage",
+          "title": "Storage & Nets",
+          "description": "Direct key: G - Wireless terminals, grids & bags",
+          "segmentCount": 8,
+          "active": true,
+          "entries": [
+            {
+              "id": "st_rematter",
+              "label": "ReMatter",
+              "description": "[ReMatter] Open Wireless Matter Terminal (O)",
+              "icon": "rematter:wireless_matter_terminal",
+              "color": -16729095,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.rematter.open_wireless_terminal",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "st_ae2",
+              "label": "AE2 Grid",
+              "description": "[Applied Energistics 2] Open Wireless Terminal (Alt+E)",
+              "icon": "ae2:wireless_terminal",
+              "color": -12941569,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.ae2.wireless_terminal",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "st_rs",
+              "label": "RS Grid",
+              "description": "[Refined Storage] Open Wireless Grid (Ctrl+E)",
+              "icon": "refinedstorage:wireless_grid",
+              "color": -11744784,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.refinedstorage.open_wireless_grid",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "st_sub_ae2",
+              "label": "AE2 More \u00bb",
+              "description": "[Submenu] Pattern, Requester, Quantum, XP & Portable Cells",
+              "icon": "ae2:quantum_link",
+              "color": -12941569,
+              "guiColor": -16715521,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "open_wheel",
+                "value": "ae2_terminals",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "st_sub_rs",
+              "label": "RS More \u00bb",
+              "description": "[Submenu] RS Portable, Monitor, Universal Grid & Integrated",
+              "icon": "universalgrid:wireless_universal_grid",
+              "color": -11744784,
+              "guiColor": -16715521,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "open_wheel",
+                "value": "storage_rs",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "st_sub_bd",
+              "label": "Beyond \u00bb",
+              "description": "[Submenu] Beyond Dimensions Network, Terminal & Magnet",
+              "icon": "beyonddimensions:net_terminal_item",
+              "color": -13984369,
+              "guiColor": -16715521,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "open_wheel",
+                "value": "storage_beyond",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "st_sub_bags",
+              "label": "Bags \u00bb",
+              "description": "[Submenu] Traveler, Occultism, Tool Pouch & Thaum ME",
+              "icon": "travelersbackpack:standard",
+              "color": -1457046,
+              "guiColor": -16715521,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "open_wheel",
+                "value": "storage_bags",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "st_sub_upg",
+              "label": "Upgrades \u00bb",
+              "description": "[Submenu] Sophisticated & Traveler's Backpack upgrade slots",
+              "icon": "sophisticatedbackpacks:backpack",
+              "color": -1457046,
+              "guiColor": -16715521,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "open_wheel",
+                "value": "backpack_upgrades",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "ae2_terminals",
+          "title": "AE2 Terminals",
+          "description": "Wireless AE2 terminals & portable ME cells",
+          "segmentCount": 7,
+          "active": true,
+          "entries": [
+            {
+              "id": "ae2_pat_acc",
+              "label": "Patterns",
+              "description": "[AE2WTLib] Wireless Pattern Access Terminal",
+              "icon": "ae2wtlib:wireless_pattern_access_terminal",
+              "color": -12941569,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.ae2.wireless_pattern_access_terminal",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "ae2_pat_enc",
+              "label": "Encoder",
+              "description": "[AE2WTLib] Wireless Pattern Encoding Terminal",
+              "icon": "ae2wtlib:wireless_pattern_encoding_terminal",
+              "color": -12941569,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.ae2.wireless_pattern_encoding_terminal",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "ae2_req",
+              "label": "Requester",
+              "description": "[ME Requester] Wireless Requester Terminal",
+              "icon": "merequester:wireless_requester_terminal",
+              "color": -12941569,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.ae2.wireless_requester_terminal",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "ae2_qcrafter",
+              "label": "Q. Crafter",
+              "description": "[AdvancedAE] Wireless Quantum Crafter Terminal",
+              "icon": "advanced_ae:quantum_helmet",
+              "color": -9303625,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.ae2.wireless_quantum_crafter_terminal",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "ae2_exp",
+              "label": "XP Term.",
+              "description": "[Applied Experienced] Wireless Experience Terminal",
+              "icon": "appex:experience_access_terminal",
+              "color": -12941569,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.ae2.wireless_experience_access_terminal",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "ae2_item",
+              "label": "Item Cell",
+              "description": "[Applied Energistics 2] Portable ME Item Cell",
+              "icon": "ae2:portable_item_cell_64k",
+              "color": -12941569,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.ae2.portable_item_cell",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "ae2_fluid",
+              "label": "Fluid Cell",
+              "description": "[Applied Energistics 2] Portable ME Fluid Cell",
+              "icon": "ae2:portable_fluid_cell_64k",
+              "color": -12941569,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.ae2.portable_fluid_cell",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "storage_rs",
+          "title": "RS & Integrated",
+          "description": "Refined Storage, Universal Grid (Mode in GUI: Ctrl+T) & Integrated Terminals",
+          "segmentCount": 5,
+          "active": true,
+          "entries": [
+            {
+              "id": "rs_portable",
+              "label": "Portable",
+              "description": "[Refined Storage] Open Portable Grid",
+              "icon": "refinedstorage:portable_grid",
+              "color": -11744784,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.refinedstorage.open_portable_grid",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "rs_crafting",
+              "label": "Crafting",
+              "description": "[RS Quartz Arsenal] Open Wireless Crafting Grid",
+              "icon": "refinedstorage_quartz_arsenal:wireless_crafting_grid",
+              "color": -11744784,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.refinedstorage_quartz_arsenal.open_wireless_crafting_grid",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "rs_monitor",
+              "label": "Monitor",
+              "description": "[Refined Storage] Open Wireless Autocrafting Monitor",
+              "icon": "refinedstorage:autocrafting_monitor",
+              "color": -11744784,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.refinedstorage.open_wireless_autocrafting_monitor",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "rs_ug_open",
+              "label": "Universal",
+              "description": "[Universal Grid] Open Wireless Universal Grid",
+              "icon": "universalgrid:wireless_universal_grid",
+              "color": -11744784,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.universalgrid.open_wireless_universal_grid",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "rs_it_open",
+              "label": "Integrated",
+              "description": "[Integrated Terminals] Open Portable Storage Terminal",
+              "icon": "integratedterminals:terminal_storage_portable",
+              "color": -13984369,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.integratedterminals.terminal.portable.open",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "storage_beyond",
+          "title": "Beyond Dim.",
+          "description": "Beyond Dimensions dimensional storage & magnet",
+          "segmentCount": 4,
+          "active": true,
+          "entries": [
+            {
+              "id": "bd_main",
+              "label": "Main Net",
+              "description": "[Beyond Dimensions] Open Main Dimensional Network",
+              "icon": "beyonddimensions:net_terminal_block",
+              "color": -13984369,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.beyonddimensions.open_gui",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "bd_quick",
+              "label": "Terminal",
+              "description": "[Beyond Dimensions] Open Portable Net Terminal",
+              "icon": "beyonddimensions:net_terminal_item",
+              "color": -13984369,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.beyonddimensions.open_terminal_quick_key",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "bd_switch",
+              "label": "Switch Net",
+              "description": "[Beyond Dimensions] Primary Network Switcher",
+              "icon": "beyonddimensions:net_ae_storage_cell",
+              "color": -13984369,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.beyonddimensions.open_primary_net_switcher_key",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "bd_magnet",
+              "label": "Net Magnet",
+              "description": "[Beyond Dimensions] Open Magnet Settings GUI",
+              "icon": "beyonddimensions:net_magnet_item",
+              "color": -13984369,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.beyonddimensions.open_magnet_gui_key",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "storage_bags",
+          "title": "Bags & Arcane",
+          "description": "Sophisticated Backpacks, Traveler's Backpack, Occultism, Tool Pouch & Applied Thaumaturge",
+          "segmentCount": 8,
+          "active": true,
+          "entries": [
+            {
+              "id": "bg_soph_bag",
+              "label": "Backpack",
+              "description": "[Sophisticated Backpacks] Open Backpack (B)",
+              "icon": "sophisticatedbackpacks:backpack",
+              "color": -1457046,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.sophisticatedbackpacks.open_backpack",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "bg_traveler",
+              "label": "Traveler",
+              "description": "[Traveler's Backpack] Open Backpack (Alt+B)",
+              "icon": "travelersbackpack:standard",
+              "color": -1457046,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.travelersbackpack.inventory",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "bg_occ_bag",
+              "label": "Satchel",
+              "description": "[Occultism] Open Ritual / Storage Satchel",
+              "icon": "occultism:ritual_satchel_t1",
+              "color": -1457046,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.occultism.backpack",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "bg_occ_rem",
+              "label": "Remote",
+              "description": "[Occultism] Open Dimensional Storage Remote",
+              "icon": "occultism:storage_remote",
+              "color": -1457046,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.occultism.storage_remote",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "bg_occ_end",
+              "label": "Ender Bag",
+              "description": "[Occultism] Open Ender Satchel",
+              "icon": "occultism:ender_satchel",
+              "color": -1457046,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.occultism.ender_bag",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "bg_tp_ender",
+              "label": "Pouch End",
+              "description": "[Tool Pouch] Open Tool Pouch Ender Chest",
+              "icon": "toolpouch:netherite_tool_pouch",
+              "color": -1457046,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.toolpouch.open_ender_chest",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "bg_th_ess",
+              "label": "Essentia",
+              "description": "[Applied Thaumaturge] Wireless Essentia Terminal",
+              "icon": "appliedthaumaturge:essentia_cell_64k",
+              "color": -9303625,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.ae2.appliedthaumaturge.wireless_essentia_terminal",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "bg_th_arc",
+              "label": "Arcane ME",
+              "description": "[Applied Thaumaturge] Wireless Arcane Crafting Terminal",
+              "icon": "appliedthaumaturge:arcane_terminal",
+              "color": -9303625,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.ae2.appliedthaumaturge.wireless_arcane_terminal",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "backpack_upgrades",
+          "title": "Bag Upgrades",
+          "description": "Toggle Sophisticated & Traveler's Backpack upgrade slots",
+          "segmentCount": 3,
+          "active": true,
+          "entries": [
+            {
+              "id": "bu_sub_soph",
+              "label": "Sophist. \u00bb",
+              "description": "[Submenu] Toggle Sophisticated Backpack Upgrade Slots 1-5",
+              "icon": "sophisticatedbackpacks:backpack",
+              "color": -1457046,
+              "guiColor": -16715521,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "open_wheel",
+                "value": "upgrades_soph",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "bu_sub_trav",
+              "label": "Traveler \u00bb",
+              "description": "[Submenu] Toggle Traveler's Backpack Upgrade Slots 1-4",
+              "icon": "travelersbackpack:standard",
+              "color": -13984369,
+              "guiColor": -16715521,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "open_wheel",
+                "value": "upgrades_traveler",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "bu_tb_abil",
+              "label": "Ability",
+              "description": "[Traveler's Backpack] Toggle Special Backpack Ability",
+              "icon": "travelersbackpack:backpack_tank",
+              "color": -13984369,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.travelersbackpack.ability",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "upgrades_soph",
+          "title": "Sophist. Slots",
+          "description": "Sophisticated Backpacks upgrade slots 1-5",
+          "segmentCount": 5,
+          "active": true,
+          "entries": [
+            {
+              "id": "bu_sb_1",
+              "label": "Slot 1",
+              "description": "[Sophisticated Backpacks] Toggle Upgrade Slot 1",
+              "icon": "sophisticatedbackpacks:backpack",
+              "color": -1457046,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.sophisticatedbackpacks.toggle_upgrade_1",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "bu_sb_2",
+              "label": "Slot 2",
+              "description": "[Sophisticated Backpacks] Toggle Upgrade Slot 2",
+              "icon": "sophisticatedbackpacks:copper_backpack",
+              "color": -1457046,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.sophisticatedbackpacks.toggle_upgrade_2",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "bu_sb_3",
+              "label": "Slot 3",
+              "description": "[Sophisticated Backpacks] Toggle Upgrade Slot 3",
+              "icon": "sophisticatedbackpacks:iron_backpack",
+              "color": -1457046,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.sophisticatedbackpacks.toggle_upgrade_3",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "bu_sb_4",
+              "label": "Slot 4",
+              "description": "[Sophisticated Backpacks] Toggle Upgrade Slot 4",
+              "icon": "sophisticatedbackpacks:diamond_backpack",
+              "color": -1457046,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.sophisticatedbackpacks.toggle_upgrade_4",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "bu_sb_5",
+              "label": "Slot 5",
+              "description": "[Sophisticated Backpacks] Toggle Upgrade Slot 5",
+              "icon": "sophisticatedbackpacks:netherite_backpack",
+              "color": -1457046,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.sophisticatedbackpacks.toggle_upgrade_5",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "upgrades_traveler",
+          "title": "Traveler Slots",
+          "description": "Traveler's Backpack upgrade slots 1-4",
+          "segmentCount": 4,
+          "active": true,
+          "entries": [
+            {
+              "id": "bu_tb_0",
+              "label": "Slot 1",
+              "description": "[Traveler's Backpack] Toggle Upgrade Slot 1",
+              "icon": "travelersbackpack:standard",
+              "color": -13984369,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.travelersbackpack.toggle_upgrade_0",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "bu_tb_1",
+              "label": "Slot 2",
+              "description": "[Traveler's Backpack] Toggle Upgrade Slot 2",
+              "icon": "travelersbackpack:crafting_upgrade",
+              "color": -13984369,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.travelersbackpack.toggle_upgrade_1",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "bu_tb_2",
+              "label": "Slot 3",
+              "description": "[Traveler's Backpack] Toggle Upgrade Slot 3",
+              "icon": "travelersbackpack:bookshelf",
+              "color": -13984369,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.travelersbackpack.toggle_upgrade_2",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "bu_tb_3",
+              "label": "Slot 4",
+              "description": "[Traveler's Backpack] Toggle Upgrade Slot 4",
+              "icon": "travelersbackpack:backpack_tank",
+              "color": -13984369,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.travelersbackpack.toggle_upgrade_3",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "equipment",
+          "title": "Gear & Tech",
+          "description": "Direct key: K - ReMatter lens, Curios, NauTec, armor, flight & Artifacts (Oritech: Alt+A)",
+          "segmentCount": 7,
+          "active": true,
+          "entries": [
+            {
+              "id": "eq_lens",
+              "label": "Spec. Lens",
+              "description": "[ReMatter] Toggle Spectrometer / Discovery Lens (Alt+T)",
+              "icon": "rematter:spectrometer_lens",
+              "color": -16729095,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.rematter.toggle_discovery_lens",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "eq_curios",
+              "label": "Curios",
+              "description": "[Curios] Open Curios Equipment Screen",
+              "icon": "minecraft:diamond_chestplate",
+              "color": -1609903,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.curios.open.desc",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "eq_nautec",
+              "label": "NauTec",
+              "description": "[NauTec] Open Augmentation Screen",
+              "icon": "nautec:augmentation_station",
+              "color": -1609903,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.nautec.augment_screen",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "eq_sub_meka",
+              "label": "Mekanism \u00bb",
+              "description": "[Submenu] Module Tweaker, Armor HUD & MekaSuit modes",
+              "icon": "mekanism:mekasuit_helmet",
+              "color": -744863,
+              "guiColor": -16715521,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "open_wheel",
+                "value": "mekanism",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "eq_sub_advae",
+              "label": "Quantum \u00bb",
+              "description": "[Submenu] AdvancedAE Quantum Armor config & modules",
+              "icon": "advanced_ae:quantum_helmet",
+              "color": -9303625,
+              "guiColor": -16715521,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "open_wheel",
+                "value": "advanced_ae",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "eq_sub_flight",
+              "label": "Flight \u00bb",
+              "description": "[Submenu] Stellaris, Hextale, Jetpacks, Thaum & Infinity",
+              "icon": "stellaris:rocket",
+              "color": -10592050,
+              "guiColor": -16715521,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "open_wheel",
+                "value": "suits_flight",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "eq_sub_relics",
+              "label": "Artifacts \u00bb",
+              "description": "[Submenu] Magnets & Artifacts toggles (Forsaken Relics: Alt+V)",
+              "icon": "artifacts:night_vision_goggles",
+              "color": -407729,
+              "guiColor": -16715521,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "open_wheel",
+                "value": "artifacts_relics",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "mekanism",
+          "title": "Mekanism Suit",
+          "description": "MekaSuit piece modes, Module Tweaker & HUD",
+          "segmentCount": 6,
+          "active": true,
+          "entries": [
+            {
+              "id": "mk_tweaker",
+              "label": "Tweaker",
+              "description": "[Mekanism] Open Module Tweaker",
+              "icon": "mekanism:meka_tool",
+              "color": -744863,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.mekanism.module_tweaker",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "mk_hud",
+              "label": "Meka HUD",
+              "description": "[Mekanism] Toggle Armor HUD",
+              "icon": "minecraft:redstone_torch",
+              "color": -744863,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.mekanism.key_hud",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "mk_head",
+              "label": "Helmet",
+              "description": "[Mekanism] Switch MekaSuit Helmet",
+              "icon": "mekanism:mekasuit_helmet",
+              "color": -744863,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.mekanism.head_mode",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "mk_chest",
+              "label": "Chest",
+              "description": "[Mekanism] Switch MekaSuit Chestplate",
+              "icon": "mekanism:mekasuit_bodyarmor",
+              "color": -744863,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.mekanism.chest_mode",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "mk_legs",
+              "label": "Leggings",
+              "description": "[Mekanism] Switch MekaSuit Leggings",
+              "icon": "mekanism:mekasuit_pants",
+              "color": -744863,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.mekanism.legs_mode",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "mk_feet",
+              "label": "Boots",
+              "description": "[Mekanism] Switch MekaSuit Boots",
+              "icon": "mekanism:mekasuit_boots",
+              "color": -744863,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.mekanism.feet_mode",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "advanced_ae",
+          "title": "Quantum Armor",
+          "description": "AdvancedAE Quantum Armor modules & portable tools",
+          "segmentCount": 6,
+          "active": true,
+          "entries": [
+            {
+              "id": "aae_config",
+              "label": "Armor Cfg",
+              "description": "[AdvancedAE] Open Quantum Armor Configuration",
+              "icon": "advanced_ae:quantum_helmet",
+              "color": -9303625,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.advanced_ae.quantum_armor_config",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "aae_magnet",
+              "label": "Q. Magnet",
+              "description": "[AdvancedAE] Toggle Quantum Magnet Upgrade",
+              "icon": "advanced_ae:magnet_card",
+              "color": -9303625,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.advanced_ae.quantum_magnet_upgrade",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "aae_stock",
+              "label": "AutoStock",
+              "description": "[AdvancedAE] Toggle Quantum Auto-Stock Upgrade",
+              "icon": "minecraft:hopper",
+              "color": -9303625,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.advanced_ae.quantum_auto_stock_upgrade",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "aae_nv",
+              "label": "Night Vis",
+              "description": "[AdvancedAE] Toggle Quantum Night Vision",
+              "icon": "minecraft:golden_carrot",
+              "color": -9303625,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.advanced_ae.quantum_night_vision_upgrade",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "aae_encoder",
+              "label": "Encoder",
+              "description": "[AdvancedAE] Open Advanced Pattern Encoder",
+              "icon": "advanced_ae:adv_pattern_encoder",
+              "color": -9303625,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.advanced_ae.pattern_encoder_action",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "aae_bench",
+              "label": "Workbench",
+              "description": "[AdvancedAE] Open Portable Workbench",
+              "icon": "advanced_ae:portable_workbench_card",
+              "color": -9303625,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.advanced_ae.portable_workbench",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "suits_flight",
+          "title": "Suits & Flight",
+          "description": "Space flight, jetpacks, harnesses & flight toggles",
+          "segmentCount": 6,
+          "active": true,
+          "entries": [
+            {
+              "id": "sf_rocket",
+              "label": "Launch",
+              "description": "[Stellaris] Launch Rocket while seated",
+              "icon": "stellaris:rocket",
+              "color": -10592050,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.stellaris.rocket_start",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "sf_jetmode",
+              "label": "Jet Mode",
+              "description": "[Stellaris] Switch Space Suit Jet Mode",
+              "icon": "stellaris:space_suit_chestplate",
+              "color": -10592050,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.stellaris.jet_switch_mode",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "sf_spacenv",
+              "label": "Space NV",
+              "description": "[Stellaris] Toggle Helmet Night Vision",
+              "icon": "stellaris:space_suit_helmet",
+              "color": -10592050,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.stellaris.night_vision",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "sf_hextale",
+              "label": "Chem Jet",
+              "description": "[Hextale] Toggle Chem-Jets Hover",
+              "icon": "hextale:chem_jet_tank",
+              "color": -1609903,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.hextale.jet_hover",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "sf_jp_hud",
+              "label": "Jet HUD",
+              "description": "[Iron Jetpacks] Toggle Jetpack HUD",
+              "icon": "ironjetpacks:jetpack",
+              "color": -1609903,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "keybind.ironjetpacks.hud",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "sf_thaum_hov",
+              "label": "Harness",
+              "description": "[Thaumaturge] Toggle Thaumostatic Harness",
+              "icon": "thaumaturge:thaumostatic_harness",
+              "color": -9303625,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.thaumaturge.toggle_hover",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "artifacts_relics",
+          "title": "Artifacts & Magnets",
+          "description": "Magnets & Artifacts passive toggles (Forsaken Relics Screen: Alt+V)",
+          "segmentCount": 7,
+          "active": true,
+          "entries": [
+            {
+              "id": "ar_eio_mag",
+              "label": "Ender Mag",
+              "description": "[Ender IO] Toggle Electromagnet",
+              "icon": "enderio:electromagnet",
+              "color": -1609903,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.enderio.toggle_magnet",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "ar_nau_mag",
+              "label": "NauTec M.",
+              "description": "[NauTec] Toggle Magnet Augments",
+              "icon": "nautec:magnetic_coil_arm",
+              "color": -1609903,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.nautec.toggle_magnet",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "ar_art_nv",
+              "label": "Goggles",
+              "description": "[Artifacts] Toggle Night Vision Goggles",
+              "icon": "artifacts:night_vision_goggles",
+              "color": -407729,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "artifacts.key.night_vision_goggles.toggle",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "ar_art_mag",
+              "label": "Attractor",
+              "description": "[Artifacts] Toggle Universal Attractor",
+              "icon": "artifacts:universal_attractor",
+              "color": -407729,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "artifacts.key.universal_attractor.toggle",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "ar_art_inv",
+              "label": "Scarf",
+              "description": "[Artifacts] Toggle Scarf of Invisibility",
+              "icon": "artifacts:scarf_of_invisibility",
+              "color": -407729,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "artifacts.key.scarf_of_invisibility.toggle",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "ar_art_shr",
+              "label": "Shrink",
+              "description": "[Artifacts] Toggle Charm of Shrinking",
+              "icon": "artifacts:charm_of_shrinking",
+              "color": -407729,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "artifacts.key.charm_of_shrinking.toggle",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "ar_art_snk",
+              "label": "Sinking",
+              "description": "[Artifacts] Toggle Charm of Sinking",
+              "icon": "artifacts:charm_of_sinking",
+              "color": -407729,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "artifacts.key.charm_of_sinking.toggle",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "world_rpg",
+          "title": "World & RPG",
+          "description": "Direct key: L - World Tier, Claims, Teams, Death Log, Nutrition & Guides",
+          "segmentCount": 8,
+          "active": true,
+          "entries": [
+            {
+              "id": "wr_tier",
+              "label": "World Tier",
+              "description": "[Apotheosis] Select World Tier (Direct: F10)",
+              "icon": "apotheosis:book",
+              "color": -744863,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.apotheosis.open_world_tier_select",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "wr_claims",
+              "label": "Claims",
+              "description": "[FTB Chunks] Open Claim Map (Alt+M; also on Xaero M)",
+              "icon": "minecraft:filled_map",
+              "color": -12342645,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.ftbchunks.keys.map",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "wr_claim_m",
+              "label": "Claim Mgr",
+              "description": "[FTB Chunks] Open Claim Manager",
+              "icon": "minecraft:compass",
+              "color": -12342645,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.ftbchunks.keys.claim_manager",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "wr_teams",
+              "label": "Teams",
+              "description": "[FTB Teams] Open Party & Ally Permissions",
+              "icon": "minecraft:white_banner",
+              "color": -12342645,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.ftbteams.open_gui",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "wr_death",
+              "label": "Death Log",
+              "description": "[Corpse] Open Death History & Recovery Coords",
+              "icon": "minecraft:recovery_compass",
+              "color": -1609903,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.corpse.death_history",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "wr_nutrit",
+              "label": "Nutrition",
+              "description": "[Dynamic Nutrition] Open Nutrition Screen",
+              "icon": "minecraft:golden_apple",
+              "color": -407729,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.dynamicnutrition.open_screen",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "wr_social",
+              "label": "Social",
+              "description": "[Minecraft] Open Multiplayer Social Interactions",
+              "icon": "minecraft:player_head",
+              "color": -12020241,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.socialInteractions",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "wr_guides",
+              "label": "Guides \u00bb",
+              "description": "[Submenu] Advancements, Wiki, Field Guide, Bestiary & Books",
+              "icon": "fieldguide:field_guide",
+              "color": -407729,
+              "guiColor": -16715521,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "open_wheel",
+                "value": "guides_books",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "guides_books",
+          "title": "Guides & Books",
+          "description": "Compendiums, Advancements, Wiki & Field Guide (Bestiary: F12)",
+          "segmentCount": 6,
+          "active": true,
+          "entries": [
+            {
+              "id": "gb_adv",
+              "label": "Advancem.",
+              "description": "[Minecraft] Open Advancements",
+              "icon": "minecraft:experience_bottle",
+              "color": -407729,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.advancements",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "gb_oracle",
+              "label": "Oracle",
+              "description": "[Oracle Index] Open In-Game Mod Wiki",
+              "icon": "minecraft:enchanted_book",
+              "color": -407729,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.oracle_index.open",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "gb_field",
+              "label": "Field",
+              "description": "[Field Guide] Open Field Guide Documentation",
+              "icon": "fieldguide:field_guide",
+              "color": -407729,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.fieldguide.open",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "gb_thaum",
+              "label": "Thaum Bk",
+              "description": "[Thaumaturge] Open Thaumonomicon",
+              "icon": "thaumaturge:thaumonomicon",
+              "color": -9303625,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.thaumaturge.thaumonomicon",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "gb_fish",
+              "label": "Fishing",
+              "description": "[Starcatcher] Open Fishing Guide",
+              "icon": "starcatcher:starcatcher_guide",
+              "color": -12020241,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.starcatcher.open_guide",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "gb_deep",
+              "label": "Deep Lrn",
+              "description": "[Hostile Neural Networks] Open Deep Learner",
+              "icon": "hostilenetworks:deep_learner",
+              "color": -1609903,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.hostilenetworks.open_deep_learner",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "tools",
+          "title": "Tools & Build",
+          "description": "Direct key: R (in-game; EMI stays R in GUIs) - Gadgets (Menu: Alt+G), Dire, AE2 & Mining",
+          "segmentCount": 7,
+          "active": true,
+          "entries": [
+            {
+              "id": "tl_bg_range",
+              "label": "Range",
+              "description": "[Building Gadgets 2] Cycle Building Range",
+              "icon": "minecraft:spyglass",
+              "color": -822740,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.buildinggadgets2.range",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "tl_bg_anch",
+              "label": "Anchor",
+              "description": "[Building Gadgets 2] Anchor Preview",
+              "icon": "minecraft:respawn_anchor",
+              "color": -822740,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.buildinggadgets2.anchor",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "tl_bg_undo",
+              "label": "Undo",
+              "description": "[Building Gadgets 2] Undo Last Placement",
+              "icon": "minecraft:clock",
+              "color": -822740,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.buildinggadgets2.undo",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "tl_jdt_ui",
+              "label": "Dire UI",
+              "description": "[Just Dire Things] Open Tool Settings UI",
+              "icon": "justdirethings:ferricore_pickaxe",
+              "color": -822740,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "justdirethings.key.toolUI",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "tl_ae2_mag",
+              "label": "AE2 Mag",
+              "description": "[AE2WTLib] Toggle Wireless Magnet Card",
+              "icon": "ae2wtlib:magnet_card",
+              "color": -12941569,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.ae2.ae2wtlib_magnet",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "tl_apo_rad",
+              "label": "Radial",
+              "description": "[Apotheosis] Change Radial Mining Mode",
+              "icon": "minecraft:netherite_pickaxe",
+              "color": -744863,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.apotheosis.toggle_radial_mining",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "tl_sub_more",
+              "label": "More \u00bb",
+              "description": "[Submenu] AE2 Restock, Bridging, Builder & Wand",
+              "icon": "minecraft:scaffolding",
+              "color": -822740,
+              "guiColor": -16715521,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "open_wheel",
+                "value": "tools_more",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "tools_more",
+          "title": "More Tools",
+          "description": "AE2 Restock, Bridging, Builder tools & Wand mode",
+          "segmentCount": 8,
+          "active": true,
+          "entries": [
+            {
+              "id": "tm_ae2_rst",
+              "label": "Restock",
+              "description": "[AE2WTLib] Toggle Wireless Restock",
+              "icon": "minecraft:hopper",
+              "color": -12941569,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.ae2.ae2wtlib_restock",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "tm_bridge",
+              "label": "Bridging",
+              "description": "[Bridging Mod] Toggle Reach-Around Bridging (Shift+,)",
+              "icon": "minecraft:scaffolding",
+              "color": -822740,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.bridgingmod.toggle_bridging",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "tm_apo_bt",
+              "label": "Boots",
+              "description": "[Apotheosis] Toggle Boots Attribute Bonuses",
+              "icon": "minecraft:diamond_boots",
+              "color": -744863,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.apotheosis.toggle_attribute_bonuses",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "tm_ess_cfg",
+              "label": "Builder",
+              "description": "[Essence Industry] Open Builder Settings",
+              "icon": "essenceindustry:quantum_builder",
+              "color": -822740,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.essenceindustry.builder_settings",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "tm_ess_gd",
+              "label": "Guide",
+              "description": "[Essence Industry] Toggle World Build Guide",
+              "icon": "minecraft:lantern",
+              "color": -822740,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.essenceindustry.world_guide_toggle",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "tm_inf_rot",
+              "label": "Rotate",
+              "description": "[Infinity Nexus] Rotate Multiblock Preview 90 deg",
+              "icon": "minecraft:compass",
+              "color": -10592050,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.infinity_nexus.preview_rotate",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "tm_th_misc",
+              "label": "Wand",
+              "description": "[Thaumaturge] Toggle Wand Miscellaneous Mode",
+              "icon": "thaumaturge:wand",
+              "color": -9303625,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.thaumaturge.misc_toggle",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "tm_inf_toolkit_collect",
+              "label": "Collect",
+              "description": "[Infinity Nexus] Collect with the Toolkit",
+              "icon": "infinity_nexus_mod:toolkit",
+              "color": -9303625,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.infinity_nexus.toolkit_collect",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "visuals",
+          "title": "Visuals & Pets",
+          "description": "Direct key: P (in-game; GUI P stays Pin) - Shaders, Sound, HUDs & Pets",
+          "segmentCount": 9,
+          "active": true,
+          "entries": [
+            {
+              "id": "vs_shaders",
+              "label": "Shaders",
+              "description": "[Iris] Toggle Shaders On / Off",
+              "icon": "minecraft:glowstone",
+              "color": -12020241,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "iris.keybind.toggleShaders",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "vs_shd_ui",
+              "label": "Shd. Pack",
+              "description": "[Iris] Open Shader Pack Selection",
+              "icon": "minecraft:spyglass",
+              "color": -12020241,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "iris.keybind.shaderPackSelection",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "vs_muffler",
+              "label": "Muffler",
+              "description": "[Extreme Sound Muffler] Open Sound Muffler GUI",
+              "icon": "minecraft:note_block",
+              "color": -12020241,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.open_muffler_gui",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "vs_toasts",
+              "label": "Toasts",
+              "description": "[Toast Control] Clear Active Toast Notifications",
+              "icon": "minecraft:bell",
+              "color": -12020241,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.toastcontrol.clear",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "vs_pets",
+              "label": "Pets",
+              "description": "[Arcadia Pets] Open Pet Collection Panel",
+              "icon": "arcadia_pets:pet_collection_book",
+              "color": -4909154,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.arcadia_pets.open_pet_panel",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "vs_mount",
+              "label": "Mount",
+              "description": "[Arcadia Pets] Summon / Call Pet Mount",
+              "icon": "minecraft:saddle",
+              "color": -4909154,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.arcadia_pets.call_mount",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "vs_creatures",
+              "label": "Creatures",
+              "description": "[Wild Creatures] Toggle Creature Finder Glow",
+              "icon": "wildcreatures:hunting_horn",
+              "color": -4909154,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.wildcreatures.creature_finder",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "vs_sub_hud",
+              "label": "HUDs \u00bb",
+              "description": "[Submenu] Inventory HUD, Immersive, Xaero & Mini",
+              "icon": "minecraft:painting",
+              "color": -12020241,
+              "guiColor": -16715521,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "open_wheel",
+                "value": "hud_overlays",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "vs_sub_fam",
+              "label": "Familiars \u00bb",
+              "description": "[Submenu] Toggle abilities for 18 Occultism Familiars",
+              "icon": "occultism:dictionary_of_spirits",
+              "color": -4909154,
+              "guiColor": -16715521,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "open_wheel",
+                "value": "familiars",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "hud_overlays",
+          "title": "HUD & Map",
+          "description": "Immersive Overlays, Xaero toggles, Sea Scout, Pouch Map & Inventory HUD",
+          "segmentCount": 8,
+          "active": true,
+          "entries": [
+            {
+              "id": "hud_sub_inv",
+              "label": "Inv. HUD \u00bb",
+              "description": "[Submenu] Toggle Inventory, Armor & Potion HUDs",
+              "icon": "minecraft:chest",
+              "color": -12020241,
+              "guiColor": -16715521,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "open_wheel",
+                "value": "hud_inventory",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "hud_imm_tog",
+              "label": "Immersive",
+              "description": "[Immersive Overlays] Toggle Overlays",
+              "icon": "minecraft:compass",
+              "color": -12342645,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.immersiveoverlays.toggle",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "hud_imm_cfg",
+              "label": "Imm. Cfg",
+              "description": "[Immersive Overlays] Open Overlay Settings",
+              "icon": "minecraft:clock",
+              "color": -12342645,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.immersiveoverlays.settings",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "hud_xa_map",
+              "label": "Minimap",
+              "description": "[Xaero's Minimap] Toggle Minimap Visibility",
+              "icon": "minecraft:filled_map",
+              "color": -12342645,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "gui.xaero_toggle_map",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "hud_xa_wp",
+              "label": "Waypoints",
+              "description": "[Xaero's Minimap] Toggle In-Game Waypoints",
+              "icon": "minecraft:beacon",
+              "color": -12342645,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "gui.xaero_toggle_waypoints",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "hud_xa_rad",
+              "label": "Radar",
+              "description": "[Xaero's Minimap] Toggle Entity Radar",
+              "icon": "minecraft:ender_eye",
+              "color": -12342645,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "gui.xaero_toggle_entity_radar",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "hud_nautec",
+              "label": "Sea Scout",
+              "description": "[NauTec] Reposition Sea Scout HUD",
+              "icon": "nautec:submarine",
+              "color": -12020241,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.nautec.submarine_hud",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "hud_tp_map",
+              "label": "Pouch Map",
+              "description": "[Tool Pouch] Toggle Tool Pouch Minimap",
+              "icon": "toolpouch:tool_pouch",
+              "color": -12342645,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.toolpouch.toggle_minimap",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "hud_inventory",
+          "title": "Inventory HUD",
+          "description": "Inventory HUD+ individual panel toggles & settings",
+          "segmentCount": 5,
+          "active": true,
+          "entries": [
+            {
+              "id": "hi_inv",
+              "label": "Inv. HUD",
+              "description": "[Inventory HUD+] Toggle Inventory HUD",
+              "icon": "minecraft:chest",
+              "color": -12020241,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.inventoryhud.toggle",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "hi_all",
+              "label": "All HUDs",
+              "description": "[Inventory HUD+] Toggle All HUD Elements",
+              "icon": "minecraft:painting",
+              "color": -12020241,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.inventoryhud.toggleall",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "hi_arm",
+              "label": "Armor HUD",
+              "description": "[Inventory HUD+] Toggle Armor Status HUD",
+              "icon": "minecraft:diamond_chestplate",
+              "color": -12020241,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.inventoryhud.togglearm",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "hi_pot",
+              "label": "Potion HUD",
+              "description": "[Inventory HUD+] Toggle Potion Effects HUD",
+              "icon": "minecraft:glass_bottle",
+              "color": -12020241,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.inventoryhud.togglepot",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "hi_cfg",
+              "label": "HUD Cfg",
+              "description": "[Inventory HUD+] Open Inventory HUD Settings",
+              "icon": "minecraft:comparator",
+              "color": -12020241,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.inventoryhud.openconfig",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "settings",
+          "title": "Settings",
+          "description": "Xaero, Tooltip Overhaul, Chunk Loaders, Keybinds, OmniWheel & Pack Sync",
+          "segmentCount": 8,
+          "active": true,
+          "entries": [
+            {
+              "id": "st_minimap",
+              "label": "Minimap",
+              "description": "[Xaero's Minimap] Open Minimap Settings",
+              "icon": "minecraft:compass",
+              "color": -12342645,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "gui.xaero_minimap_settings",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "st_worldmap",
+              "label": "World Map",
+              "description": "[Xaero's World Map] Open World Map Settings",
+              "icon": "minecraft:filled_map",
+              "color": -12342645,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "gui.xaero_open_settings",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "st_tooltips",
+              "label": "Tooltips",
+              "description": "[Tooltip Overhaul] Open Tooltip Style & Layout Editor",
+              "icon": "minecraft:name_tag",
+              "color": -16729095,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "command",
+                "value": "/reforgingtooltips",
+                "values": [
+                  "/reforgingtooltips"
+                ],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "st_chunks",
+              "label": "Chunks",
+              "description": "[Chunk Loaders] Open Chunk Loaders Overview",
+              "icon": "chunkloaders:basic_chunk_loader",
+              "color": -12342645,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "chunkloaders.keys.open_screen",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "st_atlas",
+              "label": "Key Atlas",
+              "description": "[Keybind Atlas] Visual Keyboard Bindings (Ctrl+K)",
+              "icon": "minecraft:map",
+              "color": -407729,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.keybindatlas.open_keyboard",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "st_omni",
+              "label": "OmniWheel",
+              "description": "[OmniWheel] Open Wheel Editor & Profile Manager (End)",
+              "icon": "minecraft:nether_star",
+              "color": -16729095,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.omniwheel.open_manager",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "st_defaults",
+              "label": "Pack Sync",
+              "description": "[ReForging] Review or Apply Default Pack Settings",
+              "icon": "minecraft:anvil",
+              "color": -7497298,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "command",
+                "value": "/reforging defaults",
+                "values": [
+                  "/reforging defaults"
+                ],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "st_kubejs",
+              "label": "KubeJS",
+              "description": "[KubeJS Studio] Open Pack Authoring Studio",
+              "icon": "minecraft:command_block",
+              "color": -7497298,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.kubejsstudio.open",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "familiars",
+          "title": "Familiars",
+          "description": "Toggle Occultism familiar passive & active abilities (scroll to page)",
+          "segmentCount": 8,
+          "active": true,
+          "entries": [
+            {
+              "id": "fam_greedy",
+              "label": "Greedy",
+              "description": "[Occultism] Toggle Greedy Familiar Abilities",
+              "icon": "minecraft:gold_ingot",
+              "color": -4909154,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.occultism.familiar.greedy_familiar",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "fam_drikwing",
+              "label": "Drikwing",
+              "description": "[Occultism] Toggle Drikwing Familiar Abilities",
+              "icon": "minecraft:feather",
+              "color": -4909154,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.occultism.familiar.drikwing",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "fam_wingnis",
+              "label": "Wingnis",
+              "description": "[Occultism] Toggle Wingnis Familiar Abilities",
+              "icon": "minecraft:feather",
+              "color": -4909154,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.occultism.familiar.wingnis",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "fam_bat",
+              "label": "Bat",
+              "description": "[Occultism] Toggle Bat Familiar Abilities",
+              "icon": "minecraft:lead",
+              "color": -4909154,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.occultism.familiar.bat_familiar",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "fam_deer",
+              "label": "Deer",
+              "description": "[Occultism] Toggle Deer Familiar Abilities",
+              "icon": "minecraft:lead",
+              "color": -4909154,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.occultism.familiar.deer_familiar",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "fam_cthulhu",
+              "label": "Cthulhu",
+              "description": "[Occultism] Toggle Cthulhu Familiar Abilities",
+              "icon": "minecraft:heart_of_the_sea",
+              "color": -4909154,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.occultism.familiar.cthulhu_familiar",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "fam_devil",
+              "label": "Devil",
+              "description": "[Occultism] Toggle Devil Familiar Abilities",
+              "icon": "minecraft:blaze_powder",
+              "color": -4909154,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.occultism.familiar.devil_familiar",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "fam_dragon",
+              "label": "Dragon",
+              "description": "[Occultism] Toggle Dragon Familiar Abilities",
+              "icon": "minecraft:dragon_breath",
+              "color": -4909154,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.occultism.familiar.dragon_familiar",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "fam_blacksmith",
+              "label": "Smith",
+              "description": "[Occultism] Toggle Blacksmith Familiar Abilities",
+              "icon": "minecraft:anvil",
+              "color": -4909154,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.occultism.familiar.blacksmith_familiar",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "fam_guardian",
+              "label": "Guardian",
+              "description": "[Occultism] Toggle Guardian Familiar Abilities",
+              "icon": "minecraft:shield",
+              "color": -4909154,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.occultism.familiar.guardian_familiar",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "fam_headless",
+              "label": "Ratman",
+              "description": "[Occultism] Toggle Headless Ratman Familiar Abilities",
+              "icon": "minecraft:bone",
+              "color": -4909154,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.occultism.familiar.headless_familiar",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "fam_chimera",
+              "label": "Chimera",
+              "description": "[Occultism] Toggle Chimera Familiar Abilities",
+              "icon": "minecraft:saddle",
+              "color": -4909154,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.occultism.familiar.chimera_familiar",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "fam_goat",
+              "label": "Goat",
+              "description": "[Occultism] Toggle Goat Familiar Abilities",
+              "icon": "minecraft:goat_horn",
+              "color": -4909154,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.occultism.familiar.goat_familiar",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "fam_shub",
+              "label": "Niggurath",
+              "description": "[Occultism] Toggle Shub Niggurath Familiar Abilities",
+              "icon": "minecraft:amethyst_shard",
+              "color": -4909154,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.occultism.familiar.shub_niggurath_familiar",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "fam_beholder",
+              "label": "Beholder",
+              "description": "[Occultism] Toggle Beholder Familiar Abilities",
+              "icon": "minecraft:ender_eye",
+              "color": -4909154,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.occultism.familiar.beholder_familiar",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "fam_fairy",
+              "label": "Fairy",
+              "description": "[Occultism] Toggle Fairy Familiar Abilities",
+              "icon": "minecraft:glowstone_dust",
+              "color": -4909154,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.occultism.familiar.fairy_familiar",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "fam_mummy",
+              "label": "Mummy",
+              "description": "[Occultism] Toggle Mummy Familiar Abilities",
+              "icon": "minecraft:paper",
+              "color": -4909154,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.occultism.familiar.mummy_familiar",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            },
+            {
+              "id": "fam_beaver",
+              "label": "Beaver",
+              "description": "[Occultism] Toggle Beaver Familiar Abilities",
+              "icon": "minecraft:oak_log",
+              "color": -4909154,
+              "guiColor": -668915663,
+              "active": true,
+              "showIcon": true,
+              "showLabel": true,
+              "showShortcut": false,
+              "shortcut": "",
+              "action": {
+                "type": "keybind",
+                "value": "key.occultism.familiar.beaver_familiar",
+                "values": [],
+                "requireConfirmation": false,
+                "preset": false
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

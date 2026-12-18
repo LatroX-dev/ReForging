@@ -1,0 +1,74 @@
+{
+  "title": "Foundry Metals",
+  "icon": "minecraft:iron_ingot",
+  "x": -8.62,
+  "y": -1.2,
+  "description": [
+    "Restock a base with iron and copper for its next machines.",
+    "Accept this order, then Submit its supplies. Submitted items are consumed. Claim your RC after completing every delivery.",
+    "Four offers each day. Started orders carry over.",
+    {
+      "type": "button",
+      "align": "center",
+      "buttons": [
+        {
+          "label": "Browse Rewards",
+          "icon": "minecraft:chest",
+          "click": {
+            "action": "open_chapter",
+            "value": "shop_gear"
+          }
+        }
+      ]
+    }
+  ],
+  "optional": true,
+  "story": false,
+  "visibility": "full",
+  "progression": "flexible",
+  "accept": true,
+  "abandon": true,
+  "repeat": {
+    "reset": "daily",
+    "time": "00:00",
+    "zone": "UTC"
+  },
+  "bounty": {
+    "weight": 1
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "tag": "reforging:interchangeable/ingots/iron",
+      "count": 64,
+      "mode": "consume"
+    },
+    {
+      "type": "item",
+      "tag": "reforging:interchangeable/ingots/copper",
+      "count": 64,
+      "mode": "consume"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "reputation",
+      "id": "supply_guild",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "size": 0.95,
+  "shape": "rsquare",
+  "aliases": [
+    "supply_board/workshop_metals"
+  ],
+  "subtitle": "Restock a base with iron and copper for its next machines."
+}

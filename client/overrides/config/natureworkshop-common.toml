@@ -1,0 +1,14 @@
+#Nature Workshop
+[general]
+	#Limit the Trait Editor to players in creative mode and operators.
+	#
+	#Off (the default), anyone can restyle a mob's variant, colour and size.
+	traitEditorCreativeOnly = false
+	#Items this server turns off, by id, for example:
+	#  disabledItems = ["natureworkshop:net_gun", "terrariums:magnifying_glass"]
+	#
+	#A turned-off item can't be used or placed, isn't in the Nature Workshop tab, and
+	#its recipes are taken out. Copies players already have stay, unused. Any item
+	#works here: Nature Workshop's, Terrariums', Zoo Signs', Biome Palette's or another
+	#mod's. Players joining get the list; recipes follow a /reload or a restart.
+	disabledItems = []

@@ -1,0 +1,39 @@
+{
+  "title": "Check the Direction",
+  "description": [
+    "Self-check: move one disposable stack through the selected slot and confirm its quantity at both ends. Verify excluded tools stay in your inventory.",
+    "Try the same setup at the places where you intend to use it. Charge, network permissions and cross-dimension access still matter. Item possession alone cannot verify this setup."
+  ],
+  "icon": "minecraft:chest",
+  "x": 4.52,
+  "y": -3.35,
+  "size": 0.88,
+  "shape": "circle",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Self-check: a filtered transfer preserves the wanted items and quantities"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 15,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_rs/wl_q_3b0fb15ef208dfd8"
+    ]
+  },
+  "aliases": [
+    "learn_wireless/q_21d06a0813fda05b"
+  ],
+  "subtitle": "Self-check: move one disposable stack through the selected slot and confirm."
+}

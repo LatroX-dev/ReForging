@@ -1,0 +1,39 @@
+{
+  "title": "Open the Field Guide",
+  "description": [
+    "Craft a **Field Guide** (or open it via your **L Maps & Progress OmniWheel**) to document every biome, creature, and discovery as you explore.",
+    {
+      "type": "recipe",
+      "recipe": "fieldguide:field_guide",
+      "align": "center"
+    }
+  ],
+  "icon": "fieldguide:field_guide",
+  "x": -6.2,
+  "y": -0.72,
+  "shape": "pentagon",
+  "size": 1.0,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "fieldguide:field_guide",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 25,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "subtitle": "Craft a **Field Guide** (or open it via your **L Maps & Progress OmniWheel**)."
+}

@@ -1,0 +1,111 @@
+{
+  "title": "Factory Campus",
+  "description": [
+    "Connect several facilities into a clear production campus. Add signs, maintenance access, sensible buffers and a way to stop a line safely. Choose a real bottleneck, improve it and compare the same workload before and after.",
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "PBB"
+        ],
+        [
+          "SSS"
+        ],
+        [
+          "SSS"
+        ]
+      ],
+      "key": {
+        "S": "embersquesting:quest_screen",
+        "P": "embersquesting:quest_port",
+        "B": "embersquesting:bounty_board"
+      },
+      "slice": "upto",
+      "height": 156,
+      "yaw": -145,
+      "pitch": 24,
+      "interactive": true,
+      "controls": true,
+      "world_preview": true,
+      "materials": true,
+      "frame": true,
+      "loop": false,
+      "steps": [
+        {
+          "ticks": 50,
+          "caption": "Link a Quest Port to your pipes/cables and mount Bounty Boards along the base."
+        },
+        {
+          "ticks": 60,
+          "caption": "Tile Quest Screens above to build a live in-world progress monitor for your factory!",
+          "camera": {
+            "yaw": -110,
+            "pitch": 22,
+            "ticks": 20
+          }
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "tip",
+      "title": "Automated FE Delivery via Quest Port",
+      "text": "Place an Ember's Questing Quest Port, link it to this quest, and feed 10,000,000 FE straight from your Mekanism, Powah, Colossal Reactor, or ReMatter grid."
+    }
+  ],
+  "icon": "minecraft:comparator",
+  "x": -0.5,
+  "y": 5.2,
+  "size": 0.88,
+  "shape": "octagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "I improved and documented a factory campus"
+    },
+    {
+      "type": "energy",
+      "amount": 10000000,
+      "optional": true,
+      "title": "Bonus: Deliver 10M FE via Quest Port"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 40,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 10,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "item",
+      "item": "embersquesting:quest_port",
+      "count": 1,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "table",
+      "table": "tech_supply_cache",
+      "mode": "random",
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "core/q_058f6babfe0847f3"
+    ]
+  },
+  "subtitle": "Connect several facilities into a clear production campus."
+}

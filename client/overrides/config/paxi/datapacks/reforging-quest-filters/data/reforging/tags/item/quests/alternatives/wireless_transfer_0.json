@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "rsinsertexportupgrade:insert_upgrade",
+    "rsinsertexportupgrade:export_upgrade"
+  ]
+}

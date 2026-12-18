@@ -1,0 +1,20 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "id": "minecraft:glass_bottle",
+    "count": 1
+  },
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "minecraft:melon_slice",
+    "minecraft:melon_slice",
+    "minecraft:melon_slice",
+    "minecraft:melon_slice",
+    "minecraft:sugar"
+  ],
+  "result": {
+    "id": "farmersdelight:melon_juice",
+    "count": 1
+  }
+}

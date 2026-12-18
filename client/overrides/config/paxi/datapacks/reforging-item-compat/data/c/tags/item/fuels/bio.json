@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "agritechevolved:biomass",
+    "mekanism:bio_fuel",
+    "oritech:biomass"
+  ]
+}

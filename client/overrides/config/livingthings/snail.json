@@ -1,0 +1,31 @@
+{
+	"health": 4.0,
+	"movementSpeed": 0.1,
+	"temptRange": 10.0,
+	"maxSpawnedInChunk": 4,
+	"spawnBiomes": [
+		{
+			"weight": 8,
+			"minGroupSize": 1,
+			"maxGroupSize": 3,
+			"biomes": [
+				"minecraft:plains",
+				"minecraft:sunflower_plains",
+				"minecraft:swamp",
+				"minecraft:forest",
+				"minecraft:birch_forest",
+				"minecraft:flower_forest",
+				"minecraft:river",
+				"minecraft:cherry_grove"
+			]
+		},
+		{
+			"weight": 6,
+			"minGroupSize": 1,
+			"maxGroupSize": 3,
+			"biomes": [
+				"minecraft:mushroom_fields"
+			]
+		}
+	]
+}

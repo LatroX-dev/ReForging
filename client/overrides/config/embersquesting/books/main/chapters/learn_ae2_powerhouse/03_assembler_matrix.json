@@ -1,0 +1,101 @@
+{
+  "title": "Assembler Matrix Multiblock",
+  "subtitle": "Build a multiblock Molecular Assembler wall inside one sleek cube.",
+  "icon": "extendedae:assembler_matrix_crafter",
+  "x": -0.5,
+  "y": -2.1,
+  "size": 1.0,
+  "shape": "octagon",
+  "deps": {
+    "all": [
+      "learn_ae2_powerhouse/02_extended_hardware"
+    ]
+  },
+  "description": [
+    "The Assembler Matrix replaces dozens of separate Molecular Assemblers with a single customizable multiblock of Pattern, Craft, and Speed cores.",
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "FFF",
+          "FFF",
+          "FFF"
+        ],
+        [
+          "FGF",
+          "GCP",
+          "FGF"
+        ],
+        [
+          "FFF",
+          "FSF",
+          "FFF"
+        ]
+      ],
+      "key": {
+        "F": "extendedae:assembler_matrix_frame",
+        "G": "extendedae:assembler_matrix_glass",
+        "C": "extendedae:assembler_matrix_crafter",
+        "P": "extendedae:assembler_matrix_pattern",
+        "S": "extendedae:assembler_matrix_speed"
+      },
+      "slice": "upto",
+      "height": 158,
+      "yaw": -135,
+      "pitch": 28,
+      "interactive": true,
+      "controls": true,
+      "world_preview": true,
+      "materials": true,
+      "frame": true,
+      "loop": false,
+      "steps": [
+        {
+          "ticks": 45,
+          "caption": "Frame the exterior edges in Assembler Matrix Frames."
+        },
+        {
+          "ticks": 55,
+          "caption": "Fill the interior with Craft, Pattern, and Speed cores behind Matrix Glass.",
+          "camera": {
+            "yaw": -70,
+            "pitch": 30,
+            "ticks": 20
+          }
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "extendedae:assembler_matrix_frame",
+      "count": 12,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "extendedae:assembler_matrix_crafter",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 25,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 3,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

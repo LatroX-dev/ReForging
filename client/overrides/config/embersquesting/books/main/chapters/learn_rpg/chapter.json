@@ -1,0 +1,338 @@
+{
+  "title": "Combat",
+  "icon": "kubejs:reforging_combat_keystone",
+  "group": "matrix_routes",
+  "order": 7,
+  "scope": "team",
+  "visibility": "visible",
+  "world_reveal": false,
+  "defaults": {
+    "progression": "flexible",
+    "hide_lock_icon": true,
+    "lines_in": "always",
+    "lines_out": "always"
+  },
+  "decorations": [
+    {
+      "x": -11.44,
+      "y": -8.15,
+      "width": 22.88,
+      "height": 2.2,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "image",
+        "texture": "reforging:textures/gui/chapter_header_crimson.png",
+        "width": 512,
+        "height": 96,
+        "align": "center",
+        "opacity": 1.0
+      }
+    },
+    {
+      "x": -10.74,
+      "y": -7.77,
+      "width": 21.48,
+      "height": 0.72,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§lCOMBAT",
+        "align": "center",
+        "scale": 1.04,
+        "shadow": false,
+        "color": "#E35B63"
+      }
+    },
+    {
+      "x": -10.74,
+      "y": -6.95,
+      "width": 21.48,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Follow the connected milestones left to right · Hover or click any node for details",
+        "align": "center",
+        "scale": 0.72,
+        "shadow": false,
+        "color": "#B9C8CF"
+      }
+    },
+    {
+      "x": 4.22,
+      "y": -2.89,
+      "width": 2.05,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Claim a Trophy",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -3.17,
+      "y": -2.2,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Spend Your First Point",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 0.79,
+      "y": -2.01,
+      "width": 1.93,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Fit a Setting",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -6.33,
+      "y": -1.53,
+      "width": 2.17,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Read Your Range",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 4.17,
+      "y": -0.54,
+      "width": 2.17,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Inspect a Relic",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 7.42,
+      "y": 0.55,
+      "width": 2.67,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§l★ Combat Keystone",
+        "align": "center",
+        "scale": 0.74,
+        "shadow": false,
+        "color": "#91C846"
+      }
+    },
+    {
+      "x": 0.48,
+      "y": 0.34,
+      "width": 2.55,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Enter the Fortress",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -10.24,
+      "y": 0.7,
+      "width": 2.98,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§l▶ Choose a Discipline",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#C8F088"
+      }
+    },
+    {
+      "x": 4.17,
+      "y": 1.82,
+      "width": 2.17,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Face the Wither",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 4.3,
+      "y": 4.16,
+      "width": 1.9,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Bind a Spell",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -11.44,
+      "y": 5.55,
+      "width": 22.88,
+      "height": 0.3,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "divider",
+        "style": "line",
+        "color": "#3A5563"
+      }
+    },
+    {
+      "x": -7.55,
+      "y": 6.2,
+      "width": 4.5,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "core"
+      },
+      "tooltip": [
+        "Open ReForging ApeX"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "ReForging ApeX",
+            "icon": "kubejs:reforging_apex",
+            "click": {
+              "action": "open_chapter",
+              "value": "core"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": -2.5,
+      "y": 6.2,
+      "width": 4.5,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "hunter_board"
+      },
+      "tooltip": [
+        "Open Hunter's Board"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Hunter's Board",
+            "icon": "kubejs:reforging_combat_keystone",
+            "click": {
+              "action": "open_chapter",
+              "value": "hunter_board"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": 2.55,
+      "y": 6.2,
+      "width": 5.0,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "learn_hnn"
+      },
+      "tooltip": [
+        "Open Hostile Neural Net"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Hostile Neural Net",
+            "icon": "hostilenetworks:sim_chamber",
+            "click": {
+              "action": "open_chapter",
+              "value": "learn_hnn"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "links": [],
+  "world": "fortress",
+  "celebration": {
+    "count": 4,
+    "colors": [
+      "#E35B63",
+      "#FFE27A",
+      "#FFFFFF"
+    ],
+    "shape": "large_ball",
+    "trail": true,
+    "twinkle": true
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "title": "Manasteel Shipment",
+  "icon": "botania:manasteel_ingot",
+  "x": -2.12,
+  "y": 6.9,
+  "description": [
+    "Reserve a batch of manasteel for the botanical garden.",
+    "Accept the order, then use Submit to deliver the listed items. Submitted items are consumed.",
+    "Four offers each day. Started orders carry over."
+  ],
+  "optional": true,
+  "story": false,
+  "visibility": "full",
+  "progression": "flexible",
+  "accept": true,
+  "abandon": true,
+  "repeat": {
+    "reset": "daily",
+    "time": "00:00",
+    "zone": "UTC"
+  },
+  "bounty": {
+    "weight": 2,
+    "when": [
+      {
+        "type": "quest",
+        "quest": "learn_botania/04_manasteel_and_runes"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "botania:manasteel_ingot",
+      "count": 8,
+      "mode": "consume"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 3,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "reputation",
+      "id": "supply_guild",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "size": 0.95,
+  "shape": "rsquare",
+  "subtitle": "Reserve a batch of manasteel for the botanical garden."
+}

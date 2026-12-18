@@ -1,0 +1,47 @@
+{
+  "title": "Stock Prediction Matrices",
+  "description": [
+    "Every simulation run consumes one **Prediction Matrix**. Automate Iron, Gold, Clay, and Glass into Prediction Matrices early so your Simulation Chambers never stall.",
+    {
+      "type": "item",
+      "items": [
+        "hostilenetworks:prediction_matrix"
+      ],
+      "size": 20,
+      "align": "center"
+    }
+  ],
+  "icon": "hostilenetworks:prediction_matrix",
+  "x": -0.5,
+  "y": -2.08,
+  "shape": "hexagon",
+  "size": 1.0,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "hostilenetworks:prediction_matrix",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 3,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 35,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_hnn/01_deep_learner"
+    ]
+  },
+  "subtitle": "Every simulation run consumes one **Prediction Matrix**."
+}

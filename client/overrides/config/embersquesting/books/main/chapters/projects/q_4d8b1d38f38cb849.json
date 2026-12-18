@@ -1,0 +1,45 @@
+{
+  "title": "A Door of Light",
+  "description": [
+    "Craft a Laser Source. Test it with redstone over solid ground before using it as a bridge. Plan a safe normal route because projected blocks disappear when power is removed."
+  ],
+  "icon": "laserbridges:laser_source_block",
+  "x": -0.5,
+  "y": 4.34,
+  "size": 0.88,
+  "shape": "pentagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "title": "1x Laser Source (either shape)",
+      "icon": "laserbridges:laser_source_block",
+      "count": 1,
+      "mode": "detect",
+      "tag": "reforging:quests/alternatives/laser_entrance_0"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 12,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 2
+    }
+  ],
+  "deps": {
+    "all": [
+      "projects/q_53c87d675143ff28"
+    ]
+  },
+  "subtitle": "Craft a Laser Source."
+}

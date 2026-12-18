@@ -1,0 +1,60 @@
+{
+  "title": "Test the Habitat",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Make an exhibit usable before adding a collection.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Enter the prepared Terrarium or Aquarium and check the exit control.",
+    "2. Build with gathered materials; automatic terrain generation and terrain-preset loading are disabled in this pack.",
+    "3. Check movement, visibility and the intended creature placement before filling the exhibit.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Self-check: I tested entering, leaving and using one prepared habitat."
+  ],
+  "icon": "terrariums:terrarium",
+  "x": -2.2,
+  "y": -1.27,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "I tested entering, leaving and using one prepared habitat."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_nature_workshop/q_192bc02d814eee45"
+    ]
+  },
+  "aliases": [
+    "life/q_c24a25c3ae3a5bbe"
+  ],
+  "subtitle": "Make an exhibit usable before adding a collection."
+}

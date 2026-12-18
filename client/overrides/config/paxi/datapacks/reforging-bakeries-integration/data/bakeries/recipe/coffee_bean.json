@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "experience": 1,
+  "cookingtime": 100,
+  "ingredient": "#reforging:ingredients/raw_coffee_bean",
+  "result": {
+    "count": 1,
+    "id": "bakeries:coffee_bean"
+  }
+}

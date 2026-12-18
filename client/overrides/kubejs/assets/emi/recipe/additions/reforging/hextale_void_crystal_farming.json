@@ -1,0 +1,14 @@
+{
+  "type": "emi:info",
+  "stacks": [
+    "item:hextale:void_crystal",
+    "item:hextale:void_crystal_cluster",
+    "item:hextale:small_void_crystal_bud",
+    "item:hextale:medium_void_crystal_bud",
+    "item:hextale:large_void_crystal_bud"
+  ],
+  "text": [
+    "emi.info.reforging.hextale_void_crystal_farming.grow",
+    "emi.info.reforging.hextale_void_crystal_farming.harvest"
+  ]
+}

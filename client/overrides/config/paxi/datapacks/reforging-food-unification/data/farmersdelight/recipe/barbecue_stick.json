@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#reforging:ingredients/raw_tomato",
+    "#reforging:ingredients/raw_onion",
+    "#c:foods/cooked_meat",
+    "minecraft:stick"
+  ],
+  "result": {
+    "count": 1,
+    "id": "farmersdelight:barbecue_stick"
+  }
+}

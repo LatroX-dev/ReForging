@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "croptopia:food_press",
+    "#reforging:ingredients/raw_soybean",
+    "#c:water_bottles"
+  ],
+  "result": {
+    "id": "croptopia:soy_sauce"
+  }
+}

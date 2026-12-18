@@ -1,0 +1,63 @@
+{
+  "title": "Alloy Deorum",
+  "description": [
+    "Run the Deorum alloying recipe in a Clibano. One ingot needs 18 gold material units and 36 Arcane Crystal material units.",
+    "Build a nine-ingot reserve before compressing a Deorum Block. Keep some ingots loose for forge upgrades and other construction so the Keystone project does not dismantle your base.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "forbidden_arcanus:deorum_ingot"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "forbidden_arcanus:deorum_ingot_from_deorum_block",
+      "align": "center"
+    }
+  ],
+  "icon": "forbidden_arcanus:deorum_ingot",
+  "x": 5.12,
+  "y": 1.07,
+  "size": 0.88,
+  "shape": "diamond",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 9,
+      "mode": "detect",
+      "item": "forbidden_arcanus:deorum_ingot"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_forbidden/q_413c3444a36d06a8"
+    ]
+  },
+  "subtitle": "Run the Deorum alloying recipe in a Clibano."
+}

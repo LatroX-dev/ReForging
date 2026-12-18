@@ -1,0 +1,56 @@
+{
+  "title": "ReMatter Crystal Assay",
+  "description": [
+    "Submit refined ReMatter Matrix Crystals for spectrometer calibration."
+  ],
+  "icon": "rematter:matrix_crystal",
+  "x": 4.38,
+  "y": 10.95,
+  "shape": "rsquare",
+  "size": 0.95,
+  "bounty": {
+    "weight": 8
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "rematter:matrix_crystal",
+      "count": 4,
+      "mode": "consume"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 12,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 80,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "reputation",
+      "id": "supply_guild",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "optional": true,
+  "story": false,
+  "visibility": "full",
+  "progression": "flexible",
+  "accept": true,
+  "abandon": true,
+  "repeat": {
+    "reset": "daily",
+    "time": "00:00",
+    "zone": "UTC"
+  },
+  "subtitle": "Submit refined ReMatter Matrix Crystals for spectrometer calibration."
+}

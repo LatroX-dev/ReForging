@@ -1,0 +1,27 @@
+/* ReForging Coin Shop Overlay */
+#eq_root.lx_journal .eq_shop_list {
+  background: group(
+    sprite(reforging:textures/gui/quest_canvas.png, 0, 0, 256, 256, 0, 0, 0, 0, #99ffffff, REPEAT),
+    sdf(#B8111A20, 4, 1, #415862)
+  );
+  padding-all: 5;
+}
+#eq_root.lx_journal .eq_shop_row {
+  background: sdf(#19262E, 4, 1, #384F5C);
+  margin-bottom: 5;
+  min-height: 38;
+  padding-left: 6;
+  padding-right: 6;
+}
+#eq_root.lx_journal .eq_shop_row:hovered {
+  background: sdf(#243939, 4, 1, #91C846);
+}
+#eq_root.lx_journal .eq_shop_balance {
+  background: sdf(#1E2F26, 3, 1, #78A846);
+  height: 18;
+  padding-left: 8;
+  padding-right: 8;
+  padding-top: 0;
+  padding-bottom: 0;
+  font-size: 8;
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABA",
+    "CSC",
+    "ABA"
+  ],
+  "key": {
+    "A": "powah:nitro_crystal_block",
+    "B": "powah:energized_steel_block",
+    "C": "powah:capacitor_nitro",
+    "S": "powah:reactor_nitro"
+  },
+  "result": {
+    "id": "kubejs:reforging_power_keystone",
+    "count": 1
+  }
+}

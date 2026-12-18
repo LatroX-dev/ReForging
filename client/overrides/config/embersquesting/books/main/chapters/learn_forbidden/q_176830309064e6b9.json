@@ -1,0 +1,99 @@
+{
+  "title": "The Hephaestus Forge",
+  "description": [
+    "Create a Hephaestus Forge. Follow the Forbidden and Arcanus guide for its structure, forge level and supplies.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "forbidden_arcanus:hephaestus_forge"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "DDDDD",
+          "DDDDD",
+          "DDDDD",
+          "DDDDD",
+          "DDDDD"
+        ],
+        [
+          "  P  ",
+          "     ",
+          "P F P",
+          "     ",
+          "  P  "
+        ]
+      ],
+      "key": {
+        "D": "forbidden_arcanus:polished_darkstone",
+        "F": "forbidden_arcanus:hephaestus_forge",
+        "P": "forbidden_arcanus:darkstone_pedestal"
+      },
+      "height": 165,
+      "yaw": -135,
+      "pitch": 32,
+      "slice": "upto",
+      "materials": true,
+      "world_preview": true,
+      "frame": true,
+      "controls": true,
+      "steps": [
+        {
+          "ticks": 45,
+          "caption": "Lay the Polished Darkstone ritual floor (cutaway shown; upgrade floor blocks for higher Forge tiers)."
+        },
+        {
+          "ticks": 55,
+          "caption": "Place the Hephaestus Forge at the center and surround it with Darkstone Pedestals."
+        }
+      ]
+    }
+  ],
+  "icon": "forbidden_arcanus:hephaestus_forge",
+  "x": -6.12,
+  "y": -2.08,
+  "size": 0.88,
+  "shape": "octagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "forbidden_arcanus:hephaestus_forge"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 25,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 2
+    }
+  ],
+  "deps": {
+    "all": [
+      "magic/q_13dd8b5ff537eb8e"
+    ]
+  },
+  "subtitle": "Create a Hephaestus Forge."
+}

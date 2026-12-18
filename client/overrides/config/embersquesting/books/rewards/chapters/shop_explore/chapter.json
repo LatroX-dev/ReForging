@@ -1,0 +1,104 @@
+{
+  "id": "shop_explore",
+  "title": "Travel & Treasures",
+  "icon": "naturescompass:naturescompass",
+  "order": 3,
+  "scope": "solo",
+  "book": "rewards",
+  "group": "",
+  "visibility": "visible",
+  "shop": {
+    "entries": [
+      {
+        "item": "comforts:sleeping_bag_lime",
+        "count": 1,
+        "price": 6,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false
+      },
+      {
+        "item": "naturescompass:naturescompass",
+        "count": 1,
+        "price": 8,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false
+      },
+      {
+        "item": "explorerscompass:explorerscompass",
+        "count": 1,
+        "price": 16,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false
+      },
+      {
+        "item": "waystones:warp_stone",
+        "count": 1,
+        "price": 28,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false
+      },
+      {
+        "item": "artifacts:cloud_in_a_bottle",
+        "count": 1,
+        "price": 40,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false
+      },
+      {
+        "item": "artifacts:night_vision_goggles",
+        "count": 1,
+        "price": 24,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false
+      },
+      {
+        "item": "artifacts:umbrella",
+        "count": 1,
+        "price": 18,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false
+      },
+      {
+        "item": "artifacts:flippers",
+        "count": 1,
+        "price": 16,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false
+      },
+      {
+        "item": "artifacts:running_shoes",
+        "count": 1,
+        "price": 28,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false
+      },
+      {
+        "item": "waystones:bound_scroll",
+        "count": 4,
+        "price": 6,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false,
+        "cooldown": 24000,
+        "amount_before_cooldown": 2
+      },
+      {
+        "item": "waystones:blank_scroll",
+        "count": 4,
+        "price": 4,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "pack": {
+    "min_format": [
+      101,
+      1
+    ],
+    "max_format": [
+      101,
+      1
+    ],
+    "description": "ReForging: targeted recipe and data compatibility fixes"
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "^infinity_nexus_greenhouse$",
+        "path": "^recipe/misc/greenhouse\\.json$"
+      },
+      {
+        "namespace": "^croptopia$",
+        "path": "^recipe/campfire_(baked_beans|molasses|popcorn)\\.json$"
+      },
+      {
+        "namespace": "^farmersdelight$",
+        "path": "^recipe/wheat_dought_from_water_and_flour\\.json$"
+      },
+      {
+        "namespace": "^croptopiadelight$",
+        "path": "^recipe/(c_in_fd|fd_in_c)_(cabbage_seeds|onion|rice|tomato_seeds)\\.json$"
+      },
+      {
+        "namespace": "^calcite_to_chalk$",
+        "path": "^recipe/chalk_from_(honey|slime_ball|slime_gland)\\.json$"
+      },
+      {
+        "namespace": "^calcite_to_chalk$",
+        "path": "^advancement/first_chalk\\.json$"
+      }
+    ]
+  }
+}

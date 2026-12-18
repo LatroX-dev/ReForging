@@ -1,0 +1,14 @@
+{
+  "type": "emi:info",
+  "stacks": [
+    "item:bakeries:bake_sliced_toast",
+    "item:bakeries:sliced_toast",
+    "item:bakeries:toaster",
+    "item:bakeries:cooked_taro",
+    "item:bakeries:taro"
+  ],
+  "text": [
+    "emi.info.reforging.bakeries_toaster.foods",
+    "emi.info.reforging.bakeries_toaster.process"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alexsmobs:bald_eagle",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:blue_jay",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:crow",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:hummingbird",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:potoo",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:roadrunner",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:seagull",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:shoebill",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:toucan",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:flutter",
+      "required": false
+    },
+    {
+      "id": "wildcreatures:eagle",
+      "required": false
+    },
+    {
+      "id": "wildcreatures:owl",
+      "required": false
+    },
+    {
+      "id": "wildcreatures:butterfly",
+      "required": false
+    },
+    {
+      "id": "wildcreatures:firefly",
+      "required": false
+    },
+    {
+      "id": "livingthings:owl",
+      "required": false
+    },
+    {
+      "id": "animalgarden_butterflies:butterfly",
+      "required": false
+    },
+    {
+      "id": "animalgarden_northerncardinal:northerncardinal",
+      "required": false
+    },
+    {
+      "id": "hybrid_birds:albatross",
+      "required": false
+    },
+    {
+      "id": "hybrid_birds:pelican",
+      "required": false
+    },
+    {
+      "id": "hybrid_birds:puffin",
+      "required": false
+    },
+    {
+      "id": "hybrid_birds:seagull",
+      "required": false
+    },
+    {
+      "id": "friendsandfoes:glare",
+      "required": false
+    },
+    {
+      "id": "vibrantparrots:parrot",
+      "required": false
+    }
+  ]
+}

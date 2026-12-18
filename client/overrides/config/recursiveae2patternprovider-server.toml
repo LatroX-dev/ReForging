@@ -1,0 +1,31 @@
+#Enable recursive AE2 pattern generation. When enabled, the mod will automatically generate dependency patterns for missing crafting ingredients. Works with all AE2 pattern types (crafting, processing, smithing, stonecutting, etc.)
+enableRecursiveAE2PatternProvider = true
+#Show the recursive pattern toggle button in the Pattern Encoding Terminal GUI. Default is true
+enableEncodingGuiToggle = true
+#Start newly opened pattern encoding terminals in recursive mode. The terminal toggle can override this for the current session. Uses the server setting in multiplayer; existing patterns are not converted.
+defaultRecursiveMode = false
+#Maximum recursion depth for dependency pattern generation. -1 = no limit, 0 = disable recursion, positive values = max depth
+# Default: -1
+# Range: -1 ~ 100
+recursionDepth = -1
+#Default setting for allowing item substitutes in auto-generated patterns when parent pattern has no substitute info. When true, allows equivalent items (e.g., different wood types) to be used in recipes
+defaultAllowSubstitutes = false
+#Default setting for allowing fluid substitutes in auto-generated patterns when parent pattern has no substitute info. When true, allows equivalent fluids to be used in recipes
+defaultAllowFluidSubstitutes = false
+#Item required to craft recursive patterns. Use format: 'namespace:item_name'. Default is 'minecraft:iron_ingot'
+recipeItem = "minecraft:iron_ingot"
+#Maximum distinct recipes per dependency in both selection modes; stock conversions do not count toward this limit.
+# Default: 8
+# Range: 1 ~ 64
+maxAlternativesPerItem = 8
+#Publish valid recipe alternatives for AE2 to check against stock. Version 1.1.2 uses maxAlternativesPerItem in both modes; stock conversions are ranked last and excluded from that recipe limit.
+retainRecipeAlternatives = true
+#Publish validated ingredient variants for generated patterns (e.g. accepted log/plank choices). Each variant uses exact item inputs during execution so substitutions cannot consume stock reserved for another dependency. Does not change manually encoded root patterns. When false, generated patterns inherit the parent substitution setting.
+generatedIngredientAlternatives = true
+#Ignore recipes that consume their own output (e.g. 'clear settings' / NBT-wipe recipes) when generating dependency patterns
+skipSelfReferentialRecipes = true
+#Recipe ids that are never used for auto-generated patterns. Use an exact id ('modid:recipe_name') or a prefix ending with '*' ('modid:*', 'modid:reset/*')
+recipeBlacklist = []
+
+#Keep verbose per-item recipe-selection diagnostics disabled during normal play.
+debugLogging = false

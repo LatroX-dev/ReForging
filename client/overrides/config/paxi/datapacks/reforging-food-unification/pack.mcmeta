@@ -1,0 +1,13 @@
+{
+  "pack": {
+    "description": "ReForging: interchangeable raw cooking ingredients, exact portions preserved",
+    "min_format": [
+      101,
+      1
+    ],
+    "max_format": [
+      101,
+      1
+    ]
+  }
+}

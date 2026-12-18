@@ -1,0 +1,15 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "#reforging:ingredients/bottled_milk",
+    "minecraft:sugar",
+    "croptopia:flour",
+    "croptopia:flour"
+  ],
+  "result": {
+    "id": "croptopia:doughnut",
+    "count": 1
+  }
+}

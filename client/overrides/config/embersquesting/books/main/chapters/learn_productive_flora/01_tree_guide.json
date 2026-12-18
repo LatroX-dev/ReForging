@@ -1,0 +1,41 @@
+{
+  "title": "Guide to Productive Trees",
+  "description": [
+    "Open the **Productive Trees** guide book! When bees pollinate nearby trees of different species, mutated leaves appear—break them with shears or a Pollen Sifter to unlock over 100 exotic timber, fruit, rubber, and spice trees.",
+    {
+      "type": "recipe",
+      "recipe": "productivetrees:guide_book",
+      "align": "center"
+    }
+  ],
+  "icon": "patchouli:guide_book",
+  "x": -7.7,
+  "y": -0.63,
+  "shape": "heart",
+  "size": 1.0,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "patchouli:guide_book",
+      "count": 1,
+      "components": "{\"patchouli:book\": \"productivetrees:guide\"}",
+      "title": "Craft the Guide to Productive Trees"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 25,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "subtitle": "Open the **Productive Trees** guide book!"
+}

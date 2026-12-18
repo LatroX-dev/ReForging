@@ -1,0 +1,11 @@
+{
+  "type": "emi:info",
+  "stacks": [
+    "item:kubejs:reforging_automation_trophy"
+  ],
+  "text": [
+    "emi.info.reforging.trophy_automation.source",
+    "emi.info.reforging.trophy_automation.location",
+    "emi.info.reforging.trophy_automation.requirement"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "1": "#c:turnips",
+    "2": "#c:olive_oils",
+    "3": "#reforging:ingredients/raw_garlic",
+    "4": "#c:salts",
+    "5": "croptopia:pepper",
+    "6": "croptopia:frying_pan"
+  },
+  "pattern": [
+    "   ",
+    "213",
+    "465"
+  ],
+  "result": {
+    "count": 2,
+    "id": "croptopia:roasted_turnips"
+  }
+}

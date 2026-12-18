@@ -1,0 +1,38 @@
+{
+  "title": "Storage on Rails",
+  "description": [
+    "Build a storage minecart. For the oak chest version, combine a chest minecart with a redstone torch. Place it on rails and check its inventory before loading the first shipment."
+  ],
+  "icon": "sophisticatedstorageinmotion:storage_minecart",
+  "x": -2.58,
+  "y": 2.66,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "title": "1x Storage Minecart",
+      "item": "sophisticatedstorageinmotion:storage_minecart",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "storage/q_1bfdd3535dfaf32e"
+    ]
+  },
+  "subtitle": "Build a storage minecart."
+}

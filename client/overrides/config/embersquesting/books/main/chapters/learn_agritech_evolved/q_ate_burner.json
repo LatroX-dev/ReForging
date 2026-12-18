@@ -1,0 +1,65 @@
+{
+  "title": "Turn Biomass into Energy",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Build the optional on-farm power source and understand its fuel budget.",
+    {
+      "type": "label",
+      "text": "Build and test",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. The Biomass Burner accepts Crude, regular and compacted Biomass, plus its compacted block.",
+    "2. Connect an energy consumer or buffer and check that its stored energy rises.",
+    "3. Use the tooltips and energy bars to compare production with demand. Other compatible generators can also power ATE machines.",
+    {
+      "type": "item",
+      "items": [
+        "agritechevolved:biomass_burner"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "recipe",
+      "recipe": "agritechevolved:biomass_burner",
+      "align": "center"
+    }
+  ],
+  "icon": "agritechevolved:biomass_burner",
+  "x": 4.75,
+  "y": -2.72,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "agritechevolved:biomass_burner",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 8,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_agritech_evolved/q_ate_biomass"
+    ]
+  },
+  "subtitle": "Build the optional on-farm power source and understand its fuel budget."
+}

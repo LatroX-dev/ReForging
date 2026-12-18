@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "#reforging:ingredients/quarter_bucket_milk_bottle",
+    "#reforging:ingredients/quarter_bucket_milk_bottle",
+    "#reforging:ingredients/quarter_bucket_milk_bottle",
+    "#reforging:ingredients/quarter_bucket_milk_bottle",
+    "minecraft:bucket"
+  ],
+  "result": {
+    "id": "minecraft:milk_bucket"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "title": "Match the Plant to the Soil",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Establish one working seed-and-soil combination before adding upgrades.",
+    {
+      "type": "label",
+      "text": "Build and test",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Inspect the plant recipe in EMI and insert its specified soil and planting item. Use a hoe on tillable soil when needed.",
+    "2. Wait for a full cycle and inspect the output inventory below the planter.",
+    "3. Farmer's Delight rice uses rice as its planting item and produces rice panicles; Croptopia rice uses rice seeds and produces raw rice. Process the actual output required by your next recipe.",
+    "Self-check: One ATE Planter completed a cycle with the correct soil and delivered its harvest.",
+    {
+      "type": "item",
+      "items": [
+        "minecraft:wheat_seeds"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "minecraft:wheat_seeds",
+  "x": -5.75,
+  "y": -1.53,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "One ATE Planter completed a cycle with the correct soil and delivered its harvest."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_agritech_evolved/q_ate_planter"
+    ]
+  },
+  "subtitle": "Establish one working seed-and-soil combination before adding upgrades."
+}

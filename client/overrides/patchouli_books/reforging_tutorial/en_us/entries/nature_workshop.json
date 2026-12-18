@@ -1,0 +1,74 @@
+{
+  "name": "Nature Workshop",
+  "category": "patchouli:leben",
+  "icon": "natureworkshop:zoo_catalogue",
+  "sortnum": 39,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "anchor": "start",
+      "title": "A Living Collection",
+      "text": "Build animal sanctuaries, aviaries, and landscaped exhibits with Nature Workshop and Habitats: terrariums, zoo signs, rockwork, perches, soundboards, sapling previews, and biome colours.$(br2)Decorate habitats with your gathered materials and choose their biome and weather to suit each resident.$(br2)$(c:/reforgingquests learn_nature_workshop)$(bold)$(underline)[ Open Nature Workshop quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "habitats",
+      "title": "Build a Habitat",
+      "recipe": "terrariums:terrarium",
+      "recipe2": "terrariums:aquarium",
+      "text": "Build a suitable habitat. Enter to decorate with your materials; hold sneak to leave."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "catalogue",
+      "title": "Know Your Residents",
+      "recipe": "natureworkshop:zoo_catalogue",
+      "recipe2": "zoosigns:exhibit_sign",
+      "text": "Browse the catalogue and label your exhibits. Bestiary tracks discoveries separately."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "gardens",
+      "title": "Plan the Surroundings",
+      "recipe": "natureworkshop:tree_blueprint",
+      "recipe2": "biomepalette:tinting_table",
+      "text": "Preview saplings and choose biome colours for your garden. These are optional decoration tools."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "traits",
+      "title": "The Trait Editor",
+      "recipe": "natureworkshop:trait_editor",
+      "text": "Explore a creature's available appearances with the Trait Editor. Its recipe requires a Nether Star."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "transport",
+      "title": "Move Creatures Carefully",
+      "item": "terrariums:cryo_cell",
+      "text": "Use Cryo Cells to move creatures into prepared habitats. The Wither and Ender Dragon cannot be captured.$(br2)Ask before moving another player's animal and keep valuable pets safe."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "aviary",
+      "title": "A Branch for Birds",
+      "recipe": "natureworkshop:bird_perch",
+      "text": "Right-click a Bird Perch empty-handed. Choose $(bold)Tick birds$() for Northern Cardinals, puffins and pelicans.$(br2)Leave a clear flight path above the branches."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "butterfly_house",
+      "title": "A Butterfly House",
+      "item": "animal_pen:bird_catcher",
+      "text": "Build a glasshouse with flowers and room to fly. In a flower forest, use the Animal Pens Avian Net on an untamed adult Animal Garden butterfly.$(br2)Inside, sneak and right-click a block to release it."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "feeding_station",
+      "title": "A Feeding Station",
+      "recipe": "smartfeedingtroughs:smart_trough",
+      "recipe2": "animalweights:magnifying_glass",
+      "text": "Stock the Smart Trough with wheat for cows. Inspect a cow with the Magnifying Glass."
+    }
+  ]
+}

@@ -1,0 +1,560 @@
+{
+  "oreMultiplier": 1,
+  "ores": [
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 16,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 100
+            },
+            "min_inclusive": {
+              "absolute": 10
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 8,
+      "targets": [
+        {
+          "state": {
+            "Name": "mysticalagradditions:nether_inferium_ore"
+          },
+          "target": {
+            "block": "minecraft:netherrack",
+            "predicate_type": "minecraft:block_match"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 12,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 100
+            },
+            "min_inclusive": {
+              "absolute": 10
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 8,
+      "targets": [
+        {
+          "state": {
+            "Name": "mysticalagradditions:nether_prosperity_ore"
+          },
+          "target": {
+            "block": "minecraft:netherrack",
+            "predicate_type": "minecraft:block_match"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 3,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 128
+            },
+            "min_inclusive": {
+              "absolute": 0
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 3,
+      "targets": [
+        {
+          "state": {
+            "Name": "occultism:iesnium_ore_natural",
+            "Properties": {
+              "uncovered": "false"
+            }
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:base_stone_nether"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 1.0,
+      "modifiers": [
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 24
+            },
+            "min_inclusive": {
+              "absolute": 8
+            },
+            "type": "minecraft:trapezoid"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 3,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:ancient_debris"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:base_stone_nether"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 4,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 36
+            },
+            "min_inclusive": {
+              "absolute": 27
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 33,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:magma_block"
+          },
+          "target": {
+            "block": "minecraft:netherrack",
+            "predicate_type": "minecraft:block_match"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 8,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 40
+            },
+            "min_inclusive": {
+              "absolute": 2
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 8,
+      "targets": [
+        {
+          "state": {
+            "Name": "rftoolsbase:dimensionalshard_nether"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:base_stone_nether"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 1.0,
+      "modifiers": [
+        {
+          "count": 2,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "below_top": 8
+            },
+            "min_inclusive": {
+              "above_bottom": 8
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 2,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:ancient_debris"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:base_stone_nether"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 2,
+          "type": "minecraft:count"
+        },
+        {
+          "count": 20,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "below_top": 10
+            },
+            "min_inclusive": {
+              "above_bottom": 10
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 10,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:nether_gold_ore"
+          },
+          "target": {
+            "block": "minecraft:netherrack",
+            "predicate_type": "minecraft:block_match"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 2,
+          "type": "minecraft:count"
+        },
+        {
+          "count": 32,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "below_top": 10
+            },
+            "min_inclusive": {
+              "above_bottom": 10
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 14,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:nether_quartz_ore"
+          },
+          "target": {
+            "block": "minecraft:netherrack",
+            "predicate_type": "minecraft:block_match"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 2,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 31
+            },
+            "min_inclusive": {
+              "absolute": 5
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 33,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:blackstone"
+          },
+          "target": {
+            "block": "minecraft:netherrack",
+            "predicate_type": "minecraft:block_match"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 2,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 41
+            },
+            "min_inclusive": {
+              "absolute": 5
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 33,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:gravel"
+          },
+          "target": {
+            "block": "minecraft:netherrack",
+            "predicate_type": "minecraft:block_match"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 2,
+          "type": "minecraft:count"
+        },
+        {
+          "count": 16,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "below_top": 10
+            },
+            "min_inclusive": {
+              "above_bottom": 10
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 14,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:nether_quartz_ore"
+          },
+          "target": {
+            "block": "minecraft:netherrack",
+            "predicate_type": "minecraft:block_match"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 2,
+          "type": "minecraft:count"
+        },
+        {
+          "count": 10,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "below_top": 10
+            },
+            "min_inclusive": {
+              "above_bottom": 10
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 10,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:nether_gold_ore"
+          },
+          "target": {
+            "block": "minecraft:netherrack",
+            "predicate_type": "minecraft:block_match"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 12,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 31
+            },
+            "min_inclusive": {
+              "above_bottom": 0
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 12,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:soul_sand"
+          },
+          "target": {
+            "block": "minecraft:netherrack",
+            "predicate_type": "minecraft:block_match"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 80,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "below_top": 10
+            },
+            "min_inclusive": {
+              "above_bottom": 10
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 16,
+      "targets": [
+        {
+          "state": {
+            "Name": "biomesoplenty:porous_flesh"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "biomesoplenty:flesh"
+          }
+        }
+      ]
+    }
+  ]
+}

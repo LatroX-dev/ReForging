@@ -1,0 +1,75 @@
+{
+  "title": "Refine the Shimmer",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Produce refined shimmer from a supplied Chem Still.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Research and build a Chem Still, then place it above a lit Chem Burner. Supply the raw shimmer shown in the diary or EMI.",
+    "2. Each refining cycle consumes one Crystal Pod. Steam Runes can yield an extra vial. Insert pods by hand or through a hopper from the top or sides; a still without pods cannot finish refining.",
+    "3. Collect the refined shimmer and arrange a steady supply of pods, raw shimmer and burner fuel before automating the process.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "hextale:chem_still",
+        "hextale:chem_burner",
+        "hextale:crystal_pod"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "hextale:chem_still",
+  "x": 3.17,
+  "y": 3.62,
+  "size": 0.88,
+  "shape": "diamond",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "hextale:chem_still",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "checkmark",
+      "title": "I refined shimmer using a Crystal Pod."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_hextale/q_hextale_chemtech_garden"
+    ]
+  },
+  "aliases": [
+    "magic/q_hextale_refined_shimmer"
+  ],
+  "subtitle": "Produce refined shimmer from a supplied Chem Still."
+}

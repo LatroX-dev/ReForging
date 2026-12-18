@@ -1,0 +1,83 @@
+{
+  "title": "Production Components",
+  "description": [
+    "Expand your Refined Storage production to the listed 64k Storage Parts, Advanced Processors and Autocrafters. Reserve these components for the Refined Storage Automation Keystone recipe.",
+    "Keep these endgame ingredients ready to craft the Keystone. Choose one complete recipe route in EMI.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "refinedstorage:64k_storage_part",
+        "refinedstorage:advanced_processor",
+        "refinedstorage:autocrafter"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "refinedstorage:64k_storage_part",
+      "align": "center"
+    }
+  ],
+  "icon": "refinedstorage:64k_storage_part",
+  "x": -2.18,
+  "y": 2.35,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 4,
+      "mode": "detect",
+      "item": "refinedstorage:64k_storage_part"
+    },
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "refinedstorage:advanced_processor"
+    },
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "refinedstorage:autocrafter"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 20,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 2
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_rs/q_5e3b3d5ac61f4150"
+    ]
+  },
+  "subtitle": "Expand your Refined Storage production to the listed 64k Storage Parts."
+}

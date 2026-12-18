@@ -1,0 +1,37 @@
+{
+  "name": "Hostile Neural Networks",
+  "category": "patchouli:technik",
+  "icon": "hostilenetworks:sim_chamber",
+  "sortnum": 46,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "anchor": "start",
+      "title": "Lag-Free Mob Drops",
+      "text": "Hostile Neural Networks turns FE power and Prediction Matrices into reliable mob drops—without noisy spawner farms lagging your base.$(br2)Craft a $(bold)Deep Learner$(), insert a Blank Data Model attuned to a mob (right-click the mob with the Model Framework), and defeat a few specimens to reach Basic tier.$(br2)$(c:/reforgingquests learn_hnn)$(bold)$(underline)[ Open HNN quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "learner_matrix",
+      "title": "Deep Learner & Matrices",
+      "recipe": "hostilenetworks:deep_learner",
+      "recipe2": "hostilenetworks:prediction_matrix",
+      "text": "Keep the Deep Learner on you to train up to four models and stock Prediction Matrices."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "chamber_fabricator",
+      "title": "Simulate & Fabricate",
+      "recipe": "hostilenetworks:sim_chamber",
+      "recipe2": "hostilenetworks:loot_fabricator",
+      "text": "Simulate trained models for Predictions, then turn them into drops in a Loot Fabricator."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "data_center",
+      "title": "Neural Data Center",
+      "recipe": "hostilenetworks:data_center",
+      "text": "Once your models reach Self-Aware tier, scale up to a $(bold)Data Center$() for high-density late-game simulation throughput."
+    }
+  ]
+}

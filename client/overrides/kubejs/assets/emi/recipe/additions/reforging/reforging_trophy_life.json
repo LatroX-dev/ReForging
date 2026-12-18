@@ -1,0 +1,11 @@
+{
+  "type": "emi:info",
+  "stacks": [
+    "item:kubejs:reforging_life_trophy"
+  ],
+  "text": [
+    "emi.info.reforging.trophy_life.source",
+    "emi.info.reforging.trophy_life.location",
+    "emi.info.reforging.trophy_life.requirement"
+  ]
+}

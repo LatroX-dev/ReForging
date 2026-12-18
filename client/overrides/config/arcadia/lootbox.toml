@@ -1,0 +1,132 @@
+#Arcadia Lootbox - Global Configuration
+[general]
+	#Turn the whole module off: no hub card, no commands, no lootbox opens,
+	#no free-lootbox timer. Blocks, keys and items stay registered, so a
+	#world that has run with it on loses nothing while it is off.
+	enabled = true
+	#Default cooldown in ticks (20 = 1s)
+	# Default: 20
+	# Range: 1 ~ 6000
+	defaultCooldownTicks = 20
+	#Max lootboxes per chunk (0 = unlimited)
+	# Default: 0
+	# Range: 0 ~ 256
+	maxLootboxesPerChunk = 0
+	#Destroy lootbox block after opening by default
+	destroyOnOpenDefault = false
+	#Log all openings to server log
+	logAllOpenings = true
+	#Require sneaking to open by default
+	requireSneakDefault = false
+
+#Broadcast settings (message text is localized per recipient)
+[broadcast]
+	enabled = false
+	#Min rarity for broadcast (0=common..5=mythic)
+	# Default: 2
+	# Range: 0 ~ 5
+	minRarity = 2
+
+#Arcadia Hub & Shop
+[hub]
+	enabled = false
+	shopUrl = ""
+	#Label of the Hub shop button. Leave it unchanged to show the translated default.
+	shopDisplayName = "Reward Caches"
+
+#Performance
+[performance]
+	# Default: 15
+	# Range: 1 ~ 100
+	particleLimit = 15
+	# Default: 10
+	# Range: 1 ~ 54
+	maxDropsPerOpen = 10
+	asyncConfigReload = true
+	# Default: 100
+	# Range: 0 ~ 10000
+	historyMaxEntries = 100
+
+#Security
+[security]
+	# Default: 8.0
+	# Range: 1.0 ~ 64.0
+	maxInteractionDistance = 8.0
+	antiAutoclicker = true
+	#Max lootbox opens per minute before flagging (>10 to allow a full bulk-open)
+	# Default: 20
+	# Range: 1 ~ 100
+	antiAutoclickerThreshold = 20
+
+#Animation
+[animation]
+	enabled = true
+	titleOnOpen = true
+	# Default: 5
+	# Range: 0 ~ 100
+	titleFadeIn = 5
+	# Default: 30
+	# Range: 0 ~ 200
+	titleStay = 30
+	# Default: 10
+	# Range: 0 ~ 100
+	titleFadeOut = 10
+
+#Sounds
+[sounds]
+	defaultOpenSound = "minecraft:block.chest.open"
+	defaultCloseSound = ""
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	volume = 1.0
+	# Default: 1.0
+	# Range: 0.1 ~ 2.0
+	pitch = 1.0
+
+#Free timed lootbox system
+[free]
+	#Enable free timed lootboxes globally
+	enabled = false
+	#Default cooldown in hours between free claims (72 = 3 days)
+	# Default: 72
+	# Range: 1 ~ 8760
+	defaultCooldownHours = 72
+	#Reduced cooldown for players with the reduced permission
+	# Default: 48
+	# Range: 1 ~ 8760
+	reducedCooldownHours = 48
+	#Permission node for reduced cooldown (empty = disabled)
+	reducedPermission = "arcadialootbox.free.reduced"
+	#Auto-save free claim data interval in minutes
+	# Default: 5
+	# Range: 1 ~ 60
+	autosaveMinutes = 5
+
+#3D lootbox chests: a chest is opened by placing it on the ground
+[chest]
+	#Ticks the chest rumbles before it bursts open (20 = 1s)
+	# Default: 40
+	# Range: 0 ~ 200
+	chargeTicks = 40
+	#Ticks between two rewards thrown out of the chest
+	# Default: 5
+	# Range: 1 ~ 40
+	ejectIntervalTicks = 5
+	#Seconds after which loot left on the ground flies to its owner when they are near (0 = never)
+	# Default: 120
+	# Range: 0 ~ 3600
+	autoCollectSeconds = 120
+	#Only allow chests on a solid block with free space above
+	requireSolidGround = true
+	#Show a colored light beam above rare loot
+	lootBeams = true
+	#Show the name of the lootbox and of its owner above an opening chest
+	hologram = true
+
+#Legacy keys: lootboxes no longer use keys. A key in a player inventory is exchanged for the chest of the lootbox that used it.
+[keyMigration]
+	#ALL = every key named in a lootbox (never minecraft: items), MOD_KEYS_ONLY = only arcadialootbox keys, OFF = keep keys
+	#Allowed Values: ALL, MOD_KEYS_ONLY, OFF
+	mode = "OFF"
+	#Tell the player when their keys are exchanged
+	message = false

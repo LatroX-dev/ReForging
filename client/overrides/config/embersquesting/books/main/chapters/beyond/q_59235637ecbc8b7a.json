@@ -1,0 +1,61 @@
+{
+  "title": "Living Reserve",
+  "description": [
+    "Build a reserve of animals, bees, trees or crops with labelled origins and backup breeding stock. Keep a useful production area alongside a space that is pleasant to explore. Pick one new breeding goal and record what you learned.",
+    {
+      "type": "callout",
+      "kind": "note",
+      "title": "Living Sanctuary",
+      "text": "Combine Nature Workshop habitats, Arcadia Pets, Alex's Mobs wildlife, and Productive Bees into a sanctuary around your megabase."
+    }
+  ],
+  "icon": "minecraft:flowering_azalea",
+  "x": -0.5,
+  "y": -0.5,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "I built a living reserve and completed a breeding project"
+    },
+    {
+      "type": "observe",
+      "entity": "minecraft:bee",
+      "ticks": 20,
+      "optional": true,
+      "title": "Bonus: Observe a Bee in your reserve"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 35,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 8,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "table",
+      "table": "arcane_relics",
+      "mode": "random",
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "core/q_058f6babfe0847f3"
+    ]
+  },
+  "subtitle": "Build a reserve of animals."
+}

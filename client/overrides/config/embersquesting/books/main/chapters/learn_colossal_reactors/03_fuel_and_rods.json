@@ -1,0 +1,52 @@
+{
+  "title": "Fuel Rods & Rod Controllers",
+  "subtitle": "Stack Reactor Rods vertically and crown every column with a Rod Controller.",
+  "icon": "colossal_reactors:reactor_rod",
+  "x": -0.5,
+  "y": -2.2,
+  "size": 0.9,
+  "shape": "gear",
+  "deps": {
+    "all": [
+      "learn_colossal_reactors/02_reactor_casing"
+    ]
+  },
+  "description": [
+    "Each internal Reactor Rod column must extend from floor to ceiling and be topped by a Rod Controller to regulate insertion and fuel burn.",
+    {
+      "type": "item",
+      "items": [
+        "colossal_reactors:reactor_rod",
+        "colossal_reactors:rod_controller"
+      ],
+      "size": 22,
+      "align": "center"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "colossal_reactors:reactor_rod",
+      "count": 2,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "colossal_reactors:rod_controller",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 15,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

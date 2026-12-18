@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "cp_ae2:certus_quartz_crystal_seeds",
+    "cp_ae2:fluix_crystal_seeds",
+    "cp_ae2:silicon_seeds",
+    "cp_ae2:sky_stone_dust_seeds"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Advanced Materials",
+  "description": [
+    "Develop Oritech production beyond the first Assembler. Prepare Prometheum Ingots, Superconductors and the listed tier-seven Machine Cores for its Power Keystone recipe. Use the Oracle Index and EMI to plan the preceding machines.",
+    "Keep these endgame ingredients ready to craft the Keystone. Choose one complete recipe route in EMI.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "oritech:prometheum_ingot",
+        "oritech:superconductor",
+        "oritech:machine_core_7"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "oritech:crafting/unduct_superconductor",
+      "align": "center"
+    }
+  ],
+  "icon": "oritech:prometheum_ingot",
+  "x": 1.38,
+  "y": 2.65,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 4,
+      "mode": "detect",
+      "item": "oritech:prometheum_ingot"
+    },
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "oritech:superconductor"
+    },
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "oritech:machine_core_7"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 20,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 2
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_oritech/q_680c8efa6799e094"
+    ]
+  },
+  "subtitle": "Develop Oritech production beyond the first Assembler."
+}

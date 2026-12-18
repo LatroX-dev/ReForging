@@ -1,0 +1,35 @@
+{
+  "layout": "map",
+  "theme": "reforging:latrox_shop",
+  "screen": "reforging:ui/journal.xml",
+  "sheets": [
+    "reforging:lss/journal.lss",
+    "reforging:lss/shop.lss"
+  ],
+  "panel": "popup",
+  "fullscreen": false,
+  "lines": {
+    "default": {
+      "locked": "#62688290",
+      "active": "#CC91C846",
+      "complete": "#91C846",
+      "width": 1.25,
+      "outline": "#800B1115",
+      "outline_width": 0.8,
+      "arrows": "end",
+      "speed": 0.0
+    },
+    "optional": {
+      "locked": "#54627782",
+      "active": "#CC91C846",
+      "complete": "#91C846",
+      "width": 1.1,
+      "dash": [
+        4.0,
+        3.0
+      ],
+      "arrows": "end",
+      "speed": 0.0
+    }
+  }
+}

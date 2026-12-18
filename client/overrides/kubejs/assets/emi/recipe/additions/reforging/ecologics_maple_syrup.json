@@ -1,0 +1,14 @@
+{
+  "type": "emi:info",
+  "stacks": [
+    "item:ecologics:spile",
+    "item:ecologics:sappy_maple_log",
+    "item:ecologics:maple_sap_bucket",
+    "item:ecologics:maple_syrup_bottle"
+  ],
+  "text": [
+    "emi.info.reforging.ecologics_maple_syrup.tap",
+    "emi.info.reforging.ecologics_maple_syrup.boil",
+    "emi.info.reforging.ecologics_maple_syrup.automate"
+  ]
+}

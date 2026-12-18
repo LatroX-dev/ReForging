@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "livingthings:cooked_crab",
+      "required": false
+    }
+  ]
+}

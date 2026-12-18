@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "#animalgarden_butterflies:tame_food_items",
+    "minecraft:honey_bottle"
+  ]
+}

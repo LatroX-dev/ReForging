@@ -1,0 +1,89 @@
+{
+  "name": "Power Comes First",
+  "category": "patchouli:technik",
+  "icon": "minecraft:textures/block/redstone_block.png",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Plan generation, storage and distribution together. Mekanism, Energized Power, Powah, Oritech, $(l:flux_networks)Flux Networks$(/l) and $(l:rematter)ReMatter$(/l) cover FE generation, wireless grids and storage; NauTec uses laser power.$(br2)Check each machine's energy type and consumption. For Powah machines and upgrades, use Manual (Powah!).$(br2)$(c:/reforgingquests power)$(bold)$(underline)[ Open Power Routes quests ]$(/c)$()$(br)$(c:/reforgingquests learn_flux)$(bold)$(underline)[ Open Flux Networks quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "visual_mek_heat",
+      "title": "First FE Supply",
+      "text": "A starter generator for Mekanism machines. Connect its output to the machine's energy input.",
+      "recipe": "mekanismgenerators:generator/heat"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "heat_generator_fuel",
+      "title": "Heat from Fuel or Lava",
+      "text": "Burnable fuel and lava buckets heat the generator internally. Lava blocks touching it provide passive heat without being consumed; more contact sides increase output after warm-up.$(br2)Coal can fill the internal fuel buffer quickly, then burns from that reserve. Lava pipes connect to sides other than the energy-output front."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "visual_mek_cube",
+      "title": "Energy Buffer",
+      "text": "Stores energy; it does not generate it. Configure input and output sides so your generator can feed the machines.",
+      "recipe": "mekanism:energy_cube/basic"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "power_chain_check",
+      "title": "Generation to Machine",
+      "text": "Follow the connection: generator -> cable -> buffer -> machine. Set input and output sides correctly.$(br2)A full buffer cannot overcome a cable's transfer limit. Add generation as more machines and upgrades increase demand."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "matrix_power_basics",
+      "title": "Power: Choose a Route",
+      "recipe": "reforging_milestones:power_mekanism",
+      "text": "Choose either complete Power Keystone recipe and follow its component chain in EMI and the journal.",
+      "recipe2": "reforging_milestones:power_powah"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "matrix_power_oritech",
+      "title": "Power: Oritech or Mixed",
+      "recipe": "reforging_milestones:power_oritech",
+      "text": "Choose Oritech's route or the listed Oritech/Powah combination. Follow that recipe's ingredients.",
+      "recipe2": "reforging_milestones:power_atomic_energizing"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "matrix_power_fission",
+      "title": "Power: Mixed or ReMatter",
+      "recipe": "reforging_milestones:power_fission_energizing",
+      "recipe2": "reforging_milestones:power_rematter",
+      "text": "Combine Mekanism and Powah, or choose ReMatter's Industrial Crystal Generator and Resonant Energy Cube route."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "large_wind_generator",
+      "title": "Advanced Wind Power",
+      "recipe": "mekmm:large_wind_generator",
+      "text": "This upgrade combines four Wind Generators with advanced Mekanism components. Build your polonium supply first and follow the complete component chain in EMI."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "solar_heat_generator",
+      "title": "Advanced Solar Heat",
+      "recipe": "mekmm:solar_heat_generator",
+      "text": "Combines Advanced Solar Generators with fluid storage and polonium-based components. Its tank accepts water, not lava. Use empty or water-filled tanks for crafting and follow the component chain in EMI."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "singularity_generators",
+      "title": "Singularity Power",
+      "recipe": "appgen:crafting/singularity_generator_1k",
+      "text": "Check displayed FE/t and stored energy before expanding.$(br2)Powering adjacent blocks drains that energy. Existing generators may produce a different amount after the update."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "colossal_heating_coils",
+      "title": "Colossal Heating Coils",
+      "text": "Colossal Reactors' Heating Coil fuel recipes no longer require water. Read the current recipe and supply its fuel or energy route.$(br2)Before moving a Resource Port or Turbine Resource Port, empty any gas you want to keep. Breaking the port vents its gas tank; dropped inventory items do not include that gas."
+    }
+  ]
+}

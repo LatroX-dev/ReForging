@@ -1,0 +1,54 @@
+{
+  "title": "Genesis & Artificial Womb",
+  "subtitle": "Incubate prehistoric embryos in the Genesis Chamber and Artificial Womb.",
+  "icon": "embers_of_extinction:genesis_chamber",
+  "x": 3.25,
+  "y": 1.3,
+  "size": 0.95,
+  "shape": "heart",
+  "deps": {
+    "all": [
+      "learn_wildlife_expedition/03_fossil_recovery"
+    ]
+  },
+  "description": [
+    "Combine sequenced samples in the Genesis Chamber and nurture embryos inside an Artificial Womb to bring Dodos, Thylacines, and Therizinosaurus back to life.",
+    {
+      "type": "recipe",
+      "recipe": "embers_of_extinction:genesis_chamber_recipe",
+      "align": "center"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "embers_of_extinction:genesis_chamber",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "embers_of_extinction:artificial_womb",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 30,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 4,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

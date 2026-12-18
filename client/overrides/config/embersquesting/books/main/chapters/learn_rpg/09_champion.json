@@ -1,0 +1,53 @@
+{
+  "title": "Face the Wither",
+  "icon": "minecraft:nether_star",
+  "x": 4.75,
+  "y": 0.68,
+  "description": [
+    "Defeat the Wither to unlock champion bounties.",
+    {
+      "type": "entity",
+      "entity": "minecraft:wither",
+      "pose": "idle",
+      "height": 72,
+      "spin": true
+    },
+    {
+      "type": "spoiler",
+      "title": "Prepare the arena",
+      "lines": [
+        "Choose ground away from buildings and leave yourself a retreat route. Stay clear of the initial explosion.",
+        "Bring a close-range weapon for the armored phase, when arrows stop connecting."
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "type": "kill",
+      "entity": "minecraft:wither",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_rpg/08_hunt"
+    ]
+  },
+  "subtitle": "Defeat the Wither to unlock champion bounties.",
+  "shape": "shield"
+}

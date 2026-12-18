@@ -1,0 +1,8 @@
+{
+  "remove": [
+    "resourceunified:lumivex_ingot",
+    "resourceunified:rhevon_ingot"
+  ],
+  "replace": false,
+  "values": []
+}

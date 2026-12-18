@@ -1,0 +1,1 @@
+rightclickharvest-neoforge-4.7.1-26.1.x.jar (should be rightclickharvest-neoforge-4.7.1+26.1.x.jar)

@@ -1,0 +1,54 @@
+{
+  "title": "Sanctuary Soundscapes",
+  "description": [
+    "Complete the atmosphere of your zoo or botanical reserve: quiet noisy crowds with the Mob Muter, layer ambient audio on the Soundboard, or add gentle ripples with the Wavecaster.",
+    {
+      "type": "item",
+      "items": [
+        "natureworkshop:soundboard",
+        "natureworkshop:mob_muter",
+        "natureworkshop:wavecaster"
+      ],
+      "size": 20,
+      "align": "center"
+    }
+  ],
+  "icon": "natureworkshop:soundboard",
+  "x": 8.0,
+  "y": -2.15,
+  "shape": "heart",
+  "size": 1.0,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "natureworkshop:soundboard",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "natureworkshop:mob_muter",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 60,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_nature_workshop/q_0eff74e08c28589a"
+    ]
+  },
+  "subtitle": "Complete the atmosphere of your zoo or botanical reserve."
+}

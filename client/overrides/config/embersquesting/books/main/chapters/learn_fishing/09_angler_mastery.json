@@ -1,0 +1,76 @@
+{
+  "title": "Grand Angler's Trophy",
+  "description": [
+    "Host fishing competitions at a Tournament Stand or complete your Starcatcher collection! Reaching Grand Angler status links directly into the Expedition Keystone route.",
+    {
+      "type": "item",
+      "items": [
+        "starcatcher:tournament_stand",
+        "starcatcher:trophy_of_the_older_angler"
+      ],
+      "size": 20,
+      "align": "center"
+    }
+  ],
+  "icon": "starcatcher:tournament_stand",
+  "x": 6.7,
+  "y": -0.12,
+  "shape": "star",
+  "size": 1.25,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "starcatcher:tournament_stand",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "starcatcher:trophy_of_the_older_angler",
+      "count": 1,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 8,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 90,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "any": [
+      "learn_fishing/04_crystal_angler",
+      "learn_fishing/07_neptunium_hunt",
+      "learn_fishing/08_fish_of_thieves"
+    ]
+  },
+  "progression": "free",
+  "routes": {
+    "learn_fishing/07_neptunium_hunt": {
+      "points": [
+        {
+          "x": 3.6,
+          "y": 2.51,
+          "in": [
+            -1.8,
+            0.0
+          ],
+          "out": [
+            1.8,
+            0.0
+          ]
+        }
+      ]
+    }
+  },
+  "subtitle": "Host fishing competitions at a Tournament Stand or complete your Starcatcher."
+}

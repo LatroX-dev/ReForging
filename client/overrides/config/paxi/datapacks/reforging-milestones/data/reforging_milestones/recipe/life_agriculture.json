@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABA",
+    "CSC",
+    "ABA"
+  ],
+  "key": {
+    "A": "mysticalagriculture:awakened_supremium_essence",
+    "B": "mysticalagriculture:supremium_block",
+    "C": "mysticalagriculture:fertilized_essence",
+    "S": "mysticalagriculture:master_infusion_crystal"
+  },
+  "result": {
+    "id": "kubejs:reforging_life_keystone",
+    "count": 1
+  }
+}

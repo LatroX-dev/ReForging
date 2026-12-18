@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#reforging:ingredients/raw_artichoke",
+    "#c:cheeses"
+  ],
+  "result": {
+    "id": "croptopia:artichoke_dip"
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "title": "Flux Networks",
+  "icon": "fluxnetworks:flux_core",
+  "order": 8,
+  "scope": "team",
+  "visibility": "visible",
+  "group": "learn_power_and_processing",
+  "world_reveal": false,
+  "defaults": {
+    "progression": "flexible",
+    "hide_lock_icon": true,
+    "lines_in": "always",
+    "lines_out": "always"
+  },
+  "links": [],
+  "decorations": [
+    {
+      "x": -10.1,
+      "y": -5.68,
+      "width": 20.2,
+      "height": 2.2,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "image",
+        "texture": "reforging:textures/gui/chapter_header_frame.png",
+        "width": 512,
+        "height": 96,
+        "align": "center",
+        "opacity": 1.0
+      }
+    },
+    {
+      "x": -9.4,
+      "y": -5.3,
+      "width": 18.8,
+      "height": 0.72,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§lFLUX NETWORKS",
+        "align": "center",
+        "scale": 1.04,
+        "shadow": false,
+        "color": "#91C846"
+      }
+    },
+    {
+      "x": -9.4,
+      "y": -4.46,
+      "width": 18.8,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Follow the connected milestones left to right · Hover or click any node for details",
+        "align": "center",
+        "scale": 0.72,
+        "shadow": false,
+        "color": "#B9C8CF"
+      }
+    },
+    {
+      "x": -8.92,
+      "y": 0.65,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§l▶ Crush Redstone",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#C8F088"
+      }
+    },
+    {
+      "x": -5.09,
+      "y": 0.65,
+      "width": 2.67,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Flux Cores & Blocks",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -1.42,
+      "y": 0.65,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Flux Plug & Flux Point",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 2.33,
+      "y": -0.78,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Wireless Energy Buffers",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 2.33,
+      "y": 2.08,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Copy Settings",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 6.08,
+      "y": 0.77,
+      "width": 2.85,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Dimensional Wireless",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -10.1,
+      "y": 3.42,
+      "width": 20.2,
+      "height": 0.3,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "divider",
+        "style": "line",
+        "color": "#3A5563"
+      }
+    },
+    {
+      "x": -5.3,
+      "y": 4.05,
+      "width": 5.32,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "power"
+      },
+      "tooltip": [
+        "Open Power & Tech Route"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Power & Tech Route",
+            "icon": "kubejs:reforging_power_keystone",
+            "click": {
+              "action": "open_chapter",
+              "value": "power"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": 0.8,
+      "y": 4.05,
+      "width": 4.5,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "core"
+      },
+      "tooltip": [
+        "Open ReForging ApeX"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "ReForging ApeX",
+            "icon": "kubejs:reforging_apex",
+            "click": {
+              "action": "open_chapter",
+              "value": "core"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "world": "reforging:reforging_foundry"
+}

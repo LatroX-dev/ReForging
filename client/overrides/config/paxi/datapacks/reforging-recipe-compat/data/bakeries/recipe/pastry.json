@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": "bakeries:sweet_dough",
+    "b": "#c:butter"
+  },
+  "result": {
+    "id": "bakeries:pastry",
+    "count": 4
+  }
+}

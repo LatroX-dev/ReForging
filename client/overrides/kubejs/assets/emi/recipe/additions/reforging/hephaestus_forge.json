@@ -1,0 +1,13 @@
+{
+  "type": "emi:info",
+  "stacks": ["item:forbidden_arcanus:hephaestus_forge"],
+  "text": [
+    "emi.info.reforging.hephaestus_forge.intro",
+    "emi.info.reforging.hephaestus_forge.legend_p",
+    "emi.info.reforging.hephaestus_forge.legend_a",
+    "emi.info.reforging.hephaestus_forge.legend_c",
+    "emi.info.reforging.hephaestus_forge.legend_x",
+    "emi.info.reforging.hephaestus_forge.pattern",
+    "emi.info.reforging.hephaestus_forge.activate"
+  ]
+}

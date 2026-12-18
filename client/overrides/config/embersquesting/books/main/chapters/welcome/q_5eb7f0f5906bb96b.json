@@ -1,0 +1,52 @@
+{
+  "title": "Shared Materials",
+  "description": [
+    "Gather eight iron ingots for your first machines. Iron, gold and copper ingots use vanilla items; ReSource Unified supplies canonical ingot, dust, plate and gear forms across mods.",
+    "Match the form shown in EMI: ingot, dust, plate or gear. Check the ingredient alternatives before substituting. Ore variants, special grades and finished machine parts remain distinct."
+  ],
+  "icon": "minecraft:iron_ingot",
+  "x": 1.38,
+  "y": 0.92,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "title": "8x Iron Ingots (any supported mod)",
+      "icon": "minecraft:iron_ingot",
+      "count": 8,
+      "mode": "detect",
+      "tag": "c:ingots/iron"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 8,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "deps": {
+    "all": [
+      "welcome/q_74150c6545a4b031"
+    ]
+  },
+  "hints": [
+    {
+      "text": "Match the material form in EMI: an ingot, dust and plate are different ingredients. Ordinary loose metals combine in your inventory; named items, ore variants and special grades stay separate.",
+      "cost": 0
+    }
+  ],
+  "subtitle": "Gather eight iron ingots for your first machines."
+}

@@ -1,0 +1,144 @@
+/* ReForging LatroX Journal UI — EQ 1.12.0 full styling + PCB circuit canvas */
+#eq_root.lx_journal, #eq_root.lx_journal.eq_fullscreen {
+  padding-all: 7; gap-all: 4;
+  background: sdf($(bg), 5, 1, #455863);
+}
+#eq_root.lx_journal * {
+  font: ldlib2:jetbrains_mono_bold;
+  text-shadow: false;
+}
+#eq_root.lx_journal button {
+  base-background: sdf($(raised), 3, 1, #374A54);
+  hover-background: sdf($(raised_hover), 3, 1, $(accent@aa));
+  pressed-background: sdf($(raised_pressed), 3, 1, $(accent));
+}
+#eq_root.lx_journal #eq_header {
+  height: 29; flex-shrink: 0; margin-bottom: 0; padding-all: 1; gap-all: 4;
+}
+#lx_brand_mark {
+  width: 26; height: 26; flex-shrink: 0;
+  background: sprite(reforging:textures/font/rc_lx.png);
+}
+#lx_brand_text { gap-all: 1; min-width: 102; flex-shrink: 1; }
+#lx_brand_title { font-size: 6.5; text-color: $(accent); text-wrap: hide; }
+#lx_brand_subtitle { font-size: 11; text-color: #F0F5F6; text-wrap: hide; }
+#eq_root.lx_journal #eq_book_title { min-width: 80; font-size: 7.5; text-color: #9BABB3; }
+#eq_root.lx_journal #eq_search { width: 128; height: 18; min-width: 56; margin-right: 3; font-size: 8; }
+#eq_root.lx_journal #eq_header button,
+#eq_root.lx_journal #eq_header_world,
+#eq_root.lx_journal #eq_header_todo,
+#eq_root.lx_journal #eq_header_story,
+#eq_root.lx_journal #eq_header_inbox,
+#eq_root.lx_journal .eq_window_button {
+  height: 18;
+}
+#eq_root.lx_journal #eq_header button .__button_text__,
+#eq_root.lx_journal #eq_header_world .__button_text__,
+#eq_root.lx_journal #eq_header_todo .__button_text__,
+#eq_root.lx_journal #eq_header_story .__button_text__,
+#eq_root.lx_journal .eq_window_button .__button_text__ {
+  font-size: 7.5;
+}
+#eq_root.lx_journal #eq_emergency { display: none; }
+#lx_navigation {
+  flex-direction: row; align-items: center; height: 24; flex-shrink: 0;
+  padding-all: 2; gap-all: 5; background: sdf($(panel), 3, 1, #2E404A);
+}
+#eq_root.lx_journal #eq_book_tabs { height: 20; gap-all: 4; }
+#eq_root.lx_journal .eq_book_tab {
+  width: 96; height: 20; padding-left: 7; padding-right: 7; margin-bottom: 0;
+}
+#eq_root.lx_journal .eq_book_tab label,
+#eq_root.lx_journal .eq_book_tab .__button_text__ { font-size: 8.5; min-width: 58; }
+#eq_root.lx_journal .eq_book_tab.eq_selected {
+  base-background: sdf($(accent@38), 3, 1, $(accent));
+  hover-background: sdf($(accent@4c), 3, 1, $(accent_hover));
+}
+#lx_navigation_space, #lx_status_space, #lx_footer_space { flex-grow: 1; }
+#eq_root.lx_journal #eq_header_total { font-size: 6.5; text-color: #90A4AE; }
+#eq_root.lx_journal .eq_shop_balance { padding-left: 6; margin-left: 2; font-size: 8; }
+
+#lx_chapter_header {
+  height: 22; flex-shrink: 0; flex-direction: row; align-items: center;
+  padding-left: 4; padding-right: 5; gap-all: 6;
+}
+#eq_root.lx_journal #eq_title { font: minecraft:default; font-size: 11; height: 16; margin-left: 0; text-color: #EBF2F5; }
+#eq_root.lx_journal #eq_header_count { font-size: 7; margin-left: 3; text-color: #9BABB3; }
+#eq_root.lx_journal #eq_progress { width: 68; height: 4; margin-left: 3; background: sdf(#111A20, 2, 1, #2D3F49); }
+#eq_root.lx_journal #eq_progress_fill { background: sdf($(accent), 2); }
+#eq_root.lx_journal #eq_progress.eq_progress_done #eq_progress_fill { background: sdf($(accent_hover), 2); }
+
+/* Sidebar with crisp section folders */
+#eq_root.lx_journal #eq_sidebar { width: 190; min-width: 170; padding-right: 4; gap-all: 3; }
+#lx_chapters_label { height: 10; font-size: 6; text-color: $(accent@cc); padding-left: 4; text-wrap: hide; }
+#eq_root.lx_journal #eq_chapters { padding-all: 3; background: sdf(#131D23, 4, 1, #2E404A); }
+#eq_root.lx_journal .eq_chapter { height: 21; margin-bottom: 1; }
+#eq_root.lx_journal .eq_chapter .__button_text__ { font-size: 7.5; }
+#eq_root.lx_journal .eq_chapter_count { font-size: 6.5; text-color: #92A4AD; }
+#eq_root.lx_journal .eq_chapter.eq_selected {
+  base-background: sdf($(accent@32), 3, 1, $(accent));
+  hover-background: sdf($(accent@44), 3, 1, $(accent_hover));
+}
+#eq_root.lx_journal .eq_chapter.eq_group {
+  height: 20; margin-top: 6; padding-left: 4;
+  base-background: sdf(#1A2830, 2, 1, #2C404B);
+  hover-background: sdf(#243742, 2, 1, $(accent@88));
+}
+#eq_root.lx_journal .eq_group .__button_text__ { font-size: 7; text-color: $(accent_hover); }
+#eq_root.lx_journal .eq_group_chevron { font: minecraft:uniform; font-size: 8; text-color: $(accent); }
+#eq_root.lx_journal .eq_chapter.eq_group_member { margin-left: 6; }
+
+/* PCB Circuit Canvas Backdrop on Map */
+#eq_root.lx_journal #eq_graph {
+  background: group(
+    sprite(reforging:textures/gui/quest_canvas.png, 0, 0, 256, 256, 0, 0, 0, 0, #e8ffffff, REPEAT),
+    sdf(#00000000, 3, 1, #324652)
+  );
+  grid-line-color: #143A505D;
+  grid-accent-color: #204F6C7B;
+}
+#eq_root.lx_journal .eq_landmark_label { text-color: #D7E1E6; }
+#eq_root.lx_journal #eq_inbox_button, #eq_root.lx_journal #eq_todo_button { height: 18; }
+#eq_root.lx_journal #eq_inbox_button .__button_text__, #eq_root.lx_journal #eq_todo_button .__button_text__ { font-size: 8; }
+
+#lx_footer { flex-direction: row; align-items: center; height: 11; flex-shrink: 0; gap-all: 8; padding-left: 2; padding-right: 2; }
+#lx_footer label { font-size: 6; text-color: #8297A2; text-wrap: hide; min-width: 0; flex-shrink: 1; adaptive-width: true; }
+#eq_root.lx_journal #eq_map_controls { background: sdf(#E618232A, 4, 1, #465E6B); padding-all: 2; }
+
+/* Detail panel polish */
+#eq_root.lx_journal #eq_panel { background: sdf($(panel), 5, 1, #637B87); }
+#eq_root.lx_journal #eq_panel_title { text-color: #EFF5F7; font-size: 11; }
+#eq_root.lx_journal .eq_section { text-color: $(accent); font-size: 8; margin-top: 4; }
+#eq_root.lx_journal .eq_task, #eq_root.lx_journal .eq_reward {
+  background: sdf(#141E24, 3, 1, #2D3F49);
+  padding-all: 3;
+}
+#eq_root.lx_journal .eq_task.eq_task_done {
+  background: sdf($(accent@22), 3, 1, $(accent@aa));
+}
+#eq_root.lx_journal .eq_callout {
+  background: sdf(#152128, 3, 1, $(accent@78));
+  padding-all: 5;
+}
+#eq_root.lx_journal #eq_claim {
+  base-background: sdf($(accent@44), 3, 1, $(accent));
+  hover-background: sdf($(accent@66), 3, 1, $(accent_hover));
+}
+
+/* Shop defaults */
+#eq_root.lx_journal .eq_shop_list { background: sdf(#111A20, 3, 1, #2E3E47); }
+#eq_root.lx_journal .eq_shop_row { background: sdf(#1B2931, 3, 1, #374C58); margin-bottom: 4; min-height: 36; }
+#eq_root.lx_journal .eq_shop_row:hovered { background: sdf(#263A42, 3, 1, $(accent)); }
+#eq_root.lx_journal .eq_shop_items > .eq_list_divider { display: none; }
+#eq_root.lx_journal .eq_shop_name { font-size: 9; text-color: #E8EFF2; }
+#eq_root.lx_journal .eq_shop_price { font-size: 8; }
+#eq_root.lx_journal .eq_shop_dialog { background: rect(#99000000); }
+#eq_root.lx_journal .eq_shop_dialog > .__dialog_overlay__,
+#eq_root.lx_journal .eq_shop_dialog .__dialog_title__,
+#eq_root.lx_journal .eq_shop_dialog .__dialog_content-container__,
+#eq_root.lx_journal .eq_shop_dialog .__dialog_button-container__ { background: rect(#182329); }
+#eq_root.lx_journal .eq_shop_dialog .__dialog_title__ > label { text-color: #E8EFF2; }
+
+/* Legibility guard for native confirmation dialogs */
+#eq_root.lx_journal button .__button_text__ { text-color: #E8EFF2; }
+#eq_root.lx_journal button:disabled .__button_text__ { text-color: #92A4AD; }

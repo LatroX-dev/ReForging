@@ -1,0 +1,82 @@
+{
+  "name": "ReForging Foundry",
+  "form": "island",
+  "sky": {
+    "colors": [
+      "#14181E",
+      "#2C2824",
+      "#211E1C",
+      "#161414",
+      "#0B0A0A"
+    ],
+    "daylit": false,
+    "clouds": {
+      "color": "#2E2A28",
+      "opacity": 0.5
+    }
+  },
+  "terrain": {
+    "top": "minecraft:polished_blackstone_bricks",
+    "under": "minecraft:blackstone",
+    "deep": "minecraft:deepslate",
+    "tip": "minecraft:basalt",
+    "patches": [
+      "minecraft:cracked_polished_blackstone_bricks",
+      "minecraft:polished_basalt"
+    ],
+    "ores": [
+      "minecraft:deepslate_copper_ore",
+      "minecraft:deepslate_iron_ore",
+      "minecraft:deepslate_gold_ore"
+    ],
+    "seams": [],
+    "plinth": "minecraft:smooth_stone",
+    "bed": "minecraft:gravel"
+  },
+  "land": {
+    "relief": 0.2,
+    "spread": 0.4,
+    "ponds": -0.5,
+    "river": 0.0,
+    "pond_clear": 2.3
+  },
+  "paths": {
+    "laid": "minecraft:polished_andesite",
+    "marker": "minecraft:copper_block",
+    "loose": "minecraft:cobbled_deepslate"
+  },
+  "pedestal": {
+    "post": "minecraft:polished_blackstone_brick_wall",
+    "cap": "minecraft:polished_blackstone_slab",
+    "goal": "minecraft:chiseled_polished_blackstone",
+    "challenge": "minecraft:ochre_froglight",
+    "pad": "minecraft:lodestone"
+  },
+  "banner": "yellow",
+  "decorations": [
+    {
+      "type": "feature",
+      "id": "embersquesting:workshop"
+    }
+  ],
+  "mobs": [
+    {
+      "type": "minecraft:iron_golem",
+      "move": "walk",
+      "per": 240,
+      "max": 2
+    },
+    {
+      "type": "minecraft:villager",
+      "move": "walk",
+      "per": 150,
+      "max": 2,
+      "variant": "smiths"
+    }
+  ],
+  "particles": {
+    "style": "embers",
+    "count": 32,
+    "color": "#E8A442"
+  }
+}

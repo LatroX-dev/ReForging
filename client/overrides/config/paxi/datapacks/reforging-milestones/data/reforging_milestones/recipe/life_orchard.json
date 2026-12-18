@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PHP",
+    "FTF",
+    "SHS"
+  ],
+  "key": {
+    "P": "productivetrees:pollen_sifter",
+    "H": "minecraft:honey_block",
+    "F": "productivefarming:farm_controller",
+    "T": "productivetrees:time_traveller_display",
+    "S": "productivetrees:sawmill"
+  },
+  "result": {
+    "id": "kubejs:reforging_life_keystone",
+    "count": 1
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "title": "Easy Villagers & Mob Farms",
+  "subtitle": "Replace laggy trading halls with single-block Traders and Mob Farms.",
+  "icon": "easy_villagers:trader",
+  "x": -0.5,
+  "y": -0.5,
+  "size": 0.95,
+  "shape": "gear",
+  "deps": {
+    "any": [
+      "learn_utility_world/03_iron_jetpacks",
+      "learn_utility_world/04_mining_dimension"
+    ]
+  },
+  "description": [
+    "Shift-right-click a villager to pick them up and place them inside a Trader, Breeder, or Iron Farm—and use Easy Mob Farm habitats (with live Jade readouts and Overworld, Nether, and End Card Binders) to collect passive mob drops cleanly without entity lag.",
+    {
+      "type": "recipe",
+      "recipe": "easy_villagers:trader",
+      "align": "center"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "easy_villagers:trader",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "easy_mob_farm:animal_plains_farm",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 25,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 3,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

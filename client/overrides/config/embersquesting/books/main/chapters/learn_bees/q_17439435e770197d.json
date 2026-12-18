@@ -1,0 +1,83 @@
+{
+  "title": "Productive Colonies",
+  "description": [
+    "Develop the apiary into a reliable source of Honey Blocks and prepare the listed Productivity and Simulator Upgrades. These are the ingredients for the Productive Bees Life Keystone route. Keep breeding stock and useful installed upgrades in service.",
+    "Keep these endgame ingredients ready to craft the Keystone. Choose one complete recipe route in EMI.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "minecraft:honey_block",
+        "productivelib:upgrade_productivity_3",
+        "productivelib:upgrade_simulator"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "cp_lib:honey_cream_to_block",
+      "align": "center"
+    }
+  ],
+  "icon": "minecraft:honey_block",
+  "x": 1.38,
+  "y": 2.65,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 4,
+      "mode": "detect",
+      "item": "minecraft:honey_block"
+    },
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "productivelib:upgrade_productivity_3"
+    },
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "productivelib:upgrade_simulator"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 20,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 2
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_bees/q_4d069764465c33f2"
+    ]
+  },
+  "subtitle": "Develop the apiary into a reliable source of Honey Blocks and prepare."
+}

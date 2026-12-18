@@ -1,0 +1,36 @@
+{
+  "title": "Before the Countdown",
+  "description": [
+    "Self-check: wear all four suit pieces; verify the fitted helmet module and actual oxygen reserve; load the correct fuel; carry filled cans, water and return supplies.",
+    "Check your suit, oxygen, fuel and provisions before launching."
+  ],
+  "icon": "stellaris:space_suit_oxygen_module_tier_1",
+  "x": -0.5,
+  "y": 1.0,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Self-check: my complete life-support, fuel, food and return plan are ready"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 20,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_stellaris/q_44ab2da1f04c31a0"
+    ]
+  },
+  "subtitle": "Self-check: wear all four suit pieces."
+}

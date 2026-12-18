@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "mekanism:enrichment_chamber",
+    "oritech:fragment_forge",
+    "energizedpower:crusher"
+  ]
+}

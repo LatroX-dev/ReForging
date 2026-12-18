@@ -1,0 +1,63 @@
+{
+  "title": "Maki Lunch Service",
+  "icon": "sushigocrafting:salmon_maki",
+  "x": 4.38,
+  "y": 2.85,
+  "description": [
+    "Pack the salmon maki and soy sauce together for the lunch counter.",
+    "Accept the order, then use Submit to deliver the listed items. Submitted items are consumed.",
+    "Four offers each day. Started orders carry over."
+  ],
+  "optional": true,
+  "story": false,
+  "visibility": "full",
+  "progression": "flexible",
+  "accept": true,
+  "abandon": true,
+  "repeat": {
+    "reset": "daily",
+    "time": "00:00",
+    "zone": "UTC"
+  },
+  "bounty": {
+    "weight": 2,
+    "when": [
+      {
+        "type": "quest",
+        "quest": "learn_sushi/04_roll"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "sushigocrafting:salmon_maki",
+      "count": 8,
+      "mode": "consume"
+    },
+    {
+      "type": "item",
+      "item": "sushigocrafting:soy_sauce",
+      "count": 2,
+      "mode": "consume"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 4,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "reputation",
+      "id": "supply_guild",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "size": 0.95,
+  "shape": "rsquare",
+  "subtitle": "Pack the salmon maki and soy sauce together for the lunch counter."
+}

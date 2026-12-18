@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "animalgarden_spottedhyena"
+    }
+  ],
+  "type": "justenoughbreeding:breeding",
+  "mod": "animalgarden_spottedhyena",
+  "input_entity": "animalgarden_spottedhyena:spottedhyena",
+  "inputs": "#minecraft:meat",
+  "spawn_eggs": "animalgarden_spottedhyena:mob_spawn_egg"
+}

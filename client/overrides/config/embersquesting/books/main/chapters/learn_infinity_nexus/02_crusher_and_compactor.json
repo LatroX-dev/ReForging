@@ -1,0 +1,58 @@
+{
+  "title": "Crusher & Compactor",
+  "subtitle": "Process metals into dusts, plates, rods and structural parts.",
+  "icon": "infinity_nexus_mod:crusher",
+  "x": -4.25,
+  "y": -0.5,
+  "size": 0.95,
+  "shape": "gear",
+  "deps": {
+    "all": [
+      "learn_infinity_nexus/01_circuits_and_casings"
+    ]
+  },
+  "description": [
+    "The Crusher and Compactor unlock the custom plates, dusts, and components required across upper Infinity Nexus tiers.",
+    {
+      "type": "item",
+      "items": [
+        "infinity_nexus_mod:crusher",
+        "infinity_nexus_mod:compactor"
+      ],
+      "size": 22,
+      "align": "center"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "infinity_nexus_mod:crusher",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "infinity_nexus_mod:compactor",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 20,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

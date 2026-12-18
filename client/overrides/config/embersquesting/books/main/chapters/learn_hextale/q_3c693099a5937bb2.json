@@ -1,0 +1,88 @@
+{
+  "title": "Ideas Need Evidence",
+  "description": [
+    "Prepare your own signed diary, paper and the inks required at the Research Table. Solve the drawing puzzle for the devices you want to make. A Separator helps isolate useful essences for this work.",
+    "Build both devices, then follow the diary through magic stone and Stabilizing Chalk toward Altar research. Visible recipes and borrowed equipment do not bypass the mod's research requirements.",
+    "Chemtech continues at the Lab Bench. Follow the diary to unlock its experiments, prepare the requested sample, and balance essence, heat and pressure before sealing the flask. Crucible transmutations also need their own research.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "hextale:research_table",
+        "hextale:separator"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "hextale:research_table",
+  "x": 8.25,
+  "y": -4.62,
+  "size": 0.88,
+  "shape": "diamond",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "hextale:research_table"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "hextale:separator"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 14,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_hextale/q_1ce90b9e2ec66fe3",
+      "learn_hextale/q_8549fe78b35e5c82"
+    ]
+  },
+  "aliases": [
+    "magic/q_3c693099a5937bb2"
+  ],
+  "subtitle": "Prepare your own signed diary, paper and the inks required at the Research Table.",
+  "routes": {
+    "learn_hextale/q_1ce90b9e2ec66fe3": {
+      "points": [
+        {
+          "x": 5.25,
+          "y": -5.37,
+          "in": [
+            -1.85,
+            0.0
+          ],
+          "out": [
+            1.85,
+            0.0
+          ]
+        }
+      ]
+    }
+  }
+}

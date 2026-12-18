@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    " d "
+  ],
+  "key": {
+    "a": "#reforging:ingredients/raw_olive",
+    "b": "#reforging:ingredients/olive_oil",
+    "c": "#c:crops/tomato",
+    "d": "bakeries:salted_dough"
+  },
+  "result": {
+    "id": "bakeries:focaccia_dough",
+    "count": 4
+  }
+}

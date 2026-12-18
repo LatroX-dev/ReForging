@@ -1,0 +1,65 @@
+{
+  "title": "A Powered Planter",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Move a proven crop into a planter that needs a dependable energy supply.",
+    {
+      "type": "label",
+      "text": "Build and test",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Craft an Advanced Planter from a Basic Planter and prepare a matching plant-and-soil pair.",
+    "2. Supply power from a Biomass Burner or another compatible generator.",
+    "3. Run one cycle before adding modules. Watch both the energy bar and the harvest destination.",
+    {
+      "type": "item",
+      "items": [
+        "agritechevolved:advanced_planter"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "recipe",
+      "recipe": "agritechevolved:advanced_planter",
+      "align": "center"
+    }
+  ],
+  "icon": "agritechevolved:advanced_planter",
+  "x": -2.25,
+  "y": 0.73,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "agritechevolved:advanced_planter",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_agritech_evolved/q_ate_first_growth"
+    ]
+  },
+  "subtitle": "Move a proven crop into a planter that needs a dependable energy supply."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "combat_armory",
+  "title": "Vanguard Armory Crate",
+  "icon": "minecraft:golden_apple",
+  "rolls": 1,
+  "options": [
+    {
+      "type": "item",
+      "item": "minecraft:golden_apple",
+      "count": 2,
+      "weight": 3
+    },
+    {
+      "type": "item",
+      "item": "minecraft:spectral_arrow",
+      "count": 16,
+      "weight": 3
+    },
+    {
+      "type": "item",
+      "item": "minecraft:experience_bottle",
+      "count": 12,
+      "weight": 3
+    },
+    {
+      "type": "item",
+      "item": "minecraft:totem_of_undying",
+      "count": 1,
+      "weight": 1
+    }
+  ]
+}

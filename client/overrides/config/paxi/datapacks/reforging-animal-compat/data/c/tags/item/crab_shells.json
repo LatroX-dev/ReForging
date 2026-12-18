@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "wildcreatures:crab_shell",
+      "required": false
+    },
+    {
+      "id": "livingthings:crab_shell",
+      "required": false
+    }
+  ]
+}

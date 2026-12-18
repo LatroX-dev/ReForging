@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#animalgarden_capybara:mob",
+  "spawners": [
+    {
+      "type": "animalgarden_capybara:capybara",
+      "weight": 9,
+      "minCount": 1,
+      "maxCount": 3
+    }
+  ]
+}

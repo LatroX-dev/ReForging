@@ -1,0 +1,11 @@
+{
+  "type": "emi:info",
+  "stacks": [
+    "item:kubejs:reforging_apex_trophy"
+  ],
+  "text": [
+    "emi.info.reforging.trophy_apex.source",
+    "emi.info.reforging.trophy_apex.location",
+    "emi.info.reforging.trophy_apex.requirement"
+  ]
+}

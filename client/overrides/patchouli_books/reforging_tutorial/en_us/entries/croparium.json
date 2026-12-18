@@ -1,0 +1,46 @@
+{
+  "name": "Grow AE2 Materials",
+  "category": "patchouli:technik",
+  "icon": "cp_ae2:certus_quartz_crystal_seeds",
+  "sortnum": 25,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "anchor": "start",
+      "title": "Resource Farming",
+      "text": "Grow seven AE2 materials with Croparium. Each seed needs a sample of its resource, embryo shards and suitable farmland.$(br2)Find $(bold)Croparium: AE2 Materials$() in the journal with $(k:key.embersquesting.open).$(br2)$(c:/reforgingquests learn_croparium)$(bold)$(underline)[ Open Croparium quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "stonecutter",
+      "title": "1. Embryo Shards",
+      "text": "Build the Stonecutter Alpha and use cobblestone on it to extract Terra Embryo Shards. Extraction has a chance to succeed, so prepare spare cobblestone. This is Croparium's stonecutter, not the vanilla machine.",
+      "recipe": "cp_lib:tile_stonecutter_craft"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "soil",
+      "title": "2. Prepare Soil",
+      "text": "Right-click stone or cobblestone with a pickaxe to make Cobblestone Farmland. Keep water nearby for moisture. This soil suits the basic AE2 crop group; its name does not force the farm into a particular dimension.",
+      "item": "cp_lib:cobblestone_farmland"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "seeds",
+      "title": "3. Certus and Fluix",
+      "text": "Surround one original resource with the required shards to make its seed, then plant it on suitable Croparium farmland. Certus, Fluix, silicon and sky-stone dust use the Overworld soil group.",
+      "recipe": "cp_ae2:certus_quartz_crystal_seeds_craft"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "seeds_more",
+      "recipe": "cp_ae2:fluix_crystal_seeds_craft"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "harvest",
+      "title": "4. Harvest and Grow",
+      "text": "Right-click mature crops to harvest them without removing the plant.$(br2)Charged Certus, Ender Dust and Fluix Pearls need End Stone Farmland, moistened with nearby Croparium Dragon Breath fluid."
+    }
+  ]
+}

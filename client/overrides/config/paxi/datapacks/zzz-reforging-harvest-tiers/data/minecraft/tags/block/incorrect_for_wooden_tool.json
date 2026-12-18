@@ -1,0 +1,22 @@
+{
+  "values": [
+    {
+      "id": "ftbic:constantan_block",
+      "required": false
+    },
+    {
+      "id": "ftbic:invar_block",
+      "required": false
+    },
+    {
+      "id": "resourceunified:raw_infinity_block",
+      "required": false
+    }
+  ],
+  "remove": [
+    {
+      "id": "resourceunified:salt_deposit",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "title": "Logic Programmer & Mechanical Lab",
+  "subtitle": "Upgrade to mechanical Menril processing and program your first Variable Card.",
+  "icon": "integrateddynamics:logic_programmer",
+  "x": -4.25,
+  "y": -0.5,
+  "size": 1.0,
+  "shape": "octagon",
+  "deps": {
+    "all": [
+      "learn_integrated_xnet/01_menril_harvest"
+    ]
+  },
+  "description": [
+    "The Logic Programmer writes conditions, filters, and redstone logic onto Variable Cards that control Integrated Tunnels and Crafting.",
+    {
+      "type": "recipe",
+      "recipe": "integrateddynamics:crafting/logic_programmer",
+      "align": "center"
+    },
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "SDCL"
+        ]
+      ],
+      "key": {
+        "S": "integrateddynamics:mechanical_squeezer",
+        "D": "integrateddynamics:mechanical_drying_basin",
+        "C": "integrateddynamics:cable",
+        "L": "integrateddynamics:logic_programmer"
+      },
+      "slice": "off",
+      "height": 146,
+      "yaw": -135,
+      "pitch": 26,
+      "interactive": true,
+      "controls": true,
+      "world_preview": true,
+      "materials": true,
+      "frame": true,
+      "loop": false,
+      "steps": [
+        {
+          "ticks": 55,
+          "caption": "Auto-squeeze Menril directly into a Mechanical Drying Basin alongside your Logic Programmer."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "integrateddynamics:logic_programmer",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "integrateddynamics:cable",
+      "count": 8,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "integrateddynamics:variable",
+      "count": 4,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 20,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

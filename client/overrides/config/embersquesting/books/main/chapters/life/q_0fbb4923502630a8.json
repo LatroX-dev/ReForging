@@ -1,0 +1,45 @@
+{
+  "title": "Farming Meets Engineering",
+  "description": [
+    "Build an ATE Basic Planter or an AT2 Raised Bed. Use ATE for Planters and Cloches, or AT2 Raised Beds and Crates for farming without machines."
+  ],
+  "icon": "agritechevolved:basic_planter",
+  "x": -2.5,
+  "y": -5.95,
+  "size": 0.88,
+  "shape": "heart",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "title": "Any ATE Basic Planter or AT2 Raised Bed",
+      "icon": "agritechevolved:basic_planter",
+      "count": 1,
+      "mode": "detect",
+      "tag": "reforging:quests/alternatives/farming_planters_0"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 12,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "deps": {
+    "all": [
+      "life/q_4753dea41ad04fb2"
+    ]
+  },
+  "subtitle": "Build an ATE Basic Planter or an AT2 Raised Bed."
+}

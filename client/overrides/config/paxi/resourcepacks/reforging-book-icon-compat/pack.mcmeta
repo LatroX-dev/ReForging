@@ -1,0 +1,21 @@
+{
+  "pack": {
+    "description": "ReForging: scoped upstream guide icons and unavailable LaserIO chemical-card page",
+    "min_format": [
+      84,
+      0
+    ],
+    "max_format": [
+      84,
+      0
+    ]
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "^laserio$",
+        "path": "^patchouli_books/laseriobook/[^/]+/entries/card_chemical\\.json$"
+      }
+    ]
+  }
+}

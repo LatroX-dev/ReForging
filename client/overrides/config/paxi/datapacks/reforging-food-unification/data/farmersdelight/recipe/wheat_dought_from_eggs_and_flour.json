@@ -1,0 +1,13 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "minecraft:egg",
+    "croptopia:flour"
+  ],
+  "result": {
+    "id": "farmersdelight:wheat_dough",
+    "count": 1
+  }
+}

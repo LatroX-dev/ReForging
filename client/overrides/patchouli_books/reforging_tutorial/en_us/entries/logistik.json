@@ -1,0 +1,19 @@
+{
+  "name": "Item Logistics",
+  "category": "patchouli:technik",
+  "icon": "minecraft:textures/item/hopper.png",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Connect machines with pipes, routers or integrated networks. Set filters and input/output sides, and leave space for by-products.$(br2)Use buffers between steps and avoid unrestricted return paths that circulate the same items.$(br2)Use the Modular Routers Manual for modules and LaserIO 101 for cards and transfers."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "logic_expressions",
+      "title": "One Card, More Logic",
+      "item": "integrateddynamics:logic_programmer",
+      "text": "Combine constants and nested operators on one Variable Card.$(br2)Build the expression in the Logic Programmer, or share its text form between players and worlds.$(br2)Test its result before connecting a writer to a machine."
+    }
+  ]
+}

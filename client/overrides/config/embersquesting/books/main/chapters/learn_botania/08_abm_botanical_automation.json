@@ -1,0 +1,78 @@
+{
+  "title": "Automated Botanical Factory",
+  "description": [
+    "Replace messy in-world item dropping with dedicated Applied Botanical Machinery blocks: the Mechanical Daisy, Mechanical Apothecary, Mechanical Mana Pool, and Mechanical Runic Altar.",
+    "Scale further into Advanced, Upgraded, and Ultimate tiers plus the Industrial Agglomeration Factory and Greenhouse for full AE2 pattern-driven botanical production.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "appliedbotanicalmachinery:mechanical_daisy",
+        "appliedbotanicalmachinery:mechanical_apothecary",
+        "appliedbotanicalmachinery:mechanical_mana_pool",
+        "appliedbotanicalmachinery:mechanical_runic_altar"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "Key recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "appliedbotanicalmachinery:mechanical_mana_pool",
+      "align": "center"
+    }
+  ],
+  "icon": "appliedbotanicalmachinery:mechanical_mana_pool",
+  "x": -4.25,
+  "y": 2.5,
+  "size": 0.9,
+  "shape": "diamond",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "appliedbotanicalmachinery:mechanical_mana_pool"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "appliedbotanicalmachinery:mechanical_runic_altar"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 25,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 2
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_botania/07_abm_digital_mana"
+    ]
+  },
+  "subtitle": "Replace messy in-world item dropping with dedicated Applied Botanical."
+}

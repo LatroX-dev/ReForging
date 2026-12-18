@@ -1,0 +1,11 @@
+{
+  "name": "Avocado Toast",
+  "icon": "croptopia:avocado_toast",
+  "category": "croptopia:snacks",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:avocado_toast"
+    }
+  ]
+}

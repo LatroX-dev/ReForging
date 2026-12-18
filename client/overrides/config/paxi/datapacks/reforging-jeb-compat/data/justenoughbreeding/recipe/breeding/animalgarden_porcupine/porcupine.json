@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "animalgarden_porcupine"
+    }
+  ],
+  "type": "justenoughbreeding:breeding",
+  "mod": "animalgarden_porcupine",
+  "input_entity": "animalgarden_porcupine:porcupine",
+  "inputs": "#animalgarden_porcupine:food_items",
+  "spawn_eggs": "animalgarden_porcupine:mob_spawn_egg"
+}

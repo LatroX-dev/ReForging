@@ -1,0 +1,54 @@
+{
+  "title": "Storage Drawers & Keys",
+  "description": [
+    "Prefer classic **Storage Drawers**? Connect touching drawers through a **Drawer Controller**, lock slots with the **Drawer Key**, and customize textures at the **Framing Table**.",
+    {
+      "type": "item",
+      "items": [
+        "storagedrawers:controller",
+        "storagedrawers:drawer_key",
+        "storagedrawers:framing_table"
+      ],
+      "size": 20,
+      "align": "center"
+    }
+  ],
+  "icon": "storagedrawers:controller",
+  "x": -4.1,
+  "y": 0.72,
+  "shape": "hexagon",
+  "size": 1.0,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "storagedrawers:controller",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "storagedrawers:drawer_key",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 3,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 40,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_drawers/01_first_drawers"
+    ]
+  },
+  "subtitle": "Prefer classic **Storage Drawers**?"
+}

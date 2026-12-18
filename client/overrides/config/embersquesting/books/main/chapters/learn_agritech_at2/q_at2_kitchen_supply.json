@@ -1,0 +1,73 @@
+{
+  "title": "Supply the Kitchen Twice",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Turn a small garden into a repeatable ingredient supply.",
+    {
+      "type": "label",
+      "text": "Build and test",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Choose a recipe you already want to cook, then grow one of its supported ingredients.",
+    "2. Collect two harvests through the crate and move only the required amounts to the kitchen. Hoppers or compatible item transport can use the crate.",
+    "3. Prepare two cooking orders and save enough seeds for the next planting. Keep raw ingredients and finished meals in separate storage.",
+    "Self-check: My AT2 garden supplied ingredients for two cooking orders while keeping its next planting.",
+    {
+      "type": "item",
+      "items": [
+        "minecraft:carrot"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "minecraft:carrot",
+  "x": 5.12,
+  "y": -0.5,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "My AT2 garden supplied ingredients for two cooking orders while keeping its next planting."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "table",
+      "table": "expedition_kit",
+      "mode": "random",
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_agritech_at2/q_at2_collect_harvest",
+      "learn_agritech_at2/q_at2_fertilizer"
+    ]
+  },
+  "subtitle": "Turn a small garden into a repeatable ingredient supply."
+}

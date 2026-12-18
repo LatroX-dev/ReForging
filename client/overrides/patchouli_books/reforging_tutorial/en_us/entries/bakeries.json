@@ -1,0 +1,17 @@
+{
+  "name": "Your Own Bakery",
+  "category": "patchouli:leben",
+  "icon": "minecraft:textures/item/bread.png",
+  "sortnum": 100,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Bakeries adds baking workstations and food you can place in your bakery. Search $(bold)@bakeries$() in EMI for the correct workstation and ingredients.$(br2)Store flour, dough and fillings nearby. Compare finished food's nutrition and quality, then pack it for a trip or place it in your shop.$(br2)$(c:/reforgingquests learn_bakery)$(bold)$(underline)[ Open Bakeries quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "From Mould to Loaf",
+      "text": "Toast and Cheese Cocoa Toast leave the Oven in a mould. Place the baked mould and right-click it with an empty hand, or hold the mould in your main hand and a knife in your off hand and hold Use for one second. You get the loaf and can reuse the mould.$(br2)Use a Bread Knife to cut the loaf into four slices. Follow the loaf in EMI to see the baking and slicing steps."
+    }
+  ]
+}

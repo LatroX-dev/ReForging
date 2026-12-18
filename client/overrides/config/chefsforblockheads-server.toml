@@ -1,0 +1,106 @@
+#Hiring a chef
+[hiring]
+	#Lowest price, in Chef's Tokens, a chef asks to be hired. Each chef rolls his own price between the two values.
+	# Default: 32
+	# Range: 1 ~ 2048
+	minCost = 32
+	#Highest price, in Chef's Tokens (never below minCost).
+	# Default: 64
+	# Range: 1 ~ 2048
+	maxCost = 64
+
+#Cooking
+[cooking]
+	#How many game ticks one craft of an order takes (20 ticks = 1 second).
+	# Default: 60
+	# Range: 5 ~ 1200
+	ticksPerCraft = 60
+
+#How a hired, linked chef stays near his kitchen
+[tether]
+	#Blocks he strolls away from the linked block.
+	# Default: 6
+	# Range: 1 ~ 32
+	strollRadius = 6
+	#Past this many blocks he is told to walk back.
+	# Default: 9
+	# Range: 2 ~ 64
+	pullDistance = 9
+	#Past this many blocks (stuck, lost, loaded far away) he is put back next to the kitchen.
+	# Default: 28
+	# Range: 4 ~ 128
+	teleportDistance = 28
+
+#Keeping a hired chef alive
+[protection]
+	#Hired chefs take no damage from mobs, players, fire, lava, drowning, falling or lightning, and are put back at their kitchen if they fall out of the world. Only /kill and creative-style instant kills still work. Turn off for a harsher game.
+	protectHiredChefs = true
+
+#Chef skill: a hired chef starts as a Line Cook and learns harder recipes as he cooks. A dish's difficulty is how many crafts deep its recipe chain is (cooked beef is 1, a stew from cut ingredients is 2 or more).
+[skill]
+	#If false there are no ranks and every chef can cook every dish.
+	enabled = true
+	#Deepest recipe chain a Line Cook can make.
+	# Default: 1
+	# Range: 1 ~ 20
+	lineCookMaxDepth = 1
+	#Deepest recipe chain a Prep Cook can make.
+	# Default: 2
+	# Range: 1 ~ 20
+	prepCookMaxDepth = 2
+	#Deepest recipe chain a Sous Chef can make.
+	# Default: 3
+	# Range: 1 ~ 20
+	sousChefMaxDepth = 3
+	#Deepest recipe chain a Chef de Cuisine can make. A Master Chef can make anything.
+	# Default: 4
+	# Range: 1 ~ 20
+	chefDeCuisineMaxDepth = 4
+	#Experience for Prep Cook.
+	# Default: 100
+	# Range: 1 ~ 1000000
+	prepCookXp = 100
+	#Experience for Sous Chef.
+	# Default: 400
+	# Range: 1 ~ 1000000
+	sousChefXp = 400
+	#Experience for Chef de Cuisine.
+	# Default: 1200
+	# Range: 1 ~ 1000000
+	chefDeCuisineXp = 1200
+	#Experience for Master Chef.
+	# Default: 3000
+	# Range: 1 ~ 1000000
+	masterChefXp = 3000
+	#Bonus experience, multiplied by the dish's depth, the first time a chef finishes an order of a dish he has never cooked. Every dish a chef cooks is also worth its depth in experience (10 depth-2 dishes = 20 XP).
+	# Default: 2
+	# Range: 0 ~ 1000
+	newDishBonusPerDepth = 2
+
+#Who may order food from a hired chef (managing him with the spoon always stays with the owner)
+[sharing]
+	#Members of the owner's FTB Teams team can order food from his chef. Needs FTB Teams; without it only the owner can.
+	teamMembersCanUse = true
+	#Operators (permission level 2) can order from any hired chef.
+	operatorsCanUse = true
+
+#What happens when someone breaks the kitchen of a generated chef house
+[kitchenGuard]
+	#If false, kitchen blocks in generated chef houses break normally and chefs do not react.
+	enabled = true
+	#How long chefs stay angry after the last block was broken.
+	# Default: 90
+	# Range: 5 ~ 3600
+	angrySeconds = 90
+	#Damage per knife hit on Easy.
+	# Default: 3.0
+	# Range: 0.0 ~ 100.0
+	damageEasy = 3.0
+	#Damage per knife hit on Normal.
+	# Default: 4.0
+	# Range: 0.0 ~ 100.0
+	damageNormal = 4.0
+	#Damage per knife hit on Hard.
+	# Default: 6.0
+	# Range: 0.0 ~ 100.0
+	damageHard = 6.0

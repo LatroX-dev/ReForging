@@ -1,0 +1,74 @@
+{
+  "title": "Cooking for Blockheads Kitchen",
+  "subtitle": "Link a Cooking Table, Counter, Fridge and Oven into one unified craft hub.",
+  "icon": "cookingforblockheads:cooking_table",
+  "x": -8.0,
+  "y": -0.5,
+  "size": 1.0,
+  "shape": "octagon",
+  "description": [
+    "Every touching Cooking for Blockheads block shares ingredients automatically—craft any recipe straight from your Fridges and Cabinets without juggling chests.",
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "TCFO"
+        ]
+      ],
+      "key": {
+        "T": "cookingforblockheads:cooking_table",
+        "C": "cookingforblockheads:counter",
+        "F": "cookingforblockheads:black_fridge",
+        "O": "cookingforblockheads:black_oven"
+      },
+      "slice": "off",
+      "height": 148,
+      "yaw": -135,
+      "pitch": 26,
+      "interactive": true,
+      "controls": true,
+      "world_preview": true,
+      "materials": true,
+      "frame": true,
+      "loop": false,
+      "steps": [
+        {
+          "ticks": 55,
+          "caption": "Place Cooking Table, Counter, Fridge and Oven adjacent to share all stored ingredients."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "cookingforblockheads:cooking_table",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "cookingforblockheads:counter",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 15,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

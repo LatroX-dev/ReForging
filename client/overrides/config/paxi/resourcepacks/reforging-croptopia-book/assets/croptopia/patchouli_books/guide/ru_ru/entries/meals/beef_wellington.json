@@ -1,0 +1,11 @@
+{
+  "name": "Говядина Веллингтон",
+  "icon": "croptopia:beef_wellington",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:beef_wellington"
+    }
+  ]
+}

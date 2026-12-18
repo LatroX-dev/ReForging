@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "1": "#reforging:ingredients/raw_artichoke",
+    "2": "croptopia:pepper",
+    "3": "#reforging:ingredients/raw_lemon",
+    "4": "minecraft:bread",
+    "5": "#c:cheeses",
+    "6": "#c:olive_oils",
+    "7": "#c:salts",
+    "8": "croptopia:frying_pan"
+  },
+  "pattern": [
+    "456",
+    "123",
+    "7 8"
+  ],
+  "result": {
+    "id": "croptopia:stuffed_artichoke"
+  }
+}

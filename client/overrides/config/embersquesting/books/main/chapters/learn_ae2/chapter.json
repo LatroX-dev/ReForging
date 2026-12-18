@@ -1,0 +1,602 @@
+{
+  "title": "AE2 Storage & Addons",
+  "icon": "ae2:inscriber",
+  "order": 1,
+  "scope": "team",
+  "visibility": "visible",
+  "group": "learn_storage_and_automation",
+  "world_reveal": false,
+  "defaults": {
+    "progression": "flexible",
+    "hide_lock_icon": true,
+    "lines_in": "always",
+    "lines_out": "always"
+  },
+  "links": [],
+  "decorations": [
+    {
+      "x": -13.5,
+      "y": -10.43,
+      "width": 27.0,
+      "height": 2.2,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "image",
+        "texture": "reforging:textures/gui/chapter_header_cyan.png",
+        "width": 512,
+        "height": 96,
+        "align": "center",
+        "opacity": 1.0
+      }
+    },
+    {
+      "x": -12.8,
+      "y": -10.05,
+      "width": 25.6,
+      "height": 0.72,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§lAE2 STORAGE & ADDONS",
+        "align": "center",
+        "scale": 1.04,
+        "shadow": false,
+        "color": "#45C7D8"
+      }
+    },
+    {
+      "x": -12.8,
+      "y": -9.23,
+      "width": 25.6,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Follow the path starting top-left · Hover or click any node for details",
+        "align": "center",
+        "scale": 0.72,
+        "shadow": false,
+        "color": "#B9C8CF"
+      }
+    },
+    {
+      "x": -6.21,
+      "y": -4.82,
+      "width": 2.65,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Read Flow Metrics",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -3.02,
+      "y": -4.82,
+      "width": 2.8,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Follow a Small Batch",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 0.07,
+      "y": -4.82,
+      "width": 3.1,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Keep a Before-and-After",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 6.7,
+      "y": -4.82,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "A Dock for the Machine",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 9.96,
+      "y": -4.82,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Teach One Oritech Job",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -9.29,
+      "y": -3.54,
+      "width": 2.35,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Shared Binding",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 3.46,
+      "y": -3.54,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Make Factory Status",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -12.93,
+      "y": -2.27,
+      "width": 3.1,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§l▶ Print, Then Assemble",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#C8F088"
+      }
+    },
+    {
+      "x": -6.3,
+      "y": -2.27,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "An AE2 Processor",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -3.04,
+      "y": -2.27,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Finish the AE2 Processor",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 0.07,
+      "y": -2.27,
+      "width": 3.1,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "An Inscriber Route for RS",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 6.7,
+      "y": -2.27,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Turn a Trend",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 9.96,
+      "y": -2.27,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Upgrade the Actual",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -9.54,
+      "y": -1.0,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§b[3D] §rPower, Drive",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 3.46,
+      "y": -1.0,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Supplying Patterns",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -6.21,
+      "y": 0.28,
+      "width": 2.67,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "The First Cell",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -3.04,
+      "y": 0.28,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Storage Priority",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 0.29,
+      "y": 0.28,
+      "width": 2.67,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Teach a Recipe",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 6.7,
+      "y": 0.28,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Give the Network",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 9.83,
+      "y": 0.28,
+      "width": 3.1,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Request One Real Craft",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -1.39,
+      "y": 3.43,
+      "width": 3.1,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Queue Before You Multiply",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 1.99,
+      "y": 3.43,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Scale Components",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 5.11,
+      "y": 3.43,
+      "width": 3.1,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Close the Processing Loop",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 8.42,
+      "y": 3.43,
+      "width": 2.98,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Return the Processing",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -4.58,
+      "y": 4.7,
+      "width": 2.98,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Production Components",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -1.24,
+      "y": 5.98,
+      "width": 2.8,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Keep a Working Stock",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 1.86,
+      "y": 5.98,
+      "width": 3.1,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Useful Factory Connection",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 5.24,
+      "y": 5.98,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Room for More Recipes",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 8.49,
+      "y": 5.98,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Upgrade the Actual",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -13.5,
+      "y": 8.25,
+      "width": 27.0,
+      "height": 0.3,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "divider",
+        "style": "line",
+        "color": "#3A5563"
+      }
+    },
+    {
+      "x": -5.03,
+      "y": 8.9,
+      "width": 5.0,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "storage"
+      },
+      "tooltip": [
+        "Open Automation & Storage Route"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Automation & Storage Route",
+            "icon": "kubejs:reforging_automation_keystone",
+            "click": {
+              "action": "open_chapter",
+              "value": "storage"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": 0.52,
+      "y": 8.9,
+      "width": 4.5,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "core"
+      },
+      "tooltip": [
+        "Open ReForging ApeX"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "ReForging ApeX",
+            "icon": "kubejs:reforging_apex",
+            "click": {
+              "action": "open_chapter",
+              "value": "core"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "world": "reforging:reforging_lab"
+}

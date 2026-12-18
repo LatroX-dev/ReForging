@@ -1,0 +1,64 @@
+{
+  "title": "Your Next Chapter",
+  "description": [
+    "Create a gallery or overlook showing your ApeX and the projects that led to it. Add a board with three goals of your own: a new mod, another base, a bigger build or a better process. The journal can end here; your world keeps going.",
+    {
+      "type": "callout",
+      "kind": "note",
+      "title": "Bring the Journal Into Your Base",
+      "text": "Beyond the ApeX showcases Ember's Questing's in-world blocks: tile Quest Screens into a factory status wall, link Quest Ports to pipes/power lines for bulk challenges, and mount Bounty Boards in your workshop."
+    },
+    {
+      "type": "item",
+      "items": [
+        "embersquesting:quest_screen",
+        "embersquesting:quest_port",
+        "embersquesting:bounty_board"
+      ],
+      "size": 22,
+      "align": "center"
+    }
+  ],
+  "icon": "minecraft:painting",
+  "x": -0.5,
+  "y": -6.2,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "I displayed my progress and chose three new goals"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 25,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "item",
+      "item": "embersquesting:quest_screen",
+      "count": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "core/q_058f6babfe0847f3"
+    ]
+  },
+  "subtitle": "Create a gallery or overlook showing your ApeX and the projects that led to it."
+}

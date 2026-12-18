@@ -1,0 +1,1226 @@
+{
+  "schemaVersion": 1,
+  "revision": 9,
+  "packVersion": "0.80.1",
+  "title": "ReForging Keybinds & Pack Defaults Update",
+  "summary": "Unbinds Wild Creatures Creature Finder (K -> P Visuals & Pets OmniWheel, keeping K for Gear & Tech Wheel; 137 verified actions), while preserving all existing conflict-free hotkeys and personal bindings.",
+  "categories": [
+    {
+      "id": "keybinds",
+      "label": "Keybinds",
+      "detailTitle": "Keybinds \u2014 Pack Defaults, Conflict Fixes & Wheel Hotkeys",
+      "description": "Manage direct shortcuts, resolve key conflicts (Wild Creatures Creature Finder K -> P Wheel, Supplementaries Quiver V -> Unbound, Infinity Nexus Toolkit Collect R -> More Tools Wheel), and keep personal bindings.",
+      "defaultSelected": true,
+      "kind": "keybind_sync",
+      "applyWhenMissing": true,
+      "addedInRevision": 9,
+      "entries": [
+        {
+          "key": "key.advancements",
+          "value": "key.keyboard.unknown",
+          "onlyIfCurrentIn": [
+            "key.keyboard.l"
+          ],
+          "label": "Vanilla Advancements: L -> L Maps & Progress OmniWheel",
+          "mode": "remap",
+          "applyWhenMissing": true,
+          "defaultSelected": true,
+          "addedInRevision": 3
+        },
+        {
+          "key": "key.apotheosis.compare_equipment",
+          "value": "key.keyboard.unknown",
+          "onlyIfCurrentIn": [
+            "key.keyboard.left.shift"
+          ],
+          "label": "Apotheosis Compare Equipment: Left Shift -> Unbound (Tooltip Overhaul handles Shift compare)",
+          "mode": "remap",
+          "applyWhenMissing": true,
+          "defaultSelected": true,
+          "addedInRevision": 3
+        },
+        {
+          "key": "key.apotheosis.open_world_tier_select",
+          "value": "key.keyboard.f10",
+          "onlyIfCurrentIn": [
+            "key.keyboard.unknown",
+            "key.keyboard.t:CONTROL"
+          ],
+          "label": "Apotheosis World Tier Select: Unbound/Ctrl+T -> F10 (also stays in L OmniWheel)",
+          "mode": "remap",
+          "applyWhenMissing": true,
+          "defaultSelected": true,
+          "addedInRevision": 5
+        },
+        {
+          "key": "key.arcadia_pets.call_mount",
+          "value": "key.keyboard.unknown",
+          "onlyIfCurrentIn": [
+            "key.keyboard.h"
+          ],
+          "label": "Arcadia Pets Call Mount: H -> P Wheel (frees H for Jetpack Hover)",
+          "mode": "remap",
+          "applyWhenMissing": true,
+          "defaultSelected": true,
+          "addedInRevision": 3
+        },
+        {
+          "key": "key.bestiary.open",
+          "value": "key.keyboard.f12",
+          "onlyIfCurrentIn": [
+            "key.keyboard.unknown",
+            "key.keyboard.b"
+          ],
+          "label": "Araxer's Bestiary: B/Unbound -> F12 (cannot trigger via synthetic OmniWheel event)",
+          "mode": "remap",
+          "applyWhenMissing": true,
+          "defaultSelected": true,
+          "addedInRevision": 5
+        },
+        {
+          "key": "key.botania_corporea_request",
+          "value": "key.keyboard.q:ALT",
+          "onlyIfCurrentIn": [
+            "key.keyboard.c"
+          ],
+          "label": "Botania Corporea Request: C -> Alt+Q (frees C for Spyglass/Modular Routers)",
+          "mode": "remap",
+          "applyWhenMissing": true,
+          "defaultSelected": true,
+          "addedInRevision": 3
+        },
+        {
+          "key": "key.buildinggadgets2.range",
+          "value": "key.keyboard.unknown",
+          "onlyIfCurrentIn": [
+            "key.keyboard.r"
+          ],
+          "label": "Building Gadgets Range: R -> R Tools OmniWheel (EMI Recipe stays R in GUIs)",
+          "mode": "remap",
+          "applyWhenMissing": true,
+          "defaultSelected": true,
+          "addedInRevision": 3
+        },
+        {
+          "key": "key.buildinggadgets2.settings_menu",
+          "value": "key.keyboard.g:ALT",
+          "onlyIfCurrentIn": [
+            "key.keyboard.unknown",
+            "key.keyboard.g"
+          ],
+          "label": "Building Gadgets 2 Menu: G/Unbound -> Alt+G (hold-radial cannot run from OmniWheel)",
+          "mode": "remap",
+          "applyWhenMissing": true,
+          "defaultSelected": true,
+          "addedInRevision": 5
+        },
+        {
+          "key": "key.curios.open.desc",
+          "value": "key.keyboard.unknown",
+          "onlyIfCurrentIn": [
+            "key.keyboard.k"
+          ],
+          "label": "Curios: K -> Inventory button & K Equipment OmniWheel",
+          "mode": "remap",
+          "applyWhenMissing": true,
+          "defaultSelected": true,
+          "addedInRevision": 3
+        },
+        {
+          "key": "key.dynamicnutrition.open_screen",
+          "value": "key.keyboard.unknown",
+          "onlyIfCurrentIn": [
+            "key.keyboard.o"
+          ],
+          "label": "Dynamic Nutrition: O -> L Wheel (frees single-key O for ReMatter Terminal)",
+          "mode": "remap",
+          "applyWhenMissing": true,
+          "defaultSelected": true,
+          "addedInRevision": 3
+        },
+        {
+          "key": "key.forsaken_relics.relic_screen",
+          "value": "key.keyboard.v:ALT",
+          "onlyIfCurrentIn": [
+            "key.keyboard.unknown",
+            "key.keyboard.k",
+            "key.keyboard.k:ALT"
+          ],
+          "label": "Forsaken Relics Screen: Alt+V (Inventory/Curios hover & in-hand)",
+          "mode": "remap",
+          "applyWhenMissing": true,
+          "defaultSelected": true,
+          "addedInRevision": 5
+        },
+        {
+          "key": "key.hextale.jet_hover",
+          "value": "key.keyboard.unknown",
+          "onlyIfCurrentIn": [
+            "key.keyboard.h"
+          ],
+          "label": "Hextale Jets Hover: H -> K Wheel (frees H for Jetpack Hover)",
+          "mode": "remap",
+          "applyWhenMissing": true,
+          "defaultSelected": true,
+          "addedInRevision": 3
+        },
+        {
+          "key": "key.infinity_nexus.flight",
+          "value": "key.keyboard.unknown",
+          "onlyIfCurrentIn": [
+            "key.keyboard.space"
+          ],
+          "label": "Infinity Nexus Flight: Space -> Unbound (fixes Jump conflict)",
+          "mode": "remap",
+          "applyWhenMissing": true,
+          "defaultSelected": true,
+          "addedInRevision": 3
+        },
+        {
+          "key": "key.infinity_nexus.preview_move_backward",
+          "value": "key.keyboard.unknown",
+          "onlyIfCurrentIn": [
+            "key.keyboard.down"
+          ],
+          "label": "Infinity Nexus Preview Backward: Down -> Unbound (fixes Ultimine Down conflict)",
+          "mode": "remap",
+          "applyWhenMissing": true,
+          "defaultSelected": true,
+          "addedInRevision": 3
+        },
+        {
+          "key": "key.infinity_nexus.preview_move_down",
+          "value": "key.keyboard.unknown",
+          "onlyIfCurrentIn": [
+            "key.keyboard.page.down"
+          ],
+          "label": "Infinity Nexus Preview Down: Page Down -> Unbound",
+          "mode": "remap",
+          "applyWhenMissing": true,
+          "defaultSelected": true,
+          "addedInRevision": 3
+        },
+        {
+          "key": "key.infinity_nexus.preview_move_forward",
+          "value": "key.keyboard.unknown",
+          "onlyIfCurrentIn": [
+            "key.keyboard.up"
+          ],
+          "label": "Infinity Nexus Preview Forward: Up -> Unbound (fixes Ultimine Up conflict)",
+          "mode": "remap",
+          "applyWhenMissing": true,
+          "defaultSelected": true,
+          "addedInRevision": 3
+        },
+        {
+          "key": "key.infinity_nexus.preview_move_left",
+          "value": "key.keyboard.unknown",
+          "onlyIfCurrentIn": [
+            "key.keyboard.left"
+          ],
+          "label": "Infinity Nexus Preview Left: Left -> Unbound",
+          "mode": "remap",
+          "applyWhenMissing": true,
+          "defaultSelected": true,
+          "addedInRevision": 3
+        },
+        {
+          "key": "key.infinity_nexus.preview_move_right",
+          "value": "key.keyboard.unknown",
+          "onlyIfCurrentIn": [
+            "key.keyboard.right"
+          ],
+          "label": "Infinity Nexus Preview Right: Right -> Unbound",
+          "mode": "remap",
+          "applyWhenMissing": true,
+          "defaultSelected": true,
+          "addedInRevision": 3
+        },
+        {
+          "key": "key.infinity_nexus.preview_move_up",
+          "value": "key.keyboard.unknown",
+          "onlyIfCurrentIn": [
+            "key.keyboard.page.up"
+          ],
+          "label": "Infinity Nexus Preview Up: Page Up -> Unbound",
+          "mode": "remap",
+          "applyWhenMissing": true,
+          "defaultSelected": true,
+          "addedInRevision": 3
+        },
+        {
+          "key": "key.infinity_nexus.preview_rotate",
+          "value": "key.keyboard.unknown",
+          "onlyIfCurrentIn": [
+            "key.keyboard.r"
+          ],
+          "label": "Infinity Nexus Preview Rotate: R -> R Tools Wheel (frees R for Tools Wheel / EMI)",
+          "mode": "remap",
+          "applyWhenMissing": true,
+          "defaultSelected": true,
+          "addedInRevision": 3
+        },
+        {
+          "key": "key.infinity_nexus.toolkit_collect",
+          "value": "key.keyboard.unknown",
+          "onlyIfCurrentIn": [
+            "key.keyboard.r"
+          ],
+          "label": "Infinity Nexus Toolkit Collect: R -> More Tools Wheel (frees R for Tools Wheel / EMI)",
+          "mode": "remap",
+          "applyWhenMissing": true,
+          "defaultSelected": true,
+          "addedInRevision": 8
+        },
+        {
+          "key": "key.kubejsstudio.open",
+          "value": "key.keyboard.unknown",
+          "onlyIfCurrentIn": [
+            "key.keyboard.f6"
+          ],
+          "label": "KubeJS Studio: F6 -> R Tools Wheel",
+          "mode": "remap",
+          "applyWhenMissing": true,
+          "defaultSelected": true,
+          "addedInRevision": 3
+        },
+        {
+          "key": "key.occultism.ender_bag",
+          "value": "key.keyboard.unknown",
+          "onlyIfCurrentIn": [
+            "key.keyboard.v:ALT"
+          ],
+          "label": "Occultism Ender Bag: Alt+V -> G Storage Wheel (frees Alt+V for Forsaken Relics Screen)",
+          "mode": "remap",
+          "applyWhenMissing": true,
+          "defaultSelected": true,
+          "addedInRevision": 5
+        },
+        {
+          "key": "key.oritech.augment_screen",
+          "value": "key.keyboard.a:ALT",
+          "onlyIfCurrentIn": [
+            "key.keyboard.unknown",
+            "key.keyboard.g"
+          ],
+          "label": "Oritech Augment Screen: G/Unbound -> Alt+A (hold-radial cannot run from OmniWheel)",
+          "mode": "remap",
+          "applyWhenMissing": true,
+          "defaultSelected": true,
+          "addedInRevision": 5
+        },
+        {
+          "key": "key.puffish_skills.open",
+          "value": "key.keyboard.k:ALT",
+          "onlyIfCurrentIn": [
+            "key.keyboard.k"
+          ],
+          "label": "RPG Series Skill Tree: K -> Alt+K & L Wheel (frees K for Equipment OmniWheel)",
+          "mode": "remap",
+          "applyWhenMissing": true,
+          "defaultSelected": true,
+          "addedInRevision": 3
+        },
+        {
+          "key": "key.quickActions",
+          "value": "key.keyboard.unknown",
+          "onlyIfCurrentIn": [
+            "key.keyboard.g"
+          ],
+          "label": "Vanilla Quick Actions: G -> L Wheel (frees G for Storage OmniWheel)",
+          "mode": "remap",
+          "applyWhenMissing": true,
+          "defaultSelected": true,
+          "addedInRevision": 3
+        },
+        {
+          "key": "key.socialInteractions",
+          "value": "key.keyboard.unknown",
+          "onlyIfCurrentIn": [
+            "key.keyboard.p"
+          ],
+          "label": "Vanilla Social Interactions: P -> P Display & Pets OmniWheel (GUI P stays Pin/Pattern)",
+          "mode": "remap",
+          "applyWhenMissing": true,
+          "defaultSelected": true,
+          "addedInRevision": 3
+        },
+        {
+          "key": "supplementaries.keybind.quiver",
+          "value": "key.keyboard.unknown",
+          "onlyIfCurrentIn": [
+            "key.keyboard.v"
+          ],
+          "label": "Supplementaries Quiver: V -> Unbound (frees V for Iron Jetpacks Engine; assign a direct key if needed)",
+          "mode": "remap",
+          "applyWhenMissing": true,
+          "defaultSelected": true,
+          "addedInRevision": 8
+        },
+        {
+          "key": "key.travelers_lantern.toggle",
+          "value": "key.keyboard.unknown",
+          "onlyIfCurrentIn": [
+            "key.keyboard.b"
+          ],
+          "label": "Traveler's Lantern: B -> Unbound (frees B for Backpack; wear lantern in Curios belt slot)",
+          "mode": "remap",
+          "applyWhenMissing": true,
+          "defaultSelected": true,
+          "addedInRevision": 6
+        },
+        {
+          "key": "key.universalgrid.switch_wireless_universal_grid_type",
+          "value": "key.keyboard.t:CONTROL",
+          "onlyIfCurrentIn": [
+            "key.keyboard.unknown"
+          ],
+          "label": "Universal Grid Switch Type: Unbound -> Ctrl+T (GUI-only, works inside Universal Grid)",
+          "mode": "remap",
+          "applyWhenMissing": true,
+          "defaultSelected": true,
+          "addedInRevision": 5
+        },
+        {
+          "key": "key.decorative_blocks.switch_item_state",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "Decorative Blocks: Switch State (Unbound)",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.essenceindustry.builder_anchor",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "Essence Industry: Builder Anchor",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.essenceindustry.builder_depth_down",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "Essence Industry: Builder Depth -",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.essenceindustry.builder_depth_up",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "Essence Industry: Builder Depth +",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.essenceindustry.builder_height_down",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "Essence Industry: Builder Height -",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.essenceindustry.builder_height_up",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "Essence Industry: Builder Height +",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.essenceindustry.builder_mode",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "Essence Industry: Builder Mode",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.essenceindustry.builder_range_down",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "Essence Industry: Builder Range -",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.essenceindustry.builder_range_up",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "Essence Industry: Builder Range +",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.essenceindustry.builder_rotate",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "Essence Industry: Builder Rotate",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.essenceindustry.builder_settings",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "Essence Industry: Builder Settings (R Wheel)",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.essenceindustry.builder_undo",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "Essence Industry: Builder Undo",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.essenceindustry.builder_width_down",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "Essence Industry: Builder Width -",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.essenceindustry.builder_width_up",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "Essence Industry: Builder Width +",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.essenceindustry.world_guide_next",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "Essence Industry: World Guide Next",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.essenceindustry.world_guide_previous",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "Essence Industry: World Guide Previous",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.essenceindustry.world_guide_toggle",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "Essence Industry: World Guide (R Wheel)",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.immersiveoverlays.settings",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "Immersive Overlays: Settings (P Wheel)",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.immersiveoverlays.toggle",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "Immersive Overlays: Toggle (P Wheel)",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.jei.cheatItemStackToInventory",
+          "value": "key.mouse.left:ALT",
+          "expectedDefaults": [
+            "key.mouse.left:ALT"
+          ],
+          "label": "JEI: Cheat Stack to Inventory",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.jei.cheatOneItemToInventory",
+          "value": "key.mouse.right:ALT",
+          "expectedDefaults": [
+            "key.mouse.right:ALT"
+          ],
+          "label": "JEI: Cheat One to Inventory",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.jei.toggleHideIngredientsWhenNotSearching",
+          "value": "key.mouse.right:CONTROL_OR_COMMAND",
+          "expectedDefaults": [
+            "key.mouse.right:CONTROL_OR_COMMAND"
+          ],
+          "label": "JEI: Hide Ingredients When Not Searching",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.keybindatlas.cycle_controller_sets",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "Keybind Atlas: Cycle Controller Sets",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.keybindatlas.open_controller",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "Keybind Atlas: Controller Atlas",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.kiwi.builders_button2",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "Kiwi: Builder's Button",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.nautec.toggle_magnet",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "NauTec: Toggle Magnet (K Wheel)",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.omniwheel.open_manager",
+          "value": "key.keyboard.end",
+          "expectedDefaults": [
+            "key.keyboard.m"
+          ],
+          "label": "OmniWheel: Open Manager (End)",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.omniwheel.open_wheel",
+          "value": "key.mouse.5",
+          "expectedDefaults": [
+            "key.keyboard.r"
+          ],
+          "label": "OmniWheel: Open Master Hub (Mouse 5)",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.omniwheel.radial_bottom",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.keypad.2"
+          ],
+          "label": "OmniWheel: Unbind Numpad 2",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.omniwheel.radial_bottom_left",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.keypad.1"
+          ],
+          "label": "OmniWheel: Unbind Numpad 1",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.omniwheel.radial_bottom_right",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.keypad.3"
+          ],
+          "label": "OmniWheel: Unbind Numpad 3",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.omniwheel.radial_center",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.keypad.5"
+          ],
+          "label": "OmniWheel: Unbind Numpad 5",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.omniwheel.radial_left",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.keypad.4"
+          ],
+          "label": "OmniWheel: Unbind Numpad 4",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.omniwheel.radial_right",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.keypad.6"
+          ],
+          "label": "OmniWheel: Unbind Numpad 6",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.omniwheel.radial_top",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.keypad.8"
+          ],
+          "label": "OmniWheel: Unbind Numpad 8",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.omniwheel.radial_top_left",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.keypad.7"
+          ],
+          "label": "OmniWheel: Unbind Numpad 7",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.omniwheel.radial_top_right",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.keypad.9"
+          ],
+          "label": "OmniWheel: Unbind Numpad 9",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.rematter.open_wireless_terminal",
+          "value": "key.keyboard.o",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "ReMatter: Open Wireless Matter Terminal (O)",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.rematter.toggle_discovery_lens",
+          "value": "key.keyboard.t:ALT",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "ReMatter: Toggle Spectrometer Lens (Alt+T & K Wheel)",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.toolpouch.bind_slot_toggle",
+          "value": "key.keyboard.b:CONTROL",
+          "expectedDefaults": [
+            "key.keyboard.b"
+          ],
+          "label": "Tool Pouch: Bind Slot Toggle (Ctrl+B)",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "keybindings.spell_engine.bypass_spell_hotbar",
+          "value": "key.keyboard.left.alt",
+          "expectedDefaults": [
+            "key.keyboard.left.alt"
+          ],
+          "label": "Spell Engine: Bypass Spell Hotbar (Left Alt)",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "keybindings.spell_engine.spell_hotbar_1",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "Spell Engine: Spell Hotbar 1 (Unbound)",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "keybindings.spell_engine.spell_hotbar_2",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "Spell Engine: Spell Hotbar 2 (Unbound)",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "keybindings.spell_engine.spell_hotbar_3",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "Spell Engine: Spell Hotbar 3 (Unbound)",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "keybindings.spell_engine.spell_hotbar_4",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "Spell Engine: Spell Hotbar 4 (Unbound)",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "keybindings.spell_engine.spell_hotbar_5",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "Spell Engine: Spell Hotbar 5 (Unbound)",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "keybindings.spell_engine.spell_hotbar_6",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "Spell Engine: Spell Hotbar 6 (Unbound)",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "keybindings.spell_engine.spell_hotbar_7",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "Spell Engine: Spell Hotbar 7 (Unbound)",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "keybindings.spell_engine.spell_hotbar_8",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "Spell Engine: Spell Hotbar 8 (Unbound)",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "keybindings.spell_engine.spell_hotbar_9",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "Spell Engine: Spell Hotbar 9 (Unbound)",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "keybindings.spell_engine.tooltip_details",
+          "value": "key.keyboard.left.alt",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "Spell Engine: Spell Tooltip Details (Left Alt)",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "keybinds.bettercombat.feint",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "Better Combat: Feint (Unbound)",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "keybinds.bettercombat.toggle_mine_with_weapons",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "Better Combat: Toggle Mine With Weapons (Unbound)",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "tooltipoverhaul.binds.compare_bind",
+          "value": "key.keyboard.left.shift",
+          "expectedDefaults": [
+            "key.keyboard.left.shift"
+          ],
+          "label": "Tooltip Overhaul: Compare Equipment (Left Shift)",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "tooltipoverhaul.binds.open_config",
+          "value": "key.keyboard.unknown",
+          "expectedDefaults": [
+            "key.keyboard.unknown"
+          ],
+          "label": "Tooltip Overhaul: Settings (P Wheel -> Settings)",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "tooltipoverhaul.binds.pin_tooltip",
+          "value": "key.keyboard.f8",
+          "expectedDefaults": [
+            "key.keyboard.unknown",
+            "key.keyboard.p:ALT"
+          ],
+          "label": "Tooltip Overhaul: Pin Tooltip in GUIs (F8)",
+          "mode": "add",
+          "defaultSelected": true,
+          "addedInRevision": 4
+        },
+        {
+          "key": "key.beyonddimensions.open_gui",
+          "value": "key.keyboard.unknown",
+          "onlyIfCurrentIn": [
+            "key.keyboard.p:CONTROL"
+          ],
+          "label": "Beyond Main Network -> G Storage Wheel",
+          "mode": "remap",
+          "applyWhenMissing": false,
+          "defaultSelected": false,
+          "addedInRevision": 3
+        },
+        {
+          "key": "key.buildinggadgets2.anchor",
+          "value": "key.keyboard.unknown",
+          "onlyIfCurrentIn": [
+            "key.keyboard.h:ALT"
+          ],
+          "label": "Building Gadget Anchor -> R Tools Wheel",
+          "mode": "remap",
+          "applyWhenMissing": false,
+          "defaultSelected": false,
+          "addedInRevision": 3
+        },
+        {
+          "key": "key.buildinggadgets2.undo",
+          "value": "key.keyboard.unknown",
+          "onlyIfCurrentIn": [
+            "key.keyboard.u:CONTROL"
+          ],
+          "label": "Building Gadget Undo -> R Tools Wheel",
+          "mode": "remap",
+          "applyWhenMissing": false,
+          "defaultSelected": false,
+          "addedInRevision": 3
+        },
+        {
+          "key": "key.corpse.death_history",
+          "value": "key.keyboard.unknown",
+          "onlyIfCurrentIn": [
+            "key.keyboard.u:ALT"
+          ],
+          "label": "Death History -> L Maps & Progress Wheel",
+          "mode": "remap",
+          "applyWhenMissing": false,
+          "defaultSelected": false,
+          "addedInRevision": 3
+        },
+        {
+          "key": "key.fieldguide.open",
+          "value": "key.keyboard.unknown",
+          "onlyIfCurrentIn": [
+            "key.keyboard.p:ALT"
+          ],
+          "label": "Field Guide -> L Maps & Progress Wheel",
+          "mode": "remap",
+          "applyWhenMissing": false,
+          "defaultSelected": false,
+          "addedInRevision": 3
+        },
+        {
+          "key": "key.integratedterminals.terminal.portable.open",
+          "value": "key.keyboard.unknown",
+          "onlyIfCurrentIn": [
+            "key.keyboard.i:ALT"
+          ],
+          "label": "Integrated Portable Terminal -> G Storage Wheel",
+          "mode": "remap",
+          "applyWhenMissing": false,
+          "defaultSelected": false,
+          "addedInRevision": 3
+        },
+        {
+          "key": "key.occultism.backpack",
+          "value": "key.keyboard.unknown",
+          "onlyIfCurrentIn": [
+            "key.keyboard.o:ALT"
+          ],
+          "label": "Occultism Backpack -> G Storage Wheel",
+          "mode": "remap",
+          "applyWhenMissing": false,
+          "defaultSelected": false,
+          "addedInRevision": 3
+        },
+        {
+          "key": "key.occultism.storage_remote",
+          "value": "key.keyboard.unknown",
+          "onlyIfCurrentIn": [
+            "key.keyboard.n:ALT"
+          ],
+          "label": "Occultism Storage Remote -> G Storage Wheel",
+          "mode": "remap",
+          "applyWhenMissing": false,
+          "defaultSelected": false,
+          "addedInRevision": 3
+        },
+        {
+          "key": "key.oracle_index.open",
+          "value": "key.keyboard.unknown",
+          "onlyIfCurrentIn": [
+            "key.keyboard.h:CONTROL"
+          ],
+          "label": "Oracle Index -> L Maps & Progress Wheel",
+          "mode": "remap",
+          "applyWhenMissing": false,
+          "defaultSelected": false,
+          "addedInRevision": 3
+        },
+        {
+          "key": "key.wildcreatures.creature_finder",
+          "value": "key.keyboard.unknown",
+          "onlyIfCurrentIn": [
+            "key.keyboard.k"
+          ],
+          "label": "Wild Creatures Creature Finder: K -> P Visuals & Pets OmniWheel (keeps K for Gear & Tech Wheel)",
+          "mode": "remap",
+          "applyWhenMissing": true,
+          "defaultSelected": true,
+          "addedInRevision": 9
+        }
+      ],
+      "removeKeys": [
+        "key.keybindbundles.bundle_11b66700-8420-5c08-81a4-c31e8ebce6ba",
+        "key.keybindbundles.bundle_399d151d-67e0-5f94-82d9-5776ffc407ac",
+        "key.keybindbundles.bundle_4f46ecab-03b0-52d0-9ca8-23089ec60d3d",
+        "key.keybindbundles.bundle_66702f63-54f3-5f47-b2a5-347faf233a21",
+        "key.keybindbundles.bundle_6de47f7c-1f9a-5f10-bf3a-6dfbb7ed7bcb",
+        "key.keybindbundles.bundle_73ca6c54-23b6-5169-9a5d-cba5baf38910",
+        "key.keybindbundles.bundle_8acc81e7-7d15-5e1a-92bf-b0e2873c9acc",
+        "key.keybindbundles.bundle_c4f90336-13c6-575e-9fb7-c80b55c6116b",
+        "key.keybindbundles.bundle_c70230bd-ed4c-5f91-8814-b95060a2c2a3",
+        "key.keybindbundles.bundle_cb042bf9-6534-5410-a969-4e56b5f1d6cf",
+        "key.keybindbundles.bundle_d510b57b-aeca-5f9d-9a1b-bb4849c2c4c8",
+        "key.keybindbundles.bundle_da4a8d9c-57e4-5c02-adda-409cf0162e64",
+        "key.keybindbundles.open_radial_menu",
+        "key.keybindbundles.open_screen",
+        "key.equivox.helmet_toggle",
+        "key.equivox.boots_toggle",
+        "key.equivox.charge",
+        "key.equivox.extra_function",
+        "key.equivox.fire_projectile",
+        "key.equivox.mode"
+      ]
+    },
+    {
+      "id": "omniwheel_profiles",
+      "label": "OmniWheel",
+      "description": "Updates the 23-wheel ReForging Controls profile (137 verified actions, adding Wild Creatures Creature Finder to Visuals & Pets alongside Infinity Nexus Toolkit Collect in More Tools and Sophisticated Backpacks in Bags & Arcane) in config/omniwheel/profiles.json while preserving your custom profiles.",
+      "defaultSelected": true,
+      "kind": "omniwheel_merge",
+      "sourceRelativePath": "configureddefaults/config/omniwheel/profiles.json",
+      "targetRelativePath": "config/omniwheel/profiles.json",
+      "managedProfileId": "reforging_default",
+      "activateProfile": true,
+      "detailTitle": "OmniWheel \u2014 ReForging 23-Wheel Control Layouts",
+      "addedInRevision": 9
+    },
+    {
+      "id": "ipn_auto_refill",
+      "label": "Inventory Profiles Next",
+      "description": "Automatically refills empty hotbar block/item stacks and replaces broken tools & armor from your inventory (protects enchanted tools right before breaking, no HUD icon clutter).",
+      "defaultSelected": true,
+      "kind": "file_preset",
+      "sourceRelativePath": "configureddefaults/config/inventoryprofilesnext/inventoryprofiles.json",
+      "targetRelativePath": "config/inventoryprofilesnext/inventoryprofiles.json",
+      "detailTitle": "Inventory Profiles Next \u2014 Hotbar Auto-Refill & Tool Replacement",
+      "addedInRevision": 4
+    },
+    {
+      "id": "xaero_minimap_arrow",
+      "label": "Xaero's Minimap",
+      "description": "Updates only radar_main_entity = 2 (Arrow) in config/xaero/minimap/profiles/default.cfg if still on old Crosshair (0) \u2014 keeps all your minimap size, zoom & waypoint settings intact.",
+      "defaultSelected": true,
+      "kind": "cfg_merge",
+      "applyWhenMissing": true,
+      "targetRelativePath": "config/xaero/minimap/profiles/default.cfg",
+      "entries": [
+        {
+          "key": "radar_main_entity",
+          "value": "2",
+          "onlyIfCurrentIn": [
+            "0"
+          ],
+          "label": "Player Indicator (radar_main_entity)",
+          "addedInRevision": 4,
+          "allowedValues": [
+            "2",
+            "1",
+            "0"
+          ]
+        }
+      ],
+      "detailTitle": "Xaero's Minimap \u2014 Player Indicator Style",
+      "addedInRevision": 4
+    },
+    {
+      "id": "emi_mod_sort",
+      "label": "EMI",
+      "description": "Updates only index-source: registered in config/emi.css so EMI groups items by Mod (Minecraft first, then Mods A-Z) instead of mixed creative tabs \u2014 keeps all your favorites, sidebars & keybinds intact.",
+      "defaultSelected": true,
+      "kind": "css_merge",
+      "applyWhenMissing": true,
+      "sourceRelativePath": "configureddefaults/config/emi.css",
+      "targetRelativePath": "config/emi.css",
+      "entries": [
+        {
+          "key": "index-source",
+          "value": "registered",
+          "onlyIfCurrentIn": [
+            "creative",
+            "creative-plus-registered"
+          ],
+          "label": "Item List Sorting (index-source)",
+          "addedInRevision": 4,
+          "allowedValues": [
+            "registered",
+            "creative",
+            "creative-plus-registered"
+          ]
+        }
+      ],
+      "detailTitle": "EMI \u2014 Item List Sorting (Mod A-Z)",
+      "addedInRevision": 4
+    }
+  ]
+}

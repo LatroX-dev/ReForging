@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#ecologics:spawns_red_squirrels",
+  "spawners": {
+    "type": "ecologics:squirrel",
+    "weight": 4,
+    "minCount": 1,
+    "maxCount": 2
+  }
+}

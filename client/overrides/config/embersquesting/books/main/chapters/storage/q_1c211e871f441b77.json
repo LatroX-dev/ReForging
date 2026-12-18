@@ -1,0 +1,63 @@
+{
+  "title": "Control the Flow",
+  "description": [
+    "Try a LaserIO Laser Node or an XNet Controller. These offer more control as networks grow. Choose whichever suits your design; a larger logistics network is not automatically a better one."
+  ],
+  "icon": "laserio:laser_node",
+  "x": 1.58,
+  "y": 3.21,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "title": "1x Laser Node or XNet Controller",
+      "icon": "laserio:laser_node",
+      "count": 1,
+      "mode": "detect",
+      "tag": "reforging:quests/alternatives/routing_control_0"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 18,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 2
+    }
+  ],
+  "deps": {
+    "all": [
+      "storage/q_1bfdd3535dfaf32e"
+    ]
+  },
+  "subtitle": "Try a LaserIO Laser Node or an XNet Controller.",
+  "routes": {
+    "storage/q_1bfdd3535dfaf32e": {
+      "points": [
+        {
+          "x": -2.08,
+          "y": 4.58,
+          "in": [
+            -1.8,
+            0.0
+          ],
+          "out": [
+            1.8,
+            0.0
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "name": "Life on the Farm",
+  "category": "patchouli:leben",
+  "icon": "minecraft:textures/item/lead.png",
+  "sortnum": 16,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Living Things, Ecologics, Wild Creatures, and Alex's Mobs bring life to the world. Animal Weights adds another layer to animal farming.$(br2)Watch unfamiliar animals first: not every creature is peaceful, tameable, or interested in the same food.$(br2)For individual species, use the Animal Dictionary, LivingThings Lexicon or Bestiary Book.$(br2)$(c:/reforgingquests learn_arcadia)$(bold)$(underline)[ Open Arcadia Companions quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Build suitable enclosures and protect your breeding stock.$(br2)Bestiary covers creatures from the installed mods. Observe them to build knowledge; spawn, loot and other details unlock with progress. Open it with $(k:key.bestiary.open) or craft the Bestiary Book.$(br2)Toggle $(bold)Wild Creatures Creature Finder$() from the $(bold)Visuals & Pets$() OmniWheel ($(bold)P$()) to highlight nearby wildlife."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "visual_arcadia_pet_bag",
+      "title": "Arcadia Companions",
+      "item": "arcadia_pets:common_pet_bag",
+      "text": "Right-click a pet bag to add a pet to your collection. Open one at a time: Shift-right-click opens the whole stack."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "addon_arcadia_companions",
+      "title": "Your Pet Collection",
+      "text": "Open $(bold)Arcadia Pets$() from the $(bold)Display & Companions$() OmniWheel ($(bold)P$() or $(k:key.omniwheel.open_wheel)) or via $(bold)Maps & Progress$() ($(bold)L$() -> Guides). Call your mount from the same Display & Companions wheel.$(br2)Check each pet's details before spending treats."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "companion_care",
+      "title": "Feed and Recover",
+      "text": "Right-click your pet with suitable food to restore hunger and build bond. With a shoulder pet, sneak and use the food. Favourite foods give extra bond; Treats and Snacks also train skills.$(br2)Pets get hungry while summoned or on your shoulder. Stored pets do not. A knocked-out pet rests in the infirmary; its panel shows when it can return."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "companion_mounts",
+      "title": "Travel Together",
+      "text": "Pocket mode seats a pet on your shoulder. Suitable companions become mounts as their bond and genes improve; flying mounts have additional requirements and stamina.$(br2)Some large mounts carry passengers, while the owner steers. Check the Pet Guide and Controls for your mount before a long journey."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "companion_chromas",
+      "title": "Choose a Chroma",
+      "item": "arcadia_pets:skin_token_1",
+      "text": "Preview alternate pet appearances in the Compendium. At an anvil, combine the pet with a Chroma Gem to unlock that look, then select it in the pet panel.$(br2)A Chroma changes appearance; it does not replace training or bond."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "sophisticated_wolves",
+      "title": "Train a Wolf",
+      "item": "sophisticated_wolves:dog_treat",
+      "text": "Use a Dog Treat on your tamed vanilla wolf to turn it into a Sophisticated Wolf. This is separate from Arcadia's pet collection.$(br2)Search $(bold)@sophisticated_wolves$() in EMI for treats, the Pet Carrier, whistle, bowl and kennel. Check taming and breeding information there too."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "temporary_wolves",
+      "title": "Called Pack Members",
+      "text": "Arcadia's Pack Call skill summons wolves for a brief fight. These wolves disappear when the skill ends.$(br2)They cannot be converted with Dog Treats or stored in a Pet Carrier. For a lasting canine companion, tame a normal wolf or use your Arcadia collection."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "wildlife_trail",
+      "title": "Follow the River",
+      "text": "Look for ducks from Hybrid Birds along rivers. In a swamp, watch for Animal Garden capybaras. A detour through a meadow may reveal a Friends&Foes Moobloom.$(br2)In the jungle, bring a Bird Cage from Vibrant Parrots for your own tamed parrot.$(br2)$(c:/reforgingquests learn_wildlife_expedition)$(bold)$(underline)[ Open Wildlife quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "animal_pens",
+      "title": "Choose a Carrier",
+      "text": "Animal Pens uses different carriers for each species. Try an Animal Cage for a duck or capybara, an Avian Net for a Northern Cardinal and an Aquatic Jar for a manatee.$(br2)Choose adults without an owner. Sneak and right-click a block to release them in a prepared habitat."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "trough_care",
+      "title": "Food and Weight",
+      "item": "smartfeedingtroughs:smart_trough",
+      "text": "With Smart Feeding Troughs, Animal Weights checks all four slots for suitable food. A stocked trough can count as grazing for nearby herbivores and omnivores.$(br2)Keep water nearby and inspect the animal with a Magnifying Glass."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "pet_safety",
+      "title": "Travelling with Pets",
+      "text": "Friendly Fire helps protect your pets from accidental hits. Crouching can bypass that protection.$(br2)With Companion, injured pets can stop fighting and return to you. Move to safe ground before treating them. Check your party after crossing a portal."
+    }
+  ]
+}

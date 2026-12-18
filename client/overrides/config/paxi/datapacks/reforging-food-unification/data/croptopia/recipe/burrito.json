@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:tortillas",
+    "#reforging:ingredients/raw_rice",
+    "#c:blackbeans",
+    "#c:tomatoes"
+  ],
+  "result": {
+    "id": "croptopia:burrito"
+  }
+}

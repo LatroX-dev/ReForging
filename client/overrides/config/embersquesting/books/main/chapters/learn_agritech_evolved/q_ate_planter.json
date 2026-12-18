@@ -1,0 +1,93 @@
+{
+  "title": "A Planter with an Output",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Start an automatic farm without needing an energy network.",
+    {
+      "type": "label",
+      "text": "Build and test",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Choose any ATE Basic Planter; the oak version is one option.",
+    "2. Place an inventory beneath it so harvested outputs have somewhere to go.",
+    "3. Keep AT2 Raised Beds and Crates separate from ATE-specific machine controls; the two mods have distinct blocks and recipes.",
+    {
+      "type": "item",
+      "items": [
+        "agritechevolved:basic_planter"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "recipe",
+      "recipe": "agritechevolved:basic_planter",
+      "align": "center"
+    },
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "PS",
+          "BC"
+        ]
+      ],
+      "key": {
+        "P": "agritechevolved:basic_planter",
+        "S": "agritechevolved:silo",
+        "B": "agritechevolved:biomass_burner",
+        "C": "agritechevolved:composter"
+      },
+      "slice": "off",
+      "height": 150,
+      "yaw": -135,
+      "pitch": 28,
+      "interactive": true,
+      "controls": true,
+      "world_preview": true,
+      "materials": true,
+      "frame": true,
+      "loop": false,
+      "steps": [
+        {
+          "ticks": 55,
+          "caption": "Route harvests from the Planter into the Silo and convert surplus into Biomass fuel."
+        }
+      ]
+    }
+  ],
+  "icon": "agritechevolved:basic_planter",
+  "x": -9.25,
+  "y": -2.31,
+  "size": 0.88,
+  "shape": "octagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "tag": "agritechevolved:basic_planter_items",
+      "icon": "agritechevolved:basic_planter",
+      "title": "Any ATE Basic Planter",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 8,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "subtitle": "Start an automatic farm without needing an energy network."
+}

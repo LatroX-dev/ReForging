@@ -1,0 +1,228 @@
+{
+  "title": "Apothic Enchanting & Spawners",
+  "icon": "apothic_enchanting:library",
+  "order": 28,
+  "scope": "team",
+  "visibility": "visible",
+  "group": "learn_magic",
+  "world": "reforging:reforging_arcane",
+  "world_reveal": false,
+  "defaults": {
+    "progression": "flexible",
+    "hide_lock_icon": true,
+    "lines_in": "always",
+    "lines_out": "always"
+  },
+  "links": [],
+  "decorations": [
+    {
+      "x": -10.75,
+      "y": -6.4,
+      "width": 21.5,
+      "height": 2.2,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "image",
+        "texture": "reforging:textures/gui/chapter_header_amethyst.png",
+        "width": 512,
+        "height": 96,
+        "align": "center",
+        "opacity": 1.0
+      }
+    },
+    {
+      "x": -10.05,
+      "y": -6.02,
+      "width": 20.1,
+      "height": 0.72,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§lAPOTHIC ENCHANTING & SPAWNERS",
+        "align": "center",
+        "scale": 1.04,
+        "shadow": false,
+        "color": "#B27CFF"
+      }
+    },
+    {
+      "x": -10.05,
+      "y": -5.2,
+      "width": 20.1,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Master Eterna, Quanta, Arcana, Enchantment Libraries and custom Mob Spawners",
+        "align": "center",
+        "scale": 0.72,
+        "shadow": false,
+        "color": "#B9C8CF"
+      }
+    },
+    {
+      "x": -8.84,
+      "y": 0.65,
+      "width": 2.68,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§l▶ Enchanting Stats",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#C8F088"
+      }
+    },
+    {
+      "x": -5.16,
+      "y": 0.65,
+      "width": 2.81,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§b[3D] §rHell & Seashelves",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#E8EFF2"
+      }
+    },
+    {
+      "x": -1.41,
+      "y": -0.95,
+      "width": 2.81,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "End & Deepshelves",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#DCE7EC"
+      }
+    },
+    {
+      "x": -1.27,
+      "y": 2.45,
+      "width": 2.55,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Enchant Library",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#DCE7EC"
+      }
+    },
+    {
+      "x": 2.41,
+      "y": 0.65,
+      "width": 2.68,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Extraction Tomes",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#DCE7EC"
+      }
+    },
+    {
+      "x": 6.36,
+      "y": 0.65,
+      "width": 2.29,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§l★ Ender Library",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#FFE27A"
+      }
+    },
+    {
+      "x": -10.75,
+      "y": 3.65,
+      "width": 21.5,
+      "height": 0.3,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "divider",
+        "style": "line",
+        "color": "#374B56"
+      }
+    },
+    {
+      "x": -5.28,
+      "y": 4.3,
+      "width": 4.9,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "magic"
+      },
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Arcane & Magic Route",
+            "icon": "kubejs:reforging_arcane_keystone",
+            "click": {
+              "action": "open_chapter",
+              "value": "magic"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": 0.38,
+      "y": 4.3,
+      "width": 4.9,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "learn_rpg"
+      },
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Combat Path",
+            "icon": "minecraft:iron_sword",
+            "click": {
+              "action": "open_chapter",
+              "value": "learn_rpg"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

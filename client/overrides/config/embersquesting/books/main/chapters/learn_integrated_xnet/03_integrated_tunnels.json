@@ -1,0 +1,59 @@
+{
+  "title": "Integrated Tunnels Transfer",
+  "subtitle": "Move massive item, fluid, and FE volumes across a single Logic Cable.",
+  "icon": "integratedtunnels:part_interface_item",
+  "x": -0.5,
+  "y": -2.1,
+  "size": 0.95,
+  "shape": "hexagon",
+  "deps": {
+    "all": [
+      "learn_integrated_xnet/02_logic_cables"
+    ]
+  },
+  "description": [
+    "Attach an Item Interface to storage and an Importer/Exporter to machines—Integrated Tunnels can move entire stacks per tick with near-zero TPS overhead.",
+    {
+      "type": "item",
+      "items": [
+        "integratedtunnels:part_interface_item",
+        "integratedtunnels:part_importer_item",
+        "integratedtunnels:part_exporter_item"
+      ],
+      "size": 22,
+      "align": "center"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "integratedtunnels:part_interface_item",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "integratedtunnels:part_exporter_item",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 20,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

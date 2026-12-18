@@ -1,0 +1,94 @@
+{
+  "title": "Atomic Engineering Meets Energizing",
+  "description": [
+    "Combine two Prometheum Ingots, two Superconductors and two tier-seven Machine Cores from Oritech with two Nitro Crystal Blocks from Powah.",
+    "The incoming lines connect the relevant learning paths. They are guidance: these material tasks remain available if you obtain the ingredients before completing those lessons.",
+    "Develop the Atomic Forge and Nitro Energizing in parallel, then bring their products together. Craft spare cores for the Keystone instead of dismantling the machines that keep your factory running.",
+    "Keep these endgame ingredients ready to craft the Keystone. Choose one complete recipe route in EMI.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "oritech:prometheum_ingot",
+        "powah:nitro_crystal_block",
+        "oritech:superconductor",
+        "oritech:machine_core_7"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "powah:crafting/nitro_crystal_block",
+      "align": "center"
+    }
+  ],
+  "icon": "oritech:prometheum_ingot",
+  "x": 3.3,
+  "y": -1.46,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "progression": "free",
+  "tasks": [
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "oritech:prometheum_ingot"
+    },
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "powah:nitro_crystal_block"
+    },
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "oritech:superconductor"
+    },
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "oritech:machine_core_7"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 20,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 2
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_oritech/q_6d8c9f1f32cded5c",
+      "learn_powah/q_76846483dceafa24"
+    ]
+  },
+  "subtitle": "Combine two Prometheum Ingots."
+}

@@ -1,0 +1,45 @@
+{
+  "title": "A Better Processing Route",
+  "description": [
+    "Make an Enrichment Chamber, Fragment Forge or Crusher from the listed options. Compare the actual recipes before choosing; different machines do not necessarily produce the same yield."
+  ],
+  "icon": "mekanism:enrichment_chamber",
+  "x": -4.3,
+  "y": -1.42,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "title": "1x Ore Processor (choose one)",
+      "icon": "mekanism:enrichment_chamber",
+      "count": 1,
+      "mode": "detect",
+      "tag": "reforging:quests/alternatives/ore_processor_0"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 16,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 2
+    }
+  ],
+  "deps": {
+    "all": [
+      "power/q_424b6492092f52a8"
+    ]
+  },
+  "subtitle": "Make an Enrichment Chamber, Fragment Forge or Crusher from the listed options."
+}

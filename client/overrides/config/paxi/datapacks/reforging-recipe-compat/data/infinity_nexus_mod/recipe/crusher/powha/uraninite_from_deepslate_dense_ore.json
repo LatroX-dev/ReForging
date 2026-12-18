@@ -1,0 +1,8 @@
+{
+  "type": "infinity_nexus_mod:crushing",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:never"
+    }
+  ]
+}

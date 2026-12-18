@@ -1,0 +1,83 @@
+{
+  "title": "Production Components",
+  "description": [
+    "Grow your AE2 network from a first Pattern Provider to the listed 256k Cell Components, Engineering Processors and Molecular Assemblers. Reserve these components for the AE2 Automation Keystone recipe.",
+    "Keep these endgame ingredients ready to craft the Keystone. Choose one complete recipe route in EMI.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "ae2:cell_component_256k",
+        "ae2:engineering_processor",
+        "ae2:molecular_assembler"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "ae2:network/cells/item_storage_components_cell_256k_part",
+      "align": "center"
+    }
+  ],
+  "icon": "ae2:cell_component_256k",
+  "x": -3.59,
+  "y": 3.62,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 4,
+      "mode": "detect",
+      "item": "ae2:cell_component_256k"
+    },
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "ae2:engineering_processor"
+    },
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "ae2:molecular_assembler"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 20,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 2
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_ae2/q_a2953ec2887051c1"
+    ]
+  },
+  "subtitle": "Grow your AE2 network from a first Pattern Provider to the listed 256k Cell."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "RPG Classes & Combat",
+  "category": "patchouli:welt",
+  "icon": "kubejs:reforging_combat_keystone",
+  "sortnum": 22,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "anchor": "start",
+      "title": "Pick Your Discipline",
+      "text": "Play the full $(bold)RPG Series$(): Paladins & Priests, Wizards, Rogues & Warriors, and Archers—with $(bold)Spell Engine$(), $(bold)Jewelry$(), $(bold)Relics$(), $(bold)Apotheosis$(), and a class-free $(bold)Skill Tree$() ($(k:key.puffish_skills.open)).$(br2)Visit village class shops, craft runes, bind spells to weapons, and hunt boss relics.$(br2)$(c:/reforgingquests learn_rpg)$(bold)$(underline)[ Open Combat quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "spells_runes",
+      "title": "Spells & Runes",
+      "recipe": "spell_engine:spell_binding_table",
+      "recipe2": "runes:rune_crafting_altar",
+      "text": "Bind spell books at the Spell Binding Table and craft elemental runes at the Altar."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "gear_jewelry",
+      "title": "Class Gear & Jewelry",
+      "recipe": "jewelry:jewelers_kit",
+      "recipe2": "rogues:arms_workbench",
+      "text": "Forge rings with the Jeweler's Kit and craft class weapons at village workbenches."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "combat_keystone",
+      "title": "Combat Keystone Routes",
+      "recipe": "reforging_milestones:combat_rpg_arsenal",
+      "recipe2": "reforging_milestones:combat_apotheosis_hnn",
+      "text": "Forge the Combat Keystone via RPG Arsenal, Apotheosis + $(l:hostile_neural_networks)HNN$(/l), or Arcane Champion."
+    }
+  ]
+}

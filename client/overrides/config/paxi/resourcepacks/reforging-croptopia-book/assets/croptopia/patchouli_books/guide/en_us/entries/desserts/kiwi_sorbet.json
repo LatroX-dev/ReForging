@@ -1,0 +1,11 @@
+{
+  "name": "Kiwi Sorbet",
+  "icon": "croptopia:kiwi_sorbet",
+  "category": "croptopia:desserts",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:kiwi_sorbet"
+    }
+  ]
+}

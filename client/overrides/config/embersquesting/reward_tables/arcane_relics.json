@@ -1,0 +1,38 @@
+{
+  "id": "arcane_relics",
+  "title": "Arcane Reliquary",
+  "icon": "botania:mana_pearl",
+  "rolls": 1,
+  "options": [
+    {
+      "type": "item",
+      "item": "botania:manasteel_ingot",
+      "count": 6,
+      "weight": 3
+    },
+    {
+      "type": "item",
+      "item": "forbidden_arcanus:arcane_crystal",
+      "count": 6,
+      "weight": 3
+    },
+    {
+      "type": "item",
+      "item": "minecraft:amethyst_shard",
+      "count": 16,
+      "weight": 3
+    },
+    {
+      "type": "item",
+      "item": "botania:mana_pearl",
+      "count": 4,
+      "weight": 2
+    },
+    {
+      "type": "item",
+      "item": "occultism:iesnium_ingot",
+      "count": 2,
+      "weight": 1
+    }
+  ]
+}

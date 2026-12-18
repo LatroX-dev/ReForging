@@ -1,0 +1,6 @@
+{
+  "name": "Controls and Help",
+  "description": "Controls, guidebooks, and visual settings.",
+  "icon": "minecraft:textures/item/book.png",
+  "sortnum": 4
+}

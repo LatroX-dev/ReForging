@@ -1,0 +1,17 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "#croptopiadelight:nuts",
+    "#croptopiadelight:nuts",
+    "minecraft:sugar",
+    "croptopia:caramel",
+    "croptopia:chocolate",
+    "#reforging:ingredients/culinary_salt"
+  ],
+  "result": {
+    "id": "croptopia:protein_bar",
+    "count": 3
+  }
+}

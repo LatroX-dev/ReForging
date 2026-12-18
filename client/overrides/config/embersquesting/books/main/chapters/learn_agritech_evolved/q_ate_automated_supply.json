@@ -1,0 +1,107 @@
+{
+  "title": "Prove the Supply Loop",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Make the machine farm support food or another renewable resource without starving itself.",
+    {
+      "type": "label",
+      "text": "Build and test",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Choose one useful crop and route the ATE planter harvest through a Silo or an output inventory into storage.",
+    "2. Run two batches while monitoring energy, fertilizer and free output slots. Keep a reserve before sending leftovers to the Composter.",
+    "3. Use part of the harvest in a cooking or crafting recipe. Check whether it needs raw or prepared ingredients, and keep food quality grades separate.",
+    "Self-check: My ATE farm supplied two useful batches with power, fertilizer and output space maintained.",
+    {
+      "type": "item",
+      "items": [
+        "agritechevolved:advanced_planter"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "agritechevolved:advanced_planter",
+  "x": 4.75,
+  "y": 4.07,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "My ATE farm supplied two useful batches with power, fertilizer and output space maintained."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_agritech_evolved/q_ate_advanced",
+      "learn_agritech_evolved/q_ate_silo",
+      "learn_agritech_evolved/q_ate_spreader"
+    ]
+  },
+  "routes": {
+    "learn_agritech_evolved/q_ate_advanced": {
+      "points": [
+        {
+          "x": 1.75,
+          "y": 4.85,
+          "in": [
+            -1.8,
+            0.0
+          ],
+          "out": [
+            1.8,
+            0.0
+          ]
+        }
+      ]
+    },
+    "learn_agritech_evolved/q_ate_silo": {
+      "points": [
+        {
+          "x": 1.75,
+          "y": 6.03,
+          "in": [
+            -1.8,
+            0.0
+          ],
+          "out": [
+            1.8,
+            0.0
+          ]
+        }
+      ]
+    }
+  },
+  "hints": [
+    {
+      "text": "When a planter stalls, check power, fertilizer and output space in that order. Reserve part of each harvest before composting the surplus, then test a second batch.",
+      "cost": 0
+    }
+  ],
+  "subtitle": "Make the machine farm support food or another renewable resource without."
+}

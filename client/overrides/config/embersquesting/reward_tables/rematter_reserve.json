@@ -1,0 +1,38 @@
+{
+  "id": "rematter_reserve",
+  "title": "ReMatter Lab Reserve",
+  "icon": "rematter:matrix_crystal",
+  "rolls": 1,
+  "options": [
+    {
+      "type": "item",
+      "item": "rematter:matrix_crystal",
+      "count": 4,
+      "weight": 3
+    },
+    {
+      "type": "item",
+      "item": "rematter:matter_cable",
+      "count": 16,
+      "weight": 3
+    },
+    {
+      "type": "item",
+      "item": "rematter:matter_cable_relay",
+      "count": 2,
+      "weight": 2
+    },
+    {
+      "type": "item",
+      "item": "rematter:netherite_sheath",
+      "count": 1,
+      "weight": 1
+    },
+    {
+      "type": "item",
+      "item": "rematter:primal_crystal",
+      "count": 1,
+      "weight": 1
+    }
+  ]
+}

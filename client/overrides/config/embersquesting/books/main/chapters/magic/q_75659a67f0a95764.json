@@ -1,0 +1,57 @@
+{
+  "title": "Thaumaturge: Prepare the Whole Infusion",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Reduce failed attempts by preparing the recipe and its supply before activation.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Check your research and infusion recipe for the central item, surrounding ingredients and required aspects.",
+    "2. Check every pedestal and source container, including the aspect of any vis crystals. Missing components spend essentia and destabilize the infusion; sparks point out problem blocks. Having the Matrix alone does not satisfy research or supply.",
+    "3. Try a modest recipe before committing rare materials. Keep this system separate from Hextale and Occultism requirements.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Self-check: I prepared and tested an infusion using its actual researched requirements."
+  ],
+  "icon": "thaumaturge:infusion_matrix",
+  "x": 4.75,
+  "y": -2.57,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "I prepared and tested an infusion using its actual researched requirements."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "magic/q_16e8fba44b1f8a77"
+    ]
+  },
+  "subtitle": "Reduce failed attempts by preparing the recipe and its supply before activation."
+}

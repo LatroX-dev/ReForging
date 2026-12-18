@@ -1,0 +1,49 @@
+{
+  "title": "High-Capacity Upgrades",
+  "description": [
+    "Boost capacity massively with **Storage Upgrades** (Copper → Iron → Gold → Diamond → Emerald/Netherite) and add **Void Upgrades** so farms never back up.",
+    {
+      "type": "item",
+      "items": [
+        "storagedrawers:diamond_storage_upgrade",
+        "functionalstorage:netherite_upgrade",
+        "functionalstorage:void_upgrade"
+      ],
+      "size": 20,
+      "align": "center"
+    }
+  ],
+  "icon": "storagedrawers:diamond_storage_upgrade",
+  "x": -0.5,
+  "y": 0.63,
+  "shape": "hexagon",
+  "size": 1.0,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "storagedrawers:diamond_storage_upgrade",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 4,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 45,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_drawers/05_sd_controller"
+    ]
+  },
+  "subtitle": "Boost capacity massively with **Storage Upgrades** (Copper → Iron → Gold →."
+}

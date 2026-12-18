@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABA",
+    "CSC",
+    "ABA"
+  ],
+  "key": {
+    "A": "rematter:matter_cell_64m",
+    "B": "rematter:optical_circuit",
+    "C": "rematter:network_interface",
+    "S": "rematter:spatial_anchor"
+  },
+  "result": {
+    "id": "kubejs:reforging_automation_keystone",
+    "count": 1
+  }
+}

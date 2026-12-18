@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ldlib2-ui>
+  <root id="eq_root" class="lx_journal" style="width: 96%; height: 94%">
+    <element id="eq_header">
+      <element id="lx_brand_mark"/>
+      <element id="lx_brand_text">
+        <label id="lx_brand_title">LATROX</label>
+        <label id="lx_brand_subtitle">REFORGING</label>
+        <label id="eq_book_title"/>
+      </element>
+      <element id="eq_header_space"/>
+      <text-field id="eq_search"/>
+      <button id="eq_emergency" text="embersquesting.ui.emergency"/>
+      <button id="eq_settings" text="embersquesting.ui.settings"/>
+      <button id="eq_edit" text="embersquesting.ui.edit"/>
+      <button id="eq_close" text="embersquesting.ui.close"/>
+    </element>
+    <element id="lx_navigation">
+      <element id="eq_book_tabs"/>
+      <element id="lx_navigation_space"/>
+      <label id="eq_header_total"/>
+    </element>
+    <element id="lx_chapter_header">
+      <label id="eq_title"/>
+      <label id="eq_header_count"/>
+      <element id="eq_progress"><element id="eq_progress_fill"/></element>
+      <element id="lx_status_space"/>
+    </element>
+    <element id="eq_body">
+      <element id="eq_sidebar">
+        <label id="lx_chapters_label">CHAPTERS</label>
+        <scroller-view id="eq_chapters"/>
+        <button id="eq_inbox_button" text="embersquesting.ui.inbox"/>
+        <button id="eq_new_chapter" text="embersquesting.ui.new_chapter"/>
+      </element>
+      <element id="eq_sidebar_edge" class="eq_edge">
+        <element class="eq_edge_line"/>
+        <button id="eq_sidebar_grip" class="eq_grip" text=""/>
+      </element>
+      <graph-view id="eq_graph"/>
+      <element id="eq_list_box"><scroller-view id="eq_list"><element id="eq_list_items"/></scroller-view></element>
+      <element id="eq_map_controls">
+        <button id="eq_undo" text="embersquesting.ui.undo"/>
+        <button id="eq_redo" text="embersquesting.ui.redo"/>
+        <button id="eq_map_fit" text="embersquesting.ui.map.fit"/>
+        <button id="eq_map_out" text="-"/><label id="eq_map_zoom"/><button id="eq_map_in" text="+"/>
+      </element>
+      <element id="eq_panel_edge" class="eq_edge">
+        <element class="eq_edge_line"/><button id="eq_panel_grip" class="eq_grip" text=""/>
+      </element>
+      <element id="eq_panel">
+        <element id="eq_panel_header"><label id="eq_panel_title"/><button id="eq_popup_close" text="embersquesting.ui.close_popup"/></element>
+        <scroller-view id="eq_panel_scroll">
+          <element id="eq_panel_desc"/>
+          <label id="eq_panel_tasks_title" class="eq_section"/><element id="eq_panel_tasks"/>
+          <label id="eq_panel_rewards_title" class="eq_section"/><element id="eq_panel_rewards"/>
+        </scroller-view>
+        <element id="eq_panel_actions">
+          <button id="eq_pin" text="embersquesting.ui.pin"/>
+          <button id="eq_accept" text="embersquesting.ui.accept"/>
+          <button id="eq_decline" text="embersquesting.ui.decline"/>
+          <button id="eq_abandon" text="embersquesting.ui.abandon"/>
+          <button id="eq_claim" text="embersquesting.ui.claim"/>
+        </element>
+      </element>
+    </element>
+    <element id="lx_footer">
+      <label id="lx_footer_left">Optional goals · Build your own way · Click any node for recipes &amp; 3D previews</label>
+      <element id="lx_footer_space"/>
+      <label id="lx_footer_right">Pin goals · Switch Map / 3D World · Claim rewards in Inbox</label>
+    </element>
+    <element id="eq_search_results"/>
+  </root>
+</ldlib2-ui>

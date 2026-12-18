@@ -1,0 +1,45 @@
+{
+  "title": "Separate and Store",
+  "icon": "thaumaturge:alembic",
+  "x": 7.0,
+  "y": 1.07,
+  "description": [
+    "Prepare an alembic and an empty jar. Follow one aspect from the smelter to the alembic and into storage, then reserve it for infusion."
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "thaumaturge:alembic",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "thaumaturge:jar_normal",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_thaumaturge/05_workbench"
+    ]
+  },
+  "subtitle": "Prepare an alembic and an empty jar.",
+  "shape": "diamond"
+}

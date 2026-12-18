@@ -1,0 +1,17 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "#c:crops/vanilla",
+    "croptopia:kumquat",
+    "croptopia:kumquat",
+    "croptopia:kumquat",
+    "croptopia:kumquat",
+    "minecraft:honey_bottle"
+  ],
+  "result": {
+    "id": "croptopia:candied_kumquats",
+    "count": 4
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "emi:info",
+  "stacks": [
+    "item:bakeries:eternal_baguette",
+    "item:bakeries:baguette"
+  ],
+  "text": [
+    "emi.info.reforging.bakeries_eternal_baguette.process"
+  ]
+}

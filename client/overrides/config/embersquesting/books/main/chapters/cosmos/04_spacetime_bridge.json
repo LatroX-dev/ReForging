@@ -1,0 +1,44 @@
+{
+  "title": "Space-Time & Sync Cores",
+  "description": [
+    "Forge a Space-Time Stable Frame or a NeoSync Sync Core to anchor cross-dimensional synchronization.",
+    "Both components power the Dimensional Tech and Orbital Convergence Cosmos Keystone recipes."
+  ],
+  "icon": "beyonddimensions:space_time_stable_frame",
+  "x": -0.5,
+  "y": -0.5,
+  "size": 0.95,
+  "shape": "diamond",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "beyonddimensions:space_time_stable_frame",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 25,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "cosmos/03_dimensional_nexus"
+    ]
+  },
+  "subtitle": "Forge a Space-Time Stable Frame or a NeoSync Sync Core to anchor."
+}

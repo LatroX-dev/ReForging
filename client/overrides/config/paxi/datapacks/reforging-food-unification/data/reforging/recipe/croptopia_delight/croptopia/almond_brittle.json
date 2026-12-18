@@ -1,0 +1,15 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "croptopia:butter",
+    "#reforging:ingredients/raw_almond",
+    "minecraft:sugar",
+    "minecraft:sugar"
+  ],
+  "result": {
+    "id": "croptopia:almond_brittle",
+    "count": 2
+  }
+}

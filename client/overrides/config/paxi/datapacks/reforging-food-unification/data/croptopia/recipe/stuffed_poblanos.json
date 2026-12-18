@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#croptopia:beef_replacements",
+    "#c:chile_peppers",
+    "#c:blackbeans",
+    "#c:corn",
+    "#c:cheeses",
+    "#reforging:ingredients/raw_rice",
+    "croptopia:cooking_pot"
+  ],
+  "result": {
+    "id": "croptopia:stuffed_poblanos"
+  }
+}

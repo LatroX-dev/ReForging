@@ -1,0 +1,13 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "croptopia:water_bottle",
+    "#reforging:ingredients/raw_soybean"
+  ],
+  "result": {
+    "id": "croptopia:tofu",
+    "count": 1
+  }
+}

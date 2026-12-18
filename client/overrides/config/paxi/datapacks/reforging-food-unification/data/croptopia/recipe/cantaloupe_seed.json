@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:cantaloupes"
+  ],
+  "result": {
+    "id": "croptopia:cantaloupe_seed"
+  }
+}

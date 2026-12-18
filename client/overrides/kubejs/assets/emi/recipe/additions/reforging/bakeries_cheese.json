@@ -1,0 +1,5 @@
+{
+  "type": "emi:info",
+  "stacks": ["item:bakeries:cheese_cube", "item:bakeries:milk_tank", "item:bakeries:cheese_tank"],
+  "text": ["emi.info.reforging.bakeries_cheese.process"]
+}

@@ -1,0 +1,71 @@
+{
+  "title": "Add a Cloche",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Improve a working planter with a reversible attachment.",
+    {
+      "type": "label",
+      "text": "Build and test",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Attach the ATE Cloche Dome by right-clicking the planter.",
+    "2. Compare its growth and yield with the same crop before attachment; fertilizer can still be used.",
+    "3. Shift-right-click with an empty hand removes the dome. It belongs on an ATE planter, not an AT2 Raised Bed.",
+    {
+      "type": "item",
+      "items": [
+        "agritechevolved:cloche_dome"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "recipe",
+      "recipe": "agritechevolved:cloche_dome",
+      "align": "center"
+    }
+  ],
+  "icon": "agritechevolved:cloche_dome",
+  "x": -2.25,
+  "y": -1.62,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "agritechevolved:cloche_dome",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 8,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_agritech_evolved/q_ate_first_growth"
+    ]
+  },
+  "subtitle": "Improve a working planter with a reversible attachment."
+}

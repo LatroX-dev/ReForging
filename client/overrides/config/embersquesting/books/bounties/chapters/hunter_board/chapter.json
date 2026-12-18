@@ -1,0 +1,502 @@
+{
+  "title": "Hunter's Board",
+  "icon": "kubejs:reforging_combat_keystone",
+  "order": 1,
+  "scope": "solo",
+  "visibility": "visible",
+  "celebration": false,
+  "bounty": {
+    "offers": 3,
+    "reset": "daily",
+    "time": "00:00",
+    "zone": "UTC"
+  },
+  "decorations": [
+    {
+      "x": -10.2,
+      "y": -7.1,
+      "width": 20.4,
+      "height": 2.4,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "image",
+        "texture": "reforging:textures/gui/board_hunter_banner.png",
+        "width": 512,
+        "height": 96,
+        "align": "center",
+        "opacity": 1.0
+      }
+    },
+    {
+      "x": -9.5,
+      "y": -6.68,
+      "width": 19.0,
+      "height": 0.72,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§lHUNTER'S BOARD",
+        "align": "center",
+        "scale": 1.1,
+        "shadow": false,
+        "color": "#F04E64"
+      }
+    },
+    {
+      "x": -9.5,
+      "y": -5.8,
+      "width": 19.0,
+      "height": 0.68,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Three combat hunts rotate daily at 00:00 UTC · Earn ReForging Coins & Combat XP",
+        "align": "center",
+        "scale": 0.76,
+        "shadow": false,
+        "color": "#B9C8CF"
+      }
+    },
+    {
+      "x": -9.15,
+      "y": -4.12,
+      "width": 5.32,
+      "height": 1.15,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "run_command",
+        "value": "reforgingcontracts hunter",
+        "permission": 0
+      },
+      "tooltip": [
+        "Open today's active combat hunts"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Open Today's Hunts",
+            "icon": "kubejs:reforging_combat_keystone",
+            "click": {
+              "action": "run_command",
+              "value": "reforgingcontracts hunter",
+              "permission": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": -2.98,
+      "y": -4.12,
+      "width": 5.11,
+      "height": 1.15,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "learn_rpg"
+      },
+      "tooltip": [
+        "Open the Combat Keystone Route"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Open Combat Route",
+            "icon": "kubejs:reforging_combat_keystone",
+            "click": {
+              "action": "open_chapter",
+              "value": "learn_rpg"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": 2.98,
+      "y": -4.12,
+      "width": 6.17,
+      "height": 1.15,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "supply_board"
+      },
+      "tooltip": [
+        "Open the Supply Board delivery contracts"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Switch to Supply Board",
+            "icon": "embersquesting:bounty_board",
+            "click": {
+              "action": "open_chapter",
+              "value": "supply_board"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": -10.2,
+      "y": -2.42,
+      "width": 20.4,
+      "height": 3.55,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "image",
+        "texture": "reforging:textures/gui/card_panel_amber.png",
+        "width": 512,
+        "height": 256,
+        "align": "center",
+        "opacity": 0.88
+      }
+    },
+    {
+      "x": -9.8,
+      "y": -2.23,
+      "width": 19.2,
+      "height": 0.52,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Silk Patrol",
+        "align": "left",
+        "scale": 0.8,
+        "shadow": false,
+        "color": "#F0B843"
+      }
+    },
+    {
+      "x": -8.97,
+      "y": 0.06,
+      "width": 3.35,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Zombie Sweep",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#E6DCE0"
+      }
+    },
+    {
+      "x": -5.33,
+      "y": 0.06,
+      "width": 3.35,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Bone Watch",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#E6DCE0"
+      }
+    },
+    {
+      "x": -1.68,
+      "y": 0.06,
+      "width": 3.35,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Silk Patrol",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#E6DCE0"
+      }
+    },
+    {
+      "x": 1.97,
+      "y": 0.06,
+      "width": 3.35,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Clear the Perimeter",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#E6DCE0"
+      }
+    },
+    {
+      "x": 5.62,
+      "y": 0.06,
+      "width": 3.35,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Coastal Drowned Sweep",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#E6DCE0"
+      }
+    },
+    {
+      "x": -10.2,
+      "y": 1.62,
+      "width": 20.4,
+      "height": 3.55,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "image",
+        "texture": "reforging:textures/gui/card_panel_crimson.png",
+        "width": 512,
+        "height": 256,
+        "align": "center",
+        "opacity": 0.88
+      }
+    },
+    {
+      "x": -9.8,
+      "y": 1.82,
+      "width": 19.2,
+      "height": 0.52,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Fortress Wither Watch",
+        "align": "left",
+        "scale": 0.8,
+        "shadow": false,
+        "color": "#F04E64"
+      }
+    },
+    {
+      "x": -8.97,
+      "y": 4.11,
+      "width": 3.35,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Fortress Detail",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#E6DCE0"
+      }
+    },
+    {
+      "x": -5.33,
+      "y": 4.11,
+      "width": 3.35,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Blackstone Watch",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#E6DCE0"
+      }
+    },
+    {
+      "x": -1.68,
+      "y": 4.11,
+      "width": 3.35,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Fortress Wither Watch",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#E6DCE0"
+      }
+    },
+    {
+      "x": 1.97,
+      "y": 4.11,
+      "width": 3.35,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Bastion Brute Strike",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#E6DCE0"
+      }
+    },
+    {
+      "x": 5.62,
+      "y": 4.11,
+      "width": 3.35,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Ender Stalkers",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#E6DCE0"
+      }
+    },
+    {
+      "x": -10.2,
+      "y": 5.67,
+      "width": 20.4,
+      "height": 3.55,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "image",
+        "texture": "reforging:textures/gui/card_panel_crimson.png",
+        "width": 512,
+        "height": 256,
+        "align": "center",
+        "opacity": 0.88
+      }
+    },
+    {
+      "x": -9.8,
+      "y": 5.87,
+      "width": 19.2,
+      "height": 0.52,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "End City Shulker Sweep",
+        "align": "left",
+        "scale": 0.8,
+        "shadow": false,
+        "color": "#FF788B"
+      }
+    },
+    {
+      "x": -8.97,
+      "y": 8.16,
+      "width": 3.35,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Witch Coven Cleanse",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#E6DCE0"
+      }
+    },
+    {
+      "x": -5.33,
+      "y": 8.16,
+      "width": 3.35,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Break the Illager Warband",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#E6DCE0"
+      }
+    },
+    {
+      "x": -1.68,
+      "y": 8.16,
+      "width": 3.35,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "End City Shulker Sweep",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#E6DCE0"
+      }
+    },
+    {
+      "x": 1.97,
+      "y": 8.16,
+      "width": 3.35,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Crown Contract",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#E6DCE0"
+      }
+    },
+    {
+      "x": 5.62,
+      "y": 8.16,
+      "width": 3.35,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Wither Apex Contract",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#E6DCE0"
+      }
+    },
+    {
+      "x": -5.5,
+      "y": 9.87,
+      "width": 11.0,
+      "height": 1.4,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "reputation",
+        "id": "hunter_guild"
+      }
+    }
+  ],
+  "book": "bounties"
+}

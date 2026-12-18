@@ -1,0 +1,463 @@
+{
+  "_comment": "One entry per animal, keyed by entity ID (e.g. \"minecraft:cow\"). New animals are added with their detected diet the first time they are seen. Every key inside an entry is optional: anything left out uses the value from animalweights.json. Example: \"minecraft:strider\": {\"diet\": \"NETHER\", \"maxWeight\": 4, \"weightGainChance\": 0.25}.",
+  "_comment_defaultWeight": "Weight this animal starts at. Whole number between minWeight and maxWeight.",
+  "_comment_diet": "What the animal needs nearby to gain weight, on top of light and open space. HERBIVORE: water and grazing ground. CARNIVORE: water. OMNIVORE: water or grazing ground. AQUATIC: water. NETHER: lava and nylium or netherrack (light is optional), and it only gains weight in the Nether unless netherAnimalsGainAnywhere is on. Leave it out to let the mod detect it. Possible inputs: HERBIVORE, CARNIVORE, OMNIVORE, AQUATIC, NETHER.",
+  "_comment_maxWeight": "Highest weight this animal can reach. Higher weight means more drops and XP. Whole number, at least minWeight + 1.",
+  "_comment_minWeight": "Lowest weight this animal can drop to. Whole number, 0 or higher.",
+  "_comment_sickThreshold": "At or below this weight the animal is sick: it gets a tint and particles, and cannot breed. Whole number.",
+  "_comment_weightGainChance": "Chance from 0.0 to 1.0 for this animal to gain weight when its habitat is good.",
+  "_comment_weightMinorLossChance": "Chance from 0.0 to 1.0 for this animal to lose weight when its habitat is poor.",
+  "_comment_weightSevereLossChance": "Chance from 0.0 to 1.0 for this animal to lose weight when its habitat is very poor.",
+  "_comment_weightTickIntervalTicks": "How often this animal's weight is rechecked, in game ticks. 20 ticks = 1 second. Minimum 20.",
+  "alexsmobs:alligator_snapping_turtle": {
+    "diet": "AQUATIC"
+  },
+  "alexsmobs:anaconda": {
+    "diet": "CARNIVORE"
+  },
+  "alexsmobs:anteater": {
+    "diet": "OMNIVORE"
+  },
+  "alexsmobs:bald_eagle": {
+    "diet": "CARNIVORE"
+  },
+  "alexsmobs:banana_slug": {
+    "diet": "HERBIVORE"
+  },
+  "alexsmobs:bison": {
+    "diet": "HERBIVORE"
+  },
+  "alexsmobs:blue_jay": {
+    "diet": "OMNIVORE"
+  },
+  "alexsmobs:cachalot_whale": {
+    "diet": "AQUATIC"
+  },
+  "alexsmobs:caiman": {
+    "diet": "CARNIVORE"
+  },
+  "alexsmobs:capuchin_monkey": {
+    "diet": "OMNIVORE"
+  },
+  "alexsmobs:crocodile": {
+    "diet": "CARNIVORE"
+  },
+  "alexsmobs:crow": {
+    "diet": "OMNIVORE"
+  },
+  "alexsmobs:elephant": {
+    "diet": "HERBIVORE"
+  },
+  "alexsmobs:emu": {
+    "diet": "OMNIVORE"
+  },
+  "alexsmobs:froststalker": {
+    "diet": "CARNIVORE"
+  },
+  "alexsmobs:gazelle": {
+    "diet": "HERBIVORE"
+  },
+  "alexsmobs:gelada_monkey": {
+    "diet": "HERBIVORE"
+  },
+  "alexsmobs:gorilla": {
+    "diet": "HERBIVORE"
+  },
+  "alexsmobs:grizzly_bear": {
+    "diet": "OMNIVORE"
+  },
+  "alexsmobs:hummingbird": {
+    "diet": "HERBIVORE"
+  },
+  "alexsmobs:jerboa": {
+    "diet": "HERBIVORE"
+  },
+  "alexsmobs:kangaroo": {
+    "diet": "HERBIVORE"
+  },
+  "alexsmobs:komodo_dragon": {
+    "diet": "CARNIVORE"
+  },
+  "alexsmobs:laviathan": {
+    "diet": "NETHER"
+  },
+  "alexsmobs:maned_wolf": {
+    "diet": "OMNIVORE"
+  },
+  "alexsmobs:mantis_shrimp": {
+    "diet": "AQUATIC"
+  },
+  "alexsmobs:mimic_octopus": {
+    "diet": "AQUATIC"
+  },
+  "alexsmobs:moose": {
+    "diet": "HERBIVORE"
+  },
+  "alexsmobs:mudskipper": {
+    "diet": "AQUATIC"
+  },
+  "alexsmobs:orca": {
+    "diet": "AQUATIC"
+  },
+  "alexsmobs:platypus": {
+    "diet": "OMNIVORE"
+  },
+  "alexsmobs:potoo": {
+    "diet": "OMNIVORE"
+  },
+  "alexsmobs:raccoon": {
+    "diet": "OMNIVORE"
+  },
+  "alexsmobs:rain_frog": {
+    "diet": "OMNIVORE"
+  },
+  "alexsmobs:rattlesnake": {
+    "diet": "CARNIVORE"
+  },
+  "alexsmobs:rhinoceros": {
+    "diet": "HERBIVORE"
+  },
+  "alexsmobs:roadrunner": {
+    "diet": "OMNIVORE"
+  },
+  "alexsmobs:seagull": {
+    "diet": "OMNIVORE"
+  },
+  "alexsmobs:seal": {
+    "diet": "AQUATIC"
+  },
+  "alexsmobs:shoebill": {
+    "diet": "CARNIVORE"
+  },
+  "alexsmobs:skunk": {
+    "diet": "OMNIVORE"
+  },
+  "alexsmobs:snow_leopard": {
+    "diet": "CARNIVORE"
+  },
+  "alexsmobs:spectre": {
+    "diet": "OMNIVORE"
+  },
+  "alexsmobs:sugar_glider": {
+    "diet": "OMNIVORE"
+  },
+  "alexsmobs:sunbird": {
+    "diet": "OMNIVORE"
+  },
+  "alexsmobs:tarantula_hawk": {
+    "diet": "CARNIVORE"
+  },
+  "alexsmobs:tasmanian_devil": {
+    "diet": "CARNIVORE"
+  },
+  "alexsmobs:terrapin": {
+    "diet": "AQUATIC"
+  },
+  "alexsmobs:tiger": {
+    "diet": "CARNIVORE"
+  },
+  "alexsmobs:toucan": {
+    "diet": "HERBIVORE"
+  },
+  "alexsmobs:tusklin": {
+    "diet": "NETHER"
+  },
+  "alexsmobs:warped_toad": {
+    "diet": "NETHER"
+  },
+  "animalgarden_capybara:capybara": {
+    "diet": "HERBIVORE"
+  },
+  "animalgarden_fennecfox:fennecfox": {
+    "diet": "OMNIVORE"
+  },
+  "animalgarden_hippopotamus:hippopotamus": {
+    "diet": "HERBIVORE"
+  },
+  "animalgarden_northerncardinal:northerncardinal": {
+    "diet": "HERBIVORE"
+  },
+  "animalgarden_porcupine:porcupine": {
+    "diet": "HERBIVORE"
+  },
+  "animalgarden_redpanda:himalayan_redpanda": {
+    "diet": "HERBIVORE"
+  },
+  "animalgarden_redpanda:redpanda": {
+    "diet": "HERBIVORE"
+  },
+  "animalgarden_spottedhyena:spottedhyena": {
+    "diet": "CARNIVORE"
+  },
+  "aquaculture:arrau_turtle": {
+    "diet": "AQUATIC"
+  },
+  "aquaculture:box_turtle": {
+    "diet": "OMNIVORE"
+  },
+  "aquaculture:starshell_turtle": {
+    "diet": "AQUATIC"
+  },
+  "ecologics:camel": {
+    "diet": "HERBIVORE"
+  },
+  "ecologics:coconut_crab": {
+    "diet": "AQUATIC"
+  },
+  "ecologics:penguin": {
+    "diet": "AQUATIC"
+  },
+  "ecologics:squirrel": {
+    "diet": "HERBIVORE"
+  },
+  "embers_of_extinction:dodo": {
+    "diet": "HERBIVORE"
+  },
+  "embers_of_extinction:therizinosaurus": {
+    "diet": "HERBIVORE"
+  },
+  "embers_of_extinction:thylacine": {
+    "diet": "CARNIVORE"
+  },
+  "friendsandfoes:crab": {
+    "diet": "AQUATIC"
+  },
+  "friendsandfoes:mauler": {
+    "diet": "CARNIVORE"
+  },
+  "friendsandfoes:moobloom": {
+    "diet": "HERBIVORE"
+  },
+  "friendsandfoes:penguin": {
+    "diet": "AQUATIC"
+  },
+  "hybrid_birds:albatross": {
+    "diet": "AQUATIC"
+  },
+  "hybrid_birds:duck": {
+    "diet": "OMNIVORE"
+  },
+  "hybrid_birds:goose": {
+    "diet": "OMNIVORE"
+  },
+  "hybrid_birds:guinea_fowl": {
+    "diet": "HERBIVORE"
+  },
+  "hybrid_birds:peacock": {
+    "diet": "HERBIVORE"
+  },
+  "hybrid_birds:pelican": {
+    "diet": "AQUATIC"
+  },
+  "hybrid_birds:puffin": {
+    "diet": "AQUATIC"
+  },
+  "hybrid_birds:rooster": {
+    "diet": "HERBIVORE"
+  },
+  "hybrid_birds:seagull": {
+    "diet": "AQUATIC"
+  },
+  "hybrid_birds:swan": {
+    "diet": "OMNIVORE"
+  },
+  "hybrid_birds:turkey": {
+    "diet": "HERBIVORE"
+  },
+  "jagmkiwis:kiwi": {
+    "diet": "OMNIVORE"
+  },
+  "livingthings:crab": {
+    "diet": "AQUATIC"
+  },
+  "livingthings:elephant": {
+    "diet": "HERBIVORE"
+  },
+  "livingthings:flamingo": {
+    "diet": "OMNIVORE"
+  },
+  "livingthings:giraffe": {
+    "diet": "HERBIVORE"
+  },
+  "livingthings:koala": {
+    "diet": "HERBIVORE"
+  },
+  "livingthings:lion": {
+    "diet": "CARNIVORE"
+  },
+  "livingthings:monkey": {
+    "diet": "HERBIVORE"
+  },
+  "livingthings:ostrich": {
+    "diet": "HERBIVORE"
+  },
+  "livingthings:owl": {
+    "diet": "CARNIVORE"
+  },
+  "livingthings:peacock": {
+    "diet": "HERBIVORE"
+  },
+  "livingthings:penguin": {
+    "diet": "AQUATIC"
+  },
+  "livingthings:raccoon": {
+    "diet": "OMNIVORE"
+  },
+  "livingthings:shroomie": {
+    "diet": "HERBIVORE"
+  },
+  "livingthings:snail": {
+    "diet": "HERBIVORE"
+  },
+  "minecraft:armadillo": {
+    "diet": "OMNIVORE"
+  },
+  "minecraft:axolotl": {
+    "diet": "AQUATIC"
+  },
+  "minecraft:bee": {
+    "diet": "OMNIVORE"
+  },
+  "minecraft:camel": {
+    "diet": "HERBIVORE"
+  },
+  "minecraft:camel_husk": {
+    "diet": "OMNIVORE"
+  },
+  "minecraft:cat": {
+    "diet": "CARNIVORE"
+  },
+  "minecraft:chicken": {
+    "diet": "OMNIVORE"
+  },
+  "minecraft:cow": {
+    "diet": "HERBIVORE"
+  },
+  "minecraft:donkey": {
+    "diet": "HERBIVORE"
+  },
+  "minecraft:fox": {
+    "diet": "OMNIVORE"
+  },
+  "minecraft:frog": {
+    "diet": "CARNIVORE"
+  },
+  "minecraft:goat": {
+    "diet": "HERBIVORE"
+  },
+  "minecraft:hoglin": {
+    "diet": "NETHER"
+  },
+  "minecraft:horse": {
+    "diet": "HERBIVORE"
+  },
+  "minecraft:llama": {
+    "diet": "HERBIVORE"
+  },
+  "minecraft:mooshroom": {
+    "diet": "HERBIVORE"
+  },
+  "minecraft:mule": {
+    "diet": "HERBIVORE"
+  },
+  "minecraft:nautilus": {
+    "diet": "AQUATIC"
+  },
+  "minecraft:ocelot": {
+    "diet": "CARNIVORE"
+  },
+  "minecraft:panda": {
+    "diet": "OMNIVORE"
+  },
+  "minecraft:parrot": {
+    "diet": "HERBIVORE"
+  },
+  "minecraft:pig": {
+    "diet": "HERBIVORE"
+  },
+  "minecraft:polar_bear": {
+    "diet": "CARNIVORE"
+  },
+  "minecraft:rabbit": {
+    "diet": "HERBIVORE"
+  },
+  "minecraft:sheep": {
+    "diet": "HERBIVORE"
+  },
+  "minecraft:skeleton_horse": {
+    "diet": "OMNIVORE"
+  },
+  "minecraft:sniffer": {
+    "diet": "OMNIVORE"
+  },
+  "minecraft:strider": {
+    "diet": "NETHER"
+  },
+  "minecraft:trader_llama": {
+    "diet": "HERBIVORE"
+  },
+  "minecraft:turtle": {
+    "diet": "OMNIVORE"
+  },
+  "minecraft:wolf": {
+    "diet": "CARNIVORE"
+  },
+  "minecraft:zombie_horse": {
+    "diet": "CARNIVORE"
+  },
+  "minecraft:zombie_nautilus": {
+    "diet": "OMNIVORE"
+  },
+  "sophisticated_wolves:sophisticated_wolf": {
+    "diet": "CARNIVORE"
+  },
+  "vibrantparrots:parrot": "HERBIVORE",
+  "wildcreatures:bear": {
+    "diet": "OMNIVORE"
+  },
+  "wildcreatures:beaver": {
+    "diet": "HERBIVORE"
+  },
+  "wildcreatures:crab": {
+    "diet": "AQUATIC"
+  },
+  "wildcreatures:crocodile": {
+    "diet": "CARNIVORE"
+  },
+  "wildcreatures:deer": {
+    "diet": "HERBIVORE"
+  },
+  "wildcreatures:duck": {
+    "diet": "OMNIVORE"
+  },
+  "wildcreatures:eagle": {
+    "diet": "CARNIVORE"
+  },
+  "wildcreatures:flamingo": {
+    "diet": "OMNIVORE"
+  },
+  "wildcreatures:gorilla": {
+    "diet": "HERBIVORE"
+  },
+  "wildcreatures:meerkat": {
+    "diet": "OMNIVORE"
+  },
+  "wildcreatures:orca": {
+    "diet": "AQUATIC"
+  },
+  "wildcreatures:otter": {
+    "diet": "AQUATIC"
+  },
+  "wildcreatures:owl": {
+    "diet": "CARNIVORE"
+  },
+  "wildcreatures:panther": {
+    "diet": "CARNIVORE"
+  },
+  "wildcreatures:raccoon": {
+    "diet": "OMNIVORE"
+  },
+  "wildcreatures:wild_boar": {
+    "diet": "OMNIVORE"
+  }
+}

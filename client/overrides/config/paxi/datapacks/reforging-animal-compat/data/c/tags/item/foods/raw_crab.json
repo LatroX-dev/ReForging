@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "wildcreatures:raw_crab_meat",
+      "required": false
+    },
+    {
+      "id": "livingthings:crab",
+      "required": false
+    },
+    {
+      "id": "ecologics:crab_meat",
+      "required": false
+    }
+  ]
+}

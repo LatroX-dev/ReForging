@@ -1,0 +1,52 @@
+{
+  "title": "Enderic Materials",
+  "description": [
+    "Processing an Ender Pearl in the Fragment Forge yields twelve Enderic Compound. Compare this with the Pulverizer recipe before choosing how to process your pearls.",
+    "Enderic Compound appears in advanced machine construction and Dubious Containers. Keep a reserve for the machines that expand production instead of turning every pearl into a finished component.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "oritech:enderic_compound"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "oritech:enderic_compound",
+  "x": 5.12,
+  "y": -0.5,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 12,
+      "mode": "detect",
+      "item": "oritech:enderic_compound"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_oritech/q_7153ecebaff34960"
+    ]
+  },
+  "subtitle": "Processing an Ender Pearl in the Fragment Forge yields twelve Enderic Compound."
+}

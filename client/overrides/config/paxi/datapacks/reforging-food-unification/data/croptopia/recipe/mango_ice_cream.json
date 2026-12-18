@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:mangos",
+    "minecraft:sugar",
+    "minecraft:egg",
+    "#c:milks",
+    "croptopia:cooking_pot"
+  ],
+  "result": {
+    "id": "croptopia:mango_ice_cream"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "title": "Improve the Growing Medium",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Upgrade soil while respecting the crop recipe's supported soil list.",
+    {
+      "type": "label",
+      "text": "Build and test",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Compact Biomass, then use it to make Mulch.",
+    "2. Combine Mulch with a hoe through its crafting recipe, or till it inside a planter, to make Infused Farmland.",
+    "3. Check the crop recipe again before swapping soil. A better growth modifier does not override every crop's soil requirement.",
+    {
+      "type": "item",
+      "items": [
+        "agritechevolved:infused_farmland"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "recipe",
+      "recipe": "agritechevolved:compacted_biomass",
+      "align": "center"
+    },
+    {
+      "type": "recipe",
+      "recipe": "agritechevolved:mulch",
+      "align": "center"
+    }
+  ],
+  "icon": "agritechevolved:infused_farmland",
+  "x": 4.75,
+  "y": -5.07,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "agritechevolved:infused_farmland",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 8,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_agritech_evolved/q_ate_biomass"
+    ]
+  },
+  "subtitle": "Upgrade soil while respecting the crop recipe's supported soil list."
+}

@@ -1,0 +1,84 @@
+{
+  "title": "Genetics & Electrophoresis Lab",
+  "subtitle": "Set up the Genetic Dissolver and Electrophoresis Machine to isolate DNA.",
+  "icon": "embers_of_extinction:genetic_dissolver",
+  "x": 3.25,
+  "y": -2.1,
+  "size": 1.0,
+  "shape": "octagon",
+  "deps": {
+    "all": [
+      "learn_wildlife_expedition/03_fossil_recovery"
+    ]
+  },
+  "description": [
+    "Dissolve fossils and run gel trays through your Electrophoresis Machine to sequence clean prehistoric DNA.",
+    {
+      "type": "recipe",
+      "recipe": "embers_of_extinction:genetic_dissolver_recipe",
+      "align": "center"
+    },
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "PDEG"
+        ]
+      ],
+      "key": {
+        "P": "embers_of_extinction:pulp_processor",
+        "D": "embers_of_extinction:genetic_dissolver",
+        "E": "embers_of_extinction:electrophoresis_machine",
+        "G": "embers_of_extinction:genesis_chamber"
+      },
+      "slice": "off",
+      "height": 148,
+      "yaw": -135,
+      "pitch": 26,
+      "interactive": true,
+      "controls": true,
+      "world_preview": true,
+      "materials": true,
+      "frame": true,
+      "loop": false,
+      "steps": [
+        {
+          "ticks": 55,
+          "caption": "Arrange Pulp Processor, Genetic Dissolver, Electrophoresis Machine, and Genesis Chamber in sequence."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "embers_of_extinction:genetic_dissolver",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "embers_of_extinction:electrophoresis_machine",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 25,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 3,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

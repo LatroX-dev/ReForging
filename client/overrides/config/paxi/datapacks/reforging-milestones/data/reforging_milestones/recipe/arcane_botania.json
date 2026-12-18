@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABC",
+    "DSD",
+    "CBA"
+  ],
+  "key": {
+    "A": "botania:gaia_ingot",
+    "B": "botania:terrasteel_block",
+    "C": "botania:natura_pylon",
+    "D": "botania:manasteel_ingot",
+    "S": "botania:gaia_pylon"
+  },
+  "result": {
+    "id": "kubejs:reforging_arcane_keystone",
+    "count": 1
+  }
+}

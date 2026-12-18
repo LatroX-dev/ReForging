@@ -1,0 +1,88 @@
+{
+  "id": "shop_gear",
+  "title": "Gear & Tools",
+  "icon": "sophisticatedbackpacks:iron_backpack",
+  "order": 1,
+  "scope": "solo",
+  "book": "rewards",
+  "group": "",
+  "visibility": "visible",
+  "shop": {
+    "entries": [
+      {
+        "item": "sophisticatedbackpacks:iron_backpack",
+        "count": 1,
+        "price": 18,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false
+      },
+      {
+        "item": "sophisticatedbackpacks:magnet_upgrade",
+        "count": 1,
+        "price": 12,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false
+      },
+      {
+        "item": "sophisticatedbackpacks:stack_upgrade_tier_1",
+        "count": 1,
+        "price": 18,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false
+      },
+      {
+        "item": "sophisticatedbackpacks:feeding_upgrade",
+        "count": 1,
+        "price": 12,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false
+      },
+      {
+        "item": "sophisticatedbackpacks:deposit_upgrade",
+        "count": 1,
+        "price": 10,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false
+      },
+      {
+        "item": "sophisticatedbackpacks:jukebox_upgrade",
+        "count": 1,
+        "price": 12,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false
+      },
+      {
+        "item": "lightingwand:wand",
+        "count": 1,
+        "price": 14,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false
+      },
+      {
+        "item": "refurbished_furniture:lime_lamp",
+        "count": 4,
+        "price": 8,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false
+      },
+      {
+        "item": "toolpouch:tool_pouch",
+        "count": 1,
+        "price": 12,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false,
+        "cooldown": 24000,
+        "amount_before_cooldown": 1
+      }
+    ]
+  }
+}

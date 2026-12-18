@@ -1,0 +1,62 @@
+{
+  "title": "Ender Library & Spawner Mastery",
+  "subtitle": "Upgrade to the Library of Alexandria and tune silk-touched Mob Spawners.",
+  "icon": "apothic_enchanting:ender_library",
+  "x": 7.0,
+  "y": -0.5,
+  "size": 1.25,
+  "shape": "star",
+  "deps": {
+    "all": [
+      "learn_apothic/05_tomes_and_extraction"
+    ]
+  },
+  "description": [
+    "With Apothic Spawners, Silk Touch picks up dungeon spawners and EMI shows every modifier item (Sugar for speed, Clock for delay, Comparator for redstone control, Chorus Fruit for No-AI).",
+    {
+      "type": "callout",
+      "kind": "tip",
+      "title": "Spawner Modifiers in EMI",
+      "text": "Search 'Spawner' in EMI to view every Apothic Spawners upgrade and inverse recipe."
+    },
+    {
+      "type": "recipe",
+      "recipe": "apothic_enchanting:infusion/ender_library",
+      "align": "center"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "apothic_enchanting:ender_library",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 45,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 6,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "table",
+      "table": "arcane_relics",
+      "mode": "random",
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true,
+  "obtainable": true
+}

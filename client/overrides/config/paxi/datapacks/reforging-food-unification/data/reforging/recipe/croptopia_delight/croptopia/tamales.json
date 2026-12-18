@@ -1,0 +1,17 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "#reforging:ingredients/raw_onion",
+    "#c:crops/chile_pepper",
+    "croptopia:flour",
+    "#reforging:ingredients/culinary_salt",
+    "croptopia:corn_husk",
+    "minecraft:chicken"
+  ],
+  "result": {
+    "id": "croptopia:tamales",
+    "count": 1
+  }
+}

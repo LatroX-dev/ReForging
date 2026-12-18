@@ -1,0 +1,49 @@
+{
+  "title": "Azure Crystal Mastery",
+  "description": [
+    "Forge the high-tier Azure Crystal Rod and equip advanced hooks like the Shiny Hook or Amethyst Hook to reel in the rarest catches across dimensions.",
+    {
+      "type": "item",
+      "items": [
+        "starcatcher:azure_crystal_rod",
+        "starcatcher:amethyst_hook",
+        "starcatcher:glowing_bobber"
+      ],
+      "size": 20,
+      "align": "center"
+    }
+  ],
+  "icon": "starcatcher:azure_crystal_rod",
+  "x": 3.1,
+  "y": -2.04,
+  "shape": "pentagon",
+  "size": 1.0,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "starcatcher:azure_crystal_rod",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 60,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_fishing/03_specialized_rods"
+    ]
+  },
+  "subtitle": "Forge the high-tier Azure Crystal Rod and equip advanced hooks like the Shiny."
+}

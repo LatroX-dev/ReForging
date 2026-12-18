@@ -1,0 +1,33 @@
+{
+  "pack": {
+    "description": "ReForging: native item definitions and invisible light model",
+    "min_format": [
+      84,
+      0
+    ],
+    "max_format": [
+      84,
+      0
+    ]
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "^torchmaster$",
+        "path": "^(?:blockstates/invisible_light\\.json)$"
+      },
+      {
+        "namespace": "^enderio$",
+        "path": "^(?:models/block/athena/basic_capacitor_bank_part\\.json|models/block/athena/advanced_capacitor_bank_part\\.json|models/block/athena/vibrant_capacitor_bank_part\\.json|models/block/basic_capacitor_bank\\.json|models/block/advanced_capacitor_bank\\.json|models/block/vibrant_capacitor_bank\\.json|models/item/basic_capacitor_bank\\.json|models/item/advanced_capacitor_bank\\.json|models/item/vibrant_capacitor_bank\\.json|models/block/io_overlay\\.json|models/item/conduit\\.json)$"
+      },
+      {
+        "namespace": "^ftblibrary$",
+        "path": "^(?:textures/faces/alexsmobs/crow\\.invisible|textures/faces/alexsmobs/hummingbird\\.invisible)$"
+      },
+      {
+        "namespace": "ftblibrary",
+        "path": "^textures/faces/(alexsmobs/(bone_serpent_part|fly|centipede_body|centipede_tail|leafcutter_ant|blobfish|cockroach|lobster)|artifacts/mimic)\\.invisible$"
+      }
+    ]
+  }
+}

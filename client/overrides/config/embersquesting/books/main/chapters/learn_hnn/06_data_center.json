@@ -1,0 +1,55 @@
+{
+  "title": "Scaled Neural Data Center",
+  "description": [
+    "Scale up to a **Data Center** with **Data Center I/O Ports** and **Fabrication Directives** to coordinate multi-model mob production straight into your AE2 or Refined Storage network.",
+    {
+      "type": "item",
+      "items": [
+        "hostilenetworks:data_center",
+        "hostilenetworks:data_center_io_port",
+        "hostilenetworks:fab_directive"
+      ],
+      "size": 20,
+      "align": "center"
+    }
+  ],
+  "icon": "hostilenetworks:data_center",
+  "x": -4.25,
+  "y": 1.07,
+  "shape": "star",
+  "size": 1.25,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "hostilenetworks:data_center",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "hostilenetworks:fab_directive",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 7,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 85,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_hnn/05_nether_end_predictions"
+    ]
+  },
+  "progression": "free",
+  "subtitle": "Scale up to a **Data Center** with **Data Center I/O Ports**."
+}

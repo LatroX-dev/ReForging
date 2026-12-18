@@ -1,0 +1,15 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "#reforging:ingredients/raw_rice",
+    "#reforging:ingredients/raw_onion",
+    "minecraft:seagrass",
+    "#reforging:ingredients/raw_tuna"
+  ],
+  "result": {
+    "id": "croptopia:tuna_roll",
+    "count": 2
+  }
+}

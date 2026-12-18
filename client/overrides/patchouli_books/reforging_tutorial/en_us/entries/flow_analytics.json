@@ -1,0 +1,58 @@
+{
+  "name": "Resource Flows",
+  "category": "patchouli:technik",
+  "icon": "appliedflowanalytics:flow_terminal",
+  "sortnum": 21,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "anchor": "start",
+      "title": "Measure the Factory",
+      "text": "Flow analytics shows what enters and leaves your network. Positive net flow builds reserves; negative flow uses them up.$(br2)Choose the RS or ME version. Open $(bold)Flow Analytics$() lessons with $(k:key.embersquesting.open).$(br2)$(c:/reforgingquests learn_ae2)$(bold)$(underline)[ Open Flow Analytics quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "refined",
+      "title": "RS: Flow Grid",
+      "text": "Connect the grid to your RS network and inspect a resource. Compare inflow, outflow and net over the same time window. Let the factory run before judging its average rate.",
+      "recipe": "refinedflowanalytics:flow_grid"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "applied",
+      "title": "ME: Flow Terminal",
+      "text": "Add the terminal to a working ME network. Follow a frequently used material through production and crafting. A full store can hide a slow production line; the trend reveals it.",
+      "recipe": "appliedflowanalytics:flow_terminal"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "monitors",
+      "title": "Factory Status",
+      "text": "A Flow Monitor displays a selected resource in the world. Use the RS or ME version for the matching network. Start with a useful material rather than covering every wall with displays.",
+      "recipe": "refinedflowanalytics:flow_monitor"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "monitors_more",
+      "recipe": "appliedflowanalytics:flow_monitor"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "redstone",
+      "title": "React to the Flow",
+      "text": "Use a Flow Detector or Flow Level Emitter for redstone control. Select the resource, flow direction and threshold.",
+      "recipe": "refinedflowanalytics:flow_detector"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "redstone_more",
+      "recipe": "appliedflowanalytics:flow_level_emitter"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "experiment",
+      "title": "Read the Trend",
+      "text": "Watch a material while producing it and while crafting something that uses it.$(br2)Use the trend to decide whether you need more inputs, faster machines or more output capacity."
+    }
+  ]
+}

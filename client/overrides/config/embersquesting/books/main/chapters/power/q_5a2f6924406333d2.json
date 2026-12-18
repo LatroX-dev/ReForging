@@ -1,0 +1,37 @@
+{
+  "title": "Power Under Load",
+  "description": [
+    "Run several machines together and watch your buffer. Find the bottleneck if it empties: generation, cable transfer or machine demand. Improve one weak point and test the same workload again.",
+    "Using an Applied Generators Singularity Generator? Budget for its current output and charge use under load. Supplying an adjacent block spends charge too; watch the generator's remaining energy while the machines run."
+  ],
+  "icon": "minecraft:redstone",
+  "x": 3.3,
+  "y": 2.9,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "I checked and improved my power supply under load"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 15,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "power/q_0910083e9c18abaa",
+      "power/q_54c3f50d553e3000"
+    ]
+  },
+  "subtitle": "Run several machines together and watch your buffer."
+}

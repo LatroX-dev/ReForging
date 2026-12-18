@@ -1,0 +1,49 @@
+{
+  "title": "Multi-Network XNet Routers",
+  "subtitle": "Link separate machine rooms over local or wireless XNet Routers.",
+  "icon": "xnet:router",
+  "x": 3.25,
+  "y": -0.5,
+  "size": 0.95,
+  "shape": "hexagon",
+  "deps": {
+    "all": [
+      "learn_integrated_xnet/03_integrated_tunnels",
+      "learn_integrated_xnet/04_xnet_controller"
+    ]
+  },
+  "description": [
+    "When a room needs more than 8 channels, connect multiple XNet Controllers through a Router—or bridge buildings with a Wireless Router and Antenna.",
+    {
+      "type": "recipe",
+      "recipe": "xnet:router",
+      "align": "center"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "xnet:router",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 25,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 3,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

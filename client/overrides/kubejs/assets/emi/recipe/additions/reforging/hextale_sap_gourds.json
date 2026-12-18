@@ -1,0 +1,11 @@
+{
+  "type": "emi:info",
+  "stacks": [
+    "item:hextale:sap_gourd",
+    "item:hextale:sap_gourd_seeds"
+  ],
+  "text": [
+    "emi.info.reforging.hextale_sap_gourds.grow",
+    "emi.info.reforging.hextale_sap_gourds.harvest"
+  ]
+}

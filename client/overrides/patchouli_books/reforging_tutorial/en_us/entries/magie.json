@@ -1,0 +1,58 @@
+{
+  "name": "Another Path",
+  "category": "patchouli:welt",
+  "icon": "minecraft:textures/item/amethyst_shard.png",
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Botania Revived, Thaumaturge, Occultism and Forbidden & Arcanus offer botanical mana automation, research, rituals and magical crafting. Use the Lexica Botania for Botania, the Thaumonomicon for Thaumaturge and the Dictionary of Spirits for Occultism.$(br2)For essence handling and crystal-powered machinery, see $(l:hextale)Hextale$(/l).$(br2)$(c:/reforgingquests learn_occultism)$(bold)$(underline)[ Open Occultism quests ]$(/c)$()$(br)$(c:/reforgingquests learn_forbidden)$(bold)$(underline)[ Open Forbidden & Arcanus quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "botania_revived",
+      "title": "Botania & AE2 Mana",
+      "item": "botania:lexicon",
+      "text": "Gather Mystical Flowers in new chunks (or grow them anywhere with Floral Fertilizer), craft the Lexica Botania (supported in the Eccentric Tome), and build Petal Apothecary, Mana Spreader, and Mana Pool setups.$(br2)Connect your botanical factory to Applied Energistics 2 with Applied Botanical Machinery for digital mana storage and automated botanical processing.$(br2)$(c:/reforgingquests learn_botania)$(bold)$(underline)[ Open Botania & ABM quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "arcane_workshop",
+      "title": "Build an Arcane Base",
+      "text": "Choose a magic system and prepare its research, ritual structure and ingredients.$(br2)The Arcane Keystone now offers seven routes across Occultism, Forbidden & Arcanus, Thaumaturge, Botania Revived, $(l:hextale)HexTale$(/l), and combined traditions. Check EMI or the Magic chapter to choose your route."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "matrix_arcane_routes",
+      "title": "Arcane: Two Traditions",
+      "recipe": "reforging_milestones:arcane_occultism",
+      "text": "Follow either tradition's research and rituals to prepare the listed components.",
+      "recipe2": "reforging_milestones:arcane_forbidden"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "matrix_arcane_mixed",
+      "title": "Arcane: Convergence",
+      "recipe": "reforging_milestones:arcane_convergence",
+      "text": "This alternative combines components from both traditions."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "crimson_encounters",
+      "title": "Crimson Encounters",
+      "text": "Crimson ranger patrols can appear in the Overworld from day five, including in existing worlds. A captain can open a portal when it spots you and drops a map to an eldritch obelisk.$(br2)New terrain no longer generates wild lesser portals. Existing portals remain. Approach patrols and old encounters prepared."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "crimson_portals",
+      "title": "Contain the Threat",
+      "text": "Lesser portals and ritual altars activate when you approach. On Normal difficulty, a lesser portal keeps at most two cultists active; an altar begins with two ritualists and allows three guards.$(br2)Existing encounters may retain their saved state. Prepare equipment and an escape route before entering their activation area."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "thaumaturge_tools",
+      "title": "Equip Your Research",
+      "text": "The Thaumonomicon includes armor trims and thaumium, mirror and void shields. Read their different benefits before choosing protection.$(br2)Use the Thaumometer to inspect crucibles, jars and other containers. For automated item transport, hoppers and pipes can feed a Magic Mirror; check that its destination can receive the items."
+    }
+  ]
+}

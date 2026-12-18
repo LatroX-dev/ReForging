@@ -1,0 +1,45 @@
+{
+  "title": "Ferment the Seasoning",
+  "icon": "sushigocrafting:soy_sauce",
+  "x": -0.5,
+  "y": 1.07,
+  "description": [
+    "Start a batch of soy sauce in the fermentation barrel and collect the finished seasoning.",
+    {
+      "type": "callout",
+      "kind": "tip",
+      "title": "A measured batch",
+      "text": "The soy recipe pairs a soybean with 250 mB of water. Set it fermenting while you prepare the next roll."
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "sushigocrafting:soy_sauce",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_sushi/04_roll"
+    ]
+  },
+  "subtitle": "Start a batch of soy sauce in the fermentation barrel and collect.",
+  "shape": "heart"
+}

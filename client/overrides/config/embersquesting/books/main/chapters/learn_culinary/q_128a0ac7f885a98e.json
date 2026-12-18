@@ -1,0 +1,83 @@
+{
+  "title": "A Proper Hot Meal",
+  "description": [
+    "Cook two Vegetable Soups. Use EMI for the current recipe and check the food tooltip. The bowls and ingredients remain useful as the kitchen grows.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "farmersdelight:vegetable_soup"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "farmersdelight:vegetable_soup",
+  "x": 4.67,
+  "y": -2.0,
+  "size": 0.88,
+  "shape": "heart",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "farmersdelight:vegetable_soup"
+    },
+    {
+      "type": "eat",
+      "tag": "c:foods",
+      "count": 3,
+      "optional": true,
+      "title": "Enjoy 3 hot meals from your kitchen"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 12,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 2
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_culinary/q_38b4e80213a40e78",
+      "learn_culinary/q_b439fbb1de4357f3"
+    ]
+  },
+  "subtitle": "Cook two Vegetable Soups.",
+  "routes": {
+    "learn_culinary/q_38b4e80213a40e78": {
+      "points": [
+        {
+          "x": 1.72,
+          "y": -2.75,
+          "in": [
+            -1.85,
+            0.0
+          ],
+          "out": [
+            1.85,
+            0.0
+          ]
+        }
+      ]
+    }
+  }
+}

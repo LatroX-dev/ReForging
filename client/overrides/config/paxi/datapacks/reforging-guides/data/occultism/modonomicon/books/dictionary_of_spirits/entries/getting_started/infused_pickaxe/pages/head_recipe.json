@@ -1,0 +1,9 @@
+{
+  "type": "modonomicon:crafting_recipe",
+  "condition": {
+    "type": "modonomicon:none"
+  },
+  "id": "head_recipe",
+  "recipe_id_1": "occultism:crafting/silver_pickaxe",
+  "sort_number": 2
+}

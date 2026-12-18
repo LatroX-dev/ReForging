@@ -1,0 +1,234 @@
+{
+  "title": "Sushi Go Crafting",
+  "icon": "sushigocrafting:salmon_maki",
+  "group": "learn_cooking",
+  "order": 30,
+  "scope": "team",
+  "visibility": "visible",
+  "world_reveal": false,
+  "defaults": {
+    "progression": "flexible",
+    "hide_lock_icon": true,
+    "lines_in": "always",
+    "lines_out": "always"
+  },
+  "decorations": [
+    {
+      "x": -7.25,
+      "y": -5.82,
+      "width": 14.5,
+      "height": 2.2,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "image",
+        "texture": "reforging:textures/gui/chapter_header_amber.png",
+        "width": 512,
+        "height": 96,
+        "align": "center",
+        "opacity": 1.0
+      }
+    },
+    {
+      "x": -6.55,
+      "y": -5.45,
+      "width": 13.1,
+      "height": 0.72,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§lSUSHI GO CRAFTING",
+        "align": "center",
+        "scale": 1.04,
+        "shadow": false,
+        "color": "#91C846"
+      }
+    },
+    {
+      "x": -6.55,
+      "y": -4.61,
+      "width": 13.1,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Follow the path starting top-left · Hover or click any node for details",
+        "align": "center",
+        "scale": 0.72,
+        "shadow": false,
+        "color": "#B9C8CF"
+      }
+    },
+    {
+      "x": -5.33,
+      "y": -0.93,
+      "width": 3.15,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§l▶ Plant the First Paddy",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#C8F088"
+      }
+    },
+    {
+      "x": -1.4,
+      "y": -0.93,
+      "width": 2.8,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§b[3D] §rSet the Counter",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 2.66,
+      "y": -2.77,
+      "width": 2.17,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Slice and Steam",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 2.73,
+      "y": 2.23,
+      "width": 2.05,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Roll by Weight",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -1.42,
+      "y": 2.23,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Ferment the Seasoning",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -4.71,
+      "y": 2.23,
+      "width": 1.93,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Serve Omakase",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -7.25,
+      "y": 3.56,
+      "width": 14.5,
+      "height": 0.3,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "divider",
+        "style": "line",
+        "color": "#3A5563"
+      }
+    },
+    {
+      "x": -4.89,
+      "y": 4.21,
+      "width": 4.5,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "food"
+      },
+      "tooltip": [
+        "Open Culinary Route"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Culinary Route",
+            "icon": "kubejs:reforging_culinary_keystone",
+            "click": {
+              "action": "open_chapter",
+              "value": "food"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": 0.39,
+      "y": 4.21,
+      "width": 4.5,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "core"
+      },
+      "tooltip": [
+        "Open ReForging ApeX"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "ReForging ApeX",
+            "icon": "kubejs:reforging_apex",
+            "click": {
+              "action": "open_chapter",
+              "value": "core"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "links": [],
+  "world": "ocean"
+}

@@ -1,0 +1,126 @@
+{
+  "title": "Follow the Beam",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Learn the laser path before adding pressure-dependent machines.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Align the emitter, relays and each receiver's input face in a small arrangement. A visible beam passing through a wrongly facing receiver is not a working connection.",
+    "2. Follow the beam to its destination and compare both power and purity with the recipe. For Laser P2P routes, check the tunnel's received readings and the downstream beam too.",
+    "3. Move or rotate one part at a time when the receiver is not supplied; confirm the path before scaling.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Possession checks the routing parts, not beam alignment or machine operating conditions.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "nautec:prismarine_laser_relay",
+        "nautec:prismatic_battery"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "nautec:prismarine_relay",
+      "align": "center"
+    },
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "R.J.M"
+        ]
+      ],
+      "key": {
+        "R": "nautec:prismarine_laser_relay",
+        "J": "nautec:laser_junction",
+        "M": "nautec:laser_crafting_matrix"
+      },
+      "slice": "off",
+      "height": 148,
+      "yaw": -135,
+      "pitch": 26,
+      "interactive": true,
+      "controls": true,
+      "world_preview": true,
+      "materials": true,
+      "frame": true,
+      "loop": false,
+      "steps": [
+        {
+          "ticks": 55,
+          "caption": "Align the Prismarine Laser Relay through a Laser Junction into the Crafting Matrix."
+        }
+      ]
+    }
+  ],
+  "icon": "nautec:prismarine_laser_relay",
+  "x": -4.25,
+  "y": -2.08,
+  "size": 0.88,
+  "shape": "octagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "nautec:prismarine_laser_relay",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "nautec:prismatic_battery",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 1,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_nautec/q_0ecd076decafa8e5"
+    ]
+  },
+  "subtitle": "Learn the laser path before adding pressure-dependent machines."
+}

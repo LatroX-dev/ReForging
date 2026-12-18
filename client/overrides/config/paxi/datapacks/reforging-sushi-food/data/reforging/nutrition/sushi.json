@@ -1,0 +1,286 @@
+{
+  "sushigocrafting:avocado": {
+    "fat": 5,
+    "vitamins": 4
+  },
+  "sushigocrafting:avocado_maki": {
+    "carbohydrates": 8,
+    "minerals": 2,
+    "fat": 4,
+    "vitamins": 4
+  },
+  "sushigocrafting:avocado_slices": {
+    "fat": 2,
+    "vitamins": 2
+  },
+  "sushigocrafting:cheese": {
+    "fat": 3,
+    "protein": 2,
+    "minerals": 2
+  },
+  "sushigocrafting:chicken_temaki": {
+    "carbohydrates": 8,
+    "minerals": 2,
+    "protein": 7,
+    "fat": 4,
+    "vitamins": 4
+  },
+  "sushigocrafting:cooked_rice": {
+    "carbohydrates": 3
+  },
+  "sushigocrafting:crab_california": {
+    "carbohydrates": 8,
+    "minerals": 2,
+    "protein": 7,
+    "fat": 4,
+    "vitamins": 4
+  },
+  "sushigocrafting:crab_cheese_california": {
+    "carbohydrates": 8,
+    "minerals": 4,
+    "protein": 7,
+    "fat": 4,
+    "vitamins": 4
+  },
+  "sushigocrafting:crab_cucumber_california": {
+    "carbohydrates": 8,
+    "minerals": 2,
+    "protein": 7,
+    "fat": 4,
+    "vitamins": 7
+  },
+  "sushigocrafting:crab_maki": {
+    "carbohydrates": 8,
+    "minerals": 2,
+    "protein": 7
+  },
+  "sushigocrafting:cucumber": {
+    "vitamins": 5,
+    "minerals": 2
+  },
+  "sushigocrafting:cucumber_maki": {
+    "carbohydrates": 8,
+    "minerals": 2,
+    "vitamins": 7
+  },
+  "sushigocrafting:cucumber_slices": {
+    "vitamins": 3,
+    "minerals": 1
+  },
+  "sushigocrafting:imitation_crab": {
+    "protein": 2
+  },
+  "sushigocrafting:nori_sheets": {
+    "minerals": 3,
+    "vitamins": 2
+  },
+  "sushigocrafting:onigiri": {
+    "carbohydrates": 8,
+    "minerals": 2
+  },
+  "sushigocrafting:raw_tuna": {
+    "protein": 10,
+    "fat": 2
+  },
+  "sushigocrafting:rice": {
+    "carbohydrates": 8
+  },
+  "sushigocrafting:salmon_california": {
+    "carbohydrates": 8,
+    "minerals": 2,
+    "protein": 7,
+    "fat": 4,
+    "vitamins": 4
+  },
+  "sushigocrafting:salmon_cheese_california": {
+    "carbohydrates": 8,
+    "minerals": 4,
+    "protein": 7,
+    "fat": 4,
+    "vitamins": 4
+  },
+  "sushigocrafting:salmon_cucumber_california": {
+    "carbohydrates": 8,
+    "minerals": 2,
+    "protein": 7,
+    "fat": 4,
+    "vitamins": 7
+  },
+  "sushigocrafting:salmon_fillet": {
+    "protein": 3,
+    "fat": 1
+  },
+  "sushigocrafting:salmon_gunkan": {
+    "carbohydrates": 8,
+    "minerals": 2,
+    "protein": 7
+  },
+  "sushigocrafting:salmon_maki": {
+    "carbohydrates": 8,
+    "minerals": 2,
+    "protein": 7
+  },
+  "sushigocrafting:salmon_nigiri": {
+    "carbohydrates": 8,
+    "minerals": 2,
+    "protein": 7
+  },
+  "sushigocrafting:salmon_temaki": {
+    "carbohydrates": 8,
+    "minerals": 2,
+    "protein": 7,
+    "fat": 4,
+    "vitamins": 4
+  },
+  "sushigocrafting:sesame_seed": {
+    "fat": 2,
+    "minerals": 2
+  },
+  "sushigocrafting:shrimp": {
+    "protein": 2,
+    "minerals": 1
+  },
+  "sushigocrafting:shrimp_nigiri": {
+    "carbohydrates": 8,
+    "minerals": 2,
+    "protein": 7
+  },
+  "sushigocrafting:shrimp_temaki": {
+    "carbohydrates": 8,
+    "minerals": 2,
+    "protein": 7,
+    "fat": 4,
+    "vitamins": 4
+  },
+  "sushigocrafting:soy_bean": {
+    "protein": 7,
+    "fat": 3
+  },
+  "sushigocrafting:soy_sauce": {
+    "minerals": 2
+  },
+  "sushigocrafting:tobiko": {
+    "protein": 2,
+    "fat": 1
+  },
+  "sushigocrafting:tobiko_crab_california": {
+    "carbohydrates": 8,
+    "minerals": 2,
+    "protein": 9,
+    "fat": 4,
+    "vitamins": 4
+  },
+  "sushigocrafting:tobiko_crab_cheese_california": {
+    "carbohydrates": 8,
+    "minerals": 4,
+    "protein": 9,
+    "fat": 4,
+    "vitamins": 4
+  },
+  "sushigocrafting:tobiko_crab_cucumber_california": {
+    "carbohydrates": 8,
+    "minerals": 2,
+    "protein": 9,
+    "fat": 4,
+    "vitamins": 7
+  },
+  "sushigocrafting:tobiko_salmon_california": {
+    "carbohydrates": 8,
+    "minerals": 2,
+    "protein": 9,
+    "fat": 4,
+    "vitamins": 4
+  },
+  "sushigocrafting:tobiko_salmon_cheese_california": {
+    "carbohydrates": 8,
+    "minerals": 4,
+    "protein": 9,
+    "fat": 4,
+    "vitamins": 4
+  },
+  "sushigocrafting:tobiko_salmon_cucumber_california": {
+    "carbohydrates": 8,
+    "minerals": 2,
+    "protein": 9,
+    "fat": 4,
+    "vitamins": 7
+  },
+  "sushigocrafting:tobiko_tuna_california": {
+    "carbohydrates": 8,
+    "minerals": 2,
+    "protein": 9,
+    "fat": 4,
+    "vitamins": 4
+  },
+  "sushigocrafting:tobiko_tuna_cheese_california": {
+    "carbohydrates": 8,
+    "minerals": 4,
+    "protein": 9,
+    "fat": 4,
+    "vitamins": 4
+  },
+  "sushigocrafting:tobiko_tuna_cucumber_california": {
+    "carbohydrates": 8,
+    "minerals": 2,
+    "protein": 9,
+    "fat": 4,
+    "vitamins": 7
+  },
+  "sushigocrafting:tuna_california": {
+    "carbohydrates": 8,
+    "minerals": 2,
+    "protein": 7,
+    "fat": 4,
+    "vitamins": 4
+  },
+  "sushigocrafting:tuna_cheese_california": {
+    "carbohydrates": 8,
+    "minerals": 4,
+    "protein": 7,
+    "fat": 4,
+    "vitamins": 4
+  },
+  "sushigocrafting:tuna_cucumber_california": {
+    "carbohydrates": 8,
+    "minerals": 2,
+    "protein": 7,
+    "fat": 4,
+    "vitamins": 7
+  },
+  "sushigocrafting:tuna_fillet": {
+    "protein": 3
+  },
+  "sushigocrafting:tuna_gunkan": {
+    "carbohydrates": 8,
+    "minerals": 2,
+    "protein": 7
+  },
+  "sushigocrafting:tuna_maki": {
+    "carbohydrates": 8,
+    "minerals": 2,
+    "protein": 7
+  },
+  "sushigocrafting:tuna_nigiri": {
+    "carbohydrates": 8,
+    "minerals": 2,
+    "protein": 7
+  },
+  "sushigocrafting:tuna_temaki": {
+    "carbohydrates": 8,
+    "minerals": 2,
+    "protein": 7,
+    "fat": 4,
+    "vitamins": 4
+  },
+  "sushigocrafting:wakame_gunkan": {
+    "carbohydrates": 8,
+    "minerals": 7,
+    "vitamins": 5
+  },
+  "sushigocrafting:wasabi_paste": {
+    "vitamins": 1
+  },
+  "sushigocrafting:wasabi_root": {
+    "vitamins": 3
+  }
+}

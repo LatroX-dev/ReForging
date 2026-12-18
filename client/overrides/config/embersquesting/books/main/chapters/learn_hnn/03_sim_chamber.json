@@ -1,0 +1,84 @@
+{
+  "title": "Simulation Chamber",
+  "description": [
+    "Insert your Basic (or higher) Data Model and Prediction Matrices into a **Simulation Chamber** with FE power. Each cycle trains the model higher—all the way to **Self-Aware (99.5% accuracy)**—while outputting Generalized Predictions and mob-specific Predictions!",
+    {
+      "type": "item",
+      "items": [
+        "hostilenetworks:sim_chamber",
+        "hostilenetworks:overworld_prediction"
+      ],
+      "size": 20,
+      "align": "center"
+    },
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "OOO"
+        ],
+        [
+          "SLD"
+        ]
+      ],
+      "key": {
+        "O": "minecraft:obsidian",
+        "S": "hostilenetworks:sim_chamber",
+        "L": "hostilenetworks:loot_fabricator",
+        "D": "hostilenetworks:data_center"
+      },
+      "height": 140,
+      "yaw": -135,
+      "pitch": 28,
+      "interactive": true,
+      "controls": true,
+      "world_preview": true,
+      "materials": true,
+      "frame": true,
+      "slice": "upto",
+      "steps": [
+        {
+          "ticks": 60,
+          "caption": "Prepare a reinforced obsidian platform for your neural machines."
+        },
+        {
+          "ticks": 80,
+          "caption": "Place a Simulation Chamber, Loot Fabricator, and Data Center side by side."
+        }
+      ]
+    }
+  ],
+  "icon": "hostilenetworks:sim_chamber",
+  "x": 3.25,
+  "y": -2.08,
+  "shape": "octagon",
+  "size": 1.0,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "hostilenetworks:sim_chamber",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 4,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 50,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_hnn/02_prediction_matrix"
+    ]
+  },
+  "subtitle": "Insert your Basic (or higher) Data Model and Prediction Matrices."
+}

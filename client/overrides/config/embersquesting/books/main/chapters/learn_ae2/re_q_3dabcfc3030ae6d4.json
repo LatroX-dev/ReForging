@@ -1,0 +1,42 @@
+{
+  "title": "Finish the AE2 Processor",
+  "description": [
+    "Smelt the raw processor to obtain its ordinary AE2 counterpart. Use the completed processor in the existing AE2 network and crafting recipes."
+  ],
+  "icon": "ae2:logic_processor",
+  "x": -2.12,
+  "y": -3.35,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "title": "Any finished AE2 processor",
+      "icon": "ae2:logic_processor",
+      "count": 1,
+      "mode": "detect",
+      "tag": "reforging:quests/alternatives/rfe_smelting_0"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 15,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_ae2/re_q_591d491180d21e87"
+    ]
+  },
+  "aliases": [
+    "learn_refined_energistics/q_3dabcfc3030ae6d4"
+  ],
+  "subtitle": "Smelt the raw processor to obtain its ordinary AE2 counterpart."
+}

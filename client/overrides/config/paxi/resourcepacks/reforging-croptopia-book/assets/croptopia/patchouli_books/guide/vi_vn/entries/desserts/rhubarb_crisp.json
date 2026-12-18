@@ -1,0 +1,11 @@
+{
+  "name": "Đại hoàng chiên giòn",
+  "icon": "croptopia:rhubarb_crisp",
+  "category": "croptopia:desserts",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:rhubarb_crisp"
+    }
+  ]
+}

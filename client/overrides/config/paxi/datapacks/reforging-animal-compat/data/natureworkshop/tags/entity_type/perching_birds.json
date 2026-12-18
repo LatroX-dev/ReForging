@@ -1,0 +1,57 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alexsmobs:potoo",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:shoebill",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:soul_vulture",
+      "required": false
+    },
+    {
+      "id": "wildcreatures:eagle",
+      "required": false
+    },
+    {
+      "id": "wildcreatures:owl",
+      "required": false
+    },
+    {
+      "id": "livingthings:owl",
+      "required": false
+    },
+    {
+      "id": "arcadia_pets:magic_owl",
+      "required": false
+    },
+    {
+      "id": "animalgarden_northerncardinal:northerncardinal",
+      "required": false
+    },
+    {
+      "id": "hybrid_birds:albatross",
+      "required": false
+    },
+    {
+      "id": "hybrid_birds:pelican",
+      "required": false
+    },
+    {
+      "id": "hybrid_birds:puffin",
+      "required": false
+    },
+    {
+      "id": "hybrid_birds:seagull",
+      "required": false
+    },
+    {
+      "id": "vibrantparrots:parrot",
+      "required": false
+    }
+  ]
+}

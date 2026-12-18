@@ -1,0 +1,17 @@
+/build/
+*.jar
+*.class
+*.log
+*.jfr
+*.pyc
+__pycache__/
+.DS_Store
+.idea/
+.vscode/
+.env
+saves/
+/world/
+mods/
+crash-reports/
+minecraftinstance.json
+servers.dat

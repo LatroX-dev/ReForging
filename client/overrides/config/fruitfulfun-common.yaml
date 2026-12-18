@@ -1,0 +1,81 @@
+# Use Cloth Config mod for the descriptions.
+---
+modules:
+  farmersdelight: true
+  market: true
+  minigame: true
+  bee: true
+  creative_tab: true
+  gadget: true
+  ritual: true
+  food: true
+  guide: true
+treeGrowingSpeed: 5
+allogamousTrees: true
+fruitDropMode:
+  singleplayer: Independent
+  multiplayer: OneByOne
+fruitTreeLifespan:
+  min: 14
+  max: 24
+appleSaplingFromHeroOfTheVillage: true
+villageAppleTreeWorldGen: false
+wanderingTraderSaplingPrice: 12
+beehiveTrade: true
+beeNaturalHealingInterval: 900
+beeRiding:
+  horizontalSpeedMultiplier: 1.0
+  heightLimit: true
+  verticalSpeedMultiplier: 1.0
+  rainingLimit: true
+  beeRidingEnvironmentAttrRules: true
+mutagenRecipe: true
+redloveFruitUse: true
+inspectorShowOffspringPotential: true
+randomBeeNames: true
+brewerMaxSpeedRequirement: 30
+dragonBreath:
+  fixExploit: true
+  dispenserCollecting: true
+leavesUsInPeaceIncompatibilityNotified: false
+brainierBeesIncompatibilityNotified: false
+geneticsDifficulty: Normal
+mutationRate:
+  RC: 0.1
+  FT1: 0.07
+  FT2: 0.06
+  FC: 0.14
+imperfectMutagenChance: 0.15
+mutagenMutationRate: 0.8
+haunting:
+  crossDimensional: true
+  interactionParticles: true
+  initiativeSkill: true
+  ghostBeeTimeLimitTicks: 120
+  interaction: true
+  initiativeSkillCooldownTicks: 90
+  enabled: true
+  cooldownSeconds: 10
+integration:
+  hauntedHarvestRottenAppleChance: 0.03
+minigame:
+  soloPerDay: 1
+market:
+  currencyName: G
+  marketStatsDays: 30
+  marketStats: true
+  dynamicPricing:
+    mode: SoftResponse
+    maxMultiplier: 11.0
+    incrementalScaleK: 64.0
+    defaultVolatility: 0.1
+    minMultiplier: 0.8
+    maxDemandFactor: 10.0
+    softDemandScale: 64.0
+    incrementalShortHalfLifeDays: 1.5
+    demandHalfLifeDays: 3.0
+    softResponseStrength: 0.4
+    incrementalLongHalfLifeDays: 12.0
+  currencyValues:
+    minecraft:emerald_block: 900
+    minecraft:emerald: 100

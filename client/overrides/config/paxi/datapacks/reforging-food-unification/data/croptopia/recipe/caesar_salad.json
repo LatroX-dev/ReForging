@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:bowl",
+    "#c:lettuce",
+    "#c:olives",
+    "#reforging:ingredients/raw_garlic",
+    "#c:toasts"
+  ],
+  "result": {
+    "id": "croptopia:caesar_salad"
+  }
+}

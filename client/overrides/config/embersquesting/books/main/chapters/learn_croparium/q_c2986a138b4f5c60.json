@@ -1,0 +1,57 @@
+{
+  "title": "Croparium: Match Power to the Harvest",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Connect the reactor and collection path without losing the planting cycle.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Inspect the chosen crop and Reactor module requirements.",
+    "2. Keep power, harvest storage and planting materials available for repeated operation.",
+    "3. Run a small collection test and compare its rate with the factory's actual AE2 material demand.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Self-check: the configured field collected a harvest while retaining what it needs to continue."
+  ],
+  "icon": "cp_lib:autogather_reactor_module",
+  "x": -5.9,
+  "y": 1.0,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "the configured field collected a harvest while retaining what it needs to continue."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_croparium/q_6912863ddd4567aa"
+    ]
+  },
+  "subtitle": "Connect the reactor and collection path without losing the planting cycle."
+}

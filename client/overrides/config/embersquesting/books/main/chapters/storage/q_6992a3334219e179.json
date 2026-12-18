@@ -1,0 +1,45 @@
+{
+  "title": "Everything Has a Place",
+  "description": [
+    "Carry four barrels for an initial bulk-storage area. Label a place for ore, components, ingredients and spare tools. You can upgrade to drawers, stackable Sophisticated Storage fluid tanks or digital storage whenever it helps.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "minecraft:barrel"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "minecraft:barrel",
+  "x": -10.88,
+  "y": 0.35,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 4,
+      "mode": "detect",
+      "item": "minecraft:barrel"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "subtitle": "Carry four barrels for an initial bulk-storage area."
+}

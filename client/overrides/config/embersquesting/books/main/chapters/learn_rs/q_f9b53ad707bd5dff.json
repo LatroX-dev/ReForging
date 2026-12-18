@@ -1,0 +1,103 @@
+{
+  "title": "Keep Stock without an Endless Loop",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Maintain a modest working stock of one useful component.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Choose one pattern-backed item and a destination with a clear capacity limit.",
+    "2. Configure the exporting/autocrafting behaviour for that item only.",
+    "3. Watch the destination fill and confirm requests stop; avoid a route that immediately sends the same items back.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Begin with a cheap component and a small destination, then expand the same proven arrangement.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "refinedstorage:exporter",
+        "refinedstorage:autocrafting_upgrade"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "refinedstorage:exporter",
+      "align": "center"
+    }
+  ],
+  "icon": "refinedstorage:exporter",
+  "x": 4.52,
+  "y": 2.35,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "refinedstorage:exporter",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "refinedstorage:autocrafting_upgrade",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 1,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_rs/q_1b73707074290b30"
+    ]
+  },
+  "hints": [
+    {
+      "text": "If requests never stop, check whether the stocked items are immediately imported again. Test a small, limited destination first; use the Refined Storage guide for the exporter and upgrade settings.",
+      "cost": 0
+    }
+  ],
+  "subtitle": "Maintain a modest working stock of one useful component."
+}

@@ -1,0 +1,63 @@
+{
+  "title": "Conductive Thinking",
+  "description": [
+    "Gather sixteen copper ingots. Copper from different mods can be combined here. Save it for cables and machine parts."
+  ],
+  "icon": "minecraft:copper_ingot",
+  "x": 3.3,
+  "y": 0.72,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "title": "16x Copper Ingots (any supported mod)",
+      "icon": "minecraft:copper_ingot",
+      "count": 16,
+      "mode": "detect",
+      "tag": "c:ingots/copper"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "deps": {
+    "all": [
+      "power/q_424b6492092f52a8"
+    ]
+  },
+  "routes": {
+    "power/q_424b6492092f52a8": {
+      "points": [
+        {
+          "x": -1.9,
+          "y": 2.34,
+          "in": [
+            -1.8,
+            0.0
+          ],
+          "out": [
+            1.8,
+            0.0
+          ]
+        }
+      ]
+    }
+  },
+  "subtitle": "Gather sixteen copper ingots."
+}

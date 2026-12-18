@@ -1,0 +1,91 @@
+{
+  "title": "Hellshelves & Seashelves",
+  "subtitle": "Push past level 30 with Nether and Ocean bookshelf tiers.",
+  "icon": "apothic_enchanting:hellshelf",
+  "x": -4.25,
+  "y": -0.5,
+  "size": 1.0,
+  "shape": "octagon",
+  "deps": {
+    "all": [
+      "learn_apothic/01_apothic_table"
+    ]
+  },
+  "description": [
+    "Replace ordinary oak bookshelves with Hellshelves and Seashelves to break past 15 Eterna and unlock Infusion Enchanting recipes.",
+    {
+      "type": "recipe",
+      "recipe": "apothic_enchanting:hellshelf",
+      "align": "center"
+    },
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "HSH",
+          "S.S",
+          "L.L"
+        ],
+        [
+          "...",
+          ".T.",
+          "..."
+        ]
+      ],
+      "key": {
+        "H": "apothic_enchanting:hellshelf",
+        "S": "apothic_enchanting:seashelf",
+        "L": "apothic_enchanting:library",
+        "T": "apothic_enchanting:apothic_enchanting_table"
+      },
+      "slice": "upto",
+      "height": 154,
+      "yaw": -135,
+      "pitch": 28,
+      "interactive": true,
+      "controls": true,
+      "world_preview": true,
+      "materials": true,
+      "frame": true,
+      "loop": false,
+      "steps": [
+        {
+          "ticks": 55,
+          "caption": "Surround the Apothic Table with tiered shelves and keep your Library within reach."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "apothic_enchanting:hellshelf",
+      "count": 2,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "apothic_enchanting:seashelf",
+      "count": 2,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 20,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

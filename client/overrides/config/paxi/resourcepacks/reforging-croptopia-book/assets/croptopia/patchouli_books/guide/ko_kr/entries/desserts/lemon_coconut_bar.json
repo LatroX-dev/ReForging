@@ -1,0 +1,11 @@
+{
+  "name": "레몬 코코넛 바",
+  "icon": "croptopia:lemon_coconut_bar",
+  "category": "croptopia:desserts",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:lemon_coconut_bar"
+    }
+  ]
+}

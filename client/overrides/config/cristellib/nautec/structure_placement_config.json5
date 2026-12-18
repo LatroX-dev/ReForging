@@ -1,0 +1,22 @@
+{
+	"crystal_geodes": {
+		"salt": 918273645,
+		"separation": 8,
+		"spacing": 16
+	},
+	"research_outposts": {
+		"salt": 1870451327,
+		"separation": 12,
+		"spacing": 28
+	},
+	"ruins_1": {
+		"salt": 1224877321,
+		"separation": 8,
+		"spacing": 16
+	},
+	"underwater_gateways": {
+		"salt": 574839201,
+		"separation": 20,
+		"spacing": 40
+	}
+}

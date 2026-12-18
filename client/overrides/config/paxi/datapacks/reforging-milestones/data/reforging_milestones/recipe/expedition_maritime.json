@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABC",
+    "DSD",
+    "CBA"
+  ],
+  "key": {
+    "A": "aquaculture:neptunium_ingot",
+    "B": "starcatcher:azure_crystal_rod",
+    "C": "cargoboats:icebreaker_upgrade",
+    "D": "nautec:flawless_prismarine_crystal",
+    "S": "nautec:guardian_eye"
+  },
+  "result": {
+    "id": "kubejs:reforging_expedition_keystone",
+    "count": 1
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "#c:crops/lettuce",
+    "#croptopia:meat_replacements",
+    "croptopia:dough",
+    "minecraft:egg"
+  ],
+  "result": {
+    "id": "croptopia:egg_roll",
+    "count": 1
+  }
+}

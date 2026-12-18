@@ -1,0 +1,12 @@
+{
+  "type": "bakeries:drink",
+  "ingredients": [
+    "minecraft:ice",
+    "#reforging:ingredients/bottled_milk",
+    "#c:matcha"
+  ],
+  "result": {
+    "count": 1,
+    "id": "bakeries:matcha_latte"
+  }
+}

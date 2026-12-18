@@ -1,0 +1,72 @@
+{
+  "name": "Machine Basics",
+  "category": "patchouli:technik",
+  "icon": "minecraft:textures/block/furnace_front.png",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Use EMI to find the correct machine and inputs. Check power, side settings and output space, then automate the working process.$(br2)$(c:/reforgingquests learn_mekanism)$(bold)$(underline)[ Open Mekanism I quests ]$(/c)$()$(br)$(c:/reforgingquests learn_mekanism_2)$(bold)$(underline)[ Open Mekanism II quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "visual_mek_infuser",
+      "title": "Metallurgic Infuser",
+      "text": "Supply FE, the infusion material and the item input. Follow the Mekanism learning chapters for alloys and circuits.",
+      "recipe": "mekanism:metallurgic_infuser"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "steel_chain",
+      "title": "Steel, Step by Step",
+      "item": "resourceunified:steel_ingot",
+      "text": "Infuse Iron Ingots or Iron Dust with Carbon to make Enriched Iron. Infuse it with Carbon again to make Steel Dust, then smelt the dust into an ingot.$(br2)Coal, Charcoal and Enriched Carbon supply the Infuser. Use an Enrichment Chamber first to get more Carbon from your fuel.$(br2)Open steel in EMI to follow each step and compare other production routes."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "visual_mek_alloy",
+      "title": "Infused Alloy",
+      "text": "Make Infused Alloy from copper and redstone infusion. Open its uses in EMI to plan your next machines.",
+      "item": "mekanism:alloy_infused"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "one_batch_to_automation",
+      "title": "Build a Factory",
+      "text": "Mekanism recipes can need an item plus infusion material, gas or fluid. Supply every required input.$(br2)Set side modes and automatic ejection, then add factory upgrades when your production is ready."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "material_forms",
+      "title": "Metals and Materials",
+      "item": "resourceunified:tin_ingot",
+      "text": "Use vanilla iron, gold and copper ingots. ReSource supplies many other metal forms.$(br2)Match the form in EMI: ingot, dust, plate or gear. Check ingredient alternatives and machine yields. Keep ore variants and special grades separate.$(br2)$(c:/reforgingquests welcome)$(bold)$(underline)[ Open Getting Started quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "emi_material_routes",
+      "title": "Recipe Routes",
+      "text": "EMI recipes and uses include the other variants of a material unified by this pack. Keep ingots, dusts and other forms separate.$(br2)Equivalent recipe cards are grouped to reduce repetition. The shown card keeps one real recipe; grouping does not change machine recipes or their costs.$(br2)Compare different machines, inputs, quantities and by-products before choosing a route."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "nexus_energy_blade",
+      "title": "Build an Energy Blade",
+      "item": "infinity_nexus_mod:energy_blade",
+      "text": "Infinity Nexus adds an Energy Blade made in its Factory. Open its recipe in EMI to check the required component, material inputs, processing time and power.$(br2)Use the blade's component upgrades to develop it further. Keep this as an optional equipment project alongside your production machines."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "oritech_throughput",
+      "title": "Keep Up with Oritech",
+      "text": "Oritech processing speeds have changed. Check a machine's current cycle time, power use and output before copying an older production layout.$(br2)A faster machine needs inputs delivered and outputs cleared in time. Watch the buffers around it, then adjust transfers or add storage where needed."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "nexus_structure_preview",
+      "title": "Place a Structure",
+      "item": "infinity_nexus_mod:voxel_t",
+      "text": "Preview the Creativity Orb's selected structure. Orb tiers limit what you can place.$(br2)Arrow keys move it. Page Up/Down changes height; R rotates.$(br2)Check the full size before confirming near existing builds."
+    }
+  ]
+}

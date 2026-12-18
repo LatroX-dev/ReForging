@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "mekanism:basic_energy_cube",
+    "oritech:basic_battery",
+    "energizedpower:battery_box",
+    "powah:energy_cell_basic"
+  ]
+}

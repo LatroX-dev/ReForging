@@ -1,0 +1,35 @@
+{
+  "title": "Home, Marked and Lit",
+  "description": [
+    "Build a sheltered base, light the work area, set a spawn point and mark home on your map. Leave room for a farm and future machines."
+  ],
+  "icon": "minecraft:lantern",
+  "x": 1.38,
+  "y": -1.92,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "My base is safe and has a waypoint"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "welcome/q_74150c6545a4b031"
+    ]
+  },
+  "subtitle": "Build a sheltered base, light the work area, set a spawn point and mark home."
+}

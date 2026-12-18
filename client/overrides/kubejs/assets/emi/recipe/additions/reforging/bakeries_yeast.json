@@ -1,0 +1,5 @@
+{
+  "type": "emi:info",
+  "stacks": ["item:bakeries:bottle_yeast", "item:bakeries:yeast_tank"],
+  "text": ["emi.info.reforging.bakeries_yeast.process"]
+}

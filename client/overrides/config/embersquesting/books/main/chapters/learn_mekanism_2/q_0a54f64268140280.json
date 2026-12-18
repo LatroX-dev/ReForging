@@ -1,0 +1,61 @@
+{
+  "title": "Build the Acid Supply",
+  "description": [
+    "A Chemical Oxidizer turns Sulfur Dust into Sulfur Dioxide. Combine that chemical with Oxygen in a Chemical Infuser to make Sulfur Trioxide. A second Chemical Infuser combines Sulfur Trioxide with Water Vapor to make Sulfuric Acid.",
+    "Use a Rotary Condensentrator to make Water Vapor from water. Check its operating direction and keep fluid and chemical connections separate. EMI also shows direct sulfur conversion recipes.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "mekanism:chemical_oxidizer",
+        "mekanism:chemical_infuser",
+        "mekanism:rotary_condensentrator"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "mekanism:chemical_oxidizer",
+  "x": -8.0,
+  "y": -2.08,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "mekanism:chemical_oxidizer"
+    },
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "mekanism:chemical_infuser"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "mekanism:rotary_condensentrator"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "subtitle": "A Chemical Oxidizer turns Sulfur Dust into Sulfur Dioxide."
+}

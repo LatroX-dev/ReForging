@@ -1,0 +1,49 @@
+{
+  "title": "Menril Resin & Drying Basin",
+  "subtitle": "Squeeze Menril Logs and dry crystallized resin into logic components.",
+  "icon": "integrateddynamics:squeezer",
+  "x": -8.0,
+  "y": -0.5,
+  "size": 0.95,
+  "shape": "hexagon",
+  "description": [
+    "Harvest blue Menril trees, press logs in a Squeezer, and solidify the resin in a Drying Basin to craft Logic Cables.",
+    {
+      "type": "recipe",
+      "recipe": "integrateddynamics:crafting/drying_basin",
+      "align": "center"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "integrateddynamics:squeezer",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "integrateddynamics:drying_basin",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 15,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

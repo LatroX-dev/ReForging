@@ -1,0 +1,9 @@
+[chunkloading]
+	#Enable ReMatter native chunkloading via Spatial Anchors and Anchor Upgrades.
+	enabled = true
+	#Maximum distinct force-loaded chunks allowed per player across all dimensions.
+	# Default: 32
+	# Range: 0 ~ 256
+	maxChunksPerPlayer = 25
+	#When true, a player's ReMatter chunk anchors stay active only while that player is online.
+	onlyWhileOwnerOnline = true

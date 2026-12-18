@@ -1,0 +1,56 @@
+{
+  "title": "Wither Apex Contract",
+  "description": [
+    "Summon and vanquish the Wither itself for a top-tier Hunter's Board payout."
+  ],
+  "icon": "minecraft:nether_star",
+  "x": 6.8,
+  "y": 6.9,
+  "shape": "shield",
+  "size": 1.05,
+  "bounty": {
+    "weight": 5
+  },
+  "tasks": [
+    {
+      "type": "kill",
+      "entity": "minecraft:wither",
+      "count": 1,
+      "title": "Defeat 1 Wither"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 18,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 160,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "reputation",
+      "id": "hunter_guild",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "optional": true,
+  "story": false,
+  "visibility": "full",
+  "progression": "flexible",
+  "accept": true,
+  "abandon": true,
+  "repeat": {
+    "reset": "daily",
+    "time": "00:00",
+    "zone": "UTC"
+  },
+  "subtitle": "Summon and vanquish the Wither itself for a top-tier Hunter's Board payout."
+}

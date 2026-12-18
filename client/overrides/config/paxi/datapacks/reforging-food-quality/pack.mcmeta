@@ -1,0 +1,13 @@
+{
+  "pack": {
+    "min_format": [
+      101,
+      1
+    ],
+    "description": "LatroX's Xtreme Tech ReForging: balanced food quality",
+    "max_format": [
+      101,
+      1
+    ]
+  }
+}

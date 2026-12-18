@@ -1,0 +1,71 @@
+{
+  "title": "Living Harbor",
+  "description": [
+    "Expand a working Cargo Boats route into a useful harbor serving two places you care about. Check recovery after a restart and keep the fleet small enough to justify its chunk loading. Add a safe passenger route or a waterfront base.",
+    {
+      "type": "callout",
+      "kind": "note",
+      "title": "Harbor & Deep-Sea Logistics",
+      "text": "Pair NauTec bioreactors, Starcatcher piers, and Cargo Boats into a working coastal outpost."
+    },
+    {
+      "type": "locate",
+      "kind": "structure",
+      "ref": "minecraft:monument",
+      "radius": 3500,
+      "label": "Locate Ocean Monument",
+      "coords": true,
+      "waypoint": true
+    }
+  ],
+  "icon": "cargoboats:motorboat",
+  "x": -0.5,
+  "y": -3.35,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "My harbor serves a useful route reliably"
+    },
+    {
+      "type": "fluid",
+      "fluid": "minecraft:water",
+      "amount": 16000,
+      "mode": "detect",
+      "optional": true,
+      "title": "Bonus: Buffer 16,000 mB Water (bucket or Quest Port)"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 35,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 8,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "table",
+      "table": "expedition_kit",
+      "mode": "random",
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "core/q_058f6babfe0847f3"
+    ]
+  },
+  "subtitle": "Expand a working Cargo Boats route into a useful harbor serving two places."
+}

@@ -1,0 +1,54 @@
+{
+  "title": "Functional Storage Controller",
+  "description": [
+    "Place a **Functional Storage Controller** and use the **Linking Tool** to bind drawers wirelessly within range—even non-touching walls! Use the **Configuration Tool** to lock slots and toggle counts.",
+    {
+      "type": "item",
+      "items": [
+        "functionalstorage:storage_controller",
+        "functionalstorage:linking_tool",
+        "functionalstorage:configuration_tool"
+      ],
+      "size": 20,
+      "align": "center"
+    }
+  ],
+  "icon": "functionalstorage:storage_controller",
+  "x": -0.5,
+  "y": -1.72,
+  "shape": "hexagon",
+  "size": 1.0,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "functionalstorage:storage_controller",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "functionalstorage:linking_tool",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 4,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 45,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_drawers/02_compacting_drawers"
+    ]
+  },
+  "subtitle": "Place a **Functional Storage Controller** and use the **Linking Tool**."
+}

@@ -1,0 +1,16 @@
+/* ReForging Guild Contract Board Overlay */
+#eq_root.lx_journal #eq_graph {
+  background: group(
+    sprite(reforging:textures/gui/quest_canvas.png, 0, 0, 256, 256, 0, 0, 0, 0, #dcffffff, REPEAT),
+    shader(reforging:board_vignette),
+    sdf(#00000000, 3, 1, #7C6842)
+  );
+  grid-line-color: #10E6B34B;
+  grid-accent-color: #1AE6B34B;
+}
+#eq_root.lx_journal #lx_navigation {
+  background: sdf(#1C2127, 3, 1, #5C4E34);
+}
+#eq_root.lx_journal #eq_panel {
+  background: sdf(#1B2127, 5, 1, #8A7348);
+}

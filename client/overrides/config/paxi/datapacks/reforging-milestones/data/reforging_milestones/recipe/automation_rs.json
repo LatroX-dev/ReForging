@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABA",
+    "CSC",
+    "ABA"
+  ],
+  "key": {
+    "A": "refinedstorage:64k_storage_part",
+    "B": "refinedstorage:advanced_processor",
+    "C": "refinedstorage:autocrafter",
+    "S": "refinedstorage:network_transmitter"
+  },
+  "result": {
+    "id": "kubejs:reforging_automation_keystone",
+    "count": 1
+  }
+}

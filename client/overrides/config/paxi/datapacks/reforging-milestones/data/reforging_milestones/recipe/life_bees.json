@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABA",
+    "CSC",
+    "ABA"
+  ],
+  "key": {
+    "A": "minecraft:honey_block",
+    "B": "productivelib:upgrade_productivity_3",
+    "C": "productivelib:upgrade_simulator",
+    "S": "productivebees:heated_centrifuge"
+  },
+  "result": {
+    "id": "kubejs:reforging_life_keystone",
+    "count": 1
+  }
+}

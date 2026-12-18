@@ -1,0 +1,56 @@
+{
+  "title": "Prepare a Second Main Course",
+  "description": [
+    "Vegetable Noodles combine carrot, mushroom, pasta, leafy greens and another valid vegetable in the Cooking Pot. Establish the pasta and crop supplies so the dish can be repeated rather than assembled from one-off finds.",
+    "Reserve a Diamond-quality portion. Suitable ingredients can complete the recipe without producing the required finished quality.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "farmersdelight:vegetable_noodles"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    "Check the quality required by each dish before crafting."
+  ],
+  "icon": "farmersdelight:vegetable_noodles",
+  "x": -5.68,
+  "y": 1.0,
+  "size": 0.88,
+  "shape": "heart",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "title": "Diamond-quality Vegetable Noodles",
+      "count": 1,
+      "mode": "detect",
+      "item": "farmersdelight:vegetable_noodles",
+      "components": "{\"quality_food:quality\":{\"type\":\"quality_food:diamond\",\"level\":3}}",
+      "match_components": "fuzzy"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_culinary/q_6c8feb4537e0c53e"
+    ]
+  },
+  "subtitle": "Vegetable Noodles combine carrot."
+}

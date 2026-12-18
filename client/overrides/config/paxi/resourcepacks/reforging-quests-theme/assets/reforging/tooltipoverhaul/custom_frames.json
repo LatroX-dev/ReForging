@@ -1,0 +1,18 @@
+{
+  "frames": [
+    {
+      "id": "reforging_legendary_apex",
+      "items": [
+        "kubejs:reforging_apex",
+        "kubejs:reforging_apex_trophy"
+      ],
+      "itemRating": "Legendary",
+      "colorItemRating": "#FFE8B84A",
+      "gradientType": "legendary",
+      "borderType": "gradient",
+      "dividerLineColor": "#FFE8B84A",
+      "specialEffect": "floating_stars",
+      "priority": 100
+    }
+  ]
+}

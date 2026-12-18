@@ -1,0 +1,44 @@
+{
+  "theme": "reforging:latrox",
+  "details": "popup",
+  "volume": 55,
+  "layout": {
+    "chapters": 150,
+    "scale": 2
+  },
+  "tracker": {
+    "enabled": true,
+    "corner": "top_left",
+    "x": 8,
+    "y": 8,
+    "max": 3,
+    "scale": 90,
+    "background": true,
+    "bars": true,
+    "auto_pin": "off",
+    "auto_unpin": true,
+    "max_tasks": 3,
+    "hide_done": true
+  },
+  "toasts": {
+    "unlocked": false,
+    "claimed": false,
+    "completed": true,
+    "chapter": true,
+    "duration": "short",
+    "celebrations": true,
+    "tasks": false
+  },
+  "map": {
+    "grid": false,
+    "open": "last",
+    "dim_claimed": false,
+    "tooltips": "advanced",
+    "state_glyphs": true,
+    "subtitles": "both"
+  },
+  "inventory": {
+    "button": "book",
+    "anchor": "book"
+  }
+}

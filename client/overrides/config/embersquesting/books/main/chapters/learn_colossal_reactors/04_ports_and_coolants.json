@@ -1,0 +1,54 @@
+{
+  "title": "Ports & Active Coolants",
+  "subtitle": "Add Power and Resource Ports to automate uranium input and energy output.",
+  "icon": "colossal_reactors:power_port",
+  "x": -0.5,
+  "y": 1.2,
+  "size": 0.9,
+  "shape": "gear",
+  "deps": {
+    "all": [
+      "learn_colossal_reactors/02_reactor_casing"
+    ]
+  },
+  "description": [
+    "Use Resource Ports to pipe fuel in and waste out, and surround rod columns with graphite blocks or liquid coolants for higher efficiency.",
+    {
+      "type": "recipe",
+      "recipe": "colossal_reactors:crafting/power_port",
+      "align": "center"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "colossal_reactors:power_port",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "colossal_reactors:resource_port",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 15,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

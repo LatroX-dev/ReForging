@@ -1,0 +1,65 @@
+{
+  "title": "Soil, Seed and Sunlight",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Make one bed grow a crop before building a row of them.",
+    {
+      "type": "label",
+      "text": "Build and test",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Inspect the chosen seed in EMI under the AT2 growing category; insert its supported soil and planting item.",
+    "2. Use a hoe to till compatible soil. Outdoor sky access during daytime helps Raised Beds grow faster.",
+    "3. Watch a complete cycle. The bed drops its harvest into the world, and it does not accept a cloche or automatic input.",
+    "Self-check: I grew one crop in an AT2 Raised Bed and collected its dropped harvest.",
+    {
+      "type": "item",
+      "items": [
+        "minecraft:wheat_seeds"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "minecraft:wheat_seeds",
+  "x": -2.38,
+  "y": 0.93,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "I grew one crop in an AT2 Raised Bed and collected its dropped harvest."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_agritech_at2/q_at2_raised_bed"
+    ]
+  },
+  "hints": [
+    {
+      "text": "Open the seed in EMI and check the AT2 growing recipe, including its soil. Till compatible soil with a hoe, then look around the bed for the dropped harvest.",
+      "cost": 0
+    }
+  ],
+  "subtitle": "Make one bed grow a crop before building a row of them."
+}

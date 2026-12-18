@@ -1,0 +1,38 @@
+{
+  "id": "culinary_deluxe",
+  "title": "Chef's Tasting Crate",
+  "icon": "farmersdelight:roast_chicken",
+  "rolls": 1,
+  "options": [
+    {
+      "type": "item",
+      "item": "farmersdelight:roast_chicken",
+      "count": 4,
+      "weight": 3
+    },
+    {
+      "type": "item",
+      "item": "farmersdelight:steak_and_potatoes",
+      "count": 4,
+      "weight": 3
+    },
+    {
+      "type": "item",
+      "item": "sushigocrafting:salmon_nigiri",
+      "count": 6,
+      "weight": 3
+    },
+    {
+      "type": "item",
+      "item": "drinkbeer:beer_mug",
+      "count": 2,
+      "weight": 2
+    },
+    {
+      "type": "item",
+      "item": "fruitfulfun:cherry",
+      "count": 8,
+      "weight": 2
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "alexsmobs"
+    }
+  ],
+  "type": "justenoughbreeding:taming",
+  "mod": "alexsmobs",
+  "input_entity": "alexscaves:grizzly_bear",
+  "extra_inputs": "#alexsmobs:grizzly_tameables",
+  "inputs": "#alexsmobs:grizzly_honey",
+  "spawn_eggs": "alexsmobs:spawn_egg_grizzly_bear"
+}

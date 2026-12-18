@@ -1,0 +1,63 @@
+{
+  "title": "Prove the Cooling Loop",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Check the reactor surroundings before introducing fissile fuel.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Identify the intended coolant and the matching port settings.",
+    "2. Trace coolant supply and heated output to their destinations; confirm storage and return capacity.",
+    "3. Plan what happens when a pipe, generator or output store stops working. Keep the reactor off while checking.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Self-check: I inspected the complete cooling path and can shut the reactor down."
+  ],
+  "icon": "mekanismgenerators:fission_reactor_casing",
+  "x": 7.0,
+  "y": -2.08,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "I inspected the complete cooling path and can shut the reactor down."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_mekanism_2/q_5afe3fcc5864fff1"
+    ]
+  },
+  "hints": [
+    {
+      "text": "Keep the reactor off while checking coolant input, heated output and the return route. Inspect each port and buffer; a pipe connection alone does not prove that coolant can keep flowing.",
+      "cost": 0
+    }
+  ],
+  "subtitle": "Check the reactor surroundings before introducing fissile fuel."
+}

@@ -1,0 +1,14 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "croptopia:flour",
+    "croptopia:cinnamon",
+    "minecraft:sugar"
+  ],
+  "result": {
+    "id": "croptopia:snicker_doodle",
+    "count": 4
+  }
+}

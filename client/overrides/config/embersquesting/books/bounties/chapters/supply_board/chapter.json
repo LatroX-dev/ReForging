@@ -1,0 +1,678 @@
+{
+  "title": "Supply Board",
+  "icon": "embersquesting:bounty_board",
+  "order": 0,
+  "scope": "solo",
+  "visibility": "visible",
+  "celebration": false,
+  "bounty": {
+    "offers": 4,
+    "reset": "daily",
+    "time": "00:00",
+    "zone": "UTC"
+  },
+  "decorations": [
+    {
+      "x": -10.7,
+      "y": -7.1,
+      "width": 21.4,
+      "height": 2.4,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "image",
+        "texture": "reforging:textures/gui/board_supply_banner.png",
+        "width": 512,
+        "height": 96,
+        "align": "center",
+        "opacity": 1.0
+      }
+    },
+    {
+      "x": -10.0,
+      "y": -6.68,
+      "width": 20.0,
+      "height": 0.72,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§lSUPPLY BOARD",
+        "align": "center",
+        "scale": 1.1,
+        "shadow": false,
+        "color": "#F0B843"
+      }
+    },
+    {
+      "x": -10.0,
+      "y": -5.8,
+      "width": 20.0,
+      "height": 0.68,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Four delivery contracts rotate daily at 00:00 UTC · Earn ReForging Coins for the Shop",
+        "align": "center",
+        "scale": 0.76,
+        "shadow": false,
+        "color": "#B9C8CF"
+      }
+    },
+    {
+      "x": -10.21,
+      "y": -4.12,
+      "width": 6.17,
+      "height": 1.15,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "run_command",
+        "value": "reforgingcontracts",
+        "permission": 0
+      },
+      "tooltip": [
+        "Open today's active delivery contracts"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Open Today's Contracts",
+            "icon": "embersquesting:bounty_board",
+            "click": {
+              "action": "run_command",
+              "value": "reforgingcontracts",
+              "permission": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": -3.2,
+      "y": -4.12,
+      "width": 5.96,
+      "height": 1.15,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "shop_daily"
+      },
+      "tooltip": [
+        "Browse today's 6 rotating Shop offers"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Open Daily Deals Shop",
+            "icon": "minecraft:clock",
+            "click": {
+              "action": "open_chapter",
+              "value": "shop_daily"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": 3.61,
+      "y": -4.12,
+      "width": 6.6,
+      "height": 1.15,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "hunter_board"
+      },
+      "tooltip": [
+        "Open the Hunter's Board combat hunts"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Switch to Hunter's Board",
+            "icon": "kubejs:reforging_combat_keystone",
+            "click": {
+              "action": "open_chapter",
+              "value": "hunter_board"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": -10.7,
+      "y": -2.42,
+      "width": 21.4,
+      "height": 3.55,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "image",
+        "texture": "reforging:textures/gui/card_panel_lime.png",
+        "width": 512,
+        "height": 256,
+        "align": "center",
+        "opacity": 0.88
+      }
+    },
+    {
+      "x": -10.3,
+      "y": -2.23,
+      "width": 20.2,
+      "height": 0.52,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Circuit Stock",
+        "align": "left",
+        "scale": 0.8,
+        "shadow": false,
+        "color": "#91C846"
+      }
+    },
+    {
+      "x": -9.65,
+      "y": 0.06,
+      "width": 3.05,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Foundry Metals",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -6.4,
+      "y": 0.06,
+      "width": 3.05,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Alloy Shipment",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -3.15,
+      "y": 0.06,
+      "width": 3.05,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Circuit Stock",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 0.1,
+      "y": 0.06,
+      "width": 3.05,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Harvest Delivery",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 3.35,
+      "y": 0.06,
+      "width": 3.05,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Builder's Order",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 6.6,
+      "y": 0.06,
+      "width": 3.05,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Expedition Supplies",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -10.7,
+      "y": 1.62,
+      "width": 21.4,
+      "height": 3.55,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "image",
+        "texture": "reforging:textures/gui/card_panel_amber.png",
+        "width": 512,
+        "height": 256,
+        "align": "center",
+        "opacity": 0.88
+      }
+    },
+    {
+      "x": -10.3,
+      "y": 1.82,
+      "width": 20.2,
+      "height": 0.52,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Bread for the Road",
+        "align": "left",
+        "scale": 0.8,
+        "shadow": false,
+        "color": "#F0B843"
+      }
+    },
+    {
+      "x": -9.65,
+      "y": 4.11,
+      "width": 3.05,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Field Kitchen",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -6.4,
+      "y": 4.11,
+      "width": 3.05,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "A Sweet Break",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -3.15,
+      "y": 4.11,
+      "width": 3.05,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Bread for the Road",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 0.1,
+      "y": 4.11,
+      "width": 3.05,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Rice for the Roller",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 3.35,
+      "y": 4.11,
+      "width": 3.05,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Maki Lunch Service",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 6.6,
+      "y": 4.11,
+      "width": 3.05,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Angler's Fresh Catch",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -10.7,
+      "y": 5.67,
+      "width": 21.4,
+      "height": 3.55,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "image",
+        "texture": "reforging:textures/gui/card_panel_cyan.png",
+        "width": 512,
+        "height": 256,
+        "align": "center",
+        "opacity": 0.88
+      }
+    },
+    {
+      "x": -10.3,
+      "y": 5.87,
+      "width": 20.2,
+      "height": 0.52,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Manasteel Shipment",
+        "align": "left",
+        "scale": 0.8,
+        "shadow": false,
+        "color": "#45E0D0"
+      }
+    },
+    {
+      "x": -9.65,
+      "y": 8.16,
+      "width": 3.05,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Stock the Apiary",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -6.4,
+      "y": 8.16,
+      "width": 3.05,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Alchemical Fuel",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -3.15,
+      "y": 8.16,
+      "width": 3.05,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Manasteel Shipment",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 0.1,
+      "y": 8.16,
+      "width": 3.05,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "ME Engineering Order",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 3.3,
+      "y": 8.16,
+      "width": 3.15,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Advanced Processor Order",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 6.6,
+      "y": 8.16,
+      "width": 3.05,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Flux Relay Shipment",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -10.7,
+      "y": 9.72,
+      "width": 21.4,
+      "height": 3.55,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "image",
+        "texture": "reforging:textures/gui/card_panel_cyan.png",
+        "width": 512,
+        "height": 256,
+        "align": "center",
+        "opacity": 0.88
+      }
+    },
+    {
+      "x": -10.3,
+      "y": 9.92,
+      "width": 20.2,
+      "height": 0.52,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Superconductor Shipment",
+        "align": "left",
+        "scale": 0.8,
+        "shadow": false,
+        "color": "#9D6BFF"
+      }
+    },
+    {
+      "x": -9.65,
+      "y": 12.21,
+      "width": 3.05,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Precision Circuits",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -6.4,
+      "y": 12.21,
+      "width": 3.05,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Industrial Optics",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -3.2,
+      "y": 12.21,
+      "width": 3.15,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Superconductor Shipment",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 0.1,
+      "y": 12.21,
+      "width": 3.05,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Neural Matrix Batch",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 3.35,
+      "y": 12.21,
+      "width": 3.05,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "ReMatter Crystal Assay",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 6.55,
+      "y": 12.21,
+      "width": 3.15,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Orbital Desh Alloy Crate",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -5.5,
+      "y": 13.92,
+      "width": 11.0,
+      "height": 1.4,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "reputation",
+        "id": "supply_guild"
+      }
+    }
+  ],
+  "book": "bounties"
+}

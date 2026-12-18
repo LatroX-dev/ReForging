@@ -1,0 +1,131 @@
+{
+  "title": "Assemble One Processing Array",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Build a shared processing station around one supported machine type.",
+    {
+      "type": "label",
+      "text": "Build and try",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Open Build on the Processing Array controller. Follow Build an Array in the Field Guide for its shell, two-block rack pairs, Input / Pattern Hatch and Output Port.",
+    "2. Supply the listed blocks and use the planner, or build manually and Verify. Check the selected area before construction replaces blocks.",
+    "3. Start with plain Furnaces only, and supply FE. Each complete rack pair supports eight machine items; do not mix machine types or insert machines holding upgrades or contents.",
+    {
+      "type": "recipe",
+      "recipe": "essenceindustry:processing_array",
+      "align": "center"
+    },
+    {
+      "type": "recipe",
+      "recipe": "essenceindustry:array_rack",
+      "align": "center"
+    },
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "CCC",
+          "CAC",
+          "CCC"
+        ],
+        [
+          "CGC",
+          "G.G",
+          "CGC"
+        ],
+        [
+          "CCC",
+          "COC",
+          "CCC"
+        ]
+      ],
+      "key": {
+        "C": "essenceindustry:array_casing",
+        "G": "essenceindustry:array_glass",
+        "A": "essenceindustry:processing_array",
+        "O": "essenceindustry:array_output_port"
+      },
+      "slice": "upto",
+      "height": 162,
+      "yaw": -135,
+      "pitch": 28,
+      "interactive": true,
+      "controls": true,
+      "world_preview": true,
+      "materials": true,
+      "frame": true,
+      "loop": false,
+      "steps": [
+        {
+          "ticks": 45,
+          "caption": "Frame the base with Array Casing and the Processing Array controller."
+        },
+        {
+          "ticks": 55,
+          "caption": "Wrap walls in Array Glass and place an Output Port for automated extraction.",
+          "camera": {
+            "yaw": -70,
+            "pitch": 30,
+            "ticks": 20
+          }
+        }
+      ]
+    }
+  ],
+  "icon": "essenceindustry:processing_array",
+  "x": 1.38,
+  "y": -1.92,
+  "size": 0.88,
+  "shape": "octagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "essenceindustry:processing_array",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "essenceindustry:array_pattern_hatch",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "essenceindustry:array_output_port",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 8,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_essence_industry/q_ei_patterns"
+    ]
+  },
+  "subtitle": "Build a shared processing station around one supported machine type."
+}

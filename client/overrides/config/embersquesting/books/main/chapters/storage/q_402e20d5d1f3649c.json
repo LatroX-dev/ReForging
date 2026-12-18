@@ -1,0 +1,76 @@
+{
+  "title": "A Deliberate Transfer",
+  "description": [
+    "Craft a Network Interface and Net Pump. Configure the Interface targets, Pump filters and transfer sides, then test a small batch between a machine or chest and the network.",
+    "Avoid transfer loops. Move a small sample first and check its amount and properties before connecting your main storage.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "beyonddimensions:net_interface",
+        "beyonddimensions:net_pump_block"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "beyonddimensions:net_interface",
+      "align": "center"
+    }
+  ],
+  "icon": "beyonddimensions:net_interface",
+  "x": 5.73,
+  "y": -8.13,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "beyonddimensions:net_interface"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "beyonddimensions:net_pump_block"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 18,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "deps": {
+    "all": [
+      "storage/q_38400c8d7c157c1f"
+    ]
+  },
+  "subtitle": "Craft a Network Interface and Net Pump."
+}

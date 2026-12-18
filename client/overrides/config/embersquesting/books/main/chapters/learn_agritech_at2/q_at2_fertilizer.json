@@ -1,0 +1,60 @@
+{
+  "title": "Feed the Crop by Hand",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Try a modest fertilizer supply before scaling the garden.",
+    {
+      "type": "label",
+      "text": "Build and test",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Keep four Bone Meal ready and inspect the fertilizer information shown by the bed.",
+    "2. Apply fertilizer by hand; Raised Beds are the manual farming option.",
+    "3. Keep the next planting and some food aside before redirecting surplus to crafting or composting.",
+    {
+      "type": "item",
+      "items": [
+        "minecraft:bone_meal"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "minecraft:bone_meal",
+  "x": 1.38,
+  "y": 0.93,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "minecraft:bone_meal",
+      "count": 4,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 8,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_agritech_at2/q_at2_first_growth"
+    ]
+  },
+  "subtitle": "Try a modest fertilizer supply before scaling the garden."
+}

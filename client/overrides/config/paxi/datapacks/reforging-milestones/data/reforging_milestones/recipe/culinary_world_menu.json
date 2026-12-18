@@ -1,0 +1,54 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABC",
+    "DSF",
+    "GHI"
+  ],
+  "key": {
+    "A": {
+      "neoforge:ingredient_type": "neoforge:components",
+      "items": "farmersdelight:beef_stew",
+      "components": {
+        "quality_food:quality": {
+          "type": "quality_food:diamond",
+          "level": 3
+        }
+      },
+      "strict": false
+    },
+    "B": {
+      "neoforge:ingredient_type": "neoforge:components",
+      "items": "farmersdelight:vegetable_noodles",
+      "components": {
+        "quality_food:quality": {
+          "type": "quality_food:diamond",
+          "level": 3
+        }
+      },
+      "strict": false
+    },
+    "C": {
+      "neoforge:ingredient_type": "neoforge:components",
+      "items": "farmersdelight:fruit_salad",
+      "components": {
+        "quality_food:quality": {
+          "type": "quality_food:diamond",
+          "level": 3
+        }
+      },
+      "strict": false
+    },
+    "D": "croptopia:beef_wellington",
+    "F": "croptopia:pizza",
+    "G": "croptopia:tofu_and_dumplings",
+    "H": "croptopia:strawberry_smoothie",
+    "I": "minecraft:honey_block",
+    "S": "farmersdelight:honey_glazed_ham_block"
+  },
+  "result": {
+    "id": "kubejs:reforging_culinary_keystone",
+    "count": 1
+  }
+}

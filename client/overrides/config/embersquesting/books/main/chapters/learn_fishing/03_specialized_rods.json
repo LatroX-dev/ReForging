@@ -1,0 +1,49 @@
+{
+  "title": "Specialty Rods",
+  "description": [
+    "Upgrade beyond the starter rod! Craft specialized rods like the Naturalist Rod, Bamboo Rod, or Iceborn Rod to tackle deep caves, jungles, frozen seas, and rare catches.",
+    {
+      "type": "item",
+      "items": [
+        "starcatcher:bamboo_rod",
+        "starcatcher:naturalist_rod",
+        "starcatcher:azure_crystal_rod"
+      ],
+      "size": 20,
+      "align": "center"
+    }
+  ],
+  "icon": "starcatcher:naturalist_rod",
+  "x": -0.5,
+  "y": -2.85,
+  "shape": "pentagon",
+  "size": 1.0,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "starcatcher:bamboo_rod",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 4,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 45,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_fishing/02_tackle_rig"
+    ]
+  },
+  "subtitle": "Upgrade beyond the starter rod!"
+}

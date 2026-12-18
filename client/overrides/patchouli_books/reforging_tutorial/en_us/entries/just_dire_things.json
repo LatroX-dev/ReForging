@@ -1,0 +1,70 @@
+{
+  "name": "Just Dire Things",
+  "category": "patchouli:technik",
+  "icon": "justdirethings:gooblock_tier1",
+  "sortnum": 53,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "anchor": "start",
+      "title": "From Goo to a Small Machine",
+      "text": "Turn world blocks into new materials with Just Dire Things. Start with Primogel and Ferricore, then build tools, power and a small harvesting setup.$(br2)Use Just Dires Guide for goo tiers, tool abilities and machine controls.$(br2)$(c:/reforgingquests learn_justdirethings)$(bold)$(underline)[ Open Just Dire Things quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "handbook",
+      "title": "The Handbook",
+      "recipe": "justdirethings:my_book_recipe_shapeless",
+      "text": "A book and Primogel Goo make the handbook. It explains tool controls and later goo tiers."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "goo",
+      "title": "Prepare Primogel",
+      "recipe": "justdirethings:gooblock_tier1",
+      "text": "Place Primogel for a controlled Iron Block conversion. The live goo recipe shows the input block and required tier. Keep valuable structures outside the experiment."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "raw",
+      "title": "Recover Raw Ferricore",
+      "item": "justdirethings:raw_ferricore_ore",
+      "text": "Wait for the Iron Block to transform, then mine the Raw Ferricore Block. Its raw drops are the furnace input; the transformation itself does not directly deliver finished ingots."
+    },
+    {
+      "type": "patchouli:smelting",
+      "anchor": "smelt",
+      "title": "Smelt Ferricore",
+      "recipe": "minecraft:ferricore_ingot_smelted",
+      "text": "Smelt the raw Ferricore recovered from the transformed block."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "tool",
+      "title": "A Tool for Your Base",
+      "recipe": "justdirethings:ferricore_pickaxe",
+      "text": "Use the Ferricore tool by hand or in a suitable block breaker. The handbook explains tool settings and upgrades."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "power",
+      "title": "Simple Coal Generation",
+      "recipe": "justdirethings:generatort1",
+      "text": "Burn a small fuel batch and observe the energy bar. Learn the initial machine controls before trying advanced fuels or a larger system."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "breaker",
+      "title": "Supply a Suitable Tool",
+      "recipe": "justdirethings:blockbreakert1",
+      "text": "The Simple Block Breaker needs a tool and acts on the block it faces. Start with one sacrificial block, then stop it and inspect tool durability or energy use."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "collection",
+      "title": "Collect with a Filter",
+      "recipe": "justdirethings:itemcollector",
+      "text": "Connect the collector to an inventory, choose its area and filter the items it should collect."
+    }
+  ]
+}

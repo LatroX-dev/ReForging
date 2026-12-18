@@ -1,0 +1,18 @@
+{
+  "name": "Your First Steps",
+  "category": "patchouli:start",
+  "icon": "minecraft:textures/item/stone_pickaxe.png",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Gather wood and stone, make a bed and secure a food supply. Mark your base on the map.$(br2)Build a small field and a well-lit base. Keep ores, components and cooking ingredients easy to find.$(br2)$(c:/reforgingquests welcome)$(bold)$(underline)[ Open Getting Started quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "one_working_loop",
+      "title": "Build One Working Loop",
+      "text": "Choose a first loop: crop to meal, ore to ingot, or generator to machine. Work backwards from its recipe in EMI.$(br2)Check power, machine sides and output space, then automate one step at a time.$(br2)Start with $(l:kueche)A Proper Kitchen$(/l) or $(l:verarbeitung)Machine Basics$(/l)."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "1": "#reforging:ingredients/raw_avocado",
+    "2": "croptopia:toast"
+  },
+  "pattern": [
+    "1",
+    "2"
+  ],
+  "result": {
+    "id": "croptopia:avocado_toast"
+  }
+}

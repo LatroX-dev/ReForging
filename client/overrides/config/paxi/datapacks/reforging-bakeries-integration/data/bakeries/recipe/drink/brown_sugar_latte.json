@@ -1,0 +1,13 @@
+{
+  "type": "bakeries:drink",
+  "ingredients": [
+    "minecraft:ice",
+    "#reforging:ingredients/bottled_milk",
+    "bakeries:brown_sugar_cube",
+    "bakeries:moka_pot_fill"
+  ],
+  "result": {
+    "count": 1,
+    "id": "bakeries:brown_sugar_latte"
+  }
+}

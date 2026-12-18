@@ -1,0 +1,586 @@
+{
+  "title": "Power & Tech",
+  "icon": "kubejs:reforging_power_keystone",
+  "order": 1,
+  "scope": "team",
+  "visibility": "visible",
+  "group": "matrix_routes",
+  "world_reveal": false,
+  "defaults": {
+    "progression": "flexible",
+    "hide_lock_icon": true,
+    "lines_in": "always",
+    "lines_out": "always"
+  },
+  "links": [
+    {
+      "quest": "learn_mekanism_2/q_14e5141b1babdf35",
+      "x": -0.5,
+      "y": -6.08
+    },
+    {
+      "quest": "learn_oritech/q_6d8c9f1f32cded5c",
+      "x": -0.5,
+      "y": -1.72
+    },
+    {
+      "quest": "learn_powah/q_76846483dceafa24",
+      "x": -0.5,
+      "y": -3.9
+    },
+    {
+      "quest": "learn_rematter/13_energy_cubes",
+      "x": 3.3,
+      "y": 5.08
+    },
+    {
+      "quest": "learn_flux/06_flux_controller",
+      "x": 3.3,
+      "y": -5.82
+    }
+  ],
+  "decorations": [
+    {
+      "x": -11.32,
+      "y": -9.38,
+      "width": 22.65,
+      "height": 2.2,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "image",
+        "texture": "reforging:textures/gui/chapter_header_frame.png",
+        "width": 512,
+        "height": 96,
+        "align": "center",
+        "opacity": 1.0
+      }
+    },
+    {
+      "x": -10.62,
+      "y": -9.0,
+      "width": 21.25,
+      "height": 0.72,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§lPOWER & TECH",
+        "align": "center",
+        "scale": 1.04,
+        "shadow": false,
+        "color": "#9CD34E"
+      }
+    },
+    {
+      "x": -10.62,
+      "y": -8.18,
+      "width": 21.25,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Follow the connected milestones left to right · Hover or click any node for details",
+        "align": "center",
+        "scale": 0.72,
+        "shadow": false,
+        "color": "#B9C8CF"
+      }
+    },
+    {
+      "x": -1.42,
+      "y": -4.99,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Your First Spark",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#8FD8E8"
+      }
+    },
+    {
+      "x": 2.38,
+      "y": -4.73,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Flux Wireless Power",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#8FD8E8"
+      }
+    },
+    {
+      "x": -1.42,
+      "y": -2.81,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Powah: Nitro Technology",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#8FD8E8"
+      }
+    },
+    {
+      "x": 2.38,
+      "y": -2.56,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Fission Meets Energizing",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -1.42,
+      "y": -0.63,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Oritech Materials",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#8FD8E8"
+      }
+    },
+    {
+      "x": 2.22,
+      "y": -0.38,
+      "width": 3.15,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Atomic Engineering Meets",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 6.32,
+      "y": 0.22,
+      "width": 2.55,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§l★ Power Keystone",
+        "align": "center",
+        "scale": 0.74,
+        "shadow": false,
+        "color": "#91C846"
+      }
+    },
+    {
+      "x": -9.02,
+      "y": 0.15,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§l▶ Your First Spark",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#C8F088"
+      }
+    },
+    {
+      "x": -1.15,
+      "y": 1.54,
+      "width": 2.3,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Follow One Batch",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 2.46,
+      "y": 1.8,
+      "width": 2.67,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Conductive Thinking",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -1.21,
+      "y": 3.72,
+      "width": 2.42,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Room for a Buffer",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 2.65,
+      "y": 3.98,
+      "width": 2.3,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Power Under Load",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 2.38,
+      "y": 6.17,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "ReMatter Energy Cubes",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#8FD8E8"
+      }
+    },
+    {
+      "x": -11.32,
+      "y": 7.56,
+      "width": 22.65,
+      "height": 0.3,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "divider",
+        "style": "line",
+        "color": "#3A5563"
+      }
+    },
+    {
+      "x": -12.35,
+      "y": 8.21,
+      "width": 4.5,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "core"
+      },
+      "tooltip": [
+        "Open ReForging ApeX"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "ReForging ApeX",
+            "icon": "kubejs:reforging_apex",
+            "click": {
+              "action": "open_chapter",
+              "value": "core"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": -7.3,
+      "y": 8.21,
+      "width": 4.5,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "learn_mekanism"
+      },
+      "tooltip": [
+        "Open Mekanism I"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Mekanism I",
+            "icon": "mekanism:metallurgic_infuser",
+            "click": {
+              "action": "open_chapter",
+              "value": "learn_mekanism"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": -2.25,
+      "y": 8.21,
+      "width": 4.5,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "learn_mekanism_2"
+      },
+      "tooltip": [
+        "Open Mekanism II"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Mekanism II",
+            "icon": "mekanism:digital_miner",
+            "click": {
+              "action": "open_chapter",
+              "value": "learn_mekanism_2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": 2.8,
+      "y": 8.21,
+      "width": 4.5,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "learn_powah"
+      },
+      "tooltip": [
+        "Open Powah"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Powah",
+            "icon": "powah:energizing_orb",
+            "click": {
+              "action": "open_chapter",
+              "value": "learn_powah"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": 7.85,
+      "y": 8.21,
+      "width": 4.5,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "learn_oritech"
+      },
+      "tooltip": [
+        "Open Oritech"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Oritech",
+            "icon": "oritech:pulverizer",
+            "click": {
+              "action": "open_chapter",
+              "value": "learn_oritech"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": -9.92,
+      "y": 9.69,
+      "width": 4.5,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "learn_enderio"
+      },
+      "tooltip": [
+        "Open Ender IO"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Ender IO",
+            "icon": "enderio:alloy_smelter",
+            "click": {
+              "action": "open_chapter",
+              "value": "learn_enderio"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": -4.87,
+      "y": 9.69,
+      "width": 4.69,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "learn_energized_power"
+      },
+      "tooltip": [
+        "Open Energized Power"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Energized Power",
+            "icon": "energizedpower:coal_engine",
+            "click": {
+              "action": "open_chapter",
+              "value": "learn_energized_power"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": 0.37,
+      "y": 9.69,
+      "width": 4.5,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "learn_ftbic"
+      },
+      "tooltip": [
+        "Open FTB Industrial"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "FTB Industrial",
+            "icon": "ftbic:macerator",
+            "click": {
+              "action": "open_chapter",
+              "value": "learn_ftbic"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": 5.42,
+      "y": 9.69,
+      "width": 4.5,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "learn_flux"
+      },
+      "tooltip": [
+        "Open Flux Networks"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Flux Networks",
+            "icon": "fluxnetworks:flux_core",
+            "click": {
+              "action": "open_chapter",
+              "value": "learn_flux"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "world": "reforging:reforging_foundry",
+  "celebration": {
+    "count": 4,
+    "colors": [
+      "#9CD34E",
+      "#E8A442",
+      "#FFFFFF"
+    ],
+    "shape": "large_ball",
+    "trail": true,
+    "twinkle": true
+  }
+}

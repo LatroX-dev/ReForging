@@ -1,0 +1,55 @@
+{
+  "title": "Photography & Gallery Frames",
+  "subtitle": "Capture base builds with the Camera Mod and hang live Image Frames.",
+  "icon": "camera:camera",
+  "x": -8.0,
+  "y": -2.1,
+  "size": 0.95,
+  "shape": "rsquare",
+  "description": [
+    "Added in ReForging 0.80.0, Camera Mod lets you shoot custom screenshots right in-game, hang them on walls with Image Frames, and collect memories inside an Album.",
+    {
+      "type": "recipe",
+      "recipe": "camera:camera",
+      "align": "center"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "camera:camera",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "camera:image_frame",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "camera:album",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 15,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 3,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

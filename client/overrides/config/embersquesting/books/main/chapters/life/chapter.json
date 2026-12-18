@@ -1,0 +1,507 @@
+{
+  "title": "Life & Farming",
+  "icon": "kubejs:reforging_life_keystone",
+  "order": 3,
+  "scope": "team",
+  "visibility": "visible",
+  "group": "matrix_routes",
+  "world_reveal": false,
+  "defaults": {
+    "progression": "flexible",
+    "hide_lock_icon": true,
+    "lines_in": "always",
+    "lines_out": "always"
+  },
+  "links": [
+    {
+      "quest": "learn_agriculture/q_001eaac945e75f99",
+      "x": -2.5,
+      "y": 2.77
+    },
+    {
+      "quest": "learn_bees/q_17439435e770197d",
+      "x": -2.5,
+      "y": 4.95
+    },
+    {
+      "quest": "learn_nature_workshop/q_nw_soundscape",
+      "x": 1.5,
+      "y": -0.69
+    },
+    {
+      "quest": "learn_productive_flora/q_pf_mastery",
+      "x": 1.5,
+      "y": 1.49
+    }
+  ],
+  "decorations": [
+    {
+      "x": -11.32,
+      "y": -9.24,
+      "width": 22.65,
+      "height": 2.2,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "image",
+        "texture": "reforging:textures/gui/chapter_header_emerald.png",
+        "width": 512,
+        "height": 96,
+        "align": "center",
+        "opacity": 1.0
+      }
+    },
+    {
+      "x": -10.62,
+      "y": -8.86,
+      "width": 21.25,
+      "height": 0.72,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§lLIFE & FARMING",
+        "align": "center",
+        "scale": 1.04,
+        "shadow": false,
+        "color": "#55C97B"
+      }
+    },
+    {
+      "x": -10.62,
+      "y": -8.04,
+      "width": 21.25,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Follow the connected milestones left to right · Hover or click any node for details",
+        "align": "center",
+        "scale": 0.72,
+        "shadow": false,
+        "color": "#B9C8CF"
+      }
+    },
+    {
+      "x": -3.58,
+      "y": -4.87,
+      "width": 3.15,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Farming Meets Engineering",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 0.58,
+      "y": -3.97,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "A Supply You Can Repeat",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -7.33,
+      "y": -2.89,
+      "width": 2.67,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§l▶ Room to Live",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#C8F088"
+      }
+    },
+    {
+      "x": 0.89,
+      "y": -1.79,
+      "width": 2.22,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Ecologics",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 4.79,
+      "y": 0.44,
+      "width": 2.42,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§l★ Life Keystone",
+        "align": "center",
+        "scale": 0.74,
+        "shadow": false,
+        "color": "#91C846"
+      }
+    },
+    {
+      "x": 0.58,
+      "y": 0.4,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Sanctuary Soundscapes",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#8FD8E8"
+      }
+    },
+    {
+      "x": -7.42,
+      "y": 1.21,
+      "width": 2.85,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§l▶ Take a Closer Look",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#C8F088"
+      }
+    },
+    {
+      "x": -2.95,
+      "y": 1.67,
+      "width": 1.9,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Field Notes",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 0.6,
+      "y": 2.58,
+      "width": 2.8,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Take a Closer Look",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#8FD8E8"
+      }
+    },
+    {
+      "x": -3.42,
+      "y": 3.86,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Room to Live",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#8FD8E8"
+      }
+    },
+    {
+      "x": 0.73,
+      "y": 4.75,
+      "width": 2.55,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Pollinated Essence",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -3.42,
+      "y": 6.04,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Productive Colonies",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#8FD8E8"
+      }
+    },
+    {
+      "x": -11.32,
+      "y": 7.43,
+      "width": 22.65,
+      "height": 0.3,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "divider",
+        "style": "line",
+        "color": "#3A5563"
+      }
+    },
+    {
+      "x": -10.37,
+      "y": 8.08,
+      "width": 4.5,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "core"
+      },
+      "tooltip": [
+        "Open ReForging ApeX"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "ReForging ApeX",
+            "icon": "kubejs:reforging_apex",
+            "click": {
+              "action": "open_chapter",
+              "value": "core"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": -5.32,
+      "y": 8.08,
+      "width": 5.0,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "learn_agriculture"
+      },
+      "tooltip": [
+        "Open Mystical Agriculture"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Mystical Agriculture",
+            "icon": "mysticalagriculture:infusion_altar",
+            "click": {
+              "action": "open_chapter",
+              "value": "learn_agriculture"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": 0.23,
+      "y": 8.08,
+      "width": 4.69,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "learn_bees"
+      },
+      "tooltip": [
+        "Open Productive Bees"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Productive Bees",
+            "icon": "productivebees:bee_cage",
+            "click": {
+              "action": "open_chapter",
+              "value": "learn_bees"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": 5.47,
+      "y": 8.08,
+      "width": 4.9,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "learn_productive_flora"
+      },
+      "tooltip": [
+        "Open Productive Flora"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Productive Flora",
+            "icon": "productivetrees:pollen_sifter",
+            "click": {
+              "action": "open_chapter",
+              "value": "learn_productive_flora"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": -7.4,
+      "y": 9.56,
+      "width": 4.69,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "learn_nature_workshop"
+      },
+      "tooltip": [
+        "Open Nature Workshop"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Nature Workshop",
+            "icon": "natureworkshop:zoo_catalogue",
+            "click": {
+              "action": "open_chapter",
+              "value": "learn_nature_workshop"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": -2.16,
+      "y": 9.56,
+      "width": 4.5,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "learn_arcadia"
+      },
+      "tooltip": [
+        "Open Arcadia Pets"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Arcadia Pets",
+            "icon": "arcadia_pets:pet_pedestal",
+            "click": {
+              "action": "open_chapter",
+              "value": "learn_arcadia"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": 2.89,
+      "y": 9.56,
+      "width": 4.5,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "learn_croparium"
+      },
+      "tooltip": [
+        "Open Croparium"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Croparium",
+            "icon": "cp_ae2:certus_quartz_crystal_seeds",
+            "click": {
+              "action": "open_chapter",
+              "value": "learn_croparium"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "world": "reforging:reforging_botanic",
+  "celebration": {
+    "count": 4,
+    "colors": [
+      "#55C97B",
+      "#B4E86C",
+      "#FFFFFF"
+    ],
+    "shape": "large_ball",
+    "trail": true,
+    "twinkle": true
+  }
+}

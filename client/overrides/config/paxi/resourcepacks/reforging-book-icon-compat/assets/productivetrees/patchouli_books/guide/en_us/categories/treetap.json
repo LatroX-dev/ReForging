@@ -1,0 +1,6 @@
+{
+  "name": "Tree Tap Compat",
+  "description": "Tree Tap integration recipes.",
+  "icon": "minecraft:oak_log",
+  "flag": "mod:treetap"
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Close the Processing Loop",
+  "description": [
+    "Encode a simple processing pattern, such as one smelting step. Let a Pattern Provider deliver inputs to the machine and arrange a return route that inserts the finished output into the same network.",
+    "Request a small batch and watch it finish. A job waits indefinitely if the declared output never returns, if a machine produces a different form, or if the recipe counts are wrong."
+  ],
+  "icon": "ae2:import_bus",
+  "x": 6.16,
+  "y": 2.35,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "An external processing request returned its declared output"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_ae2/q_46be418de6355658"
+    ]
+  },
+  "subtitle": "Encode a simple processing pattern, such as one smelting step."
+}

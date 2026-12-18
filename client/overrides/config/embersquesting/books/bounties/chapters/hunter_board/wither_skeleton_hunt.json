@@ -1,0 +1,56 @@
+{
+  "title": "Fortress Wither Watch",
+  "description": [
+    "Hunt Wither Skeletons patrolling Nether Fortress bridges."
+  ],
+  "icon": "minecraft:wither_skeleton_skull",
+  "x": -0.5,
+  "y": 2.85,
+  "shape": "shield",
+  "size": 0.95,
+  "bounty": {
+    "weight": 9
+  },
+  "tasks": [
+    {
+      "type": "kill",
+      "entity": "minecraft:wither_skeleton",
+      "count": 10,
+      "title": "Defeat 10 Wither Skeletons"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 8,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 65,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "reputation",
+      "id": "hunter_guild",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "optional": true,
+  "story": false,
+  "visibility": "full",
+  "progression": "flexible",
+  "accept": true,
+  "abandon": true,
+  "repeat": {
+    "reset": "daily",
+    "time": "00:00",
+    "zone": "UTC"
+  },
+  "subtitle": "Hunt Wither Skeletons patrolling Nether Fortress bridges."
+}

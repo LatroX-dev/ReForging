@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:item",
+      "value": "enderio:basic_capacitor_bank"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ICI",
+    "CRC",
+    "ICI"
+  ],
+  "key": {
+    "I": "#c:ingots/iron",
+    "C": "enderio:basic_capacitor",
+    "R": "#c:storage_blocks/redstone"
+  },
+  "result": {
+    "id": "enderio:basic_capacitor_bank",
+    "count": 1
+  }
+}

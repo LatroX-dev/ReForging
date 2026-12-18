@@ -1,0 +1,126 @@
+{
+  "title": "Distil, Label, Connect",
+  "description": [
+    "Study ingredients in the diary, supply the Alembic with water and heat, and collect essence in a labelled Essence Jar. Connect Brass Pipes and learn how mixtures move before automating them.",
+    "Build the three items shown here. Check the jar contents and purity, then read about Void exposure before using them.",
+    "For larger transfers, an empty bucket can carry pure essence between a Big Essence Jar and compatible tanks. Essence buckets are storage containers; they do not pour essence into the world.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "hextale:alembic",
+        "hextale:essence_tank",
+        "hextale:brass_pipe"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "BT",
+          "AC"
+        ]
+      ],
+      "key": {
+        "B": "hextale:chem_burner",
+        "T": "hextale:chem_tank",
+        "A": "hextale:alembic",
+        "C": "hextale:crucible"
+      },
+      "slice": "off",
+      "height": 150,
+      "yaw": -135,
+      "pitch": 28,
+      "interactive": true,
+      "controls": true,
+      "world_preview": true,
+      "materials": true,
+      "frame": true,
+      "loop": false,
+      "steps": [
+        {
+          "ticks": 55,
+          "caption": "Keep Alembic, Crucible, Chem Burner and Chem Tank grouped for clean essence distillation."
+        }
+      ]
+    }
+  ],
+  "icon": "hextale:alembic",
+  "x": 1.25,
+  "y": -4.62,
+  "size": 0.88,
+  "shape": "octagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "hextale:alembic"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "hextale:essence_tank"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "hextale:brass_pipe"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 12,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_hextale/q_2888241e91972e6c",
+      "learn_hextale/q_5370e57346315628"
+    ]
+  },
+  "routes": {
+    "learn_hextale/q_2888241e91972e6c": {
+      "points": [
+        {
+          "x": -1.75,
+          "y": -5.37,
+          "in": [
+            -1.85,
+            0.0
+          ],
+          "out": [
+            1.85,
+            0.0
+          ]
+        }
+      ]
+    }
+  },
+  "aliases": [
+    "magic/q_1ce90b9e2ec66fe3"
+  ],
+  "subtitle": "Study ingredients in the diary."
+}

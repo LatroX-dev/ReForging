@@ -1,0 +1,57 @@
+{
+  "title": "Smelt the New Material",
+  "description": [
+    "Smelt Raw Ferricore into a Ferricore Ingot using the displayed recipe. Reserve enough ingots for a first tool and machine.",
+    "Explore later goo tiers in the handbook when you are ready for more materials.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "justdirethings:ferricore_ingot"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "recipe",
+      "recipe": "minecraft:ferricore_ingot_smelted",
+      "align": "center"
+    }
+  ],
+  "icon": "justdirethings:ferricore_ingot",
+  "x": -0.5,
+  "y": -2.08,
+  "size": 0.85,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "justdirethings:ferricore_ingot",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_justdirethings/q_1264b3a8afa33b44"
+    ]
+  },
+  "subtitle": "Smelt Raw Ferricore into a Ferricore Ingot using the displayed recipe."
+}

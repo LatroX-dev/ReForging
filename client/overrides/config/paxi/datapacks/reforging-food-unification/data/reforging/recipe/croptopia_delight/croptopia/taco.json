@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "id": "croptopia:tortilla",
+    "count": 1
+  },
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "#croptopia:meat_replacements",
+    "#c:crops/lettuce",
+    "croptopia:cheese",
+    "croptopia:salsa"
+  ],
+  "result": {
+    "id": "croptopia:taco",
+    "count": 1
+  }
+}

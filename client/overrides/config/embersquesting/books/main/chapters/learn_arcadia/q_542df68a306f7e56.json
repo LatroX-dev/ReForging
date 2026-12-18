@@ -1,0 +1,70 @@
+{
+  "title": "Learn Before You Fuse",
+  "description": [
+    "Craft a Fusion Altar. Inspect the normal Arcadia fusion rules before committing pets or resources.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "arcadia_pets:fusion_altar"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "arcadia_pets:fusion_altar",
+      "align": "center"
+    }
+  ],
+  "icon": "arcadia_pets:fusion_altar",
+  "x": -0.5,
+  "y": 1.05,
+  "size": 0.88,
+  "shape": "heart",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "arcadia_pets:fusion_altar"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 20,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 3
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_arcadia/q_2118841f6144a667",
+      "learn_arcadia/q_28b7e926309bffc7",
+      "learn_arcadia/q_b8cfe9d3988256f9"
+    ]
+  },
+  "subtitle": "Craft a Fusion Altar."
+}

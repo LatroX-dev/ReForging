@@ -1,0 +1,11 @@
+{
+  "type": "emi:info",
+  "stacks": [
+    "item:kubejs:reforging_combat_trophy"
+  ],
+  "text": [
+    "emi.info.reforging.trophy_combat.source",
+    "emi.info.reforging.trophy_combat.location",
+    "emi.info.reforging.trophy_combat.requirement"
+  ]
+}

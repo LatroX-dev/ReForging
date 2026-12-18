@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:bread",
+    "#c:lettuce",
+    "croptopia:frying_pan",
+    "#c:tofu",
+    "#reforging:ingredients/raw_onion"
+  ],
+  "result": {
+    "id": "croptopia:tofuburger"
+  }
+}

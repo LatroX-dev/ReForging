@@ -1,0 +1,31 @@
+{
+  "title": "Shop",
+  "icon": "reforging:textures/font/rc_coin.png",
+  "order": 1,
+  "tab": true,
+  "key": false,
+  "opens_on_join": false,
+  "editor_permission": 2,
+  "world_toggle": false,
+  "item": {
+    "name": "ReForging Shop",
+    "color": "#1B2A22",
+    "base": "angled",
+    "emblem": {
+      "shape": "gem"
+    },
+    "glint": false,
+    "glint_color": "#F0C652",
+    "lore": [
+      "Spend or earn ReForging Coins across 8 curated catalogs."
+    ],
+    "spawn": {
+      "give": false,
+      "respawn": false
+    }
+  },
+  "inventory": {
+    "mode": "none"
+  },
+  "style": "reforging:coin_shop"
+}

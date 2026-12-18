@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#animalgarden_manatee:mob",
+  "spawners": [
+    {
+      "type": "animalgarden_manatee:manatee",
+      "weight": 3,
+      "minCount": 1,
+      "maxCount": 1
+    }
+  ]
+}

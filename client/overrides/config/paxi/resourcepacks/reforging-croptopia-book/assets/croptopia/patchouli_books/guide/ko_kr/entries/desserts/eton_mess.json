@@ -1,0 +1,11 @@
+{
+  "name": "이튼 메스",
+  "icon": "croptopia:eton_mess",
+  "category": "croptopia:desserts",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:eton_mess"
+    }
+  ]
+}

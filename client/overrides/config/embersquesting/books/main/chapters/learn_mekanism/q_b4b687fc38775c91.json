@@ -1,0 +1,103 @@
+{
+  "title": "From Slurry Back to Solids",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Understand the optional slurry route rather than treating every chemical pipe as interchangeable.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Trace one ore from dissolution to dirty slurry, washing, clean slurry and crystallization in the recipe browser.",
+    "2. Feed the washer its water and keep different slurry types from stranding a partially filled machine.",
+    "3. Test one complete recipe batch; only then connect crystallized output to the remaining ore-processing stages.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "This advanced route is optional. Check exact recipe quantities instead of assuming every ore form has the same multiplier.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "mekanism:chemical_washer",
+        "mekanism:chemical_crystallizer"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "mekanism:chemical_crystallizer",
+      "align": "center"
+    }
+  ],
+  "icon": "mekanism:chemical_washer",
+  "x": -6.12,
+  "y": 4.22,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "mekanism:chemical_washer",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "mekanism:chemical_crystallizer",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 1,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_mekanism/q_b349385e52da57e2"
+    ]
+  },
+  "hints": [
+    {
+      "text": "Check one complete batch in EMI before mixing ores. A partly filled crystallizer can hold the wrong slurry; keep each slurry route separate until its batch is finished.",
+      "cost": 0
+    }
+  ],
+  "subtitle": "Understand the optional slurry route rather than treating every chemical pipe."
+}

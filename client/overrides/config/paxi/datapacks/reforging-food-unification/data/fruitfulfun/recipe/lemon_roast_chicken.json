@@ -1,0 +1,32 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "kiwi:is_loaded",
+      "module": "fruitfulfun:food"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#reforging:ingredients/raw_lemon",
+    {
+      "fabric:type": "kiwi:alternatives",
+      "options": [
+        "#c:flowers/lavender",
+        "#reforging:ingredients/raw_lemon"
+      ]
+    },
+    {
+      "fabric:type": "kiwi:alternatives",
+      "options": [
+        "#reforging:ingredients/raw_onion",
+        "minecraft:potato"
+      ]
+    },
+    "minecraft:cooked_chicken",
+    "minecraft:bowl"
+  ],
+  "result": {
+    "id": "fruitfulfun:lemon_roast_chicken_block"
+  }
+}

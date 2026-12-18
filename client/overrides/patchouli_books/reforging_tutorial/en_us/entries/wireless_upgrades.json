@@ -1,0 +1,46 @@
+{
+  "name": "RS on the Move",
+  "category": "patchouli:technik",
+  "icon": "rsinsertexportupgrade:insert_upgrade",
+  "sortnum": 23,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "anchor": "start",
+      "title": "Wireless Upgrades",
+      "text": "Add cards to a compatible Wireless Grid and set their filters in its upgrade controls. Keep the grid charged and connected to your network.$(br2)Find $(bold)Wireless Upgrades$() lessons with $(k:key.embersquesting.open).$(br2)$(c:/reforgingquests learn_rs)$(bold)$(underline)[ Open Wireless Upgrades quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "inventory",
+      "title": "Send or Restock",
+      "text": "Insert moves configured inventory contents into RS. Export brings selected resources from RS to your inventory. Configure the wanted slots and filters so tools and supplies stay with you.",
+      "recipe": "rsinsertexportupgrade:insert_upgrade"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "inventory_more",
+      "recipe": "rsinsertexportupgrade:export_upgrade"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "building",
+      "title": "Build from Storage",
+      "text": "Block Picker can fetch the targeted block from RS when you use $(k:key.pickItem). Energy Capacity increases the grid's battery; it does not provide free power or extend network reach.",
+      "recipe": "rsinsertexportupgrade:block_picker_upgrade"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "building_more",
+      "recipe": "rsinsertexportupgrade:energy_capacity_upgrade",
+      "title": "Energy Capacity"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "magnet",
+      "title": "Pick Up with Care",
+      "text": "Set the magnet's pickup and network-insert filters separately. Different food quality grades can need separate filters.$(br2)In Network mode, excluded items and leftovers go to your inventory. Items that fit nowhere stay on the ground.",
+      "recipe": "rsinsertexportupgrade:magnet_upgrade"
+    }
+  ]
+}

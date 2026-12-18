@@ -1,0 +1,68 @@
+{
+  "title": "Turn a Trend into a Signal",
+  "description": [
+    "Use an RS Flow Detector or ME Flow Level Emitter to turn a chosen flow condition into redstone.",
+    "Set the resource, direction and threshold deliberately. Begin with a lamp so you can see exactly when the condition changes before controlling machinery."
+  ],
+  "icon": "appliedflowanalytics:flow_level_emitter",
+  "x": 7.62,
+  "y": -3.35,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "title": "Either network flow signal device",
+      "icon": "refinedflowanalytics:flow_detector",
+      "count": 1,
+      "mode": "detect",
+      "tag": "reforging:quests/alternatives/analytics_signal_0"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 15,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_ae2/af_q_76c73d7baa2878e7",
+      "learn_ae2/af_q_3844b7ba019ff83d"
+    ]
+  },
+  "routes": {
+    "learn_ae2/af_q_76c73d7baa2878e7": {
+      "points": [
+        {
+          "x": 3.25,
+          "y": -7.08,
+          "in": [
+            -1.85,
+            0.0
+          ],
+          "out": [
+            1.85,
+            0.0
+          ]
+        }
+      ]
+    }
+  },
+  "aliases": [
+    "learn_analytics/q_11d2c0bbcd10e6e6"
+  ],
+  "subtitle": "Use an RS Flow Detector or ME Flow Level Emitter to turn a chosen flow."
+}

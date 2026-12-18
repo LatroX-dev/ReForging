@@ -1,0 +1,77 @@
+{
+  "title": "Expedition Supplies",
+  "icon": "minecraft:lantern",
+  "x": 7.62,
+  "y": -1.2,
+  "description": [
+    "Pack lighting, ladders and food for a journey underground.",
+    "Accept this order, then Submit its supplies. Submitted items are consumed, including matching torches in your offhand if your main inventory is short. Claim your RC after completing every delivery.",
+    "Four offers each day. Started orders carry over.",
+    {
+      "type": "button",
+      "align": "center",
+      "buttons": [
+        {
+          "label": "Browse Rewards",
+          "icon": "minecraft:chest",
+          "click": {
+            "action": "open_chapter",
+            "value": "shop_gear"
+          }
+        }
+      ]
+    }
+  ],
+  "optional": true,
+  "story": false,
+  "visibility": "full",
+  "progression": "flexible",
+  "accept": true,
+  "abandon": true,
+  "repeat": {
+    "reset": "daily",
+    "time": "00:00",
+    "zone": "UTC"
+  },
+  "bounty": {
+    "weight": 1
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "minecraft:torch",
+      "count": 64,
+      "mode": "consume"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:ladder",
+      "count": 32,
+      "mode": "consume"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:bread",
+      "count": 16,
+      "mode": "consume"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 1,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "reputation",
+      "id": "supply_guild",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "size": 0.95,
+  "shape": "rsquare",
+  "subtitle": "Pack lighting, ladders and food for a journey underground."
+}

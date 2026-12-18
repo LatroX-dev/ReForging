@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PAL",
+    "CMR",
+    "VEX"
+  ],
+  "key": {
+    "P": "kubejs:reforging_power_keystone",
+    "A": "kubejs:reforging_automation_keystone",
+    "L": "kubejs:reforging_life_keystone",
+    "C": "kubejs:reforging_culinary_keystone",
+    "M": "kubejs:reforging_matter_keystone",
+    "R": "kubejs:reforging_arcane_keystone",
+    "V": "kubejs:reforging_combat_keystone",
+    "E": "kubejs:reforging_expedition_keystone",
+    "X": "kubejs:reforging_cosmos_keystone"
+  },
+  "result": {
+    "id": "kubejs:reforging_apex",
+    "count": 1
+  }
+}

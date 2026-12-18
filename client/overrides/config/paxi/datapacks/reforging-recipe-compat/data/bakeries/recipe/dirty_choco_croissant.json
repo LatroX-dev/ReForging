@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bakeries:croissant",
+    "bakeries:croissant",
+    "bakeries:bottle_cream",
+    "bakeries:cocoa_powder"
+  ],
+  "result": {
+    "id": "bakeries:dirty_choco_croissant",
+    "count": 2
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "title": "Bind Two Traditions",
+  "icon": "thaumaturge:ingot_void",
+  "x": -4.25,
+  "y": 1.07,
+  "description": [
+    "With a void metal ingot in hand, choose your Arcane Keystone route. Pair thaumaturgy with Botania or follow the pure Thaumaturge recipe.",
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:arcane_infusion",
+      "align": "center"
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:arcane_thaumaturge",
+      "align": "center"
+    },
+    {
+      "type": "button",
+      "align": "center",
+      "buttons": [
+        {
+          "label": "Open Arcane Keystone",
+          "icon": "kubejs:reforging_arcane_keystone",
+          "click": {
+            "action": "open_quest",
+            "value": "magic/q_6fca440f435d8f04"
+          }
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "thaumaturge:ingot_void",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "table",
+      "table": "arcane_relics",
+      "mode": "random",
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_thaumaturge/08_instrument"
+    ]
+  },
+  "subtitle": "With a void metal ingot in hand, choose your Arcane Keystone route.",
+  "shape": "diamond"
+}

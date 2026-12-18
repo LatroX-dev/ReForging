@@ -1,0 +1,46 @@
+{
+  "title": "Choose an AE2 Crop",
+  "description": [
+    "Start with Certus Quartz, Fluix, Silicon or Sky Stone Dust seeds. Their recipes use the original AE2 resource and the Overworld shard type.",
+    "Plant the seed on Croparium Overworld-type soil, such as Cobblestone Farmland. You can use this farmland in any dimension."
+  ],
+  "icon": "cp_ae2:certus_quartz_crystal_seeds",
+  "x": 1.3,
+  "y": -2.0,
+  "size": 0.88,
+  "shape": "heart",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "title": "Any basic AE2 resource seed",
+      "icon": "cp_ae2:certus_quartz_crystal_seeds",
+      "count": 1,
+      "mode": "detect",
+      "tag": "reforging:quests/alternatives/cp_first_seed_0"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 15,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_croparium/q_7abb7f6ef26cbe57"
+    ]
+  },
+  "subtitle": "Start with Certus Quartz, Fluix, Silicon or Sky Stone Dust seeds."
+}

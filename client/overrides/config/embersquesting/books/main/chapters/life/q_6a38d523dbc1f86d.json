@@ -1,0 +1,94 @@
+{
+  "title": "Pollinated Essence",
+  "description": [
+    "Prepare two Awakened Supremium Essence and two Supremium Blocks from Mystical Agriculture, plus two Productivity and two Simulator Upgrades from the Productive system.",
+    "The incoming lines connect the relevant learning paths. They are guidance: these material tasks remain available if you obtain the ingredients before completing those lessons.",
+    "Combine crop progression with a developed apiary. Keep your installed upgrades and breeding stock working, and make spare upgrades for this recipe. A farm and an apiary may share storage without becoming a single machine.",
+    "Keep these endgame ingredients ready to craft the Keystone. Choose one complete recipe route in EMI.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "mysticalagriculture:awakened_supremium_essence",
+        "mysticalagriculture:supremium_block",
+        "productivelib:upgrade_productivity_3",
+        "productivelib:upgrade_simulator"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "productivelib:upgrades/productivity_3",
+      "align": "center"
+    }
+  ],
+  "icon": "mysticalagriculture:awakened_supremium_essence",
+  "x": 1.5,
+  "y": 3.67,
+  "size": 0.88,
+  "shape": "heart",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "progression": "free",
+  "tasks": [
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "mysticalagriculture:awakened_supremium_essence"
+    },
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "mysticalagriculture:supremium_block"
+    },
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "productivelib:upgrade_productivity_3"
+    },
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "productivelib:upgrade_simulator"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 20,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 2
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_agriculture/q_001eaac945e75f99",
+      "learn_bees/q_17439435e770197d"
+    ]
+  },
+  "subtitle": "Prepare two Awakened Supremium Essence and two Supremium Blocks from Mystical."
+}

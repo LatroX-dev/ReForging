@@ -1,0 +1,11 @@
+{
+  "type": "emi:info",
+  "stacks": [
+    "item:hextale:shimmerbloom",
+    "item:hextale:shimmer_bulb"
+  ],
+  "text": [
+    "emi.info.reforging.hextale_shimmerbloom_harvest.grow",
+    "emi.info.reforging.hextale_shimmerbloom_harvest.harvest"
+  ]
+}

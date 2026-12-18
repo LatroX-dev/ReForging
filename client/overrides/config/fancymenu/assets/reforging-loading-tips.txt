@@ -1,0 +1,12 @@
+%#81F523%**TIP**%#%  •  Press [Mouse 5] for the Master Hub or [G/K/L/R/P] for radial wheels.
+%#81F523%**TIP**%#%  •  Open the Quest Journal [J] to unite all 9 Keystones into the ReForging ApeX.
+%#81F523%**TIP**%#%  •  Press [O] in range to open your ReMatter Wireless Terminal.
+%#81F523%**TIP**%#%  •  Press [Alt+T] to scan chemistry with the ReMatter Spectrometer Lens.
+%#81F523%**TIP**%#%  •  Refresh default keybinds anytime via Options > Pack Settings.
+%#81F523%**TIP**%#%  •  Middle-click inside chests or backpacks for instant clean sorting.
+%#81F523%**TIP**%#%  •  Tamed pets now teleport right along with you through Waystones.
+%#81F523%**TIP**%#%  •  Press [M] for the fullscreen World Map or [B] to drop a waypoint.
+%#81F523%**TIP**%#%  •  Press [R] on items in EMI/JEI for recipes or [U] for all uses.
+%#81F523%**TIP**%#%  •  Use Extreme Sound Muffler anytime to fine-tune loud machinery.
+%#81F523%**TIP**%#%  •  Press [End] to customize your OmniWheel radial menus and slots.
+%#81F523%**TIP**%#%  •  Mix Mekanism, Oritech, Powah, NauTec, Magic & ReMatter for Keystones.

@@ -1,0 +1,96 @@
+{
+  "title": "Set the Counter",
+  "icon": "sushigocrafting:roller",
+  "x": -0.5,
+  "y": -2.08,
+  "description": [
+    "Keep the roller in your inventory to record this step before you place it. The preview shows one compact counter. You can work with any layout.",
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "BR",
+          "FC"
+        ]
+      ],
+      "key": {
+        "B": "sushigocrafting:cutting_board",
+        "R": "sushigocrafting:roller",
+        "F": "sushigocrafting:fermentation_barrel",
+        "C": "sushigocrafting:rice_cooker"
+      },
+      "slice": "upto",
+      "height": 158,
+      "yaw": -135,
+      "pitch": 28,
+      "interactive": true,
+      "controls": true,
+      "world_preview": true,
+      "materials": true,
+      "frame": true,
+      "loop": false,
+      "steps": [
+        {
+          "ticks": 55,
+          "caption": "Prepare the fish on the board and steam the rice in the cooker."
+        },
+        {
+          "ticks": 60,
+          "caption": "Carry both to the roller. The barrel can ferment the next batch alongside it.",
+          "camera": {
+            "yaw": -65,
+            "pitch": 32,
+            "ticks": 20
+          }
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "sushigocrafting:roller",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "build",
+      "title": "Optional practice: assemble the four-station counter",
+      "optional": true,
+      "layers": [
+        [
+          "BR",
+          "FC"
+        ]
+      ],
+      "key": {
+        "B": "sushigocrafting:cutting_board",
+        "R": "sushigocrafting:roller",
+        "F": "sushigocrafting:fermentation_barrel",
+        "C": "sushigocrafting:rice_cooker"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_sushi/01_rice"
+    ]
+  },
+  "subtitle": "Keep the roller in your inventory to record this step before you place it.",
+  "shape": "octagon"
+}

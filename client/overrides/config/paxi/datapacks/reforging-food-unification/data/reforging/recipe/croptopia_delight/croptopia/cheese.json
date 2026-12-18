@@ -1,0 +1,14 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "#reforging:ingredients/bottled_milk",
+    "#reforging:ingredients/bottled_milk",
+    "#reforging:ingredients/culinary_salt"
+  ],
+  "result": {
+    "id": "croptopia:cheese",
+    "count": 1
+  }
+}

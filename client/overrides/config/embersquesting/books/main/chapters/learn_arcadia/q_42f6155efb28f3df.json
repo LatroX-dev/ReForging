@@ -1,0 +1,37 @@
+{
+  "title": "Grow Together",
+  "description": [
+    "Take a companion on an expedition, inspect its skills, and try a training item.",
+    "Pocket mode places your companion on your shoulder. Suitable pets can also become mounts as their bond and genes improve; some large mounts have passenger seats. Check the Pet Guide before relying on flight.",
+    "A knocked-out companion recovers in the infirmary before it can be summoned again. Its panel shows the remaining time. Chroma Gems unlock alternate looks at an anvil; preview them in the Compendium first.",
+    "Pack Call summons wolves only briefly. They cannot be converted with Sophisticated Wolves Dog Treats or kept in a Pet Carrier; use a tamed wolf or your pet collection for a permanent companion."
+  ],
+  "icon": "arcadia_pets:pet_item",
+  "x": -4.3,
+  "y": 1.05,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_arcadia/q_542df68a306f7e56"
+    ]
+  },
+  "subtitle": "Take a companion on an expedition, inspect its skills, and try a training item."
+}

@@ -1,0 +1,18 @@
+{
+  "name": "NeoSync Bodies",
+  "category": "patchouli:technik",
+  "icon": "minecraft:textures/item/golden_apple.png",
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "NeoSync lets you build bodies and switch between them. Each keeps its own inventory and experience.$(br2)Supply the constructor and storage as the guide explains. Taking a genetic sample causes damage and can be fatal, so prepare at your home base.$(br2)$(c:/reforgingquests projects)$(bold)$(underline)[ Open Expedition Routes quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "choose_shell",
+      "title": "Find the Right Body",
+      "text": "Scroll in the shell selector to switch worlds; hold Shift while scrolling to change pages.$(br2)Name a Shell Constructor or Shell Storage in an anvil before placing it. The selector shows that name; hover for its location.$(br2)The name survives picking up the block. Use distinct names for your bases."
+    }
+  ]
+}

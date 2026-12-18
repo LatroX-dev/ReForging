@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "alexsmobs"
+    }
+  ],
+  "type": "justenoughbreeding:breeding",
+  "mod": "alexsmobs",
+  "input_entity": "alexsmobs:froststalker",
+  "inputs": "#alexsmobs:froststalker_breedables",
+  "extra_inputs": "alexsmobs:froststalker_helmet",
+  "spawn_eggs": "alexsmobs:spawn_egg_froststalker"
+}

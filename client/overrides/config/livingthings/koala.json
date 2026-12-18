@@ -1,0 +1,33 @@
+{
+	"health": 10.0,
+	"movementSpeed": 0.17,
+	"temptRange": 10.0,
+	"maxSpawnedInChunk": 3,
+	"spawnBiomes": [
+		{
+			"weight": 16,
+			"minGroupSize": 1,
+			"maxGroupSize": 3,
+			"biomes": [
+				"minecraft:jungle",
+				"minecraft:sparse_jungle"
+			]
+		},
+		{
+			"weight": 10,
+			"minGroupSize": 1,
+			"maxGroupSize": 3,
+			"biomes": [
+				"minecraft:bamboo_jungle"
+			]
+		},
+		{
+			"weight": 6,
+			"minGroupSize": 1,
+			"maxGroupSize": 2,
+			"biomes": [
+				"minecraft:savanna_plateau"
+			]
+		}
+	]
+}

@@ -1,0 +1,93 @@
+{
+  "title": "Study One Trait",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Explore the optional late-game creature tool deliberately.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Read the traits actually available for the chosen creature.",
+    "2. Keep breeding stock and valued companions safe; begin with a suitable test subject.",
+    "3. Compare one supported appearance change before considering wider use. Do not assume every modded creature exposes the same traits.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Save a Nether Star for the Trait Editor before planning changes to your animals.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "natureworkshop:trait_editor"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "natureworkshop:trait_editor",
+      "align": "center"
+    }
+  ],
+  "icon": "natureworkshop:trait_editor",
+  "x": 4.6,
+  "y": -2.11,
+  "size": 0.88,
+  "shape": "heart",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "natureworkshop:trait_editor",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 1,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_nature_workshop/q_0c199be2808f9c65"
+    ]
+  },
+  "aliases": [
+    "life/q_0eff74e08c28589a"
+  ],
+  "subtitle": "Explore the optional late-game creature tool deliberately."
+}

@@ -1,0 +1,63 @@
+{
+  "title": "The Blazing Tier",
+  "description": [
+    "The powder recipe energizes four Blaze Powder into one Blazing Crystal for 120,000 FE. Gather a small batch and use it to improve your equipment instead of immediately spending every crystal on storage blocks.",
+    "Blazing materials also feed the Nitro recipe later. Keep powder input, finished crystals and reserved blocks separate so automation does not consume your next upgrade.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "powah:crystal_blazing"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "powah:crafting/blazing_crystal",
+      "align": "center"
+    }
+  ],
+  "icon": "powah:crystal_blazing",
+  "x": 7.0,
+  "y": -2.08,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 4,
+      "mode": "detect",
+      "item": "powah:crystal_blazing"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_powah/q_7ed061f120870117"
+    ]
+  },
+  "subtitle": "The powder recipe energizes four Blaze Powder into one Blazing Crystal."
+}

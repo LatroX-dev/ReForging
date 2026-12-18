@@ -1,0 +1,11 @@
+{
+  "name": "Măng tây phô mai",
+  "icon": "croptopia:cheesy_asparagus",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:cheesy_asparagus"
+    }
+  ]
+}

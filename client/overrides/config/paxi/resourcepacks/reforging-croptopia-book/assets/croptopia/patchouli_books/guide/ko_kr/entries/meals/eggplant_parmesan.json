@@ -1,0 +1,11 @@
+{
+  "name": "파마산 치즈와 가지",
+  "icon": "croptopia:eggplant_parmesan",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:eggplant_parmesan"
+    }
+  ]
+}

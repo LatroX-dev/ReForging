@@ -1,0 +1,57 @@
+{
+  "title": "Keep Seeds Organized",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Give your Mystical Agriculture seeds a dedicated home.",
+    {
+      "type": "label",
+      "text": "Build and try",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Make a Seed Library and insert spare MA seeds. Keep the seed you are currently growing available.",
+    "2. Keep variants separate; inspect the stored seed before taking it to another machine.",
+    "3. Use the Mystical Agriculture chapter if you still need your first resource seed.",
+    {
+      "type": "recipe",
+      "recipe": "essenceindustry:seed_library",
+      "align": "center"
+    }
+  ],
+  "icon": "essenceindustry:seed_library",
+  "x": -6.12,
+  "y": -3.35,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "essenceindustry:seed_library",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_essence_industry/q_ei_guide"
+    ]
+  },
+  "subtitle": "Give your Mystical Agriculture seeds a dedicated home."
+}

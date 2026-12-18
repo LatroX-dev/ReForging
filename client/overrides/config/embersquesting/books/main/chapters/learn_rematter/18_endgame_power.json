@@ -1,0 +1,77 @@
+{
+  "title": "Energy Matrix & Energy Reactor",
+  "description": [
+    "Upgrade your base power infrastructure with ReMatter's two flagship energy multiblocks: the silent 64-bit Energy Matrix (3x3x3 to 9x9x9 with Basic to Primal Matrix Cells and Providers) and the multi-fuel Energy Reactor (5x5x5 to 9x9x9 burning Crystal, Matter, or Primal fuel with Water or Cryogenic Nitrogen coolant overdrive).",
+    "Use the interactive 3D Blueprint Planner inside each controller to pick dimensions, shell glass style, and claim-safe Auto-Build — upgrade your Resonant Energy Cube into a Tier 4 Primal Energy Cube without losing stored FE, and pair high-tier Portable Energy Cells or a walk-on Charging Pad for instant personal FE top-ups.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "rematter:energy_matrix_controller",
+        "rematter:energy_reactor_controller",
+        "rematter:primal_energy_cube"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "Key recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "rematter:energy_reactor_controller",
+      "align": "center"
+    }
+  ],
+  "icon": "rematter:energy_reactor_controller",
+  "x": 9.4,
+  "y": 1.15,
+  "size": 0.9,
+  "shape": "octagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "rematter:energy_matrix_controller"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "rematter:energy_reactor_controller"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 25,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 2
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_rematter/15_industrial_scale"
+    ]
+  },
+  "subtitle": "Upgrade your base power infrastructure with ReMatter's two flagship energy."
+}

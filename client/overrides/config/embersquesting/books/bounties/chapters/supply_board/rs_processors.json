@@ -1,0 +1,57 @@
+{
+  "title": "Advanced Processor Order",
+  "icon": "refinedstorage:advanced_processor",
+  "x": 4.38,
+  "y": 6.9,
+  "description": [
+    "A Refined Storage installation needs new advanced processors.",
+    "Accept the order, then use Submit to deliver the listed items. Submitted items are consumed.",
+    "Four offers each day. Started orders carry over."
+  ],
+  "optional": true,
+  "story": false,
+  "visibility": "full",
+  "progression": "flexible",
+  "accept": true,
+  "abandon": true,
+  "repeat": {
+    "reset": "daily",
+    "time": "00:00",
+    "zone": "UTC"
+  },
+  "bounty": {
+    "weight": 2,
+    "when": [
+      {
+        "type": "quest",
+        "quest": "learn_rs/q_4a9c07155e7c0eee"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "refinedstorage:advanced_processor",
+      "count": 4,
+      "mode": "consume"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 3,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "reputation",
+      "id": "supply_guild",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "size": 0.95,
+  "shape": "rsquare",
+  "subtitle": "A Refined Storage installation needs new advanced processors."
+}

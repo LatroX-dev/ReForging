@@ -1,0 +1,11 @@
+{
+  "name": "트러플",
+  "icon": "croptopia:trifle",
+  "category": "croptopia:desserts",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:trifle"
+    }
+  ]
+}

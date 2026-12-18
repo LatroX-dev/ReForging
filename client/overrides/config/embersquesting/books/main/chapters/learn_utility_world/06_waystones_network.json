@@ -1,0 +1,53 @@
+{
+  "title": "Waystone Fast-Travel Network",
+  "subtitle": "Link remote outposts, farms, and dimensions with Waystones and a Warp Stone.",
+  "icon": "waystones:warp_stone",
+  "x": 3.25,
+  "y": -0.5,
+  "size": 0.95,
+  "shape": "pentagon",
+  "deps": {
+    "all": [
+      "learn_utility_world/05_compact_villagers"
+    ]
+  },
+  "description": [
+    "Drop a Waystone at every factory wing, Moon base, or Mining Dimension camp and keep a rechargeable Warp Stone in your pouch for instant cross-dimension travel.",
+    {
+      "type": "item",
+      "items": [
+        "waystones:andesite_waystone",
+        "waystones:warp_stone",
+        "waystones:warp_scroll"
+      ],
+      "size": 22,
+      "align": "center"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "waystones:warp_stone",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 25,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 3,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

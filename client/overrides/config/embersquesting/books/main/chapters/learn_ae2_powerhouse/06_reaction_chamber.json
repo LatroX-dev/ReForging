@@ -1,0 +1,60 @@
+{
+  "title": "Advanced AE Reaction Chamber",
+  "subtitle": "Synthesize Quantum Alloy and unlock directional Advanced Pattern Providers.",
+  "icon": "advanced_ae:reaction_chamber",
+  "x": 3.25,
+  "y": -0.5,
+  "size": 0.95,
+  "shape": "hexagon",
+  "deps": {
+    "all": [
+      "learn_ae2_powerhouse/03_assembler_matrix",
+      "learn_ae2_powerhouse/05_applied_flux"
+    ]
+  },
+  "description": [
+    "Advanced AE's Reaction Chamber automates bulk crystal growth and Quantum Infusion, unlocking directional Advanced Pattern Providers that route each ingredient to a specific machine face.",
+    {
+      "type": "item",
+      "items": [
+        "advanced_ae:reaction_chamber",
+        "advanced_ae:adv_pattern_provider",
+        "advanced_ae:quantum_alloy"
+      ],
+      "size": 22,
+      "align": "center"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "advanced_ae:reaction_chamber",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "advanced_ae:adv_pattern_provider",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 30,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 4,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

@@ -1,0 +1,81 @@
+{
+  "name": "ReForging Lab",
+  "form": "island",
+  "sky": {
+    "colors": [
+      "#0B1419",
+      "#172730",
+      "#121E26",
+      "#0D161C",
+      "#070C10"
+    ],
+    "daylit": false,
+    "clouds": {
+      "color": "#1E303A",
+      "opacity": 0.45
+    }
+  },
+  "terrain": {
+    "top": "minecraft:polished_deepslate",
+    "under": "minecraft:deepslate_tiles",
+    "deep": "minecraft:deepslate",
+    "tip": "minecraft:tuff",
+    "patches": [
+      "minecraft:deepslate_bricks",
+      "minecraft:smooth_basalt"
+    ],
+    "ores": [
+      "minecraft:deepslate_emerald_ore",
+      "minecraft:deepslate_diamond_ore",
+      "minecraft:deepslate_redstone_ore"
+    ],
+    "seams": [],
+    "plinth": "minecraft:polished_andesite",
+    "bed": "minecraft:gravel"
+  },
+  "land": {
+    "relief": 0.0,
+    "spread": 0.4,
+    "ponds": -0.5,
+    "river": 0.0,
+    "pond_clear": 2.3
+  },
+  "paths": {
+    "laid": "minecraft:cyan_terracotta",
+    "marker": "minecraft:lime_concrete",
+    "loose": "minecraft:gray_concrete"
+  },
+  "pedestal": {
+    "post": "minecraft:deepslate_tile_wall",
+    "cap": "minecraft:polished_deepslate_slab",
+    "goal": "minecraft:chiseled_deepslate",
+    "challenge": "minecraft:verdant_froglight",
+    "pad": "minecraft:lodestone"
+  },
+  "banner": "lime",
+  "decorations": [
+    {
+      "type": "feature",
+      "id": "embersquesting:grid"
+    }
+  ],
+  "mobs": [
+    {
+      "type": "minecraft:allay",
+      "move": "fly",
+      "per": 130,
+      "max": 3
+    },
+    {
+      "type": "minecraft:iron_golem",
+      "move": "walk",
+      "per": 320,
+      "max": 1
+    }
+  ],
+  "particles": {
+    "style": "motes",
+    "count": 26,
+    "color": "#91C846"
+  }
+}

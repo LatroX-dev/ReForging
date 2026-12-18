@@ -1,0 +1,21 @@
+{
+  "pack": {
+    "description": "ReForging: Mekanism search aliases for PF-EMI/JEMI and current component codecs",
+    "min_format": [
+      84,
+      0
+    ],
+    "max_format": [
+      84,
+      0
+    ]
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "^emi$",
+        "path": "^aliases/(mekanism|mekanismgenerators)\\.json$"
+      }
+    ]
+  }
+}

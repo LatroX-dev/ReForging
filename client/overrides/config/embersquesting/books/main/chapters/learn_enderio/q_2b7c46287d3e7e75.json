@@ -1,0 +1,57 @@
+{
+  "title": "A Stirling Power Supply",
+  "description": [
+    "Build a Stirling Generator and use a small fuel batch. Open its interface, fit the required capacitor and confirm that stored energy rises.",
+    "Start beside one consumer. Expand the power network only after the generator and consumer both show a useful change.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "enderio:stirling_generator"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "recipe",
+      "recipe": "enderio:stirling_generator",
+      "align": "center"
+    }
+  ],
+  "icon": "enderio:stirling_generator",
+  "x": -0.5,
+  "y": -2.08,
+  "size": 0.85,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "enderio:stirling_generator",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_enderio/q_4e29c319069ee599"
+    ]
+  },
+  "subtitle": "Build a Stirling Generator and use a small fuel batch."
+}

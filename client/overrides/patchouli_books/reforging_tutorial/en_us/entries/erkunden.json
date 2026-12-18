@@ -1,0 +1,35 @@
+{
+  "name": "Maps and Claims",
+  "category": "patchouli:welt",
+  "icon": "minecraft:textures/item/map.png",
+  "sortnum": 18,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Use Xaero's map ($(k:gui.xaero_open_map)) for waypoints, exploration, and direct FTB Chunks claiming & force-loading.$(br2)Use Nature's Compass (accelerated by BiomeSpy) to locate biomes across balanced Terralith, Biomes O' Plenty, and Regions Unexplored regions. Villages in newly generated chunks also host RPG class shops, jewelry benches, gazebos, and taverns.$(br2)$(c:/reforgingquests projects)$(bold)$(underline)[ Open Expedition Routes quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "matrix_expedition_routes",
+      "title": "Expedition: Three Routes",
+      "recipe": "reforging_milestones:expedition",
+      "text": "Choose the NauTec, science, or maritime expedition recipe. Gather the listed components and relics.",
+      "recipe2": "reforging_milestones:expedition_science"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "matrix_expedition_maritime",
+      "title": "Expedition: Maritime Frontier",
+      "recipe": "reforging_milestones:expedition_maritime",
+      "text": "Master $(l:fishing_starcatcher)Starcatcher, Aquaculture 2 & Fish of Thieves$(/l) for an ocean-and-angling route to the Expedition Keystone."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "dimensional_dungeons",
+      "title": "Dimensional Dungeons",
+      "recipe": "dimdungeons:block_gilded_portal",
+      "recipe2": "dimdungeons:block_portal_keyhole",
+      "text": "Build an opt-in dungeon portal anywhere using Gilded Portal Blocks and a Portal Keyhole. Craft a Blank Portal Key (Name Tag + Blaze Rod), activate it on an End Portal Frame, and insert it for a procedural dungeon run with zero Overworld clutter."
+    }
+  ]
+}

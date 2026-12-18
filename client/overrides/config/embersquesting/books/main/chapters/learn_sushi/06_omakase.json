@@ -1,0 +1,65 @@
+{
+  "title": "Serve Omakase",
+  "icon": "sushigocrafting:tobiko_salmon_cheese_california",
+  "x": -4.25,
+  "y": 1.07,
+  "description": [
+    "Finish service with a tobiko salmon cheese California roll. The Omakase recipe pairs your sushi with the bakery for the Culinary Keystone.",
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:culinary_omakase",
+      "align": "center"
+    },
+    {
+      "type": "button",
+      "align": "center",
+      "buttons": [
+        {
+          "label": "Open Culinary Keystone",
+          "icon": "kubejs:reforging_culinary_keystone",
+          "click": {
+            "action": "open_quest",
+            "value": "food/q_29251f25f4eecf5c"
+          }
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "sushigocrafting:tobiko_salmon_cheese_california",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "table",
+      "table": "culinary_deluxe",
+      "mode": "random",
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_sushi/05_ferment"
+    ]
+  },
+  "subtitle": "Finish service with a tobiko salmon cheese California roll.",
+  "shape": "heart"
+}

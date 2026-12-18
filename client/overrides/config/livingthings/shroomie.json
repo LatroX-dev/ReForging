@@ -1,0 +1,20 @@
+{
+	"health": 10.0,
+	"movementSpeed": 0.2,
+	"temptRange": 10.0,
+	"maxSpawnedInChunk": 4,
+	"spawnBiomes": [
+		{
+			"weight": 10,
+			"minGroupSize": 2,
+			"maxGroupSize": 4,
+			"biomes": [
+				"minecraft:mushroom_fields"
+			]
+		}
+	],
+	"colorWeights": {
+		"colorBrownWeight": 50,
+		"colorRedWeight": 50
+	}
+}

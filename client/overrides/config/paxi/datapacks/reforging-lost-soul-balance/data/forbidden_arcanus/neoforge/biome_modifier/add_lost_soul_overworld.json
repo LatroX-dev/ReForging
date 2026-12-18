@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "forbidden_arcanus"
+    }
+  ],
+  "type": "neoforge:add_spawns",
+  "biomes": "#reforging:lost_soul_spawns",
+  "spawners": {
+    "type": "forbidden_arcanus:lost_soul",
+    "minCount": 1,
+    "maxCount": 1,
+    "weight": 3
+  }
+}

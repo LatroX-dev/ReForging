@@ -1,0 +1,71 @@
+{
+  "title": "Expand Only the Working Area",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Extend the distribution layout only after the nearby setup works.",
+    {
+      "type": "label",
+      "text": "Build and test",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Fit a Range Upgrade in the Silo or Fertilizer Spreader's range slot.",
+    "2. Test the furthest intended planter with real output or fertilizer delivery.",
+    "3. Range does not supply energy, create inventory space or make unloaded parts of the farm run.",
+    {
+      "type": "item",
+      "items": [
+        "agritechevolved:rm_mk1"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "recipe",
+      "recipe": "agritechevolved:rm_mk1",
+      "align": "center"
+    }
+  ],
+  "icon": "agritechevolved:rm_mk1",
+  "x": 4.75,
+  "y": 1.72,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "agritechevolved:rm_mk1",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 8,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_agritech_evolved/q_ate_spreader"
+    ]
+  },
+  "subtitle": "Extend the distribution layout only after the nearby setup works."
+}

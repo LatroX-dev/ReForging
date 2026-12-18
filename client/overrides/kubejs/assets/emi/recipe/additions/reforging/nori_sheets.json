@@ -1,0 +1,12 @@
+{
+  "type": "emi:info",
+  "stacks": [
+    "item:sushigocrafting:nori_sheets"
+  ],
+  "text": [
+    "emi.info.reforging.nori_sheets.title",
+    "emi.info.reforging.nori_sheets.setup",
+    "emi.info.reforging.nori_sheets.pressing",
+    "emi.info.reforging.nori_sheets.yield"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "title": "Access Point, Level Emitter & Interface",
+  "description": [
+    "Connect ReMatter cleanly to wireless terminals, Redstone logic, and external storage networks. A Wireless Access Point links to Matter Cables and FE at its bottom port to serve Wireless Matter Terminals (128 to 512 blocks with Boosters, or cross-dimension with a Dimensional Card).",
+    "Mount Matter Level Emitters on Matter Cables to emit Redstone strength 15 whenever monitored substances, fluids (mB), Primal Matter (Ur), grid FE (%), or stalled machines cross your threshold (>= or <), size synthesis batches against full asymmetric synthesis matter costs when automating rare alloys or dense items, and add a Network Interface or the optional Item Pipes & Storage Bins branch to bridge ReMatter with pipes, AE2, or Refined Storage.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "rematter:wireless_access_point",
+        "rematter:matter_level_emitter",
+        "rematter:network_interface",
+        "rematter:spatial_anchor"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "Key recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "rematter:network_interface",
+      "align": "center"
+    }
+  ],
+  "icon": "rematter:network_interface",
+  "x": -7.1,
+  "y": 2.96,
+  "size": 0.9,
+  "shape": "octagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "rematter:wireless_access_point"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "rematter:matter_level_emitter"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "rematter:network_interface"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 20,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_rematter/02_storage"
+    ]
+  },
+  "subtitle": "Connect ReMatter cleanly to wireless terminals."
+}

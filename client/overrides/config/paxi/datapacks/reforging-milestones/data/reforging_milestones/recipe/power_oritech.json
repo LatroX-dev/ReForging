@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABA",
+    "CSC",
+    "ABA"
+  ],
+  "key": {
+    "A": "oritech:prometheum_ingot",
+    "B": "oritech:superconductor",
+    "C": "oritech:machine_core_7",
+    "S": "oritech:nuclear_reactor_controller"
+  },
+  "result": {
+    "id": "kubejs:reforging_power_keystone",
+    "count": 1
+  }
+}

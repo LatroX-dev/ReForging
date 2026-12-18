@@ -1,0 +1,38 @@
+{
+  "name": "Drawers & Bulk Storage",
+  "category": "patchouli:technik",
+  "icon": "functionalstorage:storage_controller",
+  "sortnum": 47,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "anchor": "start",
+      "title": "Keep Drives Clean",
+      "text": "Use $(bold)Functional Storage$() and $(bold)Storage Drawers$() to hold millions of ingots, cobblestones, mob drops, and farm outputs in tidy walls.$(br2)Connect one high-priority AE2 ME Storage Bus or RS External Storage to a Drawer Controller so your entire digital network reads and writes bulk items automatically.$(br2)$(c:/reforgingquests learn_drawers)$(bold)$(underline)[ Open Drawers quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "functional_controller",
+      "title": "Controller & Linking Tool",
+      "recipe": "functionalstorage:storage_controller",
+      "recipe2": "functionalstorage:linking_tool",
+      "text": "Bind the Linking Tool to a Storage Controller to link drawers wirelessly in range."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "compacting_upgrades",
+      "title": "Compacting & Upgrades",
+      "recipe": "functionalstorage:compacting_drawer",
+      "recipe2": "functionalstorage:netherite_upgrade",
+      "text": "Auto-convert blocks/ingots/nuggets and add Netherite + Void Upgrades for bulk farms."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "storage_drawers_route",
+      "title": "Storage Drawers & Keystone",
+      "recipe": "storagedrawers:controller",
+      "recipe2": "reforging_milestones:automation_routers",
+      "text": "Storage Drawers work alongside Functional Storage; Netherite Upgrades anchor Automation."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc",
+    "aaa"
+  ],
+  "key": {
+    "a": "bakeries:round_bread_dough",
+    "b": "#c:butter",
+    "c": "bakeries:brown_sugar_cube"
+  },
+  "result": {
+    "id": "bakeries:brown_sugar_roll_dough",
+    "count": 4
+  }
+}

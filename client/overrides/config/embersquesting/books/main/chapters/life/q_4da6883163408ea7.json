@@ -1,0 +1,149 @@
+{
+  "title": "Life Keystone",
+  "description": [
+    "Craft a ReForging Life Keystone. Follow the recipe in EMI while keeping your breeding stock and seed reserves safe. Building this optional ApeX component should leave you with a farm you still want to use.",
+    "Choose one complete recipe in EMI. Carry the finished Keystone or the ApeX to record this milestone.",
+    {
+      "type": "callout",
+      "kind": "tip",
+      "title": "6 Life Keystone Routes in EMI",
+      "text": "Craft the Life Keystone via Mystical Agriculture, Productive Bees, Pollinated Essence, Greenhouse Industry (Agritech AT2 + Agritech Evolved + Croparium + Mystical Agriculture), Synthetic Ecology (Agritech Evolved + Hostile Neural Networks + Productive Bees), or Productive Orchards & Farming (Productive Trees + Productive Farming)."
+    },
+    {
+      "type": "divider",
+      "style": "line",
+      "color": "#91C846"
+    },
+    {
+      "type": "label",
+      "text": "All Crafting Routes (6 alternative recipes)",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "label",
+      "text": "Route 1: Mystical Agriculture",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:life_agriculture",
+      "align": "center"
+    },
+    {
+      "type": "label",
+      "text": "Route 2: Productive Bees",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:life_bees",
+      "align": "center"
+    },
+    {
+      "type": "label",
+      "text": "Route 3: Pollinated Essence (Bees + Mystical Agriculture)",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:life_pollinated_essence",
+      "align": "center"
+    },
+    {
+      "type": "label",
+      "text": "Route 4: Greenhouse (Agritech Evolved + Croparium)",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:life_greenhouse",
+      "align": "center"
+    },
+    {
+      "type": "label",
+      "text": "Route 5: Synthetic Ecology (Agritech Evolved + HNN + Productive Bees)",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:life_synthetic",
+      "align": "center"
+    },
+    {
+      "type": "label",
+      "text": "Route 6: Productive Orchards & Farming (Productive Trees + Farming)",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:life_orchard",
+      "align": "center"
+    },
+    {
+      "type": "button",
+      "buttons": [
+        {
+          "label": "Open ReForging ApeX",
+          "icon": "kubejs:reforging_apex",
+          "click": {
+            "action": "open_chapter",
+            "value": "core"
+          }
+        }
+      ],
+      "align": "center"
+    }
+  ],
+  "icon": "kubejs:reforging_life_keystone",
+  "x": 5.5,
+  "y": -0.95,
+  "size": 1.5,
+  "shape": "star",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "progression": "free",
+  "tasks": [
+    {
+      "type": "item",
+      "title": "1x Life Keystone or ReForging ApeX",
+      "icon": "kubejs:reforging_life_keystone",
+      "count": 1,
+      "mode": "detect",
+      "tag": "reforging:quests/alternatives/life_keystone_0"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "kubejs:reforging_life_trophy",
+      "count": 1,
+      "auto": "manual",
+      "team_reward": false,
+      "components": "{\"minecraft:item_name\": {\"text\": \"Life Keystone Trophy\", \"color\": \"#D97BFF\", \"italic\": false}}"
+    }
+  ],
+  "deps": {
+    "any": [
+      "life/q_6a38d523dbc1f86d",
+      "life/q_1caf614e98438668",
+      "life/q_ecologics_maple_syrup",
+      "learn_nature_workshop/q_nw_soundscape",
+      "learn_productive_flora/q_pf_mastery"
+    ]
+  },
+  "hints": [
+    {
+      "text": "Choose one full Life Keystone recipe in EMI and keep spare seeds and breeding stock before crafting it. Carry the finished Keystone to complete this milestone.",
+      "cost": 0
+    }
+  ],
+  "subtitle": "Craft a ReForging Life Keystone."
+}

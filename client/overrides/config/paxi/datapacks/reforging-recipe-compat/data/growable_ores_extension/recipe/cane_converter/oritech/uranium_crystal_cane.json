@@ -1,0 +1,33 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "oritech"
+      ]
+    }
+  ],
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "oritech"
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "oritech"
+    },
+    {
+      "type": "neoforge:registered",
+      "registry": "minecraft:item",
+      "value": "oritech:uranite_crystal"
+    }
+  ],
+  "type": "growable_ores_extension:cane_converter",
+  "ingredient": "growable_ores:ot_uranium_crystal_cane",
+  "result": {
+    "id": "oritech:uranite_crystal",
+    "count": 1
+  }
+}

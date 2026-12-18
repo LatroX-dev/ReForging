@@ -1,0 +1,78 @@
+{
+  "title": "Crystal & Industrial Generators",
+  "description": [
+    "Generate native FE directly from Matrix Crystals without relying on outside mods. The Crystal Generator runs at 256 FE/t (2,000,000 FE buffer; 64,000 FE per plain Matrix Crystal, up to 1,280,000 FE per Mint Matrix Crystal) and uses fair-share multi-side push across its ports.",
+    "Upgrade to the Industrial Crystal Generator for 2,048 FE/t (8,000,000 FE buffer) or supplement your base with ReMatter's passive generators (Thermal Gradient Generator, Photovoltaic Generator, Wind Generator, and Resonance Generator — all with an FE item charge slot) before scaling into an Energy Reactor (16,384 FE/t per Fuel Core).",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "rematter:crystal_generator",
+        "rematter:industrial_crystal_generator",
+        "rematter:ember_matrix_crystal",
+        "rematter:matrix_cluster"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "Key recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "rematter:crystal_generator",
+      "align": "center"
+    }
+  ],
+  "icon": "rematter:crystal_generator",
+  "x": -7.1,
+  "y": -1.74,
+  "size": 0.9,
+  "shape": "octagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "rematter:crystal_generator"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "rematter:industrial_crystal_generator"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 15,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_rematter/02_storage"
+    ]
+  },
+  "subtitle": "Generate native FE directly from Matrix Crystals without relying on outside mods."
+}

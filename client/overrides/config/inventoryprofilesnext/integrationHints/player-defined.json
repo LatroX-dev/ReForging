@@ -1,0 +1,4000 @@
+{
+  "appeng.client.gui.AESubScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appeng.client.gui.implementations.CellWorkbenchScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appeng.client.gui.implementations.CondenserScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appeng.client.gui.implementations.DriveScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appeng.client.gui.implementations.EnergyLevelEmitterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appeng.client.gui.implementations.FormationPlaneScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appeng.client.gui.implementations.IOBusScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appeng.client.gui.implementations.IOPortScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appeng.client.gui.implementations.InscriberScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appeng.client.gui.implementations.InterfaceScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appeng.client.gui.implementations.KeyTypeSelectionScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appeng.client.gui.implementations.MEChestScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appeng.client.gui.implementations.MolecularAssemblerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appeng.client.gui.implementations.PatternProviderScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appeng.client.gui.implementations.PriorityScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appeng.client.gui.implementations.QNBScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appeng.client.gui.implementations.QuartzKnifeScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appeng.client.gui.implementations.SpatialAnchorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appeng.client.gui.implementations.SpatialIOPortScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appeng.client.gui.implementations.StorageBusScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appeng.client.gui.implementations.StorageLevelEmitterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appeng.client.gui.implementations.UpgradeableScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appeng.client.gui.implementations.VibrationChamberScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appeng.client.gui.implementations.WirelessAccessPointScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appeng.client.gui.me.common.MEStorageScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appeng.client.gui.me.common.TerminalSettingsScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appeng.client.gui.me.crafting.CraftAmountScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appeng.client.gui.me.crafting.CraftConfirmScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appeng.client.gui.me.crafting.CraftErrorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appeng.client.gui.me.crafting.CraftingCPUScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appeng.client.gui.me.crafting.CraftingStatusScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appeng.client.gui.me.crafting.SetStockAmountScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appeng.client.gui.me.items.CraftingTermScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appeng.client.gui.me.items.PatternEncodingTermScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appeng.client.gui.me.items.SetProcessingPatternAmountScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appeng.client.gui.me.networktool.NetworkStatusScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appeng.client.gui.me.networktool.NetworkToolScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appeng.client.gui.me.patternaccess.PatternAccessTermScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.extramachinery.blocks.screens.ScreenGreenhouse": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.extramachinery.blocks.screens.ScreenJadedAmaranthus": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.extramachinery.blocks.screens.mechanicalAlfheimMarket.ScreenAlfheimMarketAdvanced": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.extramachinery.blocks.screens.mechanicalAlfheimMarket.ScreenAlfheimMarketBase": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.extramachinery.blocks.screens.mechanicalAlfheimMarket.ScreenAlfheimMarketUltimate": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.extramachinery.blocks.screens.mechanicalAlfheimMarket.ScreenAlfheimMarketUpgraded": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.extramachinery.blocks.screens.mechanicalApothecary.ScreenApothecaryAdvanced": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.extramachinery.blocks.screens.mechanicalApothecary.ScreenApothecaryBase": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.extramachinery.blocks.screens.mechanicalApothecary.ScreenApothecaryUltimate": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.extramachinery.blocks.screens.mechanicalApothecary.ScreenApothecaryUpgraded": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.extramachinery.blocks.screens.mechanicalDaisy.ScreenDaisyAdvanced": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.extramachinery.blocks.screens.mechanicalDaisy.ScreenDaisyBase": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.extramachinery.blocks.screens.mechanicalDaisy.ScreenDaisyUltimate": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.extramachinery.blocks.screens.mechanicalDaisy.ScreenDaisyUpgraded": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.extramachinery.blocks.screens.mechanicalIndustrialAgglomerationFactory.ScreenIndustrialAgglomerationFactoryAdvanced": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.extramachinery.blocks.screens.mechanicalIndustrialAgglomerationFactory.ScreenIndustrialAgglomerationFactoryBase": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.extramachinery.blocks.screens.mechanicalIndustrialAgglomerationFactory.ScreenIndustrialAgglomerationFactoryUltimate": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.extramachinery.blocks.screens.mechanicalIndustrialAgglomerationFactory.ScreenIndustrialAgglomerationFactoryUpgraded": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.extramachinery.blocks.screens.mechanicalManaInfuser.ScreenManaInfuserAdvanced": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.extramachinery.blocks.screens.mechanicalManaInfuser.ScreenManaInfuserBase": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.extramachinery.blocks.screens.mechanicalManaInfuser.ScreenManaInfuserUltimate": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.extramachinery.blocks.screens.mechanicalManaInfuser.ScreenManaInfuserUpgraded": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.extramachinery.blocks.screens.mechanicalManaPool.ScreenManaPoolAdvanced": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.extramachinery.blocks.screens.mechanicalManaPool.ScreenManaPoolBase": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.extramachinery.blocks.screens.mechanicalManaPool.ScreenManaPoolUltimate": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.extramachinery.blocks.screens.mechanicalManaPool.ScreenManaPoolUpgraded": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.extramachinery.blocks.screens.mechanicalOrechid.ScreenOrechidAdvanced": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.extramachinery.blocks.screens.mechanicalOrechid.ScreenOrechidBase": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.extramachinery.blocks.screens.mechanicalOrechid.ScreenOrechidUltimate": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.extramachinery.blocks.screens.mechanicalOrechid.ScreenOrechidUpgraded": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.extramachinery.blocks.screens.mechanicalRunicAltar.ScreenRunicAltarAdvanced": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.extramachinery.blocks.screens.mechanicalRunicAltar.ScreenRunicAltarBase": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.extramachinery.blocks.screens.mechanicalRunicAltar.ScreenRunicAltarUltimate": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.extramachinery.blocks.screens.mechanicalRunicAltar.ScreenRunicAltarUpgraded": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.machinery.blocks.screens.ScreenAlfheimMarket": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.machinery.blocks.screens.ScreenIndustrialAgglomerationFactory": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.machinery.blocks.screens.ScreenManaBattery": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.machinery.blocks.screens.ScreenMechanicalApothecary": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.machinery.blocks.screens.ScreenMechanicalBrewery": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.machinery.blocks.screens.ScreenMechanicalDaisy": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.machinery.blocks.screens.ScreenMechanicalManaInfuser": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.machinery.blocks.screens.ScreenMechanicalManaPool": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "appliedbotanicalmachinery.machinery.blocks.screens.ScreenMechanicalRunicAltar": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "cn.cp.lib.client.gui.ReactorCoreGUIScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "cn.cp.lib.client.gui.ReinforcedReactorCoreGUIScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "cn.cp.lib.client.gui.StonecutterGUIScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.Infinity.Nexus.Miner.screen.compact.CompactMinerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.Infinity.Nexus.Miner.screen.miner.MinerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.Infinity.Nexus.Mod.screen.assembler.AssemblerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.Infinity.Nexus.Mod.screen.battery.BatteryScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.Infinity.Nexus.Mod.screen.compactor.CompactorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.Infinity.Nexus.Mod.screen.condenser.CondenserScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.Infinity.Nexus.Mod.screen.crusher.CrusherScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.Infinity.Nexus.Mod.screen.energyblade.EnergyBladeScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.Infinity.Nexus.Mod.screen.factory.FactoryScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.Infinity.Nexus.Mod.screen.fermentation.FermentationBarrelScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.Infinity.Nexus.Mod.screen.generator.GeneratorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.Infinity.Nexus.Mod.screen.mobcrusher.MobCrusherScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.Infinity.Nexus.Mod.screen.placer.PlacerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.Infinity.Nexus.Mod.screen.press.PressScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.Infinity.Nexus.Mod.screen.recycler.RecyclerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.Infinity.Nexus.Mod.screen.smeltery.SmelteryScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.Infinity.Nexus.Mod.screen.solar.SolarScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.Infinity.Nexus.Mod.screen.squeezer.SqueezerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.Infinity.Nexus.Mod.screen.tank.TankScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.almostreliable.merequester.client.RequesterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.almostreliable.merequester.client.RequesterTerminalScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.almostreliable.merequester.compat.wtlib.ReqWirelessTerminalScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.blakebr0.mysticalagriculture.client.screen.EnchanterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.blakebr0.mysticalagriculture.client.screen.EssenceFurnaceScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.blakebr0.mysticalagriculture.client.screen.HarvesterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.blakebr0.mysticalagriculture.client.screen.OreInfuserScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.blakebr0.mysticalagriculture.client.screen.ReprocessorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.blakebr0.mysticalagriculture.client.screen.SoulExtractorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.blakebr0.mysticalagriculture.client.screen.SouliumSpawnerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.blakebr0.mysticalagriculture.client.screen.TinkeringTableScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.blakebr0.mysticalautomation.client.screen.AwakeningAltarnatorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.blakebr0.mysticalautomation.client.screen.CrafterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.blakebr0.mysticalautomation.client.screen.EnchanternatorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.blakebr0.mysticalautomation.client.screen.FarmerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.blakebr0.mysticalautomation.client.screen.FertilizerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.blakebr0.mysticalautomation.client.screen.InfuserScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.blakebr0.mysticalautomation.client.screen.InfusionAltarnatorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.breakinblocks.nautec.client.screen.AbyssalEnchanterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.breakinblocks.nautec.client.screen.AdvancedBacterialAnalyzerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.breakinblocks.nautec.client.screen.AugmentationStationExtensionScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.breakinblocks.nautec.client.screen.BacterialAnalyzerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.breakinblocks.nautec.client.screen.BacterialEnrichmentCatalystScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.breakinblocks.nautec.client.screen.BioReactorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.breakinblocks.nautec.client.screen.BubbleAnchorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.breakinblocks.nautec.client.screen.ColonyReplicatorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.breakinblocks.nautec.client.screen.CombustionDynamoScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.breakinblocks.nautec.client.screen.ConduitTapScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.breakinblocks.nautec.client.screen.ConfinedSpawnerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.breakinblocks.nautec.client.screen.DeepSeaReservoirScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.breakinblocks.nautec.client.screen.DishStorageScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.breakinblocks.nautec.client.screen.DistributorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.breakinblocks.nautec.client.screen.EnergyConverterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.breakinblocks.nautec.client.screen.ExtradimensionalStorageScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.breakinblocks.nautec.client.screen.FishingStationScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.breakinblocks.nautec.client.screen.FusionControllerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.breakinblocks.nautec.client.screen.GraftingStationScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.breakinblocks.nautec.client.screen.IncubatorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.breakinblocks.nautec.client.screen.IndustrialBioReactorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.breakinblocks.nautec.client.screen.LaserCraftingMatrixScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.breakinblocks.nautec.client.screen.LaserPurificationSmelterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.breakinblocks.nautec.client.screen.MixerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.breakinblocks.nautec.client.screen.MutatorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.breakinblocks.nautec.client.screen.OsmosisFilterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.breakinblocks.nautec.client.screen.PressureForgeScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.breakinblocks.nautec.client.screen.ResonanceNodeScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.breakinblocks.nautec.client.screen.ResonantCisternScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.breakinblocks.nautec.client.screen.ResonantVaultScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.breakinblocks.nautec.client.screen.SatelliteArrayScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.breakinblocks.nautec.client.screen.SubmarineModuleScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.buuz135.functionalstorage.client.gui.ArmoryCabinetScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.buildinggadgets2.client.screen.TemplateManagerGUI": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.justdirethings.client.screens.BlockBreakerT1Screen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.justdirethings.client.screens.BlockBreakerT2Screen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.justdirethings.client.screens.BlockPlacerT1Screen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.justdirethings.client.screens.BlockPlacerT2Screen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.justdirethings.client.screens.BlockSwapperT1Screen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.justdirethings.client.screens.BlockSwapperT2Screen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.justdirethings.client.screens.ClickerT1Screen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.justdirethings.client.screens.ClickerT2Screen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.justdirethings.client.screens.DropperT1Screen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.justdirethings.client.screens.DropperT2Screen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.justdirethings.client.screens.EnergyTransmitterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.justdirethings.client.screens.ExperienceHolderScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.justdirethings.client.screens.FluidCollectorT1Screen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.justdirethings.client.screens.FluidCollectorT2Screen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.justdirethings.client.screens.FluidPlacerT1Screen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.justdirethings.client.screens.FluidPlacerT2Screen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.justdirethings.client.screens.FuelCanisterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.justdirethings.client.screens.GeneratorFluidT1Screen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.justdirethings.client.screens.GeneratorT1Screen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.justdirethings.client.screens.InventoryHolderScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.justdirethings.client.screens.ItemCollectorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.justdirethings.client.screens.ParadoxMachineScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.justdirethings.client.screens.PlayerAccessorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.justdirethings.client.screens.PocketGeneratorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.justdirethings.client.screens.PotionCanisterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.justdirethings.client.screens.SensorT1Screen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.justdirethings.client.screens.SensorT2Screen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.justdirethings.client.screens.ToolSettingScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.laserio.client.screens.CardEnergyScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.laserio.client.screens.CardFluidScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.laserio.client.screens.CardHolderScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.laserio.client.screens.CardItemScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.laserio.client.screens.CardRedstoneScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.laserio.client.screens.FilterBasicScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.laserio.client.screens.FilterCountScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.laserio.client.screens.FilterNBTScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.laserio.client.screens.FilterTagScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.direwolf20.laserio.client.screens.LaserNodeScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.dnomad.swarmminer.client.screen.StationScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.enderio.enderio.client.content.conduits.gui.ConduitScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.enderio.enderio.client.content.filters.fluid.EnderFluidFilterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.enderio.enderio.client.content.filters.item.EnderItemFilterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.enderio.enderio.client.content.filters.item.LimitedItemFilterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.enderio.enderio.client.content.filters.redstone.RedstoneCountFilterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.enderio.enderio.client.content.filters.redstone.RedstoneDoubleChannelFilterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.enderio.enderio.client.content.filters.redstone.RedstoneTimerFilterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.enderio.enderio.client.content.filters.soul.EnderSoulFilterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.enderio.enderio.client.content.machines.gui.screen.AlloySmelterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.enderio.enderio.client.content.machines.gui.screen.AttractorObeliskScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.enderio.enderio.client.content.machines.gui.screen.AversionObeliskScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.enderio.enderio.client.content.machines.gui.screen.CapacitorBankScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.enderio.enderio.client.content.machines.gui.screen.CrafterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.enderio.enderio.client.content.machines.gui.screen.DrainScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.enderio.enderio.client.content.machines.gui.screen.EnchanterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.enderio.enderio.client.content.machines.gui.screen.FarmingStationScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.enderio.enderio.client.content.machines.gui.screen.FluidTankScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.enderio.enderio.client.content.machines.gui.screen.ImpulseHopperScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.enderio.enderio.client.content.machines.gui.screen.InhibitorObeliskScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.enderio.enderio.client.content.machines.gui.screen.NiardScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.enderio.enderio.client.content.machines.gui.screen.PaintingMachineScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.enderio.enderio.client.content.machines.gui.screen.PoweredSpawnerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.enderio.enderio.client.content.machines.gui.screen.RelocatorObeliskScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.enderio.enderio.client.content.machines.gui.screen.SagMillScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.enderio.enderio.client.content.machines.gui.screen.SlicerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.enderio.enderio.client.content.machines.gui.screen.SoulBinderScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.enderio.enderio.client.content.machines.gui.screen.SoulEngineScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.enderio.enderio.client.content.machines.gui.screen.StirlingGeneratorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.enderio.enderio.client.content.machines.gui.screen.TravelAnchorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.enderio.enderio.client.content.machines.gui.screen.VacuumChestScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.enderio.enderio.client.content.machines.gui.screen.VatScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.enderio.enderio.client.content.machines.gui.screen.WeatherObeliskScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.enderio.enderio.client.content.machines.gui.screen.WiredChargerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.enderio.enderio.client.content.machines.gui.screen.WirelessChargerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.enderio.enderio.client.content.machines.gui.screen.XPObeliskScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.enderio.enderio.client.content.machines.gui.screen.XPVacuumScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.enderio.enderio.client.content.tools.CoordinateMenuScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.github.alexthe668.alexsmobs.client.gui.GUITransmutationTable": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.ae2netanalyser.client.gui.GuiAnalyser": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.ae2netanalyser.client.gui.GuiProfiler": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.ae2netanalyser.client.gui.sub.GuiColorConfig": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.appflux.client.gui.GuiFluxAccessor": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.client.gui.GuiActiveFormationPlane": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.client.gui.GuiAssemblerMatrix": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.client.gui.GuiCaner": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.client.gui.GuiCircuitCutter": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.client.gui.GuiConfigModifier": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.client.gui.GuiCrystalAssembler": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.client.gui.GuiExDrive": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.client.gui.GuiExIOBus": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.client.gui.GuiExIOPort": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.client.gui.GuiExInterface": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.client.gui.GuiExMolecularAssembler": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.client.gui.GuiExPatternProvider": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.client.gui.GuiExPatternTerminal": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.client.gui.GuiIngredientBuffer": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.client.gui.GuiModExportBus": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.client.gui.GuiModStorageBus": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.client.gui.GuiPatternModifier": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.client.gui.GuiPreciseExportBus": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.client.gui.GuiPreciseStorageBus": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.client.gui.GuiPulverizer": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.client.gui.GuiRenamer": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.client.gui.GuiSmartAnnihilationPlane": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.client.gui.GuiTagExportBus": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.client.gui.GuiTagStorageBus": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.client.gui.GuiThresholdExportBus": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.client.gui.GuiThresholdLevelEmitter": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.client.gui.GuiVacuumInterface": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.client.gui.GuiVoidCell": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.client.gui.GuiWirelessConnector": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.client.gui.GuiWirelessHub": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.client.gui.pattern.GuiCraftingPattern": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.client.gui.pattern.GuiProcessingPattern": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.client.gui.pattern.GuiSmithingTablePattern": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.client.gui.pattern.GuiStonecuttingPattern": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.client.gui.subgui.OutputSideConfig": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.client.gui.subgui.SetAmount": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.client.gui.subgui.WorkAreaConfig": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.xmod.framedblocks.GuiFramingSawPattern": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.extendedae.xmod.wt.GuiWirelessExPAT": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.modularbees.client.gui.MBAlvearyGui": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.modularbees.client.gui.MBBeeExtractorGui": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.modularbees.client.gui.MBDragonGui": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.modularbees.client.gui.MBFeederGui": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.modularbees.client.gui.MBGearboxGui": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.modularbees.client.gui.MBHeaterGui": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.modularbees.client.gui.MBImportGui": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.modularbees.client.gui.MBModularBeehiveGui": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.modularbees.client.gui.MBModularCentrifugeGui": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.modularbees.client.gui.MBOverclockerGui": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.modularbees.client.gui.MBTreaterGui": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.glodblock.github.modularbees.xmod.ae.gui.MEExportGUI": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.hrznstudio.titanium.client.screen.container.BasicAddonScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.hrznstudio.titanium.client.screen.container.BasicContainerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.itsfadedmaybe.biomepalette.client.screen.TintingTableScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jaquadro.minecraft.storagedrawers.inventory.DrawerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jaquadro.minecraft.storagedrawers.inventory.DrawerScreen$Compacting2": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jaquadro.minecraft.storagedrawers.inventory.DrawerScreen$Compacting3": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jaquadro.minecraft.storagedrawers.inventory.DrawerScreen$Slot1": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jaquadro.minecraft.storagedrawers.inventory.DrawerScreen$Slot2": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jaquadro.minecraft.storagedrawers.inventory.DrawerScreen$Slot4": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jaquadro.minecraft.storagedrawers.inventory.FramingTableScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.genextras.client.gui.GuiNaquadahReactorController": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.genextras.client.gui.GuiNaquadahReactorFuel": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.genextras.client.gui.GuiNaquadahReactorHeat": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.genextras.client.gui.GuiNaquadahReactorLogicAdapter": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.genextras.client.gui.GuiNaquadahReactorStats": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.mekaf.client.gui.machine.GuiAdvancedFactory": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.mekextras.client.gui.GuiExtraChemicalTank": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.mekextras.client.gui.GuiExtraEnergyCube": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.mekextras.client.gui.GuiExtraFluidTank": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.mekextras.client.gui.GuiReinforcedInductionMatrix": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.mekextras.client.gui.GuiReinforcedMatrixStats": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.mekextras.client.gui.machine.GuiAdvanceElectricPump": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.mekextras.client.gui.machine.GuiExtraAdvancedFactory": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.mekextras.client.gui.machine.GuiExtraFactory": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.mekextras.client.gui.machine.GuiExtraMoreMachineFactory": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.meklg.client.gui.generator.GuiLargeGasGenerator": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.meklg.client.gui.generator.GuiLargeHeatGenerator": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.meklg.client.gui.generator.GuiLargeWindGenerator": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.meklg.client.gui.generator.GuiSolarHeatGenerator": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.meklm.client.gui.machine.GuiLargeAntiprotonicNucleosynthesizer": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.meklm.client.gui.machine.GuiLargeChemicalInfuser": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.meklm.client.gui.machine.GuiLargeElectrolyticSeparator": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.meklm.client.gui.machine.GuiLargePigmentMixer": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.meklm.client.gui.machine.GuiLargeRotaryCondensentrator": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.meklm.client.gui.machine.GuiLargeSolarNeutronActivator": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.meklm.client.gui.machine.base.GuiLargeChemicalTank": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.mekmm.client.gui.GuiWirelessChargingStation": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.mekmm.client.gui.GuiWirelessTransmissionStation": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.mekmm.client.gui.GuiWirelessTransmissionStationConfig": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.mekmm.client.gui.machine.GuiAmbientGasCollector": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.mekmm.client.gui.machine.GuiChemicalReplicator": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.mekmm.client.gui.machine.GuiFluidReplicator": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.mekmm.client.gui.machine.GuiMoreMachineFactory": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.mekmm.client.gui.machine.GuiPlantingStation": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.mekmm.client.gui.machine.GuiPresser": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.mekmm.client.gui.machine.GuiRecycler": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.mekmm.client.gui.machine.GuiReplicator": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.jerry.mekmm.client.gui.machine.GuiStamper": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.klikli_dev.codedefinedgui.example.ExampleScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.klikli_dev.codedefinedgui.premade.filter.AttributeFilterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.klikli_dev.codedefinedgui.premade.filter.ListFilterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.klikli_dev.occultism.client.gui.DimensionalBattlefieldScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.klikli_dev.occultism.client.gui.DimensionalMineshaftScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.klikli_dev.occultism.client.gui.satchel.RitualSatchelScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.klikli_dev.occultism.client.gui.satchel.SatchelScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.klikli_dev.occultism.client.gui.spirit.FilterableSpiritGui": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.klikli_dev.occultism.client.gui.spirit.SpiritGui": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.klikli_dev.occultism.client.gui.spirit.SpiritTransporterGui": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.klikli_dev.occultism.client.gui.storage.StableWormholeGui": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.klikli_dev.occultism.client.gui.storage.StorageControllerGui": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.klikli_dev.occultism.client.gui.storage.StorageRemoteGui": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.klikli_dev.occultism.client.gui.tablet.TeleportTabletScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.landmaster.cargoboats.menu.AdjustableBoundingBoxScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.landmaster.cargoboats.menu.FluidMotorboatScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.landmaster.cargoboats.menu.MotorboatProgrammerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.landmaster.cargoboats.menu.MotorboatScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.leclowndu93150.thaumaturge.client.screen.ArcaneGrindstoneScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.leclowndu93150.thaumaturge.client.screen.HandMirrorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.leclowndu93150.thaumaturge.client.screen.PechScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.leclowndu93150.thaumaturge.client.screen.PotionSprayerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.leclowndu93150.thaumaturge.client.screen.SmelterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.leclowndu93150.thaumaturge.client.screen.SpaScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.leclowndu93150.thaumaturge.client.screen.ThaumatoriumScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.leclowndu93150.thaumaturge.client.screen.ThaumostaticHarnessScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.leclowndu93150.thaumaturge.client.screen.VoidSiphonScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.leclowndu93150.thaumaturge.client.screen.casters.FocusPouchScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.leclowndu93150.thaumaturge.client.screen.casters.focal.FocalManipulatorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.leclowndu93150.thaumaturge.client.screen.construct.ArcaneBoreScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.leclowndu93150.thaumaturge.client.screen.construct.TurretAdvancedScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.leclowndu93150.thaumaturge.client.screen.construct.TurretBasicScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.leclowndu93150.thaumaturge.client.screen.golem.GolemBuilderScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.leclowndu93150.thaumaturge.client.screen.golem.GolemLogisticsScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.leclowndu93150.thaumaturge.client.screen.golem.SealScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.leclowndu93150.thaumaturge.client.screen.research.DeconstructionTableScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.leclowndu93150.thaumaturge.client.screen.research.ResearchTableScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.leclowndu93150.thaumaturge.client.screen.workbench.ArcaneWorkbenchScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.lowdragmc.lowdraglib2.gui.holder.ModularUIContainerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.lumengrid.oritechthings.client.screen.AcceleratorSpeedSensorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.misterd.agritechevolved.gui.custom.AdvancedPlanterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.misterd.agritechevolved.gui.custom.BasicPlanterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.misterd.agritechevolved.gui.custom.BiomassBurnerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.misterd.agritechevolved.gui.custom.CapacitorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.misterd.agritechevolved.gui.custom.ComposterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.misterd.agritechevolved.gui.custom.FertilizerSpreaderScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.misterd.agritechevolved.gui.custom.SiloScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.misterd.agritechtwo.gui.custom.CrateBlockScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.misterd.agritechtwo.gui.custom.PlanterBlockScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.misterd.agritechtwo.gui.custom.RaisedBedBlockScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.misterd.mobflowutilities.gui.custom.CollectorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.misterd.mobflowutilities.gui.custom.ControllerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.misterd.mobflowutilities.gui.custom.FanScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.misterd.mobflowutilities.gui.custom.GenesisChamberScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.misterd.mobflowutilities.gui.custom.GenesisInfuserScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.mrcrayfish.furniture.refurbished.client.gui.screen.AbstractStoveScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.mrcrayfish.furniture.refurbished.client.gui.screen.ComputerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.mrcrayfish.furniture.refurbished.client.gui.screen.DoorMatScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.mrcrayfish.furniture.refurbished.client.gui.screen.ElectricityGeneratorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.mrcrayfish.furniture.refurbished.client.gui.screen.FreezerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.mrcrayfish.furniture.refurbished.client.gui.screen.MicrowaveScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.mrcrayfish.furniture.refurbished.client.gui.screen.PostBoxScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.mrcrayfish.furniture.refurbished.client.gui.screen.RecyclingBinScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.mrcrayfish.furniture.refurbished.client.gui.screen.StoveScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.mrcrayfish.furniture.refurbished.client.gui.screen.WorkbenchScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.neolena.essenceindustry.array.ArrayScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.neolena.essenceindustry.blueprint.BlueprintScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.neolena.essenceindustry.compat.ae2.bulk.DiskManagerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.neolena.essenceindustry.compat.ae2.client.BlockAcceleratorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.neolena.essenceindustry.compat.ae2.pattern.PatternManagerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.neolena.essenceindustry.construction.BuilderScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.neolena.essenceindustry.essence.EssenceConverterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.neolena.essenceindustry.library.SeedLibraryScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.neolena.essenceindustry.nuclear.NuclearPortScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.neolena.essenceindustry.nuclear.ReactorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.neolena.essenceindustry.nuclear.TurbineScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.neolena.essenceindustry.quantum.QuantumToolScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.neolena.essenceindustry.seedcraft.SeedCrafterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.neolena.essenceindustry.simulation.CropSimulationScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.neolena.essenceindustry.weather.CelestialControllerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.pockyl.hextale.client.screen.ItemFilterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.pockyl.hextale.client.screen.ResearchTableScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.pockyl.hextale.client.screen.VaultScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.pockyl.hextale.client.screen.machine.AlembicScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.pockyl.hextale.client.screen.machine.HexFoundryScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.pockyl.hextale.client.screen.machine.HexFurnaceScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.pockyl.hextale.client.screen.machine.HexWorkbenchScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.pockyl.hextale.client.screen.machine.LabBenchScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.pockyl.hextale.client.screen.machine.LapidaryScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.pockyl.hextale.client.screen.machine.SeparatorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.refinedmods.refinedstorage.common.autocrafting.autocrafter.AutocrafterContainerMenu": {
+    "ignore": true
+  },
+  "com.refinedmods.refinedstorage.common.autocrafting.autocrafter.AutocrafterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.refinedmods.refinedstorage.common.autocrafting.autocraftermanager.AutocrafterManagerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.refinedmods.refinedstorage.common.autocrafting.monitor.AutocraftingMonitorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.refinedmods.refinedstorage.common.autocrafting.patterngrid.AlternativesScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.refinedmods.refinedstorage.common.autocrafting.patterngrid.PatternGridContainerMenu": {
+    "ignore": true
+  },
+  "com.refinedmods.refinedstorage.common.autocrafting.patterngrid.PatternGridScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.refinedmods.refinedstorage.common.autocrafting.preview.AutocraftingPreviewScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.refinedmods.refinedstorage.common.constructordestructor.ConstructorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.refinedmods.refinedstorage.common.constructordestructor.DestructorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.refinedmods.refinedstorage.common.controller.ControllerContainerMenu": {
+    "ignore": true
+  },
+  "com.refinedmods.refinedstorage.common.controller.ControllerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.refinedmods.refinedstorage.common.detector.DetectorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.refinedmods.refinedstorage.common.exporter.ExporterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.refinedmods.refinedstorage.common.grid.CraftingGridContainerMenu": {
+    "ignore": true
+  },
+  "com.refinedmods.refinedstorage.common.grid.screen.CraftingGridScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.refinedmods.refinedstorage.common.grid.screen.GridScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.refinedmods.refinedstorage.common.iface.InterfaceScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.refinedmods.refinedstorage.common.importer.ImporterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.refinedmods.refinedstorage.common.networking.NetworkTransmitterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.refinedmods.refinedstorage.common.networking.RelayScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.refinedmods.refinedstorage.common.networking.WirelessTransmitterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.refinedmods.refinedstorage.common.security.FallbackSecurityCardScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.refinedmods.refinedstorage.common.security.SecurityCardScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.refinedmods.refinedstorage.common.security.SecurityManagerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.refinedmods.refinedstorage.common.storage.diskdrive.DiskDriveContainerMenu": {
+    "ignore": true
+  },
+  "com.refinedmods.refinedstorage.common.storage.diskdrive.DiskDriveScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.refinedmods.refinedstorage.common.storage.diskinterface.DiskInterfaceContainerMenu": {
+    "ignore": true
+  },
+  "com.refinedmods.refinedstorage.common.storage.diskinterface.DiskInterfaceScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.refinedmods.refinedstorage.common.storage.externalstorage.ExternalStorageScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.refinedmods.refinedstorage.common.storage.portablegrid.PortableGridScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.refinedmods.refinedstorage.common.storage.storageblock.StorageBlockScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.refinedmods.refinedstorage.common.storagemonitor.StorageMonitorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.refinedmods.refinedstorage.common.support.amount.PriorityScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.refinedmods.refinedstorage.common.support.amount.ResourceAmountScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.refinedmods.refinedstorage.common.upgrade.RegulatorUpgradeScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.renyigesai.bakeries.common.client.gui.blender.BlenderScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.renyigesai.bakeries.common.client.gui.dough_crafting_table.DoughCraftingTableScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.renyigesai.bakeries.common.client.gui.oven.OvenScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.skniro.growable_ores_extension.client.gui.screen.ingame.AlchemyBlockScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.stal111.forbidden_arcanus.client.gui.screen.ClibanoScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.stal111.forbidden_arcanus.client.gui.screen.HephaestusForgeScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.stal111.forbidden_arcanus.client.gui.screen.research.ResearchScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.stal111.forbidden_arcanus.client.gui.screen.wand.WandDeskScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.supermartijn642.core.gui.WidgetContainerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.supermartijn642.trashcans.screen.TrashCanWidgetContainerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.teammetallurgy.aquaculture.client.gui.screen.TackleBoxScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.tiviacz.travelersbackpack.client.screens.BackpackScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.tiviacz.travelersbackpack.client.screens.BackpackSettingsScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.traverse.appliedthaumaturge.client.ArcaneAssemblerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.traverse.appliedthaumaturge.client.ArcaneInscriberScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.traverse.appliedthaumaturge.client.ArcaneTermScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.traverse.appliedthaumaturge.integration.wtlib.client.ArcaneWTScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.traverse.appliedthaumaturge.integration.wtlib.client.EssentiaWTScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.ultramega.ae2importexportcard.screen.BlockPickerAmountScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.ultramega.ae2importexportcard.screen.UpgradeScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.ultramega.appliedflowanalytics.screen.FlowLevelEmitterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.ultramega.appliedflowanalytics.screen.FlowMonitorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.ultramega.appliedflowanalytics.screen.FlowTerminalScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.ultramega.cabletiers.common.advancedfilter.AdvancedFilterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.ultramega.cabletiers.common.autocrafting.autocrafter.TieredAutocrafterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.ultramega.cabletiers.common.constructordestructor.TieredConstructorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.ultramega.cabletiers.common.constructordestructor.TieredDestructorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.ultramega.cabletiers.common.exporter.TieredExporterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.ultramega.cabletiers.common.iface.TieredInterfaceScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.ultramega.cabletiers.common.importer.TieredImporterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.ultramega.cabletiers.common.storage.diskinterface.TieredDiskInterfaceScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.ultramega.cabletiers.common.support.AbstractAdvancedFilterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.ultramega.interdimensionalwirelesstransmitter.common.interdimensionalwirelesstransmitter.InterdimensionalWirelessTransmitterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.ultramega.refinedflowanalytics.screen.FlowDetectorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.ultramega.refinedflowanalytics.screen.FlowGridScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.ultramega.refinedflowanalytics.screen.FlowMonitorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.ultramega.refinedtypes.networkenergizer.NetworkEnergizerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.ultramega.refinedwirelessupgrades.common.screen.BlockPickerAmountScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.ultramega.refinedwirelessupgrades.common.screen.MagnetScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.ultramega.refinedwirelessupgrades.common.screen.UpgradeScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.ultramega.stepcrafter.common.resourceconfiguration.ResourceConfigurationScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.ultramega.stepcrafter.common.stepcrafter.StepCrafterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.ultramega.stepcrafter.common.stepcrafter.manager.StepCrafterManagerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.ultramega.stepcrafter.common.stepcrafter.preview.StepCraftingPreviewScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.ultramega.stepcrafter.common.stepcrafter.stepcraftingmonitor.StepCraftingMonitorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.ultramega.stepcrafter.common.steprequester.StepRequesterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.ultramega.stepcrafter.common.steprequester.manager.StepRequesterManagerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.vsngarcia.client.gui.ElevatorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.wdiscute.sellingbin.bin.SellingBinScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.wdiscute.starcatcher.blocks.tacklebox.TackleBoxScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.wdiscute.starcatcher.tournament.StandScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.wintercogs.beyonddimensions.client.gui.DimensionsCraftGUI": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.wintercogs.beyonddimensions.client.gui.DimensionsNetGUI": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.wintercogs.beyonddimensions.client.gui.DimensionsTerminalCraftGUI": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.wintercogs.beyonddimensions.client.gui.NetControlGUI": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.wintercogs.beyonddimensions.client.gui.NetEnergyGUI": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.wintercogs.beyonddimensions.client.gui.NetFeederGUI": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.wintercogs.beyonddimensions.client.gui.NetFurnaceGUI": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.wintercogs.beyonddimensions.client.gui.NetHopperGUI": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.wintercogs.beyonddimensions.client.gui.NetInterfaceBaseGUI": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.wintercogs.beyonddimensions.client.gui.NetMagnetGUI": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.wintercogs.beyonddimensions.client.gui.NetPumpGUI": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.wintercogs.beyonddimensions.client.gui.NetRestockerGUI": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.wintercogs.beyonddimensions.client.gui.PrimaryNetSwitcherGUI": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "com.wintercogs.beyonddimensions.client.gui.XpExchangeGUI": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "cy.jdkdigital.productivebees.container.gui.AdvancedBeehiveScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "cy.jdkdigital.productivebees.container.gui.BeeSquisherScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "cy.jdkdigital.productivebees.container.gui.BottlerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "cy.jdkdigital.productivebees.container.gui.BreedingChamberScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "cy.jdkdigital.productivebees.container.gui.CatcherScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "cy.jdkdigital.productivebees.container.gui.CentrifugeScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "cy.jdkdigital.productivebees.container.gui.CryoStasisScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "cy.jdkdigital.productivebees.container.gui.FeederScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "cy.jdkdigital.productivebees.container.gui.GeneIndexerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "cy.jdkdigital.productivebees.container.gui.HoneyGeneratorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "cy.jdkdigital.productivebees.container.gui.IncubatorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "cy.jdkdigital.productivefarming.inventory.screen.FarmControllerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "cy.jdkdigital.productivefarming.inventory.screen.FeedingTroughScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "cy.jdkdigital.productivetrees.inventory.screen.PollenSifterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "cy.jdkdigital.productivetrees.inventory.screen.SawmillScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "cy.jdkdigital.productivetrees.inventory.screen.StripperScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "cy.jdkdigital.productivetrees.inventory.screen.WoodworkerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "de.mari_023.ae2wtlib.wat.WATScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "de.mari_023.ae2wtlib.wct.TrashScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "de.mari_023.ae2wtlib.wct.WCTScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "de.mari_023.ae2wtlib.wct.WirelessTerminalSettingsScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "de.mari_023.ae2wtlib.wct.magnet_card.MagnetScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "de.mari_023.ae2wtlib.wet.WETScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "de.markusbordihn.easymobfarm.client.screen.CardBinderScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "de.markusbordihn.easymobfarm.client.screen.CardBinderScreenWrapper": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "de.markusbordihn.easymobfarm.client.screen.ContainerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "de.markusbordihn.easymobfarm.client.screen.MobFarmScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "de.markusbordihn.easymobfarm.client.screen.MobFarmScreenWrapper": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "de.markusbordihn.easymobfarm.menu.MobFarmMenuWrapper": {
+    "ignore": true
+  },
+  "de.maxhenkel.corpse.corelib.inventory.ScreenBase": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "de.maxhenkel.corpse.gui.CorpseAdditionalScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "de.maxhenkel.corpse.gui.CorpseInventoryScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "de.maxhenkel.easyvillagers.corelib.inventory.ScreenBase": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "de.maxhenkel.easyvillagers.gui.AutoTraderScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "de.maxhenkel.easyvillagers.gui.BreederScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "de.maxhenkel.easyvillagers.gui.ConverterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "de.maxhenkel.easyvillagers.gui.IncubatorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "de.maxhenkel.easyvillagers.gui.InventoryViewerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "de.maxhenkel.easyvillagers.gui.OutputScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "de.maxhenkel.pipez.corelib.inventory.ScreenBase": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "de.maxhenkel.pipez.gui.ExtractScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "de.maxhenkel.pipez.gui.FilterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.ftb.mods.ftbic.client.gui.AntimatterConstructorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.ftb.mods.ftbic.client.gui.BankScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.ftb.mods.ftbic.client.gui.BasicGeneratorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.ftb.mods.ftbic.client.gui.BatchFeederScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.ftb.mods.ftbic.client.gui.BatteryBoxScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.ftb.mods.ftbic.client.gui.ElectricBlockScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.ftb.mods.ftbic.client.gui.GeothermalGeneratorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.ftb.mods.ftbic.client.gui.HydroponicScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.ftb.mods.ftbic.client.gui.IronFurnaceScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.ftb.mods.ftbic.client.gui.MachineScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.ftb.mods.ftbic.client.gui.NuclearReactorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.ftb.mods.ftbic.client.gui.PoweredCraftingTableScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.ftb.mods.ftbic.client.gui.PumpScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.ftb.mods.ftbic.client.gui.QuarryScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.ftb.mods.ftbic.client.gui.ReactorSimulatorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.ftb.mods.ftbic.client.gui.SolarPanelScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.ftb.mods.ftbic.client.gui.TeleporterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.ftb.mods.ftblibrary.client.gui.MenuScreenWrapper": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.latrox.rematter.client.CellTransferScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.latrox.rematter.client.ChargingPadScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.latrox.rematter.client.ChemicalTankScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.latrox.rematter.client.ConfigurationCardScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.latrox.rematter.client.DimensionalEntangledLinkScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.latrox.rematter.client.EnergyCubeScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.latrox.rematter.client.EntangledLinkScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.latrox.rematter.client.FluidPumpScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.latrox.rematter.client.MachineScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.latrox.rematter.client.MatterCableRelayScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.latrox.rematter.client.MatterLevelEmitterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.latrox.rematter.client.MatterMonitorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.latrox.rematter.client.MatterVoidScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.latrox.rematter.client.PipeConnectorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.latrox.rematter.client.PipeValveScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.latrox.rematter.client.SpatialAnchorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.latrox.rematter.client.StorageBinScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.latrox.rematter.client.WirelessAccessPointScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.latvian.mods.kubejs.gui.KubeJSScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.rylex.nep.client.MachineHubScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.rylex.nep.client.PatternDecoderScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.rylex.nep.compat.extendedae.PatternViewScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.rylex.nep.compat.mysticalagriculture.InfusedAwakeningMatrixScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.rylex.nep.compat.occultism.BoundSpiritMatrixScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.rylex.nep.compat.occultism.RitualControllerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.rylex.nep.compat.oritech.ParticleCollisionControllerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.rylex.nep.compat.oritech.ParticleCollisionMatrixScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.shadowsoffire.apotheosis.affix.augmenting.AugmentingScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.shadowsoffire.apotheosis.affix.reforging.ReforgingScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.shadowsoffire.apotheosis.affix.salvaging.SalvagingScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.shadowsoffire.apotheosis.socket.gem.cutting.GemCuttingScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.shadowsoffire.apotheosis.socket.gem.storage.GemCaseScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.shadowsoffire.apothic_enchanting.library.EnchLibraryScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.shadowsoffire.apothic_enchanting.table.ApothEnchantmentScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.shadowsoffire.apothic_enchanting.table.RavenEnchantmentScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.shadowsoffire.hostilenetworks.gui.DataCenterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.shadowsoffire.hostilenetworks.gui.DeepLearnerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.shadowsoffire.hostilenetworks.gui.FabDirectiveScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.shadowsoffire.hostilenetworks.gui.LootFabScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "dev.shadowsoffire.hostilenetworks.gui.SimChamberScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "edivad.extrastorage.advancedexporter.AdvancedExporterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "edivad.extrastorage.advancedimporter.AdvancedImporterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "edivad.extrastorage.autocrafting.advancedautocrafter.AdvancedAutocrafterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "edivad.extrastorage.storage.advancedstorageblock.AdvancedStorageBlockScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "es.degrassi.appex.client.screen.ExperienceAccessTermScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "es.degrassi.appex.client.screen.ExperienceConverterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "es.degrassi.appex.weat.WeatScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "fuzs.easyanvils.common.client.gui.screens.inventory.ModAnvilScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "fuzs.easymagic.common.client.gui.screens.inventory.ModEnchantmentScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "fuzs.tradingpost.common.client.gui.screens.inventory.TradingPostScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "io.drahlek.smartfeedingtroughs.blocks.SmartFeedingTroughScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "io.github.sapporo1101.appgen.client.gui.FluxCellScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "io.github.sapporo1101.appgen.client.gui.FluxGeneratorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "io.github.sapporo1101.appgen.client.gui.GenesisSynthesizerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "io.github.sapporo1101.appgen.client.gui.PatternBufferScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "io.github.sapporo1101.appgen.client.gui.SingularityGeneratorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "io.github.sapporo1101.appgen.client.gui.SmelterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "io.github.sapporo1101.appgen.client.gui.subgui.OutputSideConfig": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "io.github.sapporo1101.appgen.client.gui.subgui.PatternBufferClearConfirmScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "io.github.xfacthd.framedblocks.client.screen.CamoApplicatorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "io.github.xfacthd.framedblocks.client.screen.PaintRollerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "io.github.xfacthd.framedblocks.client.screen.saw.FramingSawScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "io.github.xfacthd.framedblocks.client.screen.saw.FramingSawWithEncoderScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "io.github.xfacthd.framedblocks.client.screen.saw.PoweredFramingSawScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "lekavar.lma.drinkbeer.gui.BeerBarrelScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "lekavar.lma.drinkbeer.gui.TradeBoxScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mcjty.rftoolsbase.modules.crafting.client.GuiCraftingCard": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mcjty.rftoolsbase.modules.filter.client.GuiFilterModule": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mcjty.rftoolsbase.modules.infuser.client.GuiMachineInfuser": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mcjty.rftoolsbase.modules.tablet.client.GuiTablet": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mcjty.xnet.modules.cables.client.GuiConnector": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mcjty.xnet.modules.controller.client.GuiController": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mcjty.xnet.modules.router.client.GuiRouter": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mcjty.xnet.modules.wireless.client.GuiWirelessRouter": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.desht.modularrouters.client.gui.ModularRouterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.desht.modularrouters.client.gui.filter.BulkItemFilterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.desht.modularrouters.client.gui.filter.ModFilterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.desht.modularrouters.client.gui.filter.TagFilterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.desht.modularrouters.client.gui.module.ActivatorModuleScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.desht.modularrouters.client.gui.module.BreakerModuleScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.desht.modularrouters.client.gui.module.DetectorModuleScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.desht.modularrouters.client.gui.module.DistributorModuleScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.desht.modularrouters.client.gui.module.EnergyDistributorModuleScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.desht.modularrouters.client.gui.module.ExtruderModule2Screen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.desht.modularrouters.client.gui.module.FlingerModuleScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.desht.modularrouters.client.gui.module.FluidModuleScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.desht.modularrouters.client.gui.module.ModuleScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.desht.modularrouters.client.gui.module.PlayerModuleScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.desht.modularrouters.client.gui.module.VacuumModuleScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.AdvancedAutoCrafterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.AdvancedBatteryBoxScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.AdvancedChargerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.AdvancedCrusherScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.AdvancedFluidPumpScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.AdvancedMinecartChargerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.AdvancedMinecartUnchargerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.AdvancedPoweredFurnaceScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.AdvancedPulverizerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.AdvancedUnchargerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.AlloyFurnaceScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.AssemblingMachineScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.AutoCrafterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.AutoPressMoldMakerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.AutoStonecutterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.BatteryBoxScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.BlockPlacerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.ChargerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.ChargingStationScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.CoalEngineScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.CompressorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.CreativeBatteryBoxScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.CreativeFluidTankScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.CreativeItemSiloScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.CrusherScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.CrystalGrowthChamberScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.DrainScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.EliteAutoCrafterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.EliteBatteryBoxScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.EliteChargerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.EliteMinecartChargerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.EliteMinecartUnchargerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.ElitePoweredFurnaceScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.EliteUnchargerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.EnergizerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.FiltrationPlantScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.FluidDrainerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.FluidFillerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.FluidFreezerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.FluidPumpScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.FluidTankScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.FluidTransposerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.HeatGeneratorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.InductionSmelterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.InventoryChargerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.InventoryTeleporterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.ItemConveyorBeltLoaderScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.ItemConveyorBeltSorterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.ItemSiloScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.LightningGeneratorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.MetalPressScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.MinecartAdvancedBatteryBoxScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.MinecartBatteryBoxScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.MinecartChargerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.MinecartEliteBatteryBoxScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.MinecartUnchargerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.PlantGrowthChamberScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.PoweredFurnaceScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.PressMoldMakerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.PulverizerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.SawmillScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.SolarPanelScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.StoneLiquefierScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.StoneSolidifierScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.TeleporterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.ThermalGeneratorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.TimeControllerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.TransformerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.UnchargerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.WeatherControllerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.jddev0.ep.screen.XPStorageScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "me.pajic.toolpouch.menu.ToolPouchScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.GuiBoilerStats": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.GuiChemicalTank": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.GuiDimensionalStabilizer": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.GuiDynamicTank": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.GuiEnergyCube": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.GuiFluidTank": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.GuiInductionMatrix": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.GuiLaserAmplifier": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.GuiLaserTractorBeam": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.GuiLogisticalSorter": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.GuiMatrixStats": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.GuiModificationStation": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.GuiModuleTweaker": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.GuiPersonalStorageTile": {
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.GuiQuantumEntangloporter": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.GuiSPS": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.GuiSecurityDesk": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.GuiTeleporter": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.GuiThermalEvaporationController": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.GuiThermoelectricBoiler": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.item.GuiDictionary": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.item.GuiPersonalStorageItem": {
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.item.GuiPortableTeleporter": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.item.GuiSeismicReader": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.machine.GuiAdvancedElectricMachine": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.machine.GuiAntiprotonicNucleosynthesizer": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.machine.GuiChemicalCrystallizer": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.machine.GuiChemicalDissolutionChamber": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.machine.GuiChemicalInfuser": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.machine.GuiChemicalOxidizer": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.machine.GuiChemicalWasher": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.machine.GuiCombiner": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.machine.GuiDigitalMiner": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.machine.GuiDigitalMinerConfig": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.machine.GuiElectricMachine": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.machine.GuiElectricPump": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.machine.GuiElectrolyticSeparator": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.machine.GuiFactory": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.machine.GuiFluidicPlenisher": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.machine.GuiFormulaicAssemblicator": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.machine.GuiFuelwoodHeater": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.machine.GuiIsotopicCentrifuge": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.machine.GuiMetallurgicInfuser": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.machine.GuiNutritionalLiquifier": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.machine.GuiOredictionificator": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.machine.GuiPRC": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.machine.GuiPaintingMachine": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.machine.GuiPigmentExtractor": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.machine.GuiPigmentMixer": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.machine.GuiPrecisionSawmill": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.machine.GuiResistiveHeater": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.machine.GuiRotaryCondensentrator": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.machine.GuiSeismicVibrator": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.machine.GuiSolarNeutronActivator": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.qio.GuiPortableQIODashboard": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.qio.GuiQIODashboard": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.qio.GuiQIODriveArray": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.qio.GuiQIOExporter": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.qio.GuiQIOFilterHandler": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.qio.GuiQIOImporter": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.qio.GuiQIOItemFrequencySelect": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.qio.GuiQIORedstoneAdapter": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.qio.GuiQIOTileFrequencySelect": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.robit.GuiRobitCrafting": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.robit.GuiRobitInventory": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.robit.GuiRobitMain": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.robit.GuiRobitRepair": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.client.gui.robit.GuiRobitSmelting": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.generators.client.gui.GuiBioGenerator": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.generators.client.gui.GuiFissionReactor": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.generators.client.gui.GuiFissionReactorLogicAdapter": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.generators.client.gui.GuiFissionReactorStats": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.generators.client.gui.GuiFusionReactorController": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.generators.client.gui.GuiFusionReactorFuel": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.generators.client.gui.GuiFusionReactorHeat": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.generators.client.gui.GuiFusionReactorLogicAdapter": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.generators.client.gui.GuiFusionReactorStats": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.generators.client.gui.GuiGasGenerator": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.generators.client.gui.GuiHeatGenerator": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.generators.client.gui.GuiIndustrialTurbine": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.generators.client.gui.GuiSolarGenerator": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.generators.client.gui.GuiTurbineStats": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "mekanism.generators.client.gui.GuiWindGenerator": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.blay09.mods.cookingforblockheads.client.gui.screen.ChickenSinkScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.blay09.mods.cookingforblockheads.client.gui.screen.CuttingBoardScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.blay09.mods.cookingforblockheads.client.gui.screen.KitchenScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.blay09.mods.cookingforblockheads.client.gui.screen.OvenScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.blay09.mods.farmingforblockheads.client.gui.screen.FishingBarrelScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.blay09.mods.farmingforblockheads.client.gui.screen.MarketScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.blay09.mods.farmingforblockheads.client.gui.screen.ShippingBinScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.blay09.mods.waystones.client.gui.screen.AdminSelectionScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.blay09.mods.waystones.client.gui.screen.ManageWaystoneGroupsScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.blay09.mods.waystones.client.gui.screen.ManageWaystonesScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.blay09.mods.waystones.client.gui.screen.PersonalWaystoneSettingsScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.blay09.mods.waystones.client.gui.screen.SharestoneSelectionScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.blay09.mods.waystones.client.gui.screen.WaystoneEditScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.blay09.mods.waystones.client.gui.screen.WaystoneGroupEditScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.blay09.mods.waystones.client.gui.screen.WaystoneModifierScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.blay09.mods.waystones.client.gui.screen.WaystoneSelectionScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.creeperhost.polylib.client.modulargui.ModularGuiContainer": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.gotlicked.rsrreforged.craftingemitter.CraftingEmitterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.gotlicked.rsrreforged.requester.RequesterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.jewelry.client.GemCuttingScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.mcreator.embersofextinction.client.gui.ElectrophoresisMachineGUIScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.mcreator.embersofextinction.client.gui.GenesisChamberGUIScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.mcreator.embersofextinction.client.gui.GeneticDissolverGUIScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.mcreator.embersofextinction.client.gui.GenomesScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.mcreator.embersofextinction.client.gui.PulpProcessorGUIScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.mcreator.embersofextinction.client.gui.SpecimenContainerGUIScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.mehvahdjukaar.sawmill.SawmillScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.p3pp3rf1y.sophisticatedbackpacks.client.gui.BackpackScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.p3pp3rf1y.sophisticatedbackpacks.client.gui.BackpackSettingsScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.p3pp3rf1y.sophisticatedstorage.client.gui.DecorationTableScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.p3pp3rf1y.sophisticatedstorage.client.gui.LimitedBarrelScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.p3pp3rf1y.sophisticatedstorage.client.gui.LimitedBarrelSettingsScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.p3pp3rf1y.sophisticatedstorage.client.gui.StorageScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.p3pp3rf1y.sophisticatedstorage.client.gui.StorageSettingsScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.p3pp3rf1y.sophisticatedstorage.client.gui.TankScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.pedroksl.advanced_ae.client.gui.AdvPatternEncoderScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.pedroksl.advanced_ae.client.gui.AdvPatternProviderScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.pedroksl.advanced_ae.client.gui.AdvancedIOBusScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.pedroksl.advanced_ae.client.gui.ImportExportBusScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.pedroksl.advanced_ae.client.gui.PortableWorkbenchScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.pedroksl.advanced_ae.client.gui.QuantumArmorConfigScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.pedroksl.advanced_ae.client.gui.QuantumArmorFilterConfigScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.pedroksl.advanced_ae.client.gui.QuantumArmorFilterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.pedroksl.advanced_ae.client.gui.QuantumArmorMagnetScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.pedroksl.advanced_ae.client.gui.QuantumArmorNumInputConfigScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.pedroksl.advanced_ae.client.gui.QuantumArmorStyleConfigScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.pedroksl.advanced_ae.client.gui.QuantumComputerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.pedroksl.advanced_ae.client.gui.QuantumCrafterConfigPatternScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.pedroksl.advanced_ae.client.gui.QuantumCrafterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.pedroksl.advanced_ae.client.gui.QuantumCrafterTermScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.pedroksl.advanced_ae.client.gui.QuantumCrafterWirelessTermScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.pedroksl.advanced_ae.client.gui.ReactionChamberScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.pedroksl.advanced_ae.client.gui.SmallAdvPatternProviderScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.pedroksl.advanced_ae.client.gui.StockExportBusScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.pedroksl.ae2addonlib.client.screens.OutputDirectionScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.pedroksl.ae2addonlib.client.screens.SetAmountScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.runes.client.RuneCraftingScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.spell_engine.spellbinding.SpellBindingScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.spell_engine.spellbinding.spellchoice.SpellChoiceScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.unfamily.colossal_reactors.client.gui.HeatingCoilScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.unfamily.colossal_reactors.client.gui.MelterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.unfamily.colossal_reactors.client.gui.RadiationScrubberScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.unfamily.colossal_reactors.client.gui.ReactorBuilderScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.unfamily.colossal_reactors.client.gui.ReactorControllerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.unfamily.colossal_reactors.client.gui.RedstonePortScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.unfamily.colossal_reactors.client.gui.ResourcePortScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.unfamily.colossal_reactors.client.gui.TurbineBuilderScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "net.unfamily.colossal_reactors.client.gui.TurbineControllerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.cyclops.cyclopscore.infobook.test.ContainerScreenInfoBookTest": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.cyclops.integratedcrafting.client.gui.ContainerScreenPartInterfaceCrafting": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.cyclops.integratedcrafting.client.gui.ContainerScreenPartInterfaceCraftingAttunedOffsets": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.cyclops.integratedcrafting.client.gui.ContainerScreenPartInterfaceCraftingAttunedRecipes": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.cyclops.integratedcrafting.client.gui.ContainerScreenPartInterfaceCraftingSettings": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.cyclops.integrateddynamics.client.gui.container.ContainerScreenCoalGenerator": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.cyclops.integrateddynamics.client.gui.container.ContainerScreenDelay": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.cyclops.integrateddynamics.client.gui.container.ContainerScreenLabeller": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.cyclops.integrateddynamics.client.gui.container.ContainerScreenLogicProgrammer": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.cyclops.integrateddynamics.client.gui.container.ContainerScreenLogicProgrammerBase": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.cyclops.integrateddynamics.client.gui.container.ContainerScreenLogicProgrammerPortable": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.cyclops.integrateddynamics.client.gui.container.ContainerScreenMaterializer": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.cyclops.integrateddynamics.client.gui.container.ContainerScreenMechanicalDryingBasin": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.cyclops.integrateddynamics.client.gui.container.ContainerScreenMechanicalSqueezer": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.cyclops.integrateddynamics.client.gui.container.ContainerScreenOnTheDynamicsOfIntegration": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.cyclops.integrateddynamics.client.gui.container.ContainerScreenPartDisplay": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.cyclops.integrateddynamics.client.gui.container.ContainerScreenPartReader": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.cyclops.integrateddynamics.client.gui.container.ContainerScreenPartWriter": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.cyclops.integrateddynamics.client.gui.container.ContainerScreenProxy": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.cyclops.integrateddynamics.client.gui.container.ContainerScreenVariablestore": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.cyclops.integrateddynamics.client.gui.container.ContainerScreenWrenchConfig": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.cyclops.integrateddynamics.core.client.gui.container.ContainerScreenAspectSettings": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.cyclops.integrateddynamics.core.client.gui.container.ContainerScreenPartOffset": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.cyclops.integrateddynamics.core.client.gui.container.ContainerScreenPartSettings": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.cyclops.integratedterminals.client.gui.container.ContainerScreenTerminalCraftingJobs": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.cyclops.integratedterminals.client.gui.container.ContainerScreenTerminalCraftingJobsPlan": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.cyclops.integratedterminals.client.gui.container.ContainerScreenTerminalStorage": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.cyclops.integratedterminals.client.gui.container.ContainerScreenTerminalStorageCraftingOptionAmount": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.cyclops.integratedterminals.client.gui.container.ContainerScreenTerminalStorageCraftingPlan": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.cyclops.integratedtunnels.core.part.ContainerScreenInterfaceSettings": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.exodusstudio.stellaris.client.screens.AntennaScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.exodusstudio.stellaris.client.screens.BlenderScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.exodusstudio.stellaris.client.screens.CargoUnloaderScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.exodusstudio.stellaris.client.screens.CoalGeneratorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.exodusstudio.stellaris.client.screens.DieselGeneratorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.exodusstudio.stellaris.client.screens.ElectricLightScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.exodusstudio.stellaris.client.screens.ElectrolyzerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.exodusstudio.stellaris.client.screens.FluidTankScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.exodusstudio.stellaris.client.screens.FuelRefineryScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.exodusstudio.stellaris.client.screens.GravityManipulatorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.exodusstudio.stellaris.client.screens.LanderScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.exodusstudio.stellaris.client.screens.OxygenDistributorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.exodusstudio.stellaris.client.screens.PowerBankScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.exodusstudio.stellaris.client.screens.PumpjackScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.exodusstudio.stellaris.client.screens.RocketScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.exodusstudio.stellaris.client.screens.RoverScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.exodusstudio.stellaris.client.screens.SkyPanelScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.exodusstudio.stellaris.client.screens.VacuumatorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.exodusstudio.stellaris.client.screens.engineering_station.EngineUpgraderScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.exodusstudio.stellaris.client.screens.engineering_station.RocketStationScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.exodusstudio.stellaris.client.screens.engineering_station.SpaceStationPlannerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.exodusstudio.stellaris.client.screens.laboratory.ResearchScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.exodusstudio.stellaris.client.screens.laboratory.VaccineScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.exodusstudio.stellaris.client.screens.tablet.MainTabletScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.exodusstudio.stellaris.client.screens.tablet.application.planets.PlanetSelectionAppScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.exodusstudio.stellaris.client.screens.tablet.application.sd.SDCardReaderApplicationScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "org.exodusstudio.stellaris.client.screens.tablet.application.wiki.WikiApplicationScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "owmii.powah.client.screen.container.CableScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "owmii.powah.client.screen.container.DischargerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "owmii.powah.client.screen.container.EnderCellScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "owmii.powah.client.screen.container.EnergyCellScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "owmii.powah.client.screen.container.EnergyHopperScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "owmii.powah.client.screen.container.FurnatorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "owmii.powah.client.screen.container.MagmatorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "owmii.powah.client.screen.container.PlayerTransmitterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "owmii.powah.client.screen.container.ReactorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "owmii.powah.client.screen.container.SolarScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "owmii.powah.client.screen.container.ThermoScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "owmii.powah.lib.client.screen.container.PowahBaseBlockEntityScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "owmii.powah.lib.client.screen.container.PowahBaseContainerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "owmii.powah.lib.client.screen.container.PowahBaseEnergyScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "rearth.oritech.client.ui.AcceleratorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "rearth.oritech.client.ui.AddonSplicerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "rearth.oritech.client.ui.CatalystScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "rearth.oritech.client.ui.CentrifugeScreenHandler": {
+    "ignore": true
+  },
+  "rearth.oritech.client.ui.CyberneticAugmentationCenterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "rearth.oritech.client.ui.DestroyerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "rearth.oritech.client.ui.DroneScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "rearth.oritech.client.ui.EnergyTransmissionPoleScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "rearth.oritech.client.ui.InventoryProxyScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "rearth.oritech.client.ui.ItemFilterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "rearth.oritech.client.ui.LimitedEnergyStorageScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "rearth.oritech.client.ui.OritechMachineScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "rearth.oritech.client.ui.ReactorScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "rearth.oritech.client.ui.RedstoneAddonScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "rearth.oritech.client.ui.RefineryScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "rearth.oritech.client.ui.SchrodingersSafeScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "rearth.oritech.client.ui.StabilizedEnchanterScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "rearth.oritech.client.ui.SteamEngineScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "rearth.oritech.client.ui.TaintedRefineryScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "rearth.oritech.client.ui.TankScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "rearth.oritech.client.ui.UpgradableOritechScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "sebastrn.refinedcooking.screen.KitchenAccessPointScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "snownee.fruits.market.MarketScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "sophisticated_wolves.gui.screen.DogBowlScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "team.creative.creativecore.client.gui.integration.ContainerScreenIntegration": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "tfar.dankstorage.client.screens.ChangeFrequencyScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "tfar.dankstorage.client.screens.DankHolderScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "tfar.dankstorage.client.screens.DankScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "thedarkcolour.exdeorum.client.screen.MechanicalHammerScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "thedarkcolour.exdeorum.client.screen.MechanicalSieveScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "vectorwing.farmersdelight.client.gui.CookingPotScreen": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "velrondevs.botania.client.gui.bag.FlowerPouchGui": {
+    "ignore": true,
+    "playerSideOnly": true
+  },
+  "velrondevs.botania.client.gui.box.BaubleBoxGui": {
+    "ignore": true,
+    "playerSideOnly": true
+  }
+}

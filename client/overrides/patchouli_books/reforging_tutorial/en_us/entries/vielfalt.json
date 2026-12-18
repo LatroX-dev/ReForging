@@ -1,0 +1,12 @@
+{
+  "name": "Variety Earns Hearts",
+  "category": "patchouli:leben",
+  "icon": "minecraft:textures/item/golden_carrot.png",
+  "sortnum": 14,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Spice of Life: Carrot Edition grants one extra heart after 5, 10, 20, 35, 50, 75, 100, 140, 180 and 225 qualifying foods. You start with ten hearts.$(br2)Check food tooltips and try different dishes; many raw ingredients do not count.$(br2)Open the Food Book to see which foods you have tried and your next milestone."
+    }
+  ]
+}

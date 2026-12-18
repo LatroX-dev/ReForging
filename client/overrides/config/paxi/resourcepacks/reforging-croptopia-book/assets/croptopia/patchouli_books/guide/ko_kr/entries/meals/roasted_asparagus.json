@@ -1,0 +1,11 @@
+{
+  "name": "구운 아스파라거스",
+  "icon": "croptopia:roasted_asparagus",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:roasted_asparagus"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "wildcreatures:duck_egg",
+      "required": false
+    },
+    {
+      "id": "livingthings:ostrich_egg",
+      "required": false
+    },
+    {
+      "id": "jagmkiwis:kiwi_egg",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:emu_egg",
+      "required": false
+    },
+    {
+      "id": "hybrid_birds:duck_egg",
+      "required": false
+    },
+    {
+      "id": "hybrid_birds:goose_egg",
+      "required": false
+    },
+    {
+      "id": "hybrid_birds:swan_egg",
+      "required": false
+    },
+    {
+      "id": "hybrid_birds:turkey_egg",
+      "required": false
+    },
+    {
+      "id": "hybrid_birds:peacock_egg",
+      "required": false
+    },
+    {
+      "id": "hybrid_birds:guinea_fowl_egg",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "title": "Claim a Trophy",
+  "icon": "arsenal:unique_dagger_1",
+  "x": 4.75,
+  "y": -4.03,
+  "description": [
+    "Bring home any Arsenal weapon. Compare its reach and effect with your current weapon, then consider which Armory armor bonuses suit that playstyle."
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "tag": "arsenal:all",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_rpg/03_practice"
+    ]
+  },
+  "optional": true,
+  "subtitle": "Bring home any Arsenal weapon.",
+  "shape": "shield",
+  "routes": {
+    "learn_rpg/03_practice": {
+      "points": [
+        {
+          "x": 0.0,
+          "y": -4.8,
+          "in": [
+            -1.8,
+            0.0
+          ],
+          "out": [
+            1.8,
+            0.0
+          ]
+        }
+      ]
+    }
+  }
+}

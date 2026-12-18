@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABC",
+    "DSD",
+    "CBA"
+  ],
+  "key": {
+    "A": "justdirethings:eclipsealloy_block",
+    "B": "colossal_reactors:reactor_controller",
+    "C": "ftbic:iridium_alloy",
+    "D": "energizedpower:advanced_battery_box",
+    "S": "justdirethings:time_crystal_block"
+  },
+  "result": {
+    "id": "kubejs:reforging_power_keystone",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+	"health": 10.0,
+	"movementSpeed": 0.25,
+	"temptRange": 10.0,
+	"maxSpawnedInChunk": 4,
+	"spawnBiomes": [
+		{
+			"weight": 12,
+			"minGroupSize": 2,
+			"maxGroupSize": 4,
+			"biomes": [
+				"minecraft:river",
+				"minecraft:swamp"
+			]
+		}
+	]
+}

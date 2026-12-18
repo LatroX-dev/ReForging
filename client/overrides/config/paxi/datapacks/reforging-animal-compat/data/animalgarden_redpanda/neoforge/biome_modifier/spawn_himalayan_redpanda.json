@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#animalgarden_redpanda:himalayan_redpanda",
+  "spawners": [
+    {
+      "type": "animalgarden_redpanda:himalayan_redpanda",
+      "weight": 8,
+      "minCount": 1,
+      "maxCount": 1
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "displayName": "LX Supply Cache",
+  "color": "lime",
+  "keyItem": "",
+  "openSound": "minecraft:block.chest.open",
+  "openMessage": "",
+  "lootTable": [
+    {
+      "item": "sophisticatedbackpacks:magnet_upgrade",
+      "minCount": 1,
+      "maxCount": 1,
+      "chance": 0.3,
+      "rarity": "common",
+      "displayName": "Magnet Upgrade",
+      "broadcast": false
+    },
+    {
+      "item": "sophisticatedbackpacks:stack_upgrade_tier_1",
+      "minCount": 1,
+      "maxCount": 1,
+      "chance": 0.25,
+      "rarity": "uncommon",
+      "displayName": "Stack Upgrade I",
+      "broadcast": false
+    },
+    {
+      "item": "sophisticatedbackpacks:iron_backpack",
+      "minCount": 1,
+      "maxCount": 1,
+      "chance": 0.25,
+      "rarity": "uncommon",
+      "displayName": "Iron Backpack",
+      "broadcast": false
+    },
+    {
+      "item": "buildinggadgets2:gadget_building",
+      "minCount": 1,
+      "maxCount": 1,
+      "chance": 0.1,
+      "rarity": "rare",
+      "displayName": "Building Gadget",
+      "broadcast": false
+    },
+    {
+      "item": "lightingwand:wand",
+      "minCount": 1,
+      "maxCount": 1,
+      "chance": 0.1,
+      "rarity": "rare",
+      "displayName": "Lighting Wand",
+      "broadcast": false
+    }
+  ],
+  "particles": [
+    "minecraft:happy_villager"
+  ],
+  "type": "guaranteed",
+  "guaranteedItem": "refurbished_furniture:lime_lamp",
+  "guaranteedMinCount": 4,
+  "guaranteedMaxCount": 4,
+  "rarity": "uncommon",
+  "broadcastRare": false,
+  "broadcastMessage": "",
+  "destroyOnOpen": true,
+  "maxUses": 1,
+  "permission": "",
+  "animation": {
+    "type": "burst",
+    "durationTicks": 20,
+    "particleCount": 12,
+    "particleSpeed": 0.1,
+    "particleRadius": 0.5,
+    "particleType": "minecraft:happy_villager",
+    "playTitleAnimation": true
+  },
+  "requireSneakToOpen": false,
+  "cooldownTicks": 20,
+  "closeSound": "",
+  "giveToInventoryOnly": false,
+  "openTitle": "LX Supply Cache",
+  "openSubtitle": "Guaranteed supplies + one bonus",
+  "commandRewards": [],
+  "experienceReward": 0,
+  "requiredBiome": "",
+  "requiredLevel": 0,
+  "logOpening": true,
+  "sortOrder": 110,
+  "displayNameFR": "LX Supply Cache",
+  "openMessageFR": "",
+  "openTitleFR": "LX Supply Cache",
+  "openSubtitleFR": "Guaranteed supplies + one bonus",
+  "freeEnabled": false,
+  "freeCooldownHours": 72,
+  "freePermission": "",
+  "freeReducedCooldownHours": 48,
+  "freeReducedPermission": "",
+  "migrateKeys": false,
+  "chestStyle": "rare"
+}

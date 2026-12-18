@@ -1,0 +1,245 @@
+{
+  "name": "ReMatter Chemistry",
+  "category": "patchouli:technik",
+  "icon": "rematter:matter_cell_4m",
+  "sortnum": 12,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "anchor": "start",
+      "title": "Industrial Chemistry",
+      "text": "ReMatter breaks items and fluids down into chemical substances, stores solids, liquids, and gases in phase-aware Matter Cells, runs multi-step reactions, synthesizes materials on demand, and anchors the $(l:spaete_ziele)ReForging ApeX$(/l) via the Matter Keystone.$(br2)Open the $(bold)ReMatter$() chapter with $(k:key.embersquesting.open).$(br2)$(c:/reforgingquests learn_rematter)$(bold)$(underline)[ Open ReMatter quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "guide",
+      "title": "ReMatter Guide",
+      "recipe": "rematter:guide",
+      "text": "Craft the in-game ReMatter Guide early with Silith and a book for illustrated recipes, process details, and interactive 3D reactor layouts powered by GuideME."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "benchtop",
+      "title": "Start by Hand",
+      "recipe": "rematter:hand_preparator",
+      "text": "Crank sand into Silith and clay into Argil in the Hand Preparator, mix Matrix Blend, and form your first Matrix Crystals. Fuel a Crystal Generator with spare crystals or connect any FE power source."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "power",
+      "recipe": "rematter:crystal_generator",
+      "text": "A Crystal Generator produces 256 FE/t (2,000,000 FE buffer; Industrial Crystal Generator 2,048 FE/t, 8,000,000 FE buffer; 64,000-1,280,000 FE per crystal) from Matrix Crystals. You can also generate passive FE with Thermal Gradient, Photovoltaic, Wind, and Resonance Generators (all include an FE item charge slot)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "drive",
+      "title": "Store & Convert",
+      "recipe": "rematter:matter_drive",
+      "text": "Place a Matter Drive loaded with a 4M Matter Cell between a powered Decomposer and a Material Synthesizer. Adjacent machines share cell stock automatically, or connect larger lines with Matter Cables."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "decomposer",
+      "title": "Decompose & Synthesize",
+      "recipe": "rematter:decomposer",
+      "text": "Decompose sand into stored silica, inspect quantities inside the Drive, then select Glass in the Material Synthesizer to verify your first complete chain. Compact Decomposers stay chemistry-free and optionally take an Enrichment Upgrade (1.5x raw/mineral/gem/debris ores, 2.5x metal ore blocks at +50% FE); chemical leaching is exclusive to the Industrial Decomposer."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "synthesizer",
+      "recipe": "rematter:material_synthesizer",
+      "text": "Rare alloys and dense items such as Netherite and Blue Ice use asymmetric synthesis pricing and cost full input matter to craft, even when decomposition recovers less."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "processor",
+      "title": "Chemical Processing",
+      "recipe": "rematter:chemical_processor",
+      "text": "Run field-free reactions in a Chemical Processor: silica electrolysis, soil separation, water electrolysis, and HCl or H2SO4 acid synthesis. Field 4+ routes such as salt electrolysis and bio/organic synthesis require an Industrial Chemical Reactor. Keep cell space open so batches never stall."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "crystals",
+      "title": "Pressure & Growth",
+      "recipe": "rematter:pressure_module",
+      "text": "Tier 2 outputs such as diamond need a Pressure Module in the Material Synthesizer's dedicated slot, while Chemical Reactor crystal/gem growth routes (Field 4 or Field 8, known product required) are also enabled. Speed and Efficiency Upgrades live in the Machine Upgrades side tab."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "atmosphere",
+      "title": "Atmospheric Gases",
+      "recipe": "rematter:atmospheric_collector",
+      "text": "Collect atmospheric gases with an open sky intake at half the FE and time of a Chemical Processor, feed an Industrial Decomposer's Oxygen leaching mode (enabled manually from default Off), or route Drive gases into Mekanism via Pressurized Tubes."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "reactor",
+      "title": "Industrial Reactors",
+      "recipe": "rematter:chemical_reactor_controller",
+      "text": "Build modular 3x3x4 to 9x9x9 chambers with mixed glass/casing shells, interactive 3D Blueprint previews, partial-build completion, claim-safe Auto-Build, and lossless Matter Wrench Dismantle. Field 4 and Field 8 unlock industrial acid chains, crystal growth, clay synthesis, and parallel lanes (up to four)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "industrial_machines",
+      "title": "Decomposer Reactor",
+      "recipe": "rematter:decomposer_reactor_controller",
+      "text": "Modular 3x3x5 to 9x9x9 multiblock sharing the Reactor shell and Machine Ports at 2x base speed (up to four parallel lanes). Exclusively hosts chemical ore leaching (default Off; select Auto or O2 / HCl at Field 4 / H2SO4 at Field 8 up to 5x on metal ore blocks and 3x raw/mineral ores), non-stacking with Enrichment Upgrades."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "industrial_synthesizer",
+      "title": "Synthesizer Reactor",
+      "recipe": "rematter:synthesizer_reactor_controller",
+      "text": "High-throughput synthesis multiblock at 2x base speed with up to four parallel lanes and built-in Tier 2 crystallization pressure for diamond and dense crystal outputs. Check full asymmetric synthesis matter costs (e.g. Netherite, Blue Ice) before bulk runs."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "energy_matrix",
+      "title": "Energy Matrix",
+      "recipe": "rematter:energy_matrix_controller",
+      "recipe2": "rematter:primal_energy_cube",
+      "text": "Silent 64-bit multiblock energy storage (3x3x3 to 9x9x9) using tiered Matrix Cells and Providers, plus the Tier 4 Primal Energy Cube preserving FE on upgrade."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "energy_reactor",
+      "title": "Energy Reactor",
+      "recipe": "rematter:energy_reactor_controller",
+      "text": "High-output 5x5x5 to 9x9x9 generator burning Crystal (16,384 FE/t per Fuel Core), Matter (Uranium, End Void Condensate, Ocean Lithium-Hydrogen), or Primal fuel with optional Water or Cryogenic Nitrogen coolant overdrive and auto-throttle."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "endgame_reactors",
+      "title": "Transmutation & Primal",
+      "recipe": "rematter:transmutation_reactor_controller",
+      "recipe2": "rematter:primal_reactor_controller",
+      "text": "Endgame 5x5x5 to 9x9x9 reactors using Particle Emitters, Field Coils, and Condenser Cores across 20 element transmutation routes (including astrion, beryllium, fluorine, magnesium, phosphorus, quantium, vitalium), Primal Condensation into 4M Primal Cells, and Primal Manifestation into network elements."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "deep_extractor",
+      "title": "Deep-Core Extractor",
+      "recipe": "rematter:deep_extractor",
+      "recipe2": "rematter:primal_cell_4m",
+      "text": "Bedrock-probing extraction machine with Bore Cores and Extraction Focus Upgrades, drilling concentrated geological filtrates for industrial refining. The Matter Terminal planner also routes liquid and gas Deep-Core sources with a configured Stratum Probe."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "research",
+      "title": "Analyzer & Terminal",
+      "recipe": "rematter:analyzer",
+      "text": "Analyze rare samples without consuming them to unlock material families and Derive recipes. Connect a Matter Terminal to search stock by phase, pin goals, monitor rates, and preview full asymmetric synthesis requirements before queuing batches."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "terminal",
+      "recipe": "rematter:matter_terminal",
+      "text": "Terminal batch plans calculate complete constituent needs including asymmetric synthesis pricing, Acid/HCl inputs, and Deep-Core liquid or gas routes."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "primal",
+      "title": "Primal Reserves",
+      "recipe": "rematter:primal_converter",
+      "text": "Mine Primal Ore in deep Overworld deepslate, the Nether, or the End and store Primal Matter in dedicated Primal Cells. Spend Primal reserves on Analyzer Derivation, Discovery, or curated conversions."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "logistics",
+      "title": "Wrench, Relays & Links",
+      "recipe": "rematter:cell_transfer_station",
+      "recipe2": "rematter:matter_cable_relay",
+      "text": "Use a Matter Wrench to rotate, toggle cable faces, or dismantle multiblocks; add Matter Cable Relays for Redstone gating, diodes, filters, and rate limits, and Dimensional Entangled Links for cross-dimension Matter + FE."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "chunkloading_security",
+      "title": "Anchors & Security",
+      "recipe": "rematter:spatial_anchor",
+      "recipe2": "rematter:security_card",
+      "text": "Keep facilities loaded with Spatial Anchors and Anchor Upgrades (subject to server chunkloading rules). Stamp Public, Trusted, or Private security across single blocks or entire networks with the Security Card and /rematter trust."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "power_cubes",
+      "title": "Energy Cubes & Reserves",
+      "recipe": "rematter:energy_cube",
+      "text": "Buffer power with Tier 1-4 Energy Cubes (up to Primal Energy Cube) preserving FE when upgraded. Set Global and Per-Machine Network Reserves in the Matter Terminal, rename devices, and enable Auto-eject under Settings -> Access."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "wireless",
+      "title": "Wireless & Curios",
+      "recipe": "rematter:wireless_matter_terminal",
+      "recipe2": "rematter:dimensional_card",
+      "text": "Link to a powered Wireless Access Point (up to 16 Wireless Boosters or 1 Dimensional Card for unlimited cross-dimension reach). Fits in Curios Charm or Belt slots; open it directly with $(k:key.rematter.open_wireless_terminal) or via the Storage OmniWheel (G)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "portable_cell",
+      "title": "Portable Energy Cell",
+      "recipe": "rematter:portable_energy_cell",
+      "text": "Four tiered pocket batteries (4M / 32M / 256M / 2,048M FE; 16k-2,048k FE/t) that equip in Curios Charm or Belt slots and keep stored FE on upgrade. Sneak-right-click to auto-recharge FE gear across your inventory and Curios."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "network",
+      "title": "Storage & Integration",
+      "recipe": "rematter:network_interface",
+      "text": "Connect a Network Interface to AE2 or Refined Storage to order chemistry from your grid. ReMatter also integrates with Mekanism, Ender IO, Energized Power, FTBIC, and Oritech."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "matter_matrix",
+      "title": "Matter Keystone",
+      "recipe": "reforging_milestones:matter_industrial",
+      "recipe2": "reforging_milestones:matter_convergence",
+      "text": "Craft the Matter Keystone via Industrial Scale, Reactor Convergence, or Matter Reconstruction in EMI to form the heart of the ReForging ApeX. ReMatter also unlocks alternative Power and Automation Keystone routes."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "pack_rules",
+      "title": "ReForging Pack Rules",
+      "text": "All 62 data-driven ReMatter chemistry, crystal growth, acid, bio, and transmutation processes are enabled, while sand-silica stays distinct from Nether Quartz's crystalline silica identity.$(br2)Existing worlds upgrading from earlier pack versions automatically migrate legacy Replication worldgen ores, ingots, alloys, components and stored items into ReMatter Primal Ore and chemistry equivalents."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "spectrometer",
+      "title": "Spectrometer Lens",
+      "recipe": "rematter:spectrometer_lens",
+      "text": "Wear in Curios (Head/Charm/Curio) or carry to inspect full compositions and ambient gases with substance badges before research. Toggle it with $(k:key.rematter.toggle_discovery_lens) or via the Equipment OmniWheel (K); upgrades directly into the Discovery Lens."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "passive_generators_and_tanks",
+      "title": "Passive FE Generators",
+      "text": "Four fuel-free generators produce FE (with priority FE charge slots): $(bold)Thermal Gradient Generator$() (48-192 FE/t, up to 240 FE/t in the Nether), $(bold)Photovoltaic Generator$() (clear sky, bottom port, up to 224 FE/t), $(bold)Wind Generator$() (3-block tower, clear 3x3 inflow, 3-block base spacing; 48-384 FE/t), and $(bold)Resonance Generator$() (Primal Ores within 5 blocks up to 640 FE/t or End void 512 FE/t; Efficiency Upgrades)."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "pressurized_tanks_and_pipes",
+      "title": "Tanks, Pipes & Monitors",
+      "text": "Portable 4-tier $(bold)Pressurized Tanks$() (Drain/Fill GUI, typed Fluid/Matter/Chemical filter, Void Excess, lossless upgrades) and $(bold)Canisters$() keep fluids, Matter, and chemicals separated. Route via 4-tier $(bold)Item$() / $(bold)Fluid$() / $(bold)Gas Pipes$() (right-click connected flanges for target-aware $(bold)Pipe Connectors$()), $(bold)Pipe Valves$(), $(bold)Matter Monitors$() (solo 1x1 or custom WxH grids up to 5x3 with toggleable history graphs), and $(bold)Configuration Cards$()."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "route_finder",
+      "title": "Synthesis Route Finder",
+      "text": "Plan non-circular synthesis routes for allowlisted items, fluids and chemical substances directly from the Matter Terminal, Material Synthesizer, Analyzer, Substance Details, or by binding $(k:key.rematter.open_route_finder) while hovering an item in your inventory or EMI.$(br2)Compare fastest, automatic and source routes, view missing substances for locked targets, and start decomposition or synthesis jobs directly."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "bins_and_void",
+      "title": "Storage Bins & Void",
+      "recipe": "rematter:storage_bin",
+      "text": "4-tier $(bold)Storage Bins$() hold massive single-item bulk (front display: left-click pulls 1, sneak-left-click pulls a stack, right-click inserts; Lock & Void badges). $(bold)Matter Void$() safely destroys surplus items, fluids, gases, or FE with filters and starts $(bold)Paused$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "pump_and_pad",
+      "title": "Pump, Pad & Quality",
+      "recipe": "rematter:fluid_pump",
+      "text": "$(bold)Fluid Pump$() extends a 64-block suction pipe (replaces lava with Cobblestone; LEFT/RIGHT/BACK ports, Pause/Start). $(bold)Charging Pad$() (bottom port) recharges FE gear. Items with passive metadata (Quality Food, fish weights, crop traits) decompose cleanly at 1:1 base matter."
+    }
+  ]
+}

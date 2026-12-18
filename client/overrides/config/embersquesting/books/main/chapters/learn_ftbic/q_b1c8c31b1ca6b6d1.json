@@ -1,0 +1,57 @@
+{
+  "title": "A First Maceration Batch",
+  "description": [
+    "Build the Macerator and choose a supported raw material in the recipe browser. Process a small batch and examine the resulting crushed material or dust.",
+    "Do not assume the same yield for every ore or every processing stage. Ore washing and centrifuging are later extensions with their own inputs.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "ftbic:macerator"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "recipe",
+      "recipe": "ftbic:shaped/macerator",
+      "align": "center"
+    }
+  ],
+  "icon": "ftbic:macerator",
+  "x": 3.25,
+  "y": 1.07,
+  "size": 0.85,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "ftbic:macerator",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_ftbic/q_f3835636bbe7a341"
+    ]
+  },
+  "subtitle": "Build the Macerator and choose a supported raw material in the recipe browser."
+}

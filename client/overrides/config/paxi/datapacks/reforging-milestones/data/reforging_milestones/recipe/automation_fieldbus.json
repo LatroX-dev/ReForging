@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABC",
+    "DSD",
+    "CBA"
+  ],
+  "key": {
+    "A": "integrateddynamics:logic_director",
+    "B": "laserio:overclocker_node",
+    "C": "xnet:wireless_router",
+    "D": "enderio:z_logic_controller",
+    "S": "xnet:controller"
+  },
+  "result": {
+    "id": "kubejs:reforging_automation_keystone",
+    "count": 1
+  }
+}

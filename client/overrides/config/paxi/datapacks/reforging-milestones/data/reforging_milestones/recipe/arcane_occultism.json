@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABA",
+    "CSC",
+    "ABA"
+  ],
+  "key": {
+    "A": "occultism:marid_essence",
+    "B": "occultism:iesnium_block",
+    "C": "occultism:spirit_attuned_gem",
+    "S": "occultism:dimensional_matrix"
+  },
+  "result": {
+    "id": "kubejs:reforging_arcane_keystone",
+    "count": 1
+  }
+}

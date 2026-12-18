@@ -1,0 +1,11 @@
+{
+  "name": "Cà tím phô mai đút lò",
+  "icon": "croptopia:eggplant_parmesan",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:eggplant_parmesan"
+    }
+  ]
+}

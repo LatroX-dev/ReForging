@@ -1,0 +1,77 @@
+{
+  "title": "Harvest Delivery",
+  "icon": "minecraft:carrot",
+  "x": 1.12,
+  "y": -1.2,
+  "description": [
+    "Send some of your harvest to a growing settlement.",
+    "Accept this order, then Submit its supplies. Submitted items are consumed. Claim your RC after completing every delivery.",
+    "Four offers each day. Started orders carry over.",
+    {
+      "type": "button",
+      "align": "center",
+      "buttons": [
+        {
+          "label": "Browse Rewards",
+          "icon": "minecraft:chest",
+          "click": {
+            "action": "open_chapter",
+            "value": "shop_food"
+          }
+        }
+      ]
+    }
+  ],
+  "optional": true,
+  "story": false,
+  "visibility": "full",
+  "progression": "flexible",
+  "accept": true,
+  "abandon": true,
+  "repeat": {
+    "reset": "daily",
+    "time": "00:00",
+    "zone": "UTC"
+  },
+  "bounty": {
+    "weight": 1
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "minecraft:wheat",
+      "count": 64,
+      "mode": "consume"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:carrot",
+      "count": 64,
+      "mode": "consume"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:potato",
+      "count": 64,
+      "mode": "consume"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 1,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "reputation",
+      "id": "supply_guild",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "size": 0.95,
+  "shape": "rsquare",
+  "subtitle": "Send some of your harvest to a growing settlement."
+}

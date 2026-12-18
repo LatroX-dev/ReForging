@@ -1,0 +1,60 @@
+{
+  "title": "Give Oxygen a Consumer",
+  "description": [
+    "Place a Chemical Processor in the Overworld, with an air block above and open sky. It makes 200 stored oxygen units for 16,000 base FE over 400 ticks (or half the FE and half the time in a dedicated Atmospheric Collector). It needs a readable Cell and output space.",
+    "Enable Automation on the Matter Drive to feed stored oxygen to an Industrial Decomposer with Oxygen leaching enabled (default Off, unlocking higher HCl and H2SO4 chains at Field 4 / Field 8) or route it through a Mekanism Pressurized Tube to a Purification Chamber. Neither oxygen path leaves an unused nitrogen byproduct.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "rematter:chemical_processor",
+        "rematter:atmospheric_collector",
+        "mekanism:purification_chamber"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "rematter:chemical_processor",
+  "x": -0.5,
+  "y": -2.68,
+  "size": 0.9,
+  "shape": "octagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "rematter:chemical_processor"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "mekanism:purification_chamber"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_rematter/04_silicon"
+    ]
+  },
+  "subtitle": "Place a Chemical Processor in the Overworld, with an air block above and open sky."
+}

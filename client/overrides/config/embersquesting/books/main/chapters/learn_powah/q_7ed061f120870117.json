@@ -1,0 +1,63 @@
+{
+  "title": "Your First Charged Alloy",
+  "description": [
+    "Energize one iron ingot and one gold ingot with 10,000 FE to make two Energized Steel. Watch a full batch and increase the power supply if it runs slowly.",
+    "Keep some steel as ingots for upgrades. The Keystone preparation later also uses steel blocks, so a repeatable iron and gold supply is more useful than one large unplanned batch.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "powah:steel_energized"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "powah:crafting/energized_steel",
+      "align": "center"
+    }
+  ],
+  "icon": "powah:steel_energized",
+  "x": 3.25,
+  "y": -2.08,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "powah:steel_energized"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_powah/q_6d71777735115b72"
+    ]
+  },
+  "subtitle": "Energize one iron ingot and one gold ingot with 10,000 FE to make two."
+}

@@ -1,0 +1,11 @@
+{
+  "replace": true,
+  "values": [
+    "#c:ingots/aluminum",
+    {
+      "id": "#c:ingots/zinc",
+      "required": false
+    },
+    "#c:ingots/nickel"
+  ]
+}

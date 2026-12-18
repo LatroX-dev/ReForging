@@ -1,0 +1,67 @@
+{
+  "title": "Break One Deliberate Block",
+  "description": [
+    "Face a Simple Block Breaker toward a sacrificial block and supply a suitable tool. The breaker uses the tool and can consume durability or tool energy.",
+    "Read its activation controls, run one operation and stop it. Keep the first test away from storage and other players' builds.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "justdirethings:blockbreakert1"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "recipe",
+      "recipe": "justdirethings:blockbreakert1",
+      "align": "center"
+    }
+  ],
+  "icon": "justdirethings:blockbreakert1",
+  "x": -0.5,
+  "y": 1.07,
+  "size": 0.85,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "justdirethings:blockbreakert1",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "checkmark",
+      "title": "I supplied a tool, broke the intended block and stopped the breaker"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_justdirethings/q_792635afdf564240"
+    ]
+  },
+  "subtitle": "Face a Simple Block Breaker toward a sacrificial block and supply a suitable tool."
+}

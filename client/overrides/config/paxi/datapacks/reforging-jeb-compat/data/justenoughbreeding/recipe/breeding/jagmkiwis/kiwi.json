@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "jagmkiwis"
+    }
+  ],
+  "type": "justenoughbreeding:breeding",
+  "mod": "jagmkiwis",
+  "input_entity": "jagmkiwis:kiwi",
+  "inputs": "#minecraft:chicken_food",
+  "spawn_eggs": "jagmkiwis:kiwi_spawn_egg"
+}

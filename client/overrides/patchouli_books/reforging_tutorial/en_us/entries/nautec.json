@@ -1,0 +1,55 @@
+{
+  "name": "NauTec by the Water",
+  "category": "patchouli:technik",
+  "icon": "minecraft:textures/item/prismarine_shard.png",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "NauTec powers machines with laser beams measured in AP. Later projects include bacteria, augmentations and underwater technology.$(br2)Use the NauTec 2 Guide for machine and beam setups. Begin with a short, clear beam path; AP is different from FE.$(br2)$(c:/reforgingquests learn_nautec)$(bold)$(underline)[ Open NauTec quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Combustion Boosters",
+      "text": "The Combustion Dynamo makes FE from oil and water. Additives raise its output and its fluid use.$(br2)Start with Redstone or Blaze Powder, then compare Fiery Crystals and the Crystalline and Stellar boosters in EMI. Keep both tanks supplied; boosters last only while the engine is running."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Keep Your Best Culture",
+      "text": "Keep a good colony as a template and experiment on spare colonies. Analyze each result before replacing your template.$(br2)Electrolyte Algae Serum in the Mutator improves the chance of success and can protect individual stats from falling. It does not guarantee better stats or protect Colony Replicator copies."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "read_beam",
+      "title": "Read the Beam",
+      "text": "Laser power and purity are separate requirements. Compare both with the machine recipe. Use the Monocle and machine screens to follow the beam through junctions and Laser P2P tunnels.$(br2)A receiver must accept the incoming side. If one end of a Prismarine Crystal meets a rejecting receiver, that end supplies nothing and the other carries the full output."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "sea_scout",
+      "title": "Pilot the Sea Scout",
+      "item": "nautec:submarine",
+      "text": "Hold Use while piloting in first person to look around without steering. The hull fades.$(br2)With an Impulse Laser Module, aim the crosshair and press $(k:key.nautec.submarine_ability). Both beams meet there. Keep power for the return trip."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "crystal_cultivator",
+      "title": "Grow Budding Crystals",
+      "item": "nautec:crystal_cultivator",
+      "text": "Crystal Cultivators accelerate budding crystal growth: 2.5x at 20 AP; 25x at 100 AP.$(br2)These rates also apply to existing machines. Check output and leave room for extra crystals before increasing beam power."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "harbor_dock",
+      "title": "Keep the Scout Docked",
+      "text": "Keep the Sea Scout Dock powered while parking an empty hull. The dock draws the hull onto its pad and holds it there.$(br2)A pilot can still drive straight off. Check your hull power and return route before leaving the harbor."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "enrichment_and_augments",
+      "title": "Enrichment and Augments",
+      "recipe": "nautec:bacterial_enrichment_catalyst",
+      "text": "Feed Prismatophiles to raise cultivated crystal purity up to 12; beams above 3.0 boost Fusion Plant output. Empty extensions at an Augmentation Station to remove augments."
+    }
+  ]
+}

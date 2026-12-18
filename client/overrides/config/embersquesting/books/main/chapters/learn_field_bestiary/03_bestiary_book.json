@@ -1,0 +1,44 @@
+{
+  "title": "Araxer's Bestiary",
+  "description": [
+    "Craft **Araxer's Bestiary** to track every hostile, neutral, and exotic mob you encounter—recording health, armor, loot drops, and combat notes across all installed mods.",
+    {
+      "type": "recipe",
+      "recipe": "araxers_bestiary:bestiary_book_shapeless",
+      "align": "center"
+    }
+  ],
+  "icon": "araxers_bestiary:bestiary_book",
+  "x": -2.4,
+  "y": 0.68,
+  "shape": "pentagon",
+  "size": 1.0,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "araxers_bestiary:bestiary_book",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 3,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 35,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_field_bestiary/01_field_guide"
+    ]
+  },
+  "subtitle": "Craft **Araxer's Bestiary** to track every hostile."
+}

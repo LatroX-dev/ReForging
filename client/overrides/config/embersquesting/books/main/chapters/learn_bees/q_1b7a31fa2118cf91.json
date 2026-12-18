@@ -1,0 +1,52 @@
+{
+  "title": "Materials from the End",
+  "description": [
+    "Draconic Bees can be found around the main End island's obsidian pillars. Establish a suitable colony and process its typed Draconic Honeycombs in a Centrifuge; that recipe can yield Draconic Dust alongside wax.",
+    "Process multiple combs because the dust output is not guaranteed. Nine dust craft one Draconic Chunk, the fragment used by the first Productivity Upgrade. Keep breeding stock safe and build a repeatable supply.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "productivebees:draconic_dust"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "productivebees:draconic_dust",
+  "x": -6.12,
+  "y": 2.65,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 9,
+      "mode": "detect",
+      "item": "productivebees:draconic_dust"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_bees/q_722efc819f1b9762"
+    ]
+  },
+  "subtitle": "Draconic Bees can be found around the main End island's obsidian pillars."
+}

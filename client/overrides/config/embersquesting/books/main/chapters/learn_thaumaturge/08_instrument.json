@@ -1,0 +1,43 @@
+{
+  "title": "Watch the Infusion",
+  "icon": "thaumaturge:goggles_revealing",
+  "x": -0.5,
+  "y": 1.07,
+  "description": [
+    "Equip the Goggles of Revealing. During one infusion, follow the essentia supply and watch the ingredients on the pedestals. Confirm your observation below."
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "thaumaturge:goggles_revealing",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "checkmark",
+      "title": "I watched an infusion draw essentia and consume its ingredients."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_thaumaturge/07_infusion"
+    ]
+  },
+  "subtitle": "Equip the Goggles of Revealing.",
+  "shape": "diamond"
+}

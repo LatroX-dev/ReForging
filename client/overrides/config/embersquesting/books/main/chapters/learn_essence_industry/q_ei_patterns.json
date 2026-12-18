@@ -1,0 +1,57 @@
+{
+  "title": "Offer Essence Recipes to ME",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Choose the essence conversions your AE2 network should offer.",
+    {
+      "type": "label",
+      "text": "Build and try",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Connect the ME Essence Pattern Manager to a powered ME network with crafting capacity.",
+    "2. Search for a resource conversion, inspect its ingredients and output, and enable only the conversions you want.",
+    "3. Request a small amount and inspect the result before connecting bulk harvests. Keep reserves for other recipes.",
+    {
+      "type": "recipe",
+      "recipe": "essenceindustry:essence_pattern_manager",
+      "align": "center"
+    }
+  ],
+  "icon": "essenceindustry:essence_pattern_manager",
+  "x": -2.38,
+  "y": -0.5,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "essenceindustry:essence_pattern_manager",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_essence_industry/q_ei_converter"
+    ]
+  },
+  "subtitle": "Choose the essence conversions your AE2 network should offer."
+}

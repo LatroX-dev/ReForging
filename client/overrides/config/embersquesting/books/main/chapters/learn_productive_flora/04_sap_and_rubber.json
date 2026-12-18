@@ -1,0 +1,48 @@
+{
+  "title": "Maple Syrup & Cured Rubber",
+  "description": [
+    "Tap Sugar Maples for **Maple Syrup** and Rubber Trees for raw latex to smelt into **Cured Rubber**—valuable across both Culinary and Tech chains!",
+    {
+      "type": "item",
+      "items": [
+        "productivetrees:maple_syrup",
+        "productivetrees:cured_rubber"
+      ],
+      "size": 20,
+      "align": "center"
+    }
+  ],
+  "icon": "productivetrees:maple_syrup",
+  "x": 3.1,
+  "y": -1.14,
+  "shape": "heart",
+  "size": 1.0,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "productivetrees:cured_rubber",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 4,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 45,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_productive_flora/03_woodworking"
+    ]
+  },
+  "subtitle": "Tap Sugar Maples for **Maple Syrup** and Rubber Trees for raw latex to smelt."
+}

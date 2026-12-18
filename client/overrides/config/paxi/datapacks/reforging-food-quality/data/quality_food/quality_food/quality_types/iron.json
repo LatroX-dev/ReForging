@@ -1,0 +1,21 @@
+{
+  "level": 1,
+  "chance": 0.1,
+  "weight": 1,
+  "min_weight": 0,
+  "nutrition_multiplier": 1.25,
+  "saturation_multiplier": 1.15,
+  "duration_multiplier": 1.25,
+  "probability_multiplier": 1,
+  "amplifier_modifier": 0,
+  "crafting_bonus": 0.15,
+  "cooking_bonus": 0.35,
+  "crop_multiplier": 1,
+  "seed_multiplier": 1,
+  "potential_bonus": 0.025,
+  "icon": "quality_food:quality_icon/iron",
+  "name": {
+    "color": "gray",
+    "translate": "quality_type.quality_food.iron"
+  }
+}

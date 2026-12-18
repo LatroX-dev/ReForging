@@ -1,0 +1,112 @@
+{
+  "id": "shop_food",
+  "title": "Food & Cuisine",
+  "icon": "sushigocrafting:salmon_nigiri",
+  "order": 2,
+  "scope": "solo",
+  "book": "rewards",
+  "group": "",
+  "visibility": "visible",
+  "shop": {
+    "entries": [
+      {
+        "item": "farmersdelight:chicken_sandwich",
+        "count": 8,
+        "price": 10,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false,
+        "components": "{\"quality_food:quality\":{\"type\":\"quality_food:diamond\",\"level\":3}}"
+      },
+      {
+        "item": "farmersdelight:sweet_berry_cheesecake_slice",
+        "count": 8,
+        "price": 6,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false,
+        "components": "{\"quality_food:quality\":{\"type\":\"quality_food:gold\",\"level\":2}}"
+      },
+      {
+        "item": "farmersdelight:bacon_and_eggs",
+        "count": 4,
+        "price": 8,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false,
+        "components": "{\"quality_food:quality\":{\"type\":\"quality_food:gold\",\"level\":2}}"
+      },
+      {
+        "item": "farmersdelight:ratatouille",
+        "count": 4,
+        "price": 9,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false,
+        "components": "{\"quality_food:quality\":{\"type\":\"quality_food:diamond\",\"level\":3}}"
+      },
+      {
+        "item": "sushigocrafting:cucumber_maki",
+        "count": 4,
+        "price": 5,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false,
+        "cooldown": 24000,
+        "amount_before_cooldown": 2
+      },
+      {
+        "item": "sushigocrafting:salmon_nigiri",
+        "count": 4,
+        "price": 8,
+        "sell": 0,
+        "lock": "learn_sushi/04_roll",
+        "singleplayer_only": false,
+        "cooldown": 24000,
+        "amount_before_cooldown": 2
+      },
+      {
+        "item": "sushigocrafting:tuna_maki",
+        "count": 4,
+        "price": 7,
+        "sell": 0,
+        "lock": "learn_sushi/04_roll",
+        "singleplayer_only": false,
+        "cooldown": 24000,
+        "amount_before_cooldown": 2
+      },
+      {
+        "item": "sushigocrafting:crab_maki",
+        "count": 4,
+        "price": 8,
+        "sell": 0,
+        "lock": "learn_sushi/04_roll",
+        "singleplayer_only": false,
+        "cooldown": 24000,
+        "amount_before_cooldown": 2
+      },
+      {
+        "item": "bakeries:berry_bread",
+        "count": 2,
+        "price": 10,
+        "sell": 0,
+        "lock": "learn_bakery/q_5c3192d8a9560a08",
+        "singleplayer_only": false,
+        "components": "{\"quality_food:quality\":{\"type\":\"quality_food:diamond\",\"level\":3}}",
+        "cooldown": 24000,
+        "amount_before_cooldown": 1
+      },
+      {
+        "item": "bakeries:salt_croissant",
+        "count": 2,
+        "price": 12,
+        "sell": 0,
+        "lock": "learn_bakery/q_5c3192d8a9560a08",
+        "singleplayer_only": false,
+        "components": "{\"quality_food:quality\":{\"type\":\"quality_food:diamond\",\"level\":3}}",
+        "cooldown": 24000,
+        "amount_before_cooldown": 1
+      }
+    ]
+  }
+}

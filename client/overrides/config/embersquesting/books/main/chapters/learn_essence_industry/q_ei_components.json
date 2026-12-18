@@ -1,0 +1,74 @@
+{
+  "title": "Prepare Power Components",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Make the control and winding components for a first reactor.",
+    {
+      "type": "label",
+      "text": "Build and try",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Craft one batch of Industrial Control Circuits and two batches of Induction Windings.",
+    "2. These components use ordinary materials. Follow their recipes before making the reactor controller, energy port and fuel actuator.",
+    "3. The Field Guide has the complete starter bill of materials; collecting these components alone does not complete the reactor.",
+    {
+      "type": "recipe",
+      "recipe": "essenceindustry:industrial_control_circuit",
+      "align": "center"
+    },
+    {
+      "type": "recipe",
+      "recipe": "essenceindustry:induction_winding",
+      "align": "center"
+    }
+  ],
+  "icon": "essenceindustry:industrial_control_circuit",
+  "x": -6.12,
+  "y": 2.35,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "essenceindustry:industrial_control_circuit",
+      "count": 4,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "essenceindustry:induction_winding",
+      "count": 4,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_essence_industry/q_ei_guide"
+    ]
+  },
+  "subtitle": "Make the control and winding components for a first reactor."
+}

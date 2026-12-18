@@ -1,0 +1,74 @@
+{
+  "title": "Collect the Right Drops",
+  "description": [
+    "Attach an Item Collector to a destination inventory. Choose a small pickup area and a filter, then test with one allowed and one rejected item.",
+    "Confirm that accepted drops enter the intended inventory while the rejected sample stays outside. This is an introductory automation cell; advanced goo, tools and teleportation remain later projects.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "justdirethings:itemcollector"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "recipe",
+      "recipe": "justdirethings:itemcollector",
+      "align": "center"
+    }
+  ],
+  "icon": "justdirethings:itemcollector",
+  "x": -4.25,
+  "y": 1.07,
+  "size": 0.85,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "justdirethings:itemcollector",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "checkmark",
+      "title": "I tested the collector area, filter and destination with two sample items"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "table",
+      "table": "tech_supply_cache",
+      "mode": "random",
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_justdirethings/q_522088e269c1800d"
+    ]
+  },
+  "subtitle": "Attach an Item Collector to a destination inventory."
+}

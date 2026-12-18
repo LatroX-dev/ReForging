@@ -1,0 +1,35 @@
+{
+  "title": "Better Ingredients",
+  "description": [
+    "Compare a normal ingredient with a higher-quality version. Keep grades separate and test a small recipe before automating it. Do not assume every process preserves quality or that mixing grades improves them."
+  ],
+  "icon": "minecraft:diamond",
+  "x": 8.12,
+  "y": 1.0,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "I compared quality grades and tested a recipe"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 5,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_culinary/q_5e5597e163871f48"
+    ]
+  },
+  "subtitle": "Compare a normal ingredient with a higher-quality version."
+}

@@ -1,0 +1,11 @@
+{
+  "type": "emi:info",
+  "stacks": [
+    "item:hextale:ember_wheat",
+    "item:hextale:ember_wheat_seeds"
+  ],
+  "text": [
+    "emi.info.reforging.hextale_ember_wheat.grow",
+    "emi.info.reforging.hextale_ember_wheat.harvest"
+  ]
+}

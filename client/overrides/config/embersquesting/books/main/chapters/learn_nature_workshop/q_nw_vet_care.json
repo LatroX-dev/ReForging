@@ -1,0 +1,64 @@
+{
+  "title": "Keeper's Clinic & Field Net",
+  "description": [
+    "Move a suitable resident with the Net Gun and check its health with the Vet Clipboard. Wing Clippers help keep aviary birds grounded.",
+    {
+      "type": "item",
+      "items": [
+        "natureworkshop:net_gun",
+        "natureworkshop:vet_clipboard",
+        "natureworkshop:wing_clippers"
+      ],
+      "size": 20,
+      "align": "center"
+    },
+    "Place a Smart Trough near your cows and fill one slot with wheat. Animal Weights checks all four slots for suitable food when herbivores or omnivores need grazing. Right-click a cow with the Magnifying Glass to inspect it.",
+    {
+      "type": "item",
+      "items": [
+        "smartfeedingtroughs:smart_trough",
+        "animalweights:magnifying_glass"
+      ],
+      "size": 20,
+      "align": "center"
+    }
+  ],
+  "icon": "natureworkshop:net_gun",
+  "x": 1.2,
+  "y": 1.15,
+  "shape": "heart",
+  "size": 1.0,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "natureworkshop:net_gun",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "natureworkshop:vet_clipboard",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 4,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 45,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_nature_workshop/q_bda66120b3465f69"
+    ]
+  },
+  "subtitle": "Safely relocate wildlife into your sanctuary with the Net Gun."
+}

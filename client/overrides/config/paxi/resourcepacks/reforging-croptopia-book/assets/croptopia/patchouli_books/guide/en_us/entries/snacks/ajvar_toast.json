@@ -1,0 +1,11 @@
+{
+  "name": "Ajvar Toast",
+  "icon": "croptopia:ajvar_toast",
+  "category": "croptopia:snacks",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:ajvar_toast"
+    }
+  ]
+}

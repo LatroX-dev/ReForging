@@ -1,0 +1,58 @@
+{
+  "title": "Eclipse Alloy & Tesseracts",
+  "description": [
+    "Combine high-tier dimensional transport with a Tesseract and Eclipse Alloy.",
+    "Use Just Dire Things and Tesseract to move items, fluids, and energy instantaneously between planets and dimensions.",
+    {
+      "type": "button",
+      "buttons": [
+        {
+          "label": "Open Just Dire Things",
+          "icon": "justdirethings:gooblock_tier1",
+          "click": {
+            "action": "open_chapter",
+            "value": "learn_justdirethings"
+          }
+        }
+      ],
+      "align": "center"
+    }
+  ],
+  "icon": "tesseract:tesseract",
+  "x": -0.5,
+  "y": 2.35,
+  "size": 0.95,
+  "shape": "diamond",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "tesseract:tesseract",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 25,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "cosmos/03_dimensional_nexus"
+    ]
+  },
+  "subtitle": "Combine high-tier dimensional transport with a Tesseract and Eclipse Alloy."
+}

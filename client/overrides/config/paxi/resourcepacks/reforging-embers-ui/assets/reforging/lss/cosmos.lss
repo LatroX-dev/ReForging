@@ -1,0 +1,15 @@
+/* Cosmos & ReForging ApeX Starlight Shader Overlay */
+#eq_root.lx_journal #eq_graph {
+  background: group(
+    shader(reforging:cosmos_sky),
+    sdf(#00000000, 3, 1, #496696)
+  );
+  grid-line-color: #00000000;
+  grid-accent-color: #00000000;
+}
+#eq_root.lx_journal .eq_node.eq_completed {
+  overlay: shader(reforging:apex_node) scale(1.85);
+}
+#eq_root.lx_journal #eq_panel {
+  background: sdf(#EC121B2E, 5, 1, #5B79AD);
+}

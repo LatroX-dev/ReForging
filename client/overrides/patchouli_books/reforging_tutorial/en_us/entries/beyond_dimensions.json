@@ -1,0 +1,83 @@
+{
+  "name": "Beyond Dimensions",
+  "category": "patchouli:technik",
+  "icon": "beyonddimensions:net_creater",
+  "sortnum": 40,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "anchor": "start",
+      "title": "An Optional Later Project",
+      "text": "Beyond Dimensions adds a large dimensional store. Create its Network Generator using an advanced component from either AE2 or Refined Storage.$(br2)Choose one route and keep your preferred system for autocrafting and machines.$(br2)$(c:/reforgingquests storage)$(bold)$(underline)[ Open Automation Routes quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "fragment",
+      "title": "Let Space-Time Settle",
+      "recipe": "beyonddimensions:unstable_space_time_fragment",
+      "text": "Carry the fragment until it stabilises. At normal game speed this takes about one hour. Its tooltip shows remaining cycles; a chest does not advance the process."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "generator",
+      "title": "Choose One Route",
+      "recipe": "beyonddimensions:net_creater",
+      "recipe2": "reforging:beyond_dimensions/net_creater_rs",
+      "text": "Use the AE2 or RS component recipe. Both create the same Generator; choose either route."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "activation",
+      "title": "Create, Then Connect",
+      "text": "Use the Generator to create your network. Open it with $(key:key.beyonddimensions.open_gui); Controls or Keybind Atlas shows your current binding.$(br2)The new network starts with Space-Time Crystallizations. Smelt them into Space-Time Ingots and craft Stable Space-Time Frames for devices.$(br2)An adapter connects an existing dimensional network. It does not create one or replace your AE2 or RS controller."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "access",
+      "title": "Access and Management",
+      "recipe": "beyonddimensions:net_terminal_item",
+      "recipe2": "beyonddimensions:net_control",
+      "text": "Sneak-use the held terminal to bind it. The Controller manages members and permissions."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "ae2",
+      "title": "The AE2 Connection",
+      "recipe": "beyonddimensions:net_ae_storage_cell",
+      "text": "Bind the Dimensional ME Storage Cell to your dimensional network, then place it in an ME Drive. Keep the ME network powered. This is the AE2 option; the next page offers RS instead."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "rs",
+      "title": "The RS Connection",
+      "recipe": "beyonddimensions:rs_net_pathway",
+      "text": "Connect the RS Pathway to your powered RS network and bind it to the dimensional network. Check the displayed network ID and permissions. Use this instead of the AE2 cell when you prefer RS."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "automation",
+      "title": "Automation",
+      "recipe": "beyonddimensions:net_interface",
+      "recipe2": "beyonddimensions:net_pump_block",
+      "text": "The Interface stocks selected resources; the Pump pulls from neighbouring containers."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "permissions",
+      "title": "A Shared Store",
+      "text": "Use the Network Controller to manage members and permissions. A Member Connector invites players; a Manager Connector grants greater control.$(br2)Bound terminals provide access, so treat them as keys. Managers can bind devices to the active network; check its ID first."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "operation",
+      "title": "Network Controls",
+      "text": "Set Interface stock targets and Pump filters, then choose the transfer sides. Use the terminal's search and sorting controls to find your resources."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "safe_network_expansion",
+      "title": "Expand Without a Loop",
+      "text": "Keep automatic transfers flowing in one direction. Two networks exporting into each other can circulate items."
+    }
+  ]
+}

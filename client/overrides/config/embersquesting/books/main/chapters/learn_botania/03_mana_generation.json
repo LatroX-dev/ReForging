@@ -1,0 +1,84 @@
+{
+  "title": "Generating & Storing Mana",
+  "description": [
+    "Craft an Endoflame to burn combustible fuels into Mana, a Mana Spreader to transmit bursts, a Mana Pool to store Mana, and a Wand of the Forest to bind flowers and spreaders.",
+    "Shift-right-click your Endoflame with the Wand of the Forest in Bind Mode, then shift-right-click the Mana Spreader aimed into a Mana Pool.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "botania:endoflame",
+        "botania:mana_spreader",
+        "botania:mana_pool",
+        "botania:twig_wand"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "Key recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "botania:mana_pool",
+      "align": "center"
+    }
+  ],
+  "icon": "botania:mana_pool",
+  "x": 3.25,
+  "y": -3.5,
+  "size": 0.9,
+  "shape": "diamond",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "botania:mana_spreader"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "botania:mana_pool"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "botania:twig_wand"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 12,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_botania/02_pure_daisy"
+    ]
+  },
+  "subtitle": "Craft an Endoflame to burn combustible fuels into Mana."
+}

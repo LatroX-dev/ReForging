@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "livingthings"
+    }
+  ],
+  "type": "justenoughbreeding:taming",
+  "mod": "livingthings",
+  "input_entity": "livingthings:elephant",
+  "inputs": "#livingthings:elephant_taming_food",
+  "spawn_eggs": "livingthings:elephant_spawn_egg"
+}

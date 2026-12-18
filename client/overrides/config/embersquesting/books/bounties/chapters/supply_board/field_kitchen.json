@@ -1,0 +1,71 @@
+{
+  "title": "Field Kitchen",
+  "icon": "farmersdelight:vegetable_soup",
+  "x": -8.62,
+  "y": 2.85,
+  "description": [
+    "Cook a warm meal for an expedition crew. Use EMI to choose your ingredients.",
+    "Accept this order, then Submit its supplies. Submitted items are consumed. Claim your RC after completing every delivery.",
+    "Four offers each day. Started orders carry over.",
+    {
+      "type": "button",
+      "align": "center",
+      "buttons": [
+        {
+          "label": "Browse Rewards",
+          "icon": "minecraft:chest",
+          "click": {
+            "action": "open_chapter",
+            "value": "shop_food"
+          }
+        }
+      ]
+    }
+  ],
+  "optional": true,
+  "story": false,
+  "visibility": "full",
+  "progression": "flexible",
+  "accept": true,
+  "abandon": true,
+  "repeat": {
+    "reset": "daily",
+    "time": "00:00",
+    "zone": "UTC"
+  },
+  "bounty": {
+    "weight": 1
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "farmersdelight:vegetable_soup",
+      "count": 8,
+      "mode": "consume"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:baked_potato",
+      "count": 32,
+      "mode": "consume"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "reputation",
+      "id": "supply_guild",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "size": 0.95,
+  "shape": "rsquare",
+  "subtitle": "Cook a warm meal for an expedition crew."
+}

@@ -1,0 +1,56 @@
+{
+  "title": "Witch Coven Cleanse",
+  "description": [
+    "Track down and defeat hostile Witches brewing curses across swamps and raids."
+  ],
+  "icon": "forsaken_relics:witch_hat",
+  "x": -7.8,
+  "y": 6.9,
+  "shape": "shield",
+  "size": 0.95,
+  "bounty": {
+    "weight": 8
+  },
+  "tasks": [
+    {
+      "type": "kill",
+      "entity": "minecraft:witch",
+      "count": 6,
+      "title": "Defeat 6 Witches"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 7,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 60,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "reputation",
+      "id": "hunter_guild",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "optional": true,
+  "story": false,
+  "visibility": "full",
+  "progression": "flexible",
+  "accept": true,
+  "abandon": true,
+  "repeat": {
+    "reset": "daily",
+    "time": "00:00",
+    "zone": "UTC"
+  },
+  "subtitle": "Track down and defeat hostile Witches brewing curses across swamps and raids."
+}

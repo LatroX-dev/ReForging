@@ -1,0 +1,68 @@
+{
+  "title": "See the Otherworld",
+  "description": [
+    "Make Lenses from a Spirit Attuned Gem and glass panes. The Foliot crafting ritual infuses the lenses using two silver ingots and one gold ingot; combine the infused lenses with a frame and leather to make the goggles.",
+    "The goggles provide Otherworld sight without repeatedly using Demon's Dream. Follow the Dictionary's resource guidance when exploring for materials that ordinary sight cannot reveal.",
+    "Carry the goggles or equip them in a Curios slot to complete this task. You keep them.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "occultism:otherworld_goggles"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "occultism:crafting/goggles",
+      "align": "center"
+    }
+  ],
+  "icon": "occultism:otherworld_goggles",
+  "x": -2.38,
+  "y": -0.5,
+  "size": 0.88,
+  "shape": "diamond",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "occultism:otherworld_goggles",
+      "slots": [
+        "inventory",
+        "curios"
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_occultism/q_60e34fe8a5452f8c"
+    ]
+  },
+  "subtitle": "Make Lenses from a Spirit Attuned Gem and glass panes."
+}

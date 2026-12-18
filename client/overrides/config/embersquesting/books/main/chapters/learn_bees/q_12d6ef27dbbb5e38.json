@@ -1,0 +1,57 @@
+{
+  "title": "Leave Room for Every Output",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Keep comb processing from blocking on a secondary product.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Inspect all outputs of one comb-processing recipe.",
+    "2. Route both the main material and by-products to visible storage.",
+    "3. Run two batches and check that no full slot silently stops the centrifuge.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Self-check: two comb batches completed with all outputs collected."
+  ],
+  "icon": "productivebees:centrifuge",
+  "x": 1.38,
+  "y": -0.5,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "two comb batches completed with all outputs collected."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_bees/q_035e0e47db1182dd"
+    ]
+  },
+  "subtitle": "Keep comb processing from blocking on a secondary product."
+}

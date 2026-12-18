@@ -1,0 +1,72 @@
+{
+  "title": "Print, Then Assemble",
+  "description": [
+    "Use an Inscriber to print silicon and the chosen circuit, then combine both prints with redstone to make a processor. Gold supplies the Logic print, diamond the Engineering print and Certus Quartz the Calculation print.",
+    "Automate printing separately from final processor assembly. Check EMI for available presses and their recipes.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "ae2:inscriber",
+        "ae2:logic_processor",
+        "ae2:engineering_processor"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "ae2:network/blocks/inscribers",
+      "align": "center"
+    }
+  ],
+  "icon": "ae2:inscriber",
+  "x": -11.88,
+  "y": -3.35,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "ae2:inscriber"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "ae2:logic_processor"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "ae2:engineering_processor"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "subtitle": "Use an Inscriber to print silicon and the chosen circuit."
+}

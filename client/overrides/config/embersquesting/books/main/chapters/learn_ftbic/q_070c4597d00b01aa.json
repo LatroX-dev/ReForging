@@ -1,0 +1,70 @@
+{
+  "title": "Read the Industrial Guide",
+  "description": [
+    "Craft the FTB Industrial Contraptions guide and a Machine Block. Read about rubber, circuits, energy and voltage before connecting your first machines.",
+    "FTBIC machines can power FE consumers. To feed FE back into an FTBIC network, use a Rectifier. Begin with an FTBIC generator, LV Cable and low-voltage machines.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "ftbic:guide",
+        "ftbic:machine_block"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "recipe",
+      "recipe": "ftbic:shapeless/guide",
+      "align": "center"
+    },
+    {
+      "type": "recipe",
+      "recipe": "ftbic:shaped/machine_block",
+      "align": "center"
+    }
+  ],
+  "icon": "ftbic:guide",
+  "x": -4.25,
+  "y": -2.08,
+  "size": 0.85,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "ftbic:guide",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "ftbic:machine_block",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "subtitle": "Craft the FTB Industrial Contraptions guide and a Machine Block."
+}

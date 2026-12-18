@@ -1,0 +1,56 @@
+{
+  "title": "Flux Relay Shipment",
+  "description": [
+    "Supply Flux Cores for long-distance wireless power relays across frontier outposts."
+  ],
+  "icon": "fluxnetworks:flux_core",
+  "x": 7.62,
+  "y": 6.9,
+  "shape": "rsquare",
+  "size": 0.95,
+  "bounty": {
+    "weight": 9
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "fluxnetworks:flux_core",
+      "count": 8,
+      "mode": "consume"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 7,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 50,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "reputation",
+      "id": "supply_guild",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "optional": true,
+  "story": false,
+  "visibility": "full",
+  "progression": "flexible",
+  "accept": true,
+  "abandon": true,
+  "repeat": {
+    "reset": "daily",
+    "time": "00:00",
+    "zone": "UTC"
+  },
+  "subtitle": "Supply Flux Cores for long-distance wireless power relays across frontier outposts."
+}

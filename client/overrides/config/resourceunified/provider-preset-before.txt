@@ -1,0 +1,9 @@
+reforging-item-compat
+reforging-recipe-compat
+reforging-rematter-compat
+reforging-resource-ores
+resource-saltpeter-crop.zip
+resource-silver-machines
+zz-resource-rematter-owner-tags
+zzz-reforging-harvest-tiers
+zzz-resource-raw-storage-tags

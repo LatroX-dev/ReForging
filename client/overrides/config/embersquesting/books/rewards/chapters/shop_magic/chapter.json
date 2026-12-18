@@ -1,0 +1,70 @@
+{
+  "id": "shop_magic",
+  "title": "Magic & Arcana",
+  "icon": "thaumaturge:salis_mundus",
+  "order": 5,
+  "scope": "solo",
+  "book": "rewards",
+  "group": "",
+  "visibility": "visible",
+  "shop": {
+    "entries": [
+      {
+        "item": "botania:livingrock",
+        "count": 8,
+        "price": 4,
+        "sell": 0,
+        "lock": "learn_botania/02_pure_daisy",
+        "singleplayer_only": false
+      },
+      {
+        "item": "botania:fertilizer",
+        "count": 8,
+        "price": 4,
+        "sell": 0,
+        "lock": "learn_botania/01_lexicon_and_flowers",
+        "singleplayer_only": false
+      },
+      {
+        "item": "thaumaturge:salis_mundus",
+        "count": 2,
+        "price": 8,
+        "sell": 0,
+        "lock": "learn_thaumaturge/03_crucible",
+        "singleplayer_only": false,
+        "cooldown": 24000,
+        "amount_before_cooldown": 2
+      },
+      {
+        "item": "thaumaturge:jar_normal",
+        "count": 2,
+        "price": 10,
+        "sell": 0,
+        "lock": "learn_thaumaturge/06_essentia",
+        "singleplayer_only": false,
+        "cooldown": 24000,
+        "amount_before_cooldown": 2
+      },
+      {
+        "item": "thaumaturge:ethereal_bloom",
+        "count": 1,
+        "price": 18,
+        "sell": 0,
+        "lock": "learn_thaumaturge/04_alchemy",
+        "singleplayer_only": false,
+        "cooldown": 48000,
+        "amount_before_cooldown": 1
+      },
+      {
+        "item": "occultism:chalk_white",
+        "count": 1,
+        "price": 8,
+        "sell": 0,
+        "lock": "learn_occultism/q_4fa9d4f28add1bb3",
+        "singleplayer_only": false,
+        "cooldown": 24000,
+        "amount_before_cooldown": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Рыба с картошкой фри",
+  "icon": "croptopia:fish_and_chips",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:fish_and_chips"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "croptopia:flour",
+    "minecraft:honey_bottle"
+  ],
+  "result": {
+    "id": "farmersdelight:honey_cookie",
+    "count": 4
+  }
+}

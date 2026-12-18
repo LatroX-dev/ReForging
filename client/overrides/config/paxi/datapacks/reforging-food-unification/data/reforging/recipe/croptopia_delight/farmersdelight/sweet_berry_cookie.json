@@ -1,0 +1,13 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "croptopia:flour",
+    "minecraft:sweet_berries"
+  ],
+  "result": {
+    "id": "farmersdelight:sweet_berry_cookie",
+    "count": 4
+  }
+}

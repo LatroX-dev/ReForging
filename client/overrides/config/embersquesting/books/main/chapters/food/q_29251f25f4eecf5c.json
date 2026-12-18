@@ -1,0 +1,126 @@
+{
+  "title": "Culinary Keystone",
+  "description": [
+    "Craft a ReForging Culinary Keystone. Check the actual recipe in EMI, including any required ingredient quality. The kitchen has a place in the ApeX project alongside machines and magic.",
+    "Choose one complete recipe in EMI. Carry the finished Keystone or the ApeX to record this milestone.",
+    {
+      "type": "callout",
+      "kind": "tip",
+      "title": "4 Culinary Keystone Routes in EMI",
+      "text": "Craft the Culinary Keystone via Farmer's Delight + Bakeries, World Menu (Farmer's Delight + Croptopia), Omakase (Sushi Go Crafting + Bakeries), or Sushi Fusion (Sushi Go Crafting + Croptopia)."
+    },
+    {
+      "type": "divider",
+      "style": "line",
+      "color": "#91C846"
+    },
+    {
+      "type": "label",
+      "text": "All Crafting Routes (4 alternative recipes)",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "label",
+      "text": "Route 1: Farmer's Delight & Bakeries",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:culinary",
+      "align": "center"
+    },
+    {
+      "type": "label",
+      "text": "Route 2: World Menu",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:culinary_world_menu",
+      "align": "center"
+    },
+    {
+      "type": "label",
+      "text": "Route 3: Sushi Omakase",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:culinary_omakase",
+      "align": "center"
+    },
+    {
+      "type": "label",
+      "text": "Route 4: Sushi & Bakery Fusion",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:culinary_sushi_fusion",
+      "align": "center"
+    },
+    {
+      "type": "button",
+      "buttons": [
+        {
+          "label": "Open ReForging ApeX",
+          "icon": "kubejs:reforging_apex",
+          "click": {
+            "action": "open_chapter",
+            "value": "core"
+          }
+        }
+      ],
+      "align": "center"
+    }
+  ],
+  "icon": "kubejs:reforging_culinary_keystone",
+  "x": 3.5,
+  "y": -0.73,
+  "size": 1.5,
+  "shape": "star",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "progression": "free",
+  "tasks": [
+    {
+      "type": "item",
+      "title": "1x Culinary Keystone or ReForging ApeX",
+      "icon": "kubejs:reforging_culinary_keystone",
+      "count": 1,
+      "mode": "detect",
+      "tag": "reforging:quests/alternatives/culinary_keystone_0"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "kubejs:reforging_culinary_trophy",
+      "count": 1,
+      "auto": "manual",
+      "team_reward": false,
+      "components": "{\"minecraft:item_name\": {\"text\": \"Culinary Keystone Trophy\", \"color\": \"#D97BFF\", \"italic\": false}}"
+    }
+  ],
+  "deps": {
+    "any": [
+      "learn_bakery/q_31e79c42e7451a77",
+      "food/q_422df0ced76f75aa",
+      "food/q_3a04eac938f05dc6",
+      "food/q_b3226bd19414551a"
+    ]
+  },
+  "hints": [
+    {
+      "text": "Check the ingredient quality shown in EMI. The same dish at a different quality may not satisfy the recipe. Set aside the required portions before eating or exporting the rest.",
+      "cost": 0
+    }
+  ],
+  "subtitle": "Craft a ReForging Culinary Keystone."
+}

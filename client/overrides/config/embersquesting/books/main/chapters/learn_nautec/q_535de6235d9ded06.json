@@ -1,0 +1,65 @@
+{
+  "title": "Under Pressure",
+  "description": [
+    "Make two Flawless Prismarine Crystals and two Deep Steel Platings through NauTec pressure forging. Check purity and depth requirements in EMI, then gather the relics needed for the Expedition Keystone.",
+    "Keep these endgame ingredients ready to craft the Keystone in EMI.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "nautec:flawless_prismarine_crystal",
+        "nautec:deep_steel_plating"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "nautec:flawless_prismarine_crystal",
+  "x": 3.25,
+  "y": 1.07,
+  "size": 0.88,
+  "shape": "pentagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "nautec:flawless_prismarine_crystal"
+    },
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "nautec:deep_steel_plating"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 20,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 2
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_nautec/q_2385ff9aeff31e05"
+    ]
+  },
+  "subtitle": "Make two Flawless Prismarine Crystals and two Deep Steel Platings through."
+}

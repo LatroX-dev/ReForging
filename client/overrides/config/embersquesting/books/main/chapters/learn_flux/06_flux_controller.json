@@ -1,0 +1,46 @@
+{
+  "title": "Dimensional Wireless Charging",
+  "description": [
+    "Place a **Flux Controller** and enable Wireless Charging for your Armor, Hotbar, Curios, and Inventory—keeping Jetpacks, Wireless Terminals, and Powered Tools at 100% in every dimension!",
+    {
+      "type": "recipe",
+      "recipe": "fluxnetworks:flux_controller",
+      "align": "center"
+    }
+  ],
+  "icon": "fluxnetworks:flux_controller",
+  "x": 7.0,
+  "y": -0.5,
+  "shape": "star",
+  "size": 1.25,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "fluxnetworks:flux_controller",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 6,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 75,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "any": [
+      "learn_flux/04_flux_storage",
+      "learn_flux/05_flux_configurator"
+    ]
+  },
+  "progression": "free",
+  "subtitle": "Place a **Flux Controller** and enable Wireless Charging for your Armor."
+}

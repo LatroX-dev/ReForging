@@ -1,0 +1,61 @@
+{
+  "title": "A Researcher's Diary",
+  "description": [
+    "Craft and open your Researcher's Diary to begin Hextale. Follow its discoveries, recipes and research as you build your base.",
+    "Search the diary map for a topic, then click an ingredient picture to follow the step that makes it. EMI helps plan the full chain; complete the diary's research before crafting research-gated equipment.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "hextale:researchers_diary"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "hextale:researchers_diary",
+      "align": "center"
+    }
+  ],
+  "icon": "hextale:researchers_diary",
+  "x": -9.25,
+  "y": -4.62,
+  "size": 0.88,
+  "shape": "diamond",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "hextale:researchers_diary"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 8,
+      "levels": 0
+    }
+  ],
+  "aliases": [
+    "magic/q_04a59c44c75656da"
+  ],
+  "subtitle": "Craft and open your Researcher's Diary to begin Hextale."
+}

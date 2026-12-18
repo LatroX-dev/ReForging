@@ -1,0 +1,50 @@
+{
+  "title": "Scrap & Extraction Tomes",
+  "subtitle": "Strip valuable enchantments cleanly off looted armor and weapons.",
+  "icon": "apothic_enchanting:extraction_tome",
+  "x": 3.25,
+  "y": -0.5,
+  "size": 0.95,
+  "shape": "diamond",
+  "deps": {
+    "all": [
+      "learn_apothic/03_end_and_sculk",
+      "learn_apothic/04_enchantment_library"
+    ]
+  },
+  "description": [
+    "Combine looted dungeon gear with a Tome of Extraction on an anvil to pull every enchantment off intact—ready to deposit into your Library.",
+    {
+      "type": "recipe",
+      "recipe": "apothic_enchanting:infusion/extraction_tome",
+      "align": "center"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "apothic_enchanting:extraction_tome",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 25,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 3,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true,
+  "obtainable": true
+}

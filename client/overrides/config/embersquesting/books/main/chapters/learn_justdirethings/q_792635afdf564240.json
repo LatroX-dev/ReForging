@@ -1,0 +1,57 @@
+{
+  "title": "Prepare Machine Power",
+  "description": [
+    "Build a Simple Coal Generator and inspect its energy bar with a small fuel supply. Higher-tier fuels can be investigated later.",
+    "Use a short test connection and keep output collection separate. Do not scale a new machine until its controls and stopping behavior are clear.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "justdirethings:generatort1"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "recipe",
+      "recipe": "justdirethings:generatort1",
+      "align": "center"
+    }
+  ],
+  "icon": "justdirethings:generatort1",
+  "x": 3.25,
+  "y": 1.07,
+  "size": 0.85,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "justdirethings:generatort1",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_justdirethings/q_d58f6dfe5941986d"
+    ]
+  },
+  "subtitle": "Build a Simple Coal Generator and inspect its energy bar with a small fuel supply."
+}

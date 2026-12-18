@@ -1,0 +1,21 @@
+{
+  "pack": {
+    "min_format": [
+      101,
+      1
+    ],
+    "max_format": [
+      101,
+      1
+    ],
+    "description": "ReForging: original Backpack RS Bridge optional Ars data compatibility"
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "arssophisticatedcompat",
+        "path": "(?:recipe/agronomic_sourcelink_upgrade\\.json|recipe/alchemical_sourcelink_upgrade\\.json|recipe/enchanters_upgrade\\.json|recipe/magic_backpack_upgrade_template\\.json|recipe/mycelial_sourcelink_upgrade\\.json|recipe/potion_jar_upgrade\\.json|recipe/source_storage_upgrade\\.json|recipe/vitalic_sourcelink_upgrade\\.json|recipe/volcanic_sourcelink_upgrade\\.json)"
+      }
+    ]
+  }
+}

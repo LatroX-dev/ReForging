@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "extends": "builtin:default",
+  "windowIcon": "reforging-window-icon.png",
+  "colorScheme": {
+    "screenBackground": "#050912",
+    "text": "#e8f3fa",
+    "memoryLowColor": "#58f2ff",
+    "memoryHighColor": "#ff9838"
+  },
+  "sprites": {
+    "progressBarBackground": {
+      "resource": "reforging-bar-bg.png",
+      "scaling": {
+        "type": "nine_slice",
+        "width": 40,
+        "height": 16,
+        "left": 5,
+        "top": 5,
+        "right": 5,
+        "bottom": 5,
+        "stretchHorizontalFill": true,
+        "stretchVerticalFill": true,
+        "linearScaling": true
+      }
+    },
+    "progressBarForeground": {
+      "resource": "reforging-bar-fg.png",
+      "scaling": {
+        "type": "nine_slice",
+        "width": 40,
+        "height": 16,
+        "left": 5,
+        "top": 5,
+        "right": 5,
+        "bottom": 5,
+        "stretchHorizontalFill": true,
+        "stretchVerticalFill": true,
+        "linearScaling": true
+      }
+    },
+    "progressBarIndeterminate": {
+      "resource": "reforging-bar-fg.png",
+      "scaling": {
+        "type": "nine_slice",
+        "width": 40,
+        "height": 16,
+        "left": 5,
+        "top": 5,
+        "right": 5,
+        "bottom": 5,
+        "stretchHorizontalFill": true,
+        "stretchVerticalFill": true,
+        "linearScaling": true
+      }
+    },
+    "progressBarIndeterminateBounces": true
+  },
+  "loadingScreen": {
+    "background": {
+      "type": "image",
+      "visible": true,
+      "maintainAspectRatio": false,
+      "left": 0.0,
+      "top": 0.0,
+      "right": 0.0,
+      "bottom": 0.0,
+      "centerHorizontally": false,
+      "centerVertically": false,
+      "font": "default",
+      "texture": {
+        "resource": "reforging-early-bg.png",
+        "scaling": {
+          "type": "stretch",
+          "width": 854,
+          "height": 480,
+          "linearScaling": true
+        }
+      }
+    },
+    "mojangLogo": {
+      "visible": false,
+      "maintainAspectRatio": true,
+      "top": 96.0,
+      "centerHorizontally": true,
+      "centerVertically": false,
+      "font": "default"
+    },
+    "performance": {
+      "visible": true,
+      "maintainAspectRatio": false,
+      "left": 196.0,
+      "top": 10.0,
+      "right": 196.0,
+      "centerHorizontally": false,
+      "centerVertically": false,
+      "font": "default"
+    },
+    "progressBars": {
+      "labelGap": 2,
+      "barGap": 7,
+      "visible": true,
+      "maintainAspectRatio": false,
+      "left": 188.0,
+      "top": 246.0,
+      "right": 188.0,
+      "centerHorizontally": false,
+      "centerVertically": false,
+      "font": "default"
+    },
+    "startupLog": {
+      "visible": false,
+      "maintainAspectRatio": true,
+      "left": 10.0,
+      "bottom": 10.0,
+      "centerHorizontally": false,
+      "centerVertically": false,
+      "font": "default"
+    },
+    "decoration": {
+      "fox": {
+        "type": "image",
+        "visible": false,
+        "maintainAspectRatio": true,
+        "right": 10.0,
+        "bottom": "1.0rem",
+        "centerHorizontally": false,
+        "centerVertically": false,
+        "font": "default"
+      },
+      "version": {
+        "type": "label",
+        "text": "${version}",
+        "visible": true,
+        "maintainAspectRatio": true,
+        "right": 14.0,
+        "bottom": 10.0,
+        "centerHorizontally": false,
+        "centerVertically": false,
+        "font": "default"
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "ingredients": [
+    "#reforging:ingredients/raw_grapefruit",
+    {
+      "neoforge:ingredient_type": "kiwi:alternatives",
+      "options": [
+        "#c:cream",
+        "#c:drinks/milk",
+        "#c:buckets/milk"
+      ]
+    },
+    "#c:eggs",
+    {
+      "neoforge:ingredient_type": "kiwi:alternatives",
+      "options": [
+        "#c:gelatin",
+        "#c:gelatine",
+        "#c:slime_balls",
+        "minecraft:slime_ball"
+      ]
+    },
+    "minecraft:sugar",
+    {
+      "neoforge:ingredient_type": "kiwi:alternatives",
+      "options": [
+        "#c:vanilla",
+        "#c:crops/vanilla",
+        []
+      ]
+    }
+  ],
+  "result": {
+    "id": "fruitfulfun:grapefruit_panna_cotta"
+  }
+}

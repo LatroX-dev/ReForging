@@ -1,0 +1,35 @@
+{
+  "title": "Follow One Batch",
+  "description": [
+    "Run a small batch through your chosen processing machine. Check fuel or power, input sides, output sides and free slots. Trace where every output goes before adding speed upgrades."
+  ],
+  "icon": "minecraft:hopper",
+  "x": -0.5,
+  "y": 0.46,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "One processing batch completed correctly"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 8,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "power/q_7cab580a7fe80ddb"
+    ]
+  },
+  "subtitle": "Run a small batch through your chosen processing machine."
+}

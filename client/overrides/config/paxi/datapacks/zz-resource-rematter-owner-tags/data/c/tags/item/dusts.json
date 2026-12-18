@@ -1,0 +1,8 @@
+{
+  "remove": [
+    "resourceunified:lumivex_dust",
+    "resourceunified:rhevon_dust"
+  ],
+  "replace": false,
+  "values": []
+}

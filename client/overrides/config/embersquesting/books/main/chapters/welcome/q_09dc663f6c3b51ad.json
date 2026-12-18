@@ -1,0 +1,36 @@
+{
+  "title": "Work Backwards",
+  "description": [
+    "Choose a machine in EMI, inspect its recipe and follow one ingredient through its own recipe. Also inspect a use for a material you already own. For unified materials, EMI also links the equivalent variants. Repeated equivalent cards are grouped; different production routes remain available.",
+    "Visible research recipes let you plan ahead. They do not replace the discoveries required by Hextale or Thaumaturge; use each mod's research guide when a machine or crafting station refuses a locked recipe."
+  ],
+  "icon": "minecraft:crafting_table",
+  "x": -2.38,
+  "y": -3.35,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "I followed a recipe and an ingredient use"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 5,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "welcome/q_06d1aa8c6d085b97"
+    ]
+  },
+  "subtitle": "Choose a machine in EMI, inspect its recipe and follow one ingredient through."
+}

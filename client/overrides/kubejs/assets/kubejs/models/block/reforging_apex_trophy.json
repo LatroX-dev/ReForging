@@ -1,0 +1,242 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "kubejs:block/trophy_apex_obs",
+    "obs": "kubejs:block/trophy_apex_obs",
+    "obstop": "kubejs:block/trophy_apex_obstop",
+    "metal": "kubejs:block/trophy_apex_metal",
+    "glow": "kubejs:block/trophy_apex_glow",
+    "crys_out": "kubejs:block/trophy_apex_crys_out",
+    "crys_in": "kubejs:block/trophy_apex_crys_in",
+    "emblem": "kubejs:block/trophy_apex_emblem"
+  },
+  "elements": [
+    {
+      "name": "plinth_foot",
+      "from": [3, 0, 4.2],
+      "to": [13, 0.85, 11.8],
+      "faces": {
+        "north": {"uv": [0, 0, 16, 16], "texture": "#obs"},
+        "east": {"uv": [0, 0, 16, 16], "texture": "#obs"},
+        "south": {"uv": [0, 0, 16, 16], "texture": "#obs"},
+        "west": {"uv": [0, 0, 16, 16], "texture": "#obs"},
+        "up": {"uv": [0, 0, 16, 16], "texture": "#obstop"},
+        "down": {"uv": [0, 0, 16, 16], "texture": "#obs"}
+      }
+    },
+    {
+      "name": "plinth_gold_rim",
+      "from": [3.3, 0.85, 4.5],
+      "to": [12.7, 1.12, 11.5],
+      "faces": {
+        "north": {"uv": [0, 0, 16, 16], "texture": "#metal"},
+        "east": {"uv": [0, 0, 16, 16], "texture": "#metal"},
+        "south": {"uv": [0, 0, 16, 16], "texture": "#metal"},
+        "west": {"uv": [0, 0, 16, 16], "texture": "#metal"},
+        "up": {"uv": [0, 0, 16, 16], "texture": "#metal"},
+        "down": {"uv": [0, 0, 16, 16], "texture": "#obs"}
+      }
+    },
+    {
+      "name": "plinth_glow",
+      "from": [3.6, 1.12, 4.8],
+      "to": [12.4, 1.42, 11.2],
+      "shade": false,
+      "light_emission": 14,
+      "faces": {
+        "north": {"uv": [0, 0, 16, 16], "texture": "#glow"},
+        "east": {"uv": [0, 0, 16, 16], "texture": "#glow"},
+        "south": {"uv": [0, 0, 16, 16], "texture": "#glow"},
+        "west": {"uv": [0, 0, 16, 16], "texture": "#glow"},
+        "up": {"uv": [0, 0, 16, 16], "texture": "#glow"},
+        "down": {"uv": [0, 0, 16, 16], "texture": "#glow"}
+      }
+    },
+    {
+      "name": "plinth_body",
+      "from": [3.8, 1.42, 5],
+      "to": [12.2, 2.55, 11],
+      "faces": {
+        "north": {"uv": [0, 0, 16, 16], "texture": "#obs"},
+        "east": {"uv": [0, 0, 16, 16], "texture": "#obs"},
+        "south": {"uv": [0, 0, 16, 16], "texture": "#obs"},
+        "west": {"uv": [0, 0, 16, 16], "texture": "#obs"},
+        "up": {"uv": [0, 0, 16, 16], "texture": "#obstop"},
+        "down": {"uv": [0, 0, 16, 16], "texture": "#obs"}
+      }
+    },
+    {
+      "name": "plinth_plaque",
+      "from": [5.6, 1.66, 4.86],
+      "to": [10.4, 2.28, 5.02],
+      "faces": {
+        "north": {"uv": [0, 0, 16, 16], "texture": "#metal"},
+        "east": {"uv": [0, 0, 16, 16], "texture": "#metal"},
+        "south": {"uv": [0, 0, 16, 16], "texture": "#metal"},
+        "west": {"uv": [0, 0, 16, 16], "texture": "#metal"},
+        "up": {"uv": [0, 0, 16, 16], "texture": "#metal"},
+        "down": {"uv": [0, 0, 16, 16], "texture": "#metal"}
+      }
+    },
+    {
+      "name": "plinth_collar",
+      "from": [5.5, 2.55, 6.2],
+      "to": [10.5, 2.95, 9.8],
+      "faces": {
+        "north": {"uv": [0, 0, 16, 16], "texture": "#metal"},
+        "east": {"uv": [0, 0, 16, 16], "texture": "#metal"},
+        "south": {"uv": [0, 0, 16, 16], "texture": "#metal"},
+        "west": {"uv": [0, 0, 16, 16], "texture": "#metal"},
+        "up": {"uv": [0, 0, 16, 16], "texture": "#metal"},
+        "down": {"uv": [0, 0, 16, 16], "texture": "#obs"}
+      }
+    },
+    {
+      "name": "mount_neck",
+      "from": [7.35, 2.95, 7.35],
+      "to": [8.65, 4.95, 8.65],
+      "faces": {
+        "north": {"uv": [0, 0, 16, 16], "texture": "#obs"},
+        "east": {"uv": [0, 0, 16, 16], "texture": "#obs"},
+        "south": {"uv": [0, 0, 16, 16], "texture": "#obs"},
+        "west": {"uv": [0, 0, 16, 16], "texture": "#obs"},
+        "up": {"uv": [0, 0, 16, 16], "texture": "#metal"},
+        "down": {"uv": [0, 0, 16, 16], "texture": "#obs"}
+      }
+    },
+    {
+      "name": "mount_ring",
+      "from": [6.95, 4.55, 6.95],
+      "to": [9.05, 5.05, 9.05],
+      "faces": {
+        "north": {"uv": [0, 0, 16, 16], "texture": "#metal"},
+        "east": {"uv": [0, 0, 16, 16], "texture": "#metal"},
+        "south": {"uv": [0, 0, 16, 16], "texture": "#metal"},
+        "west": {"uv": [0, 0, 16, 16], "texture": "#metal"},
+        "up": {"uv": [0, 0, 16, 16], "texture": "#metal"},
+        "down": {"uv": [0, 0, 16, 16], "texture": "#metal"}
+      }
+    },
+    {
+      "name": "cradle_l",
+      "from": [7.65, 4.75, 7.24],
+      "to": [8.18, 6.8, 8.76],
+      "rotation": {"angle": 45, "axis": "z", "origin": [8, 4.95, 8]},
+      "faces": {
+        "north": {"uv": [0, 0, 16, 16], "texture": "#metal"},
+        "east": {"uv": [0, 0, 16, 16], "texture": "#metal"},
+        "south": {"uv": [0, 0, 16, 16], "texture": "#metal"},
+        "west": {"uv": [0, 0, 16, 16], "texture": "#metal"},
+        "up": {"uv": [0, 0, 16, 16], "texture": "#metal"},
+        "down": {"uv": [0, 0, 16, 16], "texture": "#metal"}
+      }
+    },
+    {
+      "name": "cradle_r",
+      "from": [7.82, 4.75, 7.24],
+      "to": [8.35, 6.8, 8.76],
+      "rotation": {"angle": -45, "axis": "z", "origin": [8, 4.95, 8]},
+      "faces": {
+        "north": {"uv": [0, 0, 16, 16], "texture": "#metal"},
+        "east": {"uv": [0, 0, 16, 16], "texture": "#metal"},
+        "south": {"uv": [0, 0, 16, 16], "texture": "#metal"},
+        "west": {"uv": [0, 0, 16, 16], "texture": "#metal"},
+        "up": {"uv": [0, 0, 16, 16], "texture": "#metal"},
+        "down": {"uv": [0, 0, 16, 16], "texture": "#metal"}
+      }
+    },
+    {
+      "name": "core_star_a",
+      "from": [4.28, 6.83, 7.22],
+      "to": [11.72, 14.27, 8.78],
+      "shade": false,
+      "light_emission": 12,
+      "faces": {
+        "north": {"uv": [0, 0, 16, 16], "texture": "#crys_out"},
+        "east": {"uv": [0, 0, 16, 16], "texture": "#crys_out"},
+        "south": {"uv": [0, 0, 16, 16], "texture": "#crys_out"},
+        "west": {"uv": [0, 0, 16, 16], "texture": "#crys_out"},
+        "up": {"uv": [0, 0, 16, 16], "texture": "#crys_out"},
+        "down": {"uv": [0, 0, 16, 16], "texture": "#crys_out"}
+      }
+    },
+    {
+      "name": "core_star_b",
+      "from": [4.28, 6.83, 7.3],
+      "to": [11.72, 14.27, 8.7],
+      "rotation": {"angle": 45, "axis": "z", "origin": [8, 10.55, 8]},
+      "shade": false,
+      "light_emission": 12,
+      "faces": {
+        "north": {"uv": [0, 0, 16, 16], "texture": "#crys_out"},
+        "east": {"uv": [0, 0, 16, 16], "texture": "#crys_out"},
+        "south": {"uv": [0, 0, 16, 16], "texture": "#crys_out"},
+        "west": {"uv": [0, 0, 16, 16], "texture": "#crys_out"},
+        "up": {"uv": [0, 0, 16, 16], "texture": "#crys_out"},
+        "down": {"uv": [0, 0, 16, 16], "texture": "#crys_out"}
+      }
+    },
+    {
+      "name": "core_med_a",
+      "from": [5.34, 7.89, 6.96],
+      "to": [10.66, 13.21, 9.04],
+      "shade": false,
+      "light_emission": 10,
+      "faces": {
+        "north": {"uv": [0, 0, 16, 16], "texture": "#crys_in"},
+        "east": {"uv": [0, 0, 16, 16], "texture": "#crys_in"},
+        "south": {"uv": [0, 0, 16, 16], "texture": "#crys_in"},
+        "west": {"uv": [0, 0, 16, 16], "texture": "#crys_in"},
+        "up": {"uv": [0, 0, 16, 16], "texture": "#crys_out"},
+        "down": {"uv": [0, 0, 16, 16], "texture": "#crys_out"}
+      }
+    },
+    {
+      "name": "core_med_b",
+      "from": [5.34, 7.89, 6.98],
+      "to": [10.66, 13.21, 9.02],
+      "rotation": {"angle": 45, "axis": "z", "origin": [8, 10.55, 8]},
+      "shade": false,
+      "light_emission": 10,
+      "faces": {
+        "north": {"uv": [0, 0, 16, 16], "texture": "#crys_in"},
+        "east": {"uv": [0, 0, 16, 16], "texture": "#crys_in"},
+        "south": {"uv": [0, 0, 16, 16], "texture": "#crys_in"},
+        "west": {"uv": [0, 0, 16, 16], "texture": "#crys_in"},
+        "up": {"uv": [0, 0, 16, 16], "texture": "#crys_out"},
+        "down": {"uv": [0, 0, 16, 16], "texture": "#crys_out"}
+      }
+    },
+    {
+      "name": "lx_front",
+      "from": [5.14, 7.69, 6.93],
+      "to": [10.86, 13.41, 6.94],
+      "shade": false,
+      "light_emission": 15,
+      "faces": {
+        "north": {"uv": [0, 0, 16, 16], "texture": "#emblem"}
+      }
+    },
+    {
+      "name": "lx_back",
+      "from": [5.14, 7.69, 9.07],
+      "to": [10.86, 13.41, 9.08],
+      "shade": false,
+      "light_emission": 15,
+      "faces": {
+        "south": {"uv": [0, 0, 16, 16], "texture": "#emblem"}
+      }
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {"rotation": [65, 35, 0], "translation": [0, 2.2, 0.5], "scale": [0.42, 0.42, 0.42]},
+    "thirdperson_lefthand":  {"rotation": [65, 35, 0], "translation": [0, 2.2, 0.5], "scale": [0.42, 0.42, 0.42]},
+    "firstperson_righthand": {"rotation": [0, 155, 0], "translation": [0, 1.0, 0], "scale": [0.44, 0.44, 0.44]},
+    "firstperson_lefthand":  {"rotation": [0, 155, 0], "translation": [0, 1.0, 0], "scale": [0.44, 0.44, 0.44]},
+    "ground":                {"translation": [0, 2.5, 0], "scale": [0.30, 0.30, 0.30]},
+    "gui":                   {"rotation": [20, 155, 0], "translation": [0, -0.4, 0], "scale": [0.68, 0.68, 0.68]},
+    "head":                  {"translation": [0, 13.5, 0], "scale": [0.72, 0.72, 0.72]},
+    "fixed":                 {"rotation": [0, 180, 0], "translation": [0, -0.4, 0], "scale": [0.58, 0.58, 0.58]}
+  }
+}

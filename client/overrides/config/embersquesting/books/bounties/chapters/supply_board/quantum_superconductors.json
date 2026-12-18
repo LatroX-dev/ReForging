@@ -1,0 +1,63 @@
+{
+  "title": "Superconductor Shipment",
+  "icon": "oritech:superconductor",
+  "x": -2.12,
+  "y": 10.95,
+  "description": [
+    "Supply the conductors and control circuit for a high-energy installation.",
+    "Accept the order, then use Submit to deliver the listed items. Submitted items are consumed.",
+    "Four offers each day. Started orders carry over."
+  ],
+  "optional": true,
+  "story": false,
+  "visibility": "full",
+  "progression": "flexible",
+  "accept": true,
+  "abandon": true,
+  "repeat": {
+    "reset": "daily",
+    "time": "00:00",
+    "zone": "UTC"
+  },
+  "bounty": {
+    "weight": 1,
+    "when": [
+      {
+        "type": "quest",
+        "quest": "learn_oritech/q_7dc648da0fbdcc2c"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "oritech:superconductor",
+      "count": 2,
+      "mode": "consume"
+    },
+    {
+      "type": "item",
+      "item": "mekanism:ultimate_control_circuit",
+      "count": 1,
+      "mode": "consume"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 7,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "reputation",
+      "id": "supply_guild",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "size": 0.95,
+  "shape": "rsquare",
+  "subtitle": "Supply the conductors and control circuit for a high-energy installation."
+}

@@ -1,0 +1,78 @@
+{
+  "title": "A Lab with Recovery Space",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Keep research activity away from the rest of the base.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Give essence equipment a distinct work area and inspect signs of thinning.",
+    "2. Learn the diary's recovery methods before expanding production.",
+    "3. Watch for haze, creatures and breaches. Keep Void experiments away from your home and livestock.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Self-check: I prepared a separate work area and know how to recover from Void exposure."
+  ],
+  "icon": "hextale:research_table",
+  "x": 6.67,
+  "y": 1.08,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "I prepared a separate work area and know how to recover from Void exposure."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_hextale/q_3c693099a5937bb2"
+    ]
+  },
+  "aliases": [
+    "magic/q_59ebc3a02c595ce1"
+  ],
+  "subtitle": "Keep research activity away from the rest of the base.",
+  "routes": {
+    "learn_hextale/q_3c693099a5937bb2": {
+      "points": [
+        {
+          "x": 9.21,
+          "y": -1.27,
+          "in": [
+            0.0,
+            -1.45
+          ],
+          "out": [
+            0.0,
+            1.45
+          ]
+        }
+      ]
+    }
+  }
+}

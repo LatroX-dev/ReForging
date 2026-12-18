@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABC",
+    "DSD",
+    "CBA"
+  ],
+  "key": {
+    "A": "mysticalagriculture:awakened_supremium_essence",
+    "B": "mysticalagriculture:supremium_block",
+    "C": "productivelib:upgrade_productivity_3",
+    "D": "productivelib:upgrade_simulator",
+    "S": "mysticalagriculture:awakened_supremium_ingot"
+  },
+  "result": {
+    "id": "kubejs:reforging_life_keystone",
+    "count": 1
+  }
+}

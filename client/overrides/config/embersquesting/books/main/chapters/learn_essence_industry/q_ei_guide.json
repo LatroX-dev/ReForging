@@ -1,0 +1,52 @@
+{
+  "title": "Choose an Industry",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Choose a project: resource crops, processing arrays, or nuclear power.",
+    {
+      "type": "label",
+      "text": "Build and try",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Craft the Essence Industry Field Guide and open it. Its searchable GuideME pages contain the multiblock layers and operating controls.",
+    "2. Follow any branch below. A reactor does not need an AE2 network, and a crop farm does not need a reactor.",
+    "3. Keep the guide separately or combine it with your Eccentric Tome.",
+    {
+      "type": "recipe",
+      "recipe": "essenceindustry:field_guide",
+      "align": "center"
+    }
+  ],
+  "icon": "essenceindustry:field_guide",
+  "x": -9.88,
+  "y": -0.5,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "essenceindustry:field_guide",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 3,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "subtitle": "Choose a project: resource crops, processing arrays, or nuclear power."
+}

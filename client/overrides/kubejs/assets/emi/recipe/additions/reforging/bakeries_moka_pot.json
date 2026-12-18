@@ -1,0 +1,11 @@
+{
+  "type": "emi:info",
+  "stacks": [
+    "item:bakeries:moka_pot_fill",
+    "item:bakeries:moka_pot",
+    "item:bakeries:ground_coffee"
+  ],
+  "text": [
+    "emi.info.reforging.bakeries_moka.process"
+  ]
+}

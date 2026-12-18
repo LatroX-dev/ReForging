@@ -1,0 +1,82 @@
+{
+  "title": "Launch Infrastructure",
+  "description": [
+    "Build a Stellaris Rocket Launch Pad to begin your orbital path toward the Cosmos Keystone.",
+    "Lay out a flat 3x3 pad of Rocket Launch Pad blocks with clear sky overhead before placing your rocket.",
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "PPP",
+          "PPP",
+          "PPP"
+        ]
+      ],
+      "key": {
+        "P": "stellaris:rocket_launch_pad"
+      },
+      "height": 145,
+      "yaw": -135,
+      "pitch": 28,
+      "interactive": true,
+      "controls": true,
+      "world_preview": true,
+      "materials": true,
+      "frame": true,
+      "slice": "upto",
+      "steps": [
+        {
+          "ticks": 60,
+          "caption": "Place a flat 3x3 Rocket Launch Pad with open sky above."
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "buttons": [
+        {
+          "label": "Open Stellaris Guide",
+          "icon": "stellaris:rocket",
+          "click": {
+            "action": "open_chapter",
+            "value": "learn_stellaris"
+          }
+        }
+      ],
+      "align": "center"
+    }
+  ],
+  "icon": "stellaris:rocket_launch_pad",
+  "x": -4.25,
+  "y": -1.93,
+  "size": 0.95,
+  "shape": "octagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "stellaris:rocket_launch_pad",
+      "count": 9,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 20,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {},
+  "subtitle": "Build a Stellaris Rocket Launch Pad to begin your orbital path toward."
+}

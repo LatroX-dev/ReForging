@@ -1,0 +1,120 @@
+{
+  "title": "Combat Keystone",
+  "icon": "kubejs:reforging_combat_keystone",
+  "x": 8.25,
+  "y": -0.84,
+  "description": [
+    "Milestone 8 of 9. Forge a Combat Keystone through any one of these routes. Carry the Keystone or the completed ReForging ApeX to record the milestone.",
+    {
+      "type": "callout",
+      "kind": "tip",
+      "title": "3 Combat Keystone Routes in EMI",
+      "text": "Craft the Combat Keystone via RPG Series Arsenal & Relics (with Apotheosis + Jewelry + Nether Star), Apotheosis & Hostile Neural Networks (Godforged Pearls + Loot Fabricators + End Predictions), or Arcane Champion (Apotheosis + Botania Gaia + Thaumaturge Void + Jewelry)."
+    },
+    {
+      "type": "divider",
+      "style": "line",
+      "color": "#91C846"
+    },
+    {
+      "type": "label",
+      "text": "All Crafting Routes (3 alternative recipes)",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "label",
+      "text": "Route 1: RPG Arsenal",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:combat_rpg_arsenal",
+      "align": "center"
+    },
+    {
+      "type": "label",
+      "text": "Route 2: Apotheosis & Hostile Neural Networks",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:combat_apotheosis_hnn",
+      "align": "center"
+    },
+    {
+      "type": "label",
+      "text": "Route 3: Arcane Champion",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:combat_arcane_champion",
+      "align": "center"
+    },
+    {
+      "type": "button",
+      "buttons": [
+        {
+          "label": "Open ReForging ApeX",
+          "icon": "kubejs:reforging_apex",
+          "click": {
+            "action": "open_chapter",
+            "value": "core"
+          }
+        }
+      ],
+      "align": "center"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "title": "1x Combat Keystone or ReForging ApeX",
+      "icon": "kubejs:reforging_combat_keystone",
+      "count": 1,
+      "mode": "detect",
+      "tag": "reforging:quests/alternatives/combat_keystone_0"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "kubejs:reforging_combat_trophy",
+      "count": 1,
+      "auto": "manual",
+      "team_reward": false,
+      "components": "{\"minecraft:item_name\": {\"text\": \"Combat Keystone Trophy\", \"color\": \"#D97BFF\", \"italic\": false}}"
+    },
+    {
+      "type": "money",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "table",
+      "table": "combat_armory",
+      "mode": "random",
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "shape": "star",
+  "size": 1.5,
+  "visibility": "full",
+  "locked": true,
+  "progression": "free",
+  "deps": {
+    "any": [
+      "learn_rpg/02_binding",
+      "learn_rpg/06_relic",
+      "learn_rpg/07_equipment",
+      "learn_rpg/09_champion"
+    ]
+  },
+  "subtitle": "Milestone 8 of 9."
+}

@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "animalgarden_redpanda"
+    }
+  ],
+  "type": "justenoughbreeding:taming",
+  "mod": "animalgarden_redpanda",
+  "input_entity": "animalgarden_redpanda:himalayan_redpanda",
+  "inputs": "minecraft:bamboo",
+  "spawn_eggs": "animalgarden_redpanda:himalayan_redpanda_spawn_egg"
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Controls: Navigation",
+  "category": "patchouli:hilfe",
+  "icon": "minecraft:textures/item/compass_16.png",
+  "sortnum": 21,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Frequent actions stay on simple direct keys. Labels follow your current settings.$(br2)$(li)World map: $(k:gui.xaero_open_map) (FTB Claims built in)$(li)Waypoints: $(k:gui.xaero_waypoints_key) / New: $(k:gui.xaero_new_waypoint)$(li)RPG Skill Tree: $(k:key.puffish_skills.open)$(li)World Tier: $(k:key.apotheosis.open_world_tier_select) (or L Wheel)$(li)Bestiary: $(k:key.bestiary.open) · Journal: $(k:key.embersquesting.open)$(li)ReMatter Wireless Terminal: $(k:key.rematter.open_wireless_terminal)$(li)Light / Chunk overlay: $(k:key.moreoverlays.lightoverlay.desc) / $(k:key.moreoverlays.chunkbounds.desc)"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Omni Wheel Radial Menus",
+      "text": "Secondary menus live in $(bold)Omni Wheel$() with a live $(bold)Mod Name | Description$() bar below the ring.$(br2)Press $(k:key.omniwheel.open_wheel) for the $(bold)ReForging Hub$() (including Skill Tree, Quests & Settings), or jump straight to a category:$(br2)$(li)$(bold)G$(): Storage & Nets$(li)$(bold)K$(): Gear & Tech$(li)$(bold)L$(): World & RPG$(li)$(bold)R$(): Tools & Build (GUI: Recipe)$(li)$(bold)P$(): Visuals & Pets"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Tooltips & Customization",
+      "text": "Tooltips scroll with the mouse wheel and show durability, food effects, filled maps, and 3D gear previews. The $(bold)ReForging ApeX$() and its Trophy display a golden $(bold)Legendary$() frame.$(br2)$(li)Compare equipped gear: hold $(k:tooltipoverhaul.binds.compare_bind)$(li)Pin / unpin hovered tooltip: $(k:tooltipoverhaul.binds.pin_tooltip)$(li)Enchantment / Item lore: hold Shift / Ctrl$(li)Tooltip Style Editor: $(bold)Settings » Tooltips$() (or /reforgingtooltips)"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "pack_defaults",
+      "title": "Keybinds & Pack Defaults",
+      "text": "Open $(bold)Pack Settings$() from $(bold)Options$(), $(bold)Key Binds$(), or $(bold)/reforging defaults$() to manage Keybinds, OmniWheel, IPN Auto-Refill, Xaero's Minimap, and EMI per mod with live reload & backup restore.$(br2)Enable $(bold)Always Use Pack Settings$() for automatic future pack updates, or customize entries individually. Open $(bold)OmniWheel Manager$() with $(k:key.omniwheel.open_manager) or $(bold)Keybind Atlas$() with $(k:key.keybindatlas.open_keyboard)."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "journal_controls",
+      "title": "Journal and Recipe Keys",
+      "text": "Use $(k:key.embersquesting.open) for the journal. Pin quests there and adjust their tracker in Settings.$(br2)Hover items inside quests, embedded quest recipes, or this guide to use EMI's recipe ($(bold)R$()) and use ($(bold)U$()) shortcuts. Find their current bindings, including Back, in Controls or Keybind Atlas."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "toolkit_collect",
+      "title": "Toolkit Collect",
+      "text": "Open $(bold)More Tools$() from the $(bold)R$() Tools wheel and choose $(bold)Collect$() for the Infinity Nexus Toolkit, keeping $(bold)R$() free for EMI recipe lookup. The $(bold)Rotate$() action on the same wheel turns multiblock previews."
+    }
+  ]
+}

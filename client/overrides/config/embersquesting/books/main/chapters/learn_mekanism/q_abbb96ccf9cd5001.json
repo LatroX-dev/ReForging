@@ -1,0 +1,97 @@
+{
+  "title": "Purify, Crush, Enrich",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Build the next processing line one stage at a time.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Use the recipe browser to trace a chosen ore through purification, crushing, enrichment and smelting.",
+    "2. Feed oxygen into the Purification Chamber and route each intermediate to the correct next machine.",
+    "3. Test a small batch before enabling automatic import of every ore.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Carry the two new machines for detection; verify the complete output path yourself.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "mekanism:purification_chamber",
+        "mekanism:crusher"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "mekanism:crusher",
+      "align": "center"
+    }
+  ],
+  "icon": "mekanism:purification_chamber",
+  "x": -6.12,
+  "y": 1.08,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "mekanism:purification_chamber",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "mekanism:crusher",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 1,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_mekanism/q_106d0ea932fd5402"
+    ]
+  },
+  "subtitle": "Build the next processing line one stage at a time."
+}

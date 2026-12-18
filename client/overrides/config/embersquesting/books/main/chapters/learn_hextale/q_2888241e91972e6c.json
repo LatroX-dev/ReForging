@@ -1,0 +1,62 @@
+{
+  "title": "Wake the Lab",
+  "description": [
+    "Find unstable hextech in a struck geode or use lightning with amethyst. Throw an orb to obtain dust, then use the dust on a crafting table to awaken the Awakened Workbench. An orb in its socket provides charge.",
+    "Follow the diary through the Awakened Furnace and brass supply. This is also a good time to prepare a base away from your home: essence work later causes the Thinning, with haze and possible hostile Void creatures.",
+    "Later, inscribe up to three workbench runes at the altar. Hoard increases charge storage, Chain Lightning shares charge, Thrift sometimes gives extra charge from Unstable Hextech or Synthetic Crystals and Sunlight Cell charges in daylight. Use the diary to choose the setup you need.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "hextale:hex_workbench"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "hextale:hex_workbench",
+  "x": -5.75,
+  "y": -4.62,
+  "size": 0.88,
+  "shape": "diamond",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "hextale:hex_workbench"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_hextale/q_04a59c44c75656da"
+    ]
+  },
+  "aliases": [
+    "magic/q_2888241e91972e6c"
+  ],
+  "subtitle": "Find unstable hextech in a struck geode or use lightning with amethyst."
+}

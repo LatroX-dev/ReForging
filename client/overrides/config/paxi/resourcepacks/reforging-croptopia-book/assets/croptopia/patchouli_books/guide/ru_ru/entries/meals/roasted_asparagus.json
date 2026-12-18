@@ -1,0 +1,11 @@
+{
+  "name": "Жаренная спаржа",
+  "icon": "croptopia:roasted_asparagus",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:roasted_asparagus"
+    }
+  ]
+}

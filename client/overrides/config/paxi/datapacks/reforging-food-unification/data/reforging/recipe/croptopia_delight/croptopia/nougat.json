@@ -1,0 +1,17 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "#croptopiadelight:nuts",
+    "#croptopiadelight:nuts",
+    "minecraft:sugar",
+    "minecraft:sugar",
+    "minecraft:egg",
+    "minecraft:egg"
+  ],
+  "result": {
+    "id": "croptopia:nougat",
+    "count": 2
+  }
+}

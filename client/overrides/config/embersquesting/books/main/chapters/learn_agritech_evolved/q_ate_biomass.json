@@ -1,0 +1,70 @@
+{
+  "title": "Keep a Biomass Reserve",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Collect enough processed biomass to choose between fuel and soil improvements.",
+    {
+      "type": "label",
+      "text": "Build and test",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Feed the ATE Composter supported surplus materials and collect its Biomass.",
+    "2. Crude Biomass has a separate crafting recipe and is weaker starter fuel; it is not interchangeable with processed Biomass in every recipe.",
+    "3. Save nine Biomass for compacting before burning your entire output.",
+    {
+      "type": "item",
+      "items": [
+        "agritechevolved:biomass"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "recipe",
+      "recipe": "agritechevolved:compacted_biomass",
+      "align": "center"
+    },
+    {
+      "type": "recipe",
+      "recipe": "agritechevolved:crude_biomass",
+      "align": "center"
+    }
+  ],
+  "icon": "agritechevolved:biomass",
+  "x": 1.25,
+  "y": -4.16,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "agritechevolved:biomass",
+      "count": 9,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 8,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_agritech_evolved/q_ate_composter"
+    ]
+  },
+  "subtitle": "Collect enough processed biomass to choose between fuel and soil improvements."
+}

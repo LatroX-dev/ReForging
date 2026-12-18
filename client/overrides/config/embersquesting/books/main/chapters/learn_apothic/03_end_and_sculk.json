@@ -1,0 +1,53 @@
+{
+  "title": "Endshelves & Deepshelves",
+  "subtitle": "Climb into endgame Eterna and high-Arcana enchanting setups.",
+  "icon": "apothic_enchanting:endshelf",
+  "x": -0.5,
+  "y": -2.1,
+  "size": 0.95,
+  "shape": "diamond",
+  "deps": {
+    "all": [
+      "learn_apothic/02_hell_and_sea"
+    ]
+  },
+  "description": [
+    "Combine Endshelves, Deepshelves, and Filtering Shelves to target top-tier enchantments and suppress curses or unwanted rolls.",
+    {
+      "type": "item",
+      "items": [
+        "apothic_enchanting:endshelf",
+        "apothic_enchanting:deepshelf",
+        "apothic_enchanting:filtering_shelf"
+      ],
+      "size": 22,
+      "align": "center"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "apothic_enchanting:endshelf",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 25,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 3,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

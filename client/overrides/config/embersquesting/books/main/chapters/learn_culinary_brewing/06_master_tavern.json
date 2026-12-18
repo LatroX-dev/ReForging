@@ -1,0 +1,65 @@
+{
+  "title": "Master Hearth & Bartending",
+  "subtitle": "Complete your culinary hall with a Bartending Table and garden Sprinklers.",
+  "icon": "drinkbeer:bartending_table_normal",
+  "x": 7.0,
+  "y": -0.5,
+  "size": 1.25,
+  "shape": "star",
+  "deps": {
+    "all": [
+      "learn_culinary_brewing/05_food_book"
+    ]
+  },
+  "description": [
+    "Combine your unified Cooking Table, Market, Fruitful Brewer, and Bartending Table into a signature base tavern that keeps your whole team buffed.",
+    {
+      "type": "item",
+      "items": [
+        "drinkbeer:bartending_table_normal",
+        "farmingforblockheads:sprinkler"
+      ],
+      "size": 22,
+      "align": "center"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "drinkbeer:bartending_table_normal",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "farmingforblockheads:sprinkler",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 35,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "table",
+      "table": "culinary_deluxe",
+      "mode": "random",
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

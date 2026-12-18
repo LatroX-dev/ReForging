@@ -1,0 +1,127 @@
+{
+  "title": "Cosmos Keystone",
+  "description": [
+    "Bridge orbit, space-time storage, and cross-dimensional engineering to forge the Cosmos Keystone—the ninth pillar of the ReForging ApeX.",
+    "Choose your preferred route in EMI: launch into space with Stellaris, master dimensional tech with Beyond Dimensions, NeoSync, Just Dire Things, and Tesseract, or combine orbital rocketry with AE2 and Oritech.",
+    {
+      "type": "callout",
+      "kind": "tip",
+      "title": "Three Cosmos Routes",
+      "text": "1) Stellaris Rocketry · 2) Dimensional Tech (Beyond Dimensions + NeoSync + Just Dire Things + Tesseract) · 3) Orbital Convergence (Stellaris + Beyond Dimensions + Oritech + AE2)."
+    },
+    {
+      "type": "item",
+      "items": [
+        "kubejs:reforging_cosmos_keystone",
+        "stellaris:rocket_engine",
+        "beyonddimensions:space_time_stable_frame",
+        "neosync:sync_core",
+        "justdirethings:eclipsealloy_block",
+        "tesseract:tesseract"
+      ],
+      "size": 22,
+      "align": "left"
+    },
+    {
+      "type": "divider",
+      "style": "line",
+      "color": "#91C846"
+    },
+    {
+      "type": "label",
+      "text": "All Crafting Routes (3 alternative recipes)",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "label",
+      "text": "Route 1: Stellaris Rocketry",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:cosmos_stellaris",
+      "align": "center"
+    },
+    {
+      "type": "label",
+      "text": "Route 2: Dimensional Tech (Beyond Dimensions + NeoSync + JDT + Tesseract)",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:cosmos_dimensional",
+      "align": "center"
+    },
+    {
+      "type": "label",
+      "text": "Route 3: Orbital Convergence (Stellaris + Beyond Dimensions + Oritech + AE2)",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:cosmos_orbital_convergence",
+      "align": "center"
+    },
+    {
+      "type": "button",
+      "buttons": [
+        {
+          "label": "Open ReForging ApeX",
+          "icon": "kubejs:reforging_apex",
+          "click": {
+            "action": "open_chapter",
+            "value": "core"
+          }
+        }
+      ],
+      "align": "center"
+    }
+  ],
+  "icon": "kubejs:reforging_cosmos_keystone",
+  "x": 3.25,
+  "y": -0.5,
+  "size": 1.5,
+  "shape": "star",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "progression": "free",
+  "tasks": [
+    {
+      "type": "item",
+      "title": "1x Cosmos Keystone or ReForging ApeX",
+      "icon": "kubejs:reforging_cosmos_keystone",
+      "count": 1,
+      "mode": "detect",
+      "tag": "reforging:quests/alternatives/cosmos_keystone_0"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "kubejs:reforging_cosmos_trophy",
+      "count": 1,
+      "auto": "manual",
+      "team_reward": false,
+      "components": "{\"minecraft:item_name\": {\"text\": \"Cosmos Keystone Trophy\", \"color\": \"#D97BFF\", \"italic\": false}}"
+    }
+  ],
+  "deps": {
+    "any": [
+      "cosmos/02_orbital_propulsion",
+      "cosmos/04_spacetime_bridge",
+      "cosmos/05_eclipse_tesseract"
+    ]
+  },
+  "hints": [
+    {
+      "text": "Any of the three Cosmos Keystone recipes in EMI completes this milestone: Stellaris, Dimensional Tech, or Orbital Convergence.",
+      "cost": 0
+    }
+  ],
+  "subtitle": "Bridge orbit, space-time storage, and cross-dimensional engineering to forge."
+}

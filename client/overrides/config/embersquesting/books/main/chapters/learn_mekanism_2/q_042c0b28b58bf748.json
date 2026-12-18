@@ -1,0 +1,59 @@
+{
+  "title": "Two Inputs for Nuclear Fuel",
+  "description": [
+    "Enrich Uranium Ingots into Yellow Cake Uranium, then oxidize the Yellow Cake into Uranium Oxide. Separately, feed Fluorite into a Chemical Dissolution Chamber supplied with Sulfuric Acid to make Hydrofluoric Acid.",
+    "Prepare Yellow Cake Uranium and the Dissolution Chamber. Keep the uranium and acid supplies independent, then bring their outputs together at the next Chemical Infuser. EMI shows the chemical amounts and the Dissolution Chamber acid usage.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "mekanism:yellow_cake_uranium",
+        "mekanism:chemical_dissolution_chamber"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "mekanism:yellow_cake_uranium",
+  "x": -4.25,
+  "y": -2.08,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 4,
+      "mode": "detect",
+      "item": "mekanism:yellow_cake_uranium"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "mekanism:chemical_dissolution_chamber"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_mekanism_2/q_0a54f64268140280"
+    ]
+  },
+  "subtitle": "Enrich Uranium Ingots into Yellow Cake Uranium."
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.2,
+  "ingredient": "#reforging:ingredients/raw_tuna",
+  "result": {
+    "id": "croptopia:cooked_tuna"
+  }
+}

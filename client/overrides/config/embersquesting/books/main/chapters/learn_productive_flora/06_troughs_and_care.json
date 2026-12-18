@@ -1,0 +1,53 @@
+{
+  "title": "Watering & Feeding Troughs",
+  "description": [
+    "Automate hydration and livestock care around your orchards and fields with **Watering Troughs** and **Feeding Troughs**.",
+    {
+      "type": "item",
+      "items": [
+        "productivefarming:watering_trough",
+        "productivefarming:feeding_trough"
+      ],
+      "size": 20,
+      "align": "center"
+    }
+  ],
+  "icon": "productivefarming:watering_trough",
+  "x": -0.5,
+  "y": 0.63,
+  "shape": "heart",
+  "size": 1.0,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "productivefarming:watering_trough",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "productivefarming:feeding_trough",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 4,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 45,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_productive_flora/05_farming_controller"
+    ]
+  },
+  "subtitle": "Automate hydration and livestock care around your orchards and fields."
+}

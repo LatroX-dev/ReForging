@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ACA",
+    "VHV",
+    "RCR"
+  ],
+  "key": {
+    "A": "hextale:radiant_alloy_block",
+    "C": "hextale:charged_hexsteel_block",
+    "V": "hextale:hex_vault",
+    "H": "hextale:hextech_altar",
+    "R": "hextale:riftmetal_ingot"
+  },
+  "result": {
+    "id": "kubejs:reforging_arcane_keystone",
+    "count": 1
+  }
+}

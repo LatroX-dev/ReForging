@@ -1,0 +1,57 @@
+{
+  "title": "Build a Crop Simulator",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Give one resource crop an enclosed production station.",
+    {
+      "type": "label",
+      "text": "Build and try",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Craft a Crop Simulator. Its recipe uses a Seed Crafter, high-tier Vitalized Farmland, a diamond block and iron blocks.",
+    "2. Insert one supported seed, suitable farmland and its required crux. Read the status if the crop needs a different biome or soil.",
+    "3. Provide output space before adding speed or yield upgrades. A full output pauses production.",
+    {
+      "type": "recipe",
+      "recipe": "essenceindustry:crop_simulator",
+      "align": "center"
+    }
+  ],
+  "icon": "essenceindustry:crop_simulator",
+  "x": 5.12,
+  "y": -1.92,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "essenceindustry:crop_simulator",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 8,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_essence_industry/q_ei_farmland"
+    ]
+  },
+  "subtitle": "Give one resource crop an enclosed production station."
+}

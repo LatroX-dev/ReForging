@@ -1,0 +1,59 @@
+{
+  "title": "Infusion: Alloys and Circuits",
+  "description": [
+    "The Metallurgic Infuser has separate item and infusion inputs. Copper with Redstone infusion makes Infused Alloy; osmium with Redstone infusion makes a Basic Control Circuit.",
+    "Make four alloys and two basic circuits. Keep a small stock for machines, and avoid filling the infusion buffer with the wrong material.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "mekanism:alloy_infused",
+        "mekanism:basic_control_circuit"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "mekanism:alloy_infused",
+  "x": 1.38,
+  "y": -5.22,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 4,
+      "mode": "detect",
+      "item": "mekanism:alloy_infused"
+    },
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "mekanism:basic_control_circuit"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_mekanism/q_fe3287eec02558c4"
+    ]
+  },
+  "subtitle": "The Metallurgic Infuser has separate item and infusion inputs."
+}

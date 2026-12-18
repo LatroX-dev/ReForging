@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "1": "#c:tuna",
+    "2": "minecraft:dried_kelp",
+    "3": "#reforging:ingredients/raw_rice",
+    "4": "#reforging:ingredients/raw_onion"
+  },
+  "pattern": [
+    "234",
+    " 1 "
+  ],
+  "result": {
+    "count": 2,
+    "id": "croptopia:tuna_roll"
+  }
+}

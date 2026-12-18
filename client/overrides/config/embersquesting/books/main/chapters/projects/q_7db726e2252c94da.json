@@ -1,0 +1,116 @@
+{
+  "title": "Expedition Keystone",
+  "description": [
+    "Craft a ReForging Expedition Keystone using one of the recipes in EMI. Save it for the ReForging ApeX, and keep your travel equipment ready for the next expedition.",
+    "Choose one complete recipe in EMI. Carry the finished Keystone or the ApeX to record this milestone.",
+    {
+      "type": "callout",
+      "kind": "tip",
+      "title": "3 Expedition Keystone Routes in EMI",
+      "text": "Craft the Expedition Keystone via NauTec Deep Exploration, Science Expedition (Oritech + Mekanism + Waystones & Ancient Treasures), or Maritime Frontier (Aquaculture Neptunium + Starcatcher + Cargo Boats + NauTec)."
+    },
+    {
+      "type": "divider",
+      "style": "line",
+      "color": "#91C846"
+    },
+    {
+      "type": "label",
+      "text": "All Crafting Routes (3 alternative recipes)",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "label",
+      "text": "Route 1: NauTec Deep Exploration (NauTec + Ancient Treasures)",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:expedition",
+      "align": "center"
+    },
+    {
+      "type": "label",
+      "text": "Route 2: Science Expedition (Oritech + Mekanism + Waystones)",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:expedition_science",
+      "align": "center"
+    },
+    {
+      "type": "label",
+      "text": "Route 3: Maritime Frontier (Aquaculture + Starcatcher + Cargo Boats + NauTec)",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:expedition_maritime",
+      "align": "center"
+    },
+    {
+      "type": "button",
+      "buttons": [
+        {
+          "label": "Open ReForging ApeX",
+          "icon": "kubejs:reforging_apex",
+          "click": {
+            "action": "open_chapter",
+            "value": "core"
+          }
+        }
+      ],
+      "align": "center"
+    }
+  ],
+  "icon": "kubejs:reforging_expedition_keystone",
+  "x": 7.1,
+  "y": -1.16,
+  "size": 1.5,
+  "shape": "star",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "progression": "free",
+  "tasks": [
+    {
+      "type": "item",
+      "title": "1x Expedition Keystone or ReForging ApeX",
+      "icon": "kubejs:reforging_expedition_keystone",
+      "count": 1,
+      "mode": "detect",
+      "tag": "reforging:quests/alternatives/expedition_keystone_0"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "kubejs:reforging_expedition_trophy",
+      "count": 1,
+      "auto": "manual",
+      "team_reward": false,
+      "components": "{\"minecraft:item_name\": {\"text\": \"Expedition Keystone Trophy\", \"color\": \"#D97BFF\", \"italic\": false}}"
+    }
+  ],
+  "deps": {
+    "any": [
+      "projects/q_5c54653d08349d00",
+      "projects/q_6dde5929a0e64d35",
+      "projects/q_4c164665f1954f66",
+      "learn_fishing/09_angler_mastery",
+      "learn_field_bestiary/05_naturalist_archive"
+    ]
+  },
+  "hints": [
+    {
+      "text": "Use EMI to check which ingredients can be crafted and which require a trip. Reserve the Keystone ingredients separately from the equipment and supplies you need for your return journey.",
+      "cost": 0
+    }
+  ],
+  "subtitle": "Craft a ReForging Expedition Keystone using one of the recipes in EMI."
+}

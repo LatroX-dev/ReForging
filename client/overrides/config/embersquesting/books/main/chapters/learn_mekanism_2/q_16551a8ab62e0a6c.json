@@ -1,0 +1,59 @@
+{
+  "title": "Finish the Fissile Fuel Line",
+  "description": [
+    "Combine Uranium Oxide with Hydrofluoric Acid in a Chemical Infuser to obtain Uranium Hexafluoride. Send that chemical to an Isotopic Centrifuge to produce Fissile Fuel. Follow the chemical names and arrows in EMI to check the chain.",
+    "Prepare a Centrifuge and another Infuser. Keep the reactor switched off while checking the fuel supplies and routing.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "mekanism:isotopic_centrifuge",
+        "mekanism:chemical_infuser"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "mekanism:isotopic_centrifuge",
+  "x": -0.5,
+  "y": -2.08,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "mekanism:isotopic_centrifuge"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "mekanism:chemical_infuser"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_mekanism_2/q_042c0b28b58bf748"
+    ]
+  },
+  "subtitle": "Combine Uranium Oxide with Hydrofluoric Acid in a Chemical Infuser to obtain."
+}

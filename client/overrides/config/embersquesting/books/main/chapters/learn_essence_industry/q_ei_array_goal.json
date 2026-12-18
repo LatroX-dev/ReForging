@@ -1,0 +1,57 @@
+{
+  "title": "Run Two Furnace Batches",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Make a working Array deliver real output before expanding it.",
+    {
+      "type": "label",
+      "text": "Build and try",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Install plain Furnaces. Feed raw iron through an Input / Pattern Hatch and pull iron ingots from an Output Port.",
+    "2. Repeat with another batch while watching FE and output space. This cooking route can use ordinary pipes without an ME crafting job.",
+    "3. For other supported processing, encode the exact recipe and full output batch in AE2. Read Processing limits in the Field Guide: Mekanism and specialized Oritech processors are not general-purpose Array machines.",
+    "Self-check: My Furnace Array processed and delivered two batches without blocked output."
+  ],
+  "icon": "essenceindustry:processing_array",
+  "x": 5.12,
+  "y": 0.92,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "My Furnace Array processed and delivered two batches without blocked output."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_essence_industry/q_ei_array"
+    ]
+  },
+  "subtitle": "Make a working Array deliver real output before expanding it."
+}

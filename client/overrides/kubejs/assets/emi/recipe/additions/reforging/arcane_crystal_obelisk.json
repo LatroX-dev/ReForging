@@ -1,0 +1,10 @@
+{
+  "type": "emi:info",
+  "stacks": [
+    "item:forbidden_arcanus:arcane_crystal_obelisk"
+  ],
+  "text": [
+    "emi.info.reforging.arcane_crystal_obelisk.setup",
+    "emi.info.reforging.arcane_crystal_obelisk.activate"
+  ]
+}

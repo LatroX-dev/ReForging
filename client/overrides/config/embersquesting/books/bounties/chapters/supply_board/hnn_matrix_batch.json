@@ -1,0 +1,56 @@
+{
+  "title": "Neural Matrix Batch",
+  "description": [
+    "Deliver a batch of Hostile Neural Networks Prediction Matrices for automated simulation labs."
+  ],
+  "icon": "hostilenetworks:prediction_matrix",
+  "x": 1.12,
+  "y": 10.95,
+  "shape": "rsquare",
+  "size": 0.95,
+  "bounty": {
+    "weight": 9
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "hostilenetworks:prediction_matrix",
+      "count": 32,
+      "mode": "consume"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 8,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 55,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "reputation",
+      "id": "supply_guild",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "optional": true,
+  "story": false,
+  "visibility": "full",
+  "progression": "flexible",
+  "accept": true,
+  "abandon": true,
+  "repeat": {
+    "reset": "daily",
+    "time": "00:00",
+    "zone": "UTC"
+  },
+  "subtitle": "Deliver a batch of Hostile Neural Networks Prediction Matrices for automated."
+}

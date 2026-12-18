@@ -1,0 +1,8 @@
+Repurposed Structures by TelepathicGrunt
+https://github.com/TelepathicGrunt/RepurposedStructures
+The editable NBT resource data/repurposed_structures/structure/cities/overworld/tower_piece_l4.nbt
+is derived from Repurposed Structures 7.7.4+26.1, under GNU LGPL version 3.
+Modified for ReForging on 2026-10-31: the bottom jigsaw at (6,0,6) has
+name=minecraft:tower and target=minecraft:empty to match the other large towers.
+No other structure data is changed. The NBT itself is the editable source.
+All other files in this pack retain their own respective licenses.

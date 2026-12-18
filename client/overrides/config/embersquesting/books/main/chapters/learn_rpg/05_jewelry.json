@@ -1,0 +1,45 @@
+{
+  "title": "Fit a Setting",
+  "icon": "jewelry:jewelers_kit",
+  "x": 1.25,
+  "y": -3.15,
+  "description": [
+    "Prepare a jeweler’s kit and make a copper ring. Inspect the ring before you choose which slot to use for your next upgrade."
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "jewelry:jewelers_kit",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "jewelry:copper_ring",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_rpg/04_skills"
+    ]
+  },
+  "subtitle": "Prepare a jeweler’s kit and make a copper ring.",
+  "shape": "shield"
+}

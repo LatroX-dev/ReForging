@@ -1,0 +1,77 @@
+{
+  "title": "Two Branches from Nuclear Waste",
+  "description": [
+    "Nuclear Waste has two useful routes here: a Solar Neutron Activator turns it into Polonium, while an Isotopic Centrifuge turns it into Plutonium. Both are needed by the dedicated Mekanism Power Keystone recipe. Use separate output lines so neither product blocks the other.",
+    "The Solar Neutron Activator needs sunlight, so plan for periods with no output. Connect both processing machines and Radioactive Waste Barrels before producing nuclear waste.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "mekanism:solar_neutron_activator",
+        "mekanism:isotopic_centrifuge",
+        "mekanism:radioactive_waste_barrel"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "mekanism:solar_neutron_activator",
+      "align": "center"
+    }
+  ],
+  "icon": "mekanism:solar_neutron_activator",
+  "x": 3.25,
+  "y": 1.07,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "mekanism:solar_neutron_activator"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "mekanism:isotopic_centrifuge"
+    },
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "mekanism:radioactive_waste_barrel"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_mekanism_2/q_59fa345953fcec22"
+    ]
+  },
+  "subtitle": "Nuclear Waste has two useful routes here."
+}

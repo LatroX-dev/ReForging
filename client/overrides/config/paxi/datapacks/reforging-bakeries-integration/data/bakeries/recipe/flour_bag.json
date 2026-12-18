@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#reforging:ingredients/refined_wheat_flour",
+    "#reforging:ingredients/refined_wheat_flour",
+    "#reforging:ingredients/refined_wheat_flour",
+    "#reforging:ingredients/refined_wheat_flour",
+    "#reforging:ingredients/refined_wheat_flour",
+    "#reforging:ingredients/refined_wheat_flour",
+    "#reforging:ingredients/refined_wheat_flour",
+    "#reforging:ingredients/refined_wheat_flour",
+    "#reforging:ingredients/refined_wheat_flour"
+  ],
+  "result": {
+    "id": "bakeries:flour_bag",
+    "count": 1
+  }
+}

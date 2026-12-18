@@ -1,0 +1,78 @@
+{
+  "title": "Speed or Yield, Then Measure",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Choose a module for a measured need instead of installing every upgrade at once.",
+    {
+      "type": "label",
+      "text": "Build and test",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. A Speed module shortens processing but raises energy demand. A Yield module increases harvest while slowing processing.",
+    "2. Start with one module, repeat the same crop test and compare actual output over time.",
+    "3. Hold Shift over an upgrade to compare its speed or efficiency bonus before choosing a higher tier.",
+    {
+      "type": "item",
+      "items": [
+        "agritechevolved:sm_mk1"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "recipe",
+      "recipe": "agritechevolved:sm_mk1",
+      "align": "center"
+    },
+    {
+      "type": "recipe",
+      "recipe": "agritechevolved:ym_mk1",
+      "align": "center"
+    }
+  ],
+  "icon": "agritechevolved:sm_mk1",
+  "x": 1.25,
+  "y": 0.53,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "tag": "reforging:quests/alternatives/ate_performance_upgrades",
+      "icon": "agritechevolved:sm_mk1",
+      "title": "Any ATE Speed or Yield module",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 8,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_agritech_evolved/q_ate_advanced"
+    ]
+  },
+  "subtitle": "Choose a module for a measured need instead of installing every upgrade at once."
+}

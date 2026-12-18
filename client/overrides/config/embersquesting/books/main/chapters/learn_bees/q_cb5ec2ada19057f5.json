@@ -1,0 +1,57 @@
+{
+  "title": "Feed the Colony You Actually Have",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Match each bee's housing and flowers to its production requirements.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Identify the species and inspect its required flowering or production block.",
+    "2. Provide the correct environment, hive access and output space. Feeding Slab conversions consume their input, so replenish the recipe materials.",
+    "3. Watch a complete production cycle before adding upgrades. For energetic, redstone and vibrant alloy bees, follow the current EMI alloying recipes: their source bees match the materials used for the EnderIO alloys.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Self-check: the chosen colony produced its expected comb with the correct flowering setup."
+  ],
+  "icon": "productivebees:advanced_oak_beehive",
+  "x": 1.38,
+  "y": -3.65,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "the chosen colony produced its expected comb with the correct flowering setup."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_bees/q_24a1e4ca9a449337"
+    ]
+  },
+  "subtitle": "Match each bee's housing and flowers to its production requirements."
+}

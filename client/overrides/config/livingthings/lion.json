@@ -1,0 +1,29 @@
+{
+	"canAttack": true,
+	"health": 20.0,
+	"movementSpeed": 0.33,
+	"attackDamage": 5.0,
+	"temptRange": 10.0,
+	"maxSpawnedInChunk": 3,
+	"allowAllMeatAsFood": true,
+	"spawnBiomes": [
+		{
+			"weight": 6,
+			"minGroupSize": 1,
+			"maxGroupSize": 3,
+			"biomes": [
+				"minecraft:savanna",
+				"minecraft:savanna_plateau",
+				"minecraft:windswept_savanna"
+			]
+		}
+	],
+	"genderWeights": {
+		"maleWeight": 50,
+		"femaleWeight": 50
+	},
+	"colorWeights": {
+		"color1Weight": 99,
+		"colorWhiteWeight": 1
+	}
+}

@@ -1,0 +1,18 @@
+{
+  "type": "ae2:inscriber",
+  "ingredients": {
+    "middle": "#c:ingots/sky_steel",
+    "top": "ae_universal_press:universal_inscriber_press"
+  },
+  "mode": "inscribe",
+  "result": {
+    "id": "megacells:printed_accumulation_processor",
+    "count": 1
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "megacells"
+    }
+  ]
+}

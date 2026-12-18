@@ -1,0 +1,323 @@
+[gui_widgets]
+	#Vertical offset on y-axis.
+	#Default Value: 3
+	# Default: 3
+	# Range: > 0
+	vertical_offset = 82
+	#Prevent status effects with infinite duration from showing.
+	#Default Value: false
+	skip_infinite_effects = false
+	#Should ambient effect widgets have a cyan colored border.
+	#Default Value: true
+	ambient_border = true
+	#Horizontal offset on x-axis.
+	#Default Value: 3
+	# Default: 3
+	# Range: > 0
+	horizontal_offset = 3
+	#Should the effect icon start to blink when the effect is running out.
+	#Default Value: true
+	blinking_sprite = true
+	#Bypass vanilla's "hideParticles" flag which prevents a status effect from showing when set via commands.
+	#Default Value: false
+	ignore_hide_particles = false
+	#Custom scale for the effect widgets.
+	#Default Value: 4.0
+	# Default: 4.0
+	# Range: 1.0 ~ 16.0
+	widget_scale = 3.0
+	#The effect renderer to use.
+	#This setting might not be respected when not enough screen space is available.
+	#Default Value: GUI_RECTANGLE
+	#Allowed Values: NONE, GUI_SQUARE, GUI_RECTANGLE, INVENTORY_SQUARE, INVENTORY_RECTANGLE
+	widget_type = "GUI_RECTANGLE"
+	#Draw harmful effects on a separate line from beneficial ones. This is turned on in vanilla.
+	#Default Value: false
+	separate_effects = false
+	#The transparency value for effect widgets with one making it opaque, and zero making it fully invisible.
+	#Default Value: 0.85
+	# Default: 0.85
+	# Range: 0.0 ~ 1.0
+	widget_transparency = 0.85
+
+	[gui_widgets.effect_duration]
+		#Show the remaining effect duration  as text on widgets.
+		#Default Value: true
+		effect_duration = true
+		#Show duration for ambient effects.
+		#Default Value: false
+		ambient_duration = false
+		#Display effect duration in a more compact way. This is used automatically when the default duration formatting is too long.
+		#Default Value: false
+		shorten_effect_duration = false
+		#Show infinity symbol for effects with infinite duration.
+		#Default Value: false
+		infinite_duration = true
+
+		#The effect duration color (when available).
+		[gui_widgets.effect_duration.duration_color]
+			#Override the color to use the potion color from the mob effect.
+			#Default Value: true
+			apply_mob_effect_color = false
+			#The text color.
+			#Default Value: GRAY
+			#Allowed Values: WHITE, ORANGE, MAGENTA, LIGHT_BLUE, YELLOW, LIME, PINK, GRAY, LIGHT_GRAY, CYAN, PURPLE, BLUE, BROWN, GREEN, RED, BLACK
+			color = "WHITE"
+
+	[gui_widgets.effect_positions]
+		#Empty space between individual effect widgets on the x-axis.
+		#Default Value: 1
+		# Default: 1
+		# Range: > 0
+		horizontal_spacing = 2
+		#Maximum amount of status effects rendered in a single row.
+		#Default Value: 5
+		# Default: 5
+		# Range: > 1
+		max_columns = 3
+		#Screen side to render status effects on.
+		#Default Value: RIGHT
+		#Allowed Values: LEFT, RIGHT
+		screen_side = "RIGHT"
+		#Maximum amount of status effects rendered in a single column.
+		#Default Value: 255
+		# Default: 255
+		# Range: > 1
+		max_rows = 255
+		#Empty space between individual effect widgets on the y-axis.
+		#Default Value: 1
+		# Default: 1
+		# Range: > 0
+		vertical_spacing = 2
+
+	[gui_widgets.effect_bar]
+		#Show bar for ambient effects.
+		#Default Value: false
+		ambient_bar = false
+		#Include bars for effects that were already on the player before the starting duration could be stored.
+		#This is usually the case when logging in.
+		#Default Value: false
+		unknown_starting_duration = false
+		#The position of the bar on the effect widget.
+		#Default Value: RIGHT
+		#Allowed Values: CENTER, TOP, RIGHT, BOTTOM, LEFT
+		bar_position = "BOTTOM"
+		#Show a slim bar on widgets representing the passing duration of the effect.
+		#Default Value: true
+		effect_bar = true
+		#Switch the direction in which the effect bar is shrinking to.
+		#Default Value: false
+		flip_axis = false
+		#The transparency value for the bar with one making it opaque, and zero making it fully invisible.
+		#Default Value: 0.5
+		# Default: 0.5
+		# Range: 0.0 ~ 1.0
+		bar_transparency = 0.8
+
+		#The effect bar color.
+		[gui_widgets.effect_bar.bar_color]
+			#Override the color to use the potion color from the mob effect.
+			#Default Value: true
+			apply_mob_effect_color = true
+			#The text color.
+			#Default Value: WHITE
+			#Allowed Values: WHITE, ORANGE, MAGENTA, LIGHT_BLUE, YELLOW, LIME, PINK, GRAY, LIGHT_GRAY, CYAN, PURPLE, BLUE, BROWN, GREEN, RED, BLACK
+			color = "WHITE"
+
+	[gui_widgets.effect_amplifier]
+		#Show a tiny effect amplifier on widgets (when available).
+		#Default Value: true
+		effect_amplifier = true
+		#The position on the effect widget to draw the tiny amplifier at.
+		#Default Value: TOP_RIGHT
+		#Allowed Values: TOP_LEFT, TOP_CENTER, TOP_RIGHT, CENTER_LEFT, CENTER, CENTER_RIGHT, BOTTOM_LEFT, BOTTOM_CENTER, BOTTOM_RIGHT
+		amplifier_position = "TOP_RIGHT"
+
+		#The effect amplifier color.
+		[gui_widgets.effect_amplifier.amplifier_color]
+			#Override the color to use the potion color from the mob effect.
+			#Default Value: false
+			apply_mob_effect_color = false
+			#The text color.
+			#Default Value: WHITE
+			#Allowed Values: WHITE, ORANGE, MAGENTA, LIGHT_BLUE, YELLOW, LIME, PINK, GRAY, LIGHT_GRAY, CYAN, PURPLE, BLUE, BROWN, GREEN, RED, BLACK
+			color = "WHITE"
+
+	#The effect name color (when available).
+	[gui_widgets.name_color]
+		#Override the color to use the potion color from the mob effect.
+		#Default Value: false
+		apply_mob_effect_color = false
+		#The text color.
+		#Default Value: WHITE
+		#Allowed Values: WHITE, ORANGE, MAGENTA, LIGHT_BLUE, YELLOW, LIME, PINK, GRAY, LIGHT_GRAY, CYAN, PURPLE, BLUE, BROWN, GREEN, RED, BLACK
+		color = "WHITE"
+
+[inventory_widgets]
+	#Prevent status effects with infinite duration from showing.
+	#Default Value: false
+	skip_infinite_effects = false
+	#Should ambient effect widgets have a cyan colored border.
+	#Default Value: true
+	ambient_border = true
+	#Minimum screen border distance for effect widgets.
+	#Default Value: 3
+	# Default: 3
+	# Range: > 0
+	screen_border_distance = 3
+	#Should the effect icon start to blink when the effect is running out.
+	#Default Value: true
+	blinking_sprite = true
+	#Bypass vanilla's "hideParticles" flag which prevents a status effect from showing when set via commands.
+	#Default Value: true
+	ignore_hide_particles = true
+	#Custom scale for the effect widgets.
+	#Default Value: 4.0
+	# Default: 4.0
+	# Range: 1.0 ~ 16.0
+	widget_scale = 3.0
+	#The effect renderer to use.
+	#This setting might not be respected when not enough screen space is available.
+	#Default Value: GUI_RECTANGLE
+	#Allowed Values: NONE, GUI_SQUARE, GUI_RECTANGLE, INVENTORY_SQUARE, INVENTORY_RECTANGLE
+	widget_type = "GUI_RECTANGLE"
+	#Allow effect widgets to use a smaller variant (when available) if not enough screen space is available. Otherwise widgets might run off-screen.
+	#Default Value: true
+	support_using_smaller_widgets = true
+	#The transparency value for effect widgets with one making it opaque, and zero making it fully invisible.
+	#Default Value: 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	widget_transparency = 1.0
+
+	[inventory_widgets.effect_duration]
+		#Show the remaining effect duration  as text on widgets.
+		#Default Value: true
+		effect_duration = true
+		#Show duration for ambient effects.
+		#Default Value: true
+		ambient_duration = true
+		#Display effect duration in a more compact way. This is used automatically when the default duration formatting is too long.
+		#Default Value: false
+		shorten_effect_duration = false
+		#Show infinity symbol for effects with infinite duration.
+		#Default Value: false
+		infinite_duration = true
+
+		#The effect duration color (when available).
+		[inventory_widgets.effect_duration.duration_color]
+			#Override the color to use the potion color from the mob effect.
+			#Default Value: true
+			apply_mob_effect_color = false
+			#The text color.
+			#Default Value: GRAY
+			#Allowed Values: WHITE, ORANGE, MAGENTA, LIGHT_BLUE, YELLOW, LIME, PINK, GRAY, LIGHT_GRAY, CYAN, PURPLE, BLUE, BROWN, GREEN, RED, BLACK
+			color = "WHITE"
+
+	[inventory_widgets.effect_positions]
+		#Empty space between individual effect widgets on the x-axis.
+		#Default Value: 1
+		# Default: 1
+		# Range: > 0
+		horizontal_spacing = 1
+		#Maximum amount of status effects rendered in a single row.
+		#Default Value: 5
+		# Default: 5
+		# Range: > 1
+		max_columns = 2
+		#Screen side to render status effects on.
+		#Default Value: LEFT
+		#Allowed Values: LEFT, RIGHT
+		screen_side = "LEFT"
+		#Maximum amount of status effects rendered in a single column.
+		#Default Value: 255
+		# Default: 255
+		# Range: > 1
+		max_rows = 255
+		#Empty space between individual effect widgets on the y-axis.
+		#Default Value: 1
+		# Default: 1
+		# Range: > 0
+		vertical_spacing = 1
+
+	[inventory_widgets.effect_bar]
+		#Show bar for ambient effects.
+		#Default Value: false
+		ambient_bar = false
+		#Include bars for effects that were already on the player before the starting duration could be stored.
+		#This is usually the case when logging in.
+		#Default Value: false
+		unknown_starting_duration = false
+		#The position of the bar on the effect widget.
+		#Default Value: RIGHT
+		#Allowed Values: CENTER, TOP, RIGHT, BOTTOM, LEFT
+		bar_position = "BOTTOM"
+		#Show a slim bar on widgets representing the passing duration of the effect.
+		#Default Value: true
+		effect_bar = true
+		#Switch the direction in which the effect bar is shrinking to.
+		#Default Value: false
+		flip_axis = false
+		#The transparency value for the bar with one making it opaque, and zero making it fully invisible.
+		#Default Value: 0.5
+		# Default: 0.5
+		# Range: 0.0 ~ 1.0
+		bar_transparency = 0.8
+
+		#The effect bar color.
+		[inventory_widgets.effect_bar.bar_color]
+			#Override the color to use the potion color from the mob effect.
+			#Default Value: true
+			apply_mob_effect_color = true
+			#The text color.
+			#Default Value: WHITE
+			#Allowed Values: WHITE, ORANGE, MAGENTA, LIGHT_BLUE, YELLOW, LIME, PINK, GRAY, LIGHT_GRAY, CYAN, PURPLE, BLUE, BROWN, GREEN, RED, BLACK
+			color = "WHITE"
+
+	[inventory_widgets.effect_menus]
+		#Render active status effects in every menu screen, not just in the player inventory.
+		#Default Value: false
+		effects_everywhere = false
+		#Exclude certain menus from showing active status effects. Useful when the widgets overlap with other screen elements.
+		#Default Value: [curios:curios_container, curios:curios_container_v2, tconstruct:*, mekanism:*]
+		menus_never_with_effects = ["curios:curios_container", "curios:curios_container_v2", "tconstruct:*", "mekanism:*"]
+		#Print menu type to the game chat whenever a new menu screen is opened. Only intended for finding menu types to prevent effect widget rendering in.
+		#Default Value: false
+		debug_container_types = false
+
+	[inventory_widgets.effect_amplifier]
+		#Show a tiny effect amplifier on widgets (when available).
+		#Default Value: true
+		effect_amplifier = true
+		#The position on the effect widget to draw the tiny amplifier at.
+		#Default Value: TOP_RIGHT
+		#Allowed Values: TOP_LEFT, TOP_CENTER, TOP_RIGHT, CENTER_LEFT, CENTER, CENTER_RIGHT, BOTTOM_LEFT, BOTTOM_CENTER, BOTTOM_RIGHT
+		amplifier_position = "TOP_RIGHT"
+
+		#The effect amplifier color.
+		[inventory_widgets.effect_amplifier.amplifier_color]
+			#Override the color to use the potion color from the mob effect.
+			#Default Value: false
+			apply_mob_effect_color = false
+			#The text color.
+			#Default Value: WHITE
+			#Allowed Values: WHITE, ORANGE, MAGENTA, LIGHT_BLUE, YELLOW, LIME, PINK, GRAY, LIGHT_GRAY, CYAN, PURPLE, BLUE, BROWN, GREEN, RED, BLACK
+			color = "WHITE"
+
+	[inventory_widgets.effect_tooltips]
+		#Show remaining status effect duration on tooltip.
+		#Default Value: true
+		tooltip_duration = true
+		#Show a tooltip when hovering over an effect widget.
+		#Default Value: true
+		hovering_tooltip = true
+
+	#The effect name color (when available).
+	[inventory_widgets.name_color]
+		#Override the color to use the potion color from the mob effect.
+		#Default Value: false
+		apply_mob_effect_color = false
+		#The text color.
+		#Default Value: WHITE
+		#Allowed Values: WHITE, ORANGE, MAGENTA, LIGHT_BLUE, YELLOW, LIME, PINK, GRAY, LIGHT_GRAY, CYAN, PURPLE, BLUE, BROWN, GREEN, RED, BLACK
+		color = "WHITE"

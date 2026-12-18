@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABC",
+    "DSD",
+    "CBA"
+  ],
+  "key": {
+    "A": "sushigocrafting:tobiko_salmon_cheese_california",
+    "B": "sushigocrafting:tobiko_tuna_cucumber_california",
+    "C": "sushigocrafting:soy_sauce",
+    "D": "croptopia:beef_wellington",
+    "S": "farmersdelight:stuffed_pumpkin_block"
+  },
+  "result": {
+    "id": "kubejs:reforging_culinary_keystone",
+    "count": 1
+  }
+}

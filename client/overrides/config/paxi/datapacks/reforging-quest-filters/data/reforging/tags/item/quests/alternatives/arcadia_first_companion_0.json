@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "arcadia_pets:common_pet_bag",
+    "arcadia_pets:uncommon_pet_bag",
+    "arcadia_pets:rare_pet_bag",
+    "arcadia_pets:epic_pet_bag",
+    "arcadia_pets:legendary_guaranteed_bag",
+    "arcadia_pets:pet_item"
+  ]
+}

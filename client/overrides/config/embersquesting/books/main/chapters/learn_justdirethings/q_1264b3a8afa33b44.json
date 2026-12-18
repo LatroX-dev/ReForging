@@ -1,0 +1,57 @@
+{
+  "title": "Start a Goo Experiment",
+  "description": [
+    "Craft Primogel Goo and set up a small experiment away from valuable blocks. Its first material route transforms an Iron Block into a Raw Ferricore Block.",
+    "Wait for the transformation, then mine the transformed block to recover Raw Ferricore. Goo recipes are world interactions, not ordinary crafting-grid recipes.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "justdirethings:gooblock_tier1"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "recipe",
+      "recipe": "justdirethings:gooblock_tier1",
+      "align": "center"
+    },
+    {
+      "type": "recipe",
+      "recipe": "justdirethings:raw_ferricore_ore-goospread",
+      "align": "center"
+    }
+  ],
+  "icon": "justdirethings:gooblock_tier1",
+  "x": -4.25,
+  "y": -2.08,
+  "size": 0.85,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "justdirethings:gooblock_tier1",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "subtitle": "Craft Primogel Goo and set up a small experiment away from valuable blocks."
+}

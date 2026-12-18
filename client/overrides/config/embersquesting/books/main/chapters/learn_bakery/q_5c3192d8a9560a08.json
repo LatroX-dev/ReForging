@@ -1,0 +1,57 @@
+{
+  "title": "Fresh from the Oven",
+  "description": [
+    "Bake three Baguettes of any quality. Check dough preparation and oven requirements in EMI.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "bakeries:baguette"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "bakeries:baguette",
+  "x": -2.3,
+  "y": -2.05,
+  "size": 0.88,
+  "shape": "heart",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 3,
+      "mode": "detect",
+      "item": "bakeries:baguette"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 15,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 2
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_bakery/q_42ceb25acc70be29"
+    ]
+  },
+  "subtitle": "Bake three Baguettes of any quality."
+}

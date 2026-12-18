@@ -1,0 +1,5 @@
+# The client archive preserves the original line endings of each resource.
+* -text
+*.png binary
+*.nbt binary
+*.zip binary

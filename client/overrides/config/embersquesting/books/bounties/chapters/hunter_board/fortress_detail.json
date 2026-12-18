@@ -1,0 +1,79 @@
+{
+  "title": "Fortress Detail",
+  "icon": "minecraft:blaze_rod",
+  "x": -7.8,
+  "y": 2.85,
+  "description": [
+    "Break up a blaze patrol and restock your hunting supplies.",
+    {
+      "type": "entity",
+      "entity": "minecraft:blaze",
+      "pose": "idle",
+      "height": 72,
+      "spin": true
+    },
+    "Accept the hunt before engaging the targets. Three hunts are offered each day at 00:00 UTC."
+  ],
+  "optional": true,
+  "story": false,
+  "visibility": "full",
+  "progression": "flexible",
+  "accept": true,
+  "abandon": true,
+  "repeat": {
+    "reset": "daily",
+    "time": "00:00",
+    "zone": "UTC"
+  },
+  "bounty": {
+    "weight": 2,
+    "when": [
+      {
+        "type": "quest",
+        "quest": "learn_rpg/08_hunt"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "type": "kill",
+      "entity": "minecraft:blaze",
+      "count": 6
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 3,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "type": "item",
+          "item": "minecraft:arrow",
+          "count": 8
+        },
+        {
+          "type": "item",
+          "item": "minecraft:cooked_beef",
+          "count": 2
+        }
+      ],
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "reputation",
+      "id": "hunter_guild",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "size": 0.95,
+  "shape": "shield",
+  "subtitle": "Break up a blaze patrol and restock your hunting supplies."
+}

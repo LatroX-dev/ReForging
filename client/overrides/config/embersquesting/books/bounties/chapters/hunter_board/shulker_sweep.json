@@ -1,0 +1,56 @@
+{
+  "title": "End City Shulker Sweep",
+  "description": [
+    "Clear Shulker turrets guarding outer End City towers."
+  ],
+  "icon": "minecraft:shulker_shell",
+  "x": -0.5,
+  "y": 6.9,
+  "shape": "shield",
+  "size": 0.95,
+  "bounty": {
+    "weight": 7
+  },
+  "tasks": [
+    {
+      "type": "kill",
+      "entity": "minecraft:shulker",
+      "count": 10,
+      "title": "Defeat 10 Shulkers"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 10,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 85,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "reputation",
+      "id": "hunter_guild",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "optional": true,
+  "story": false,
+  "visibility": "full",
+  "progression": "flexible",
+  "accept": true,
+  "abandon": true,
+  "repeat": {
+    "reset": "daily",
+    "time": "00:00",
+    "zone": "UTC"
+  },
+  "subtitle": "Clear Shulker turrets guarding outer End City towers."
+}

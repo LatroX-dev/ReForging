@@ -1,0 +1,11 @@
+{
+  "name": "과일 케이크",
+  "icon": "croptopia:fruit_cake",
+  "category": "croptopia:desserts",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:fruit_cake"
+    }
+  ]
+}

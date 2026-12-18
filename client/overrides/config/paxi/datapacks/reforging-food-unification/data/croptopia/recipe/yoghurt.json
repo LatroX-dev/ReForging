@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:bowl",
+    "#c:milks",
+    "#reforging:ingredients/raw_strawberry"
+  ],
+  "result": {
+    "id": "croptopia:yoghurt"
+  }
+}

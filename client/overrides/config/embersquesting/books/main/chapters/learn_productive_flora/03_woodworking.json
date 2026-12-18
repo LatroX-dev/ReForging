@@ -1,0 +1,54 @@
+{
+  "title": "Sawmill, Stripper & Wood Worker",
+  "description": [
+    "Process exotic logs efficiently with the **Sawmill** (bonus planks + sawdust), **Log Stripper**, and **Wood Worker** for decorative carpentry.",
+    {
+      "type": "item",
+      "items": [
+        "productivetrees:sawmill",
+        "productivetrees:stripper",
+        "productivetrees:wood_worker"
+      ],
+      "size": 20,
+      "align": "center"
+    }
+  ],
+  "icon": "productivetrees:sawmill",
+  "x": -0.5,
+  "y": -1.72,
+  "shape": "heart",
+  "size": 1.0,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "productivetrees:sawmill",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "productivetrees:stripper",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 4,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 45,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_productive_flora/02_pollen_sifter"
+    ]
+  },
+  "subtitle": "Process exotic logs efficiently with the **Sawmill** (bonus planks + sawdust)."
+}

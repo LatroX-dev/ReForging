@@ -1,0 +1,36 @@
+#Fewest unstable hextech orbs each amethyst block or cluster shatters into when lightning runs through it.
+# Default: 1
+# Range: 0 ~ 16
+minOrbs = 1
+#Most unstable hextech orbs each amethyst block or cluster shatters into when lightning runs through it.
+# Default: 1
+# Range: 0 ~ 16
+maxOrbs = 1
+#How far (in blocks, every way from the struck block) lightning runs on through touching amethyst.
+# Default: 5
+# Range: 0 ~ 16
+chainRadius = 5
+#Most amethyst blocks and clusters one strike shatters.
+# Default: 125
+# Range: 1 ~ 1024
+maxChain = 125
+#Whether careless magic wears the edge of the world thin: haze, sick land and at last breaches of the Void around a base.
+thinning = true
+#How fast careless magic wears the edge thin (1 = as designed).
+# Default: 1.0
+# Range: 0.0 ~ 10.0
+thinningRate = 1.0
+#Minutes after a breach is gone (starved, folded or closed) before a new one may tear open within 1000 blocks of it.
+# Default: 20
+# Range: 0 ~ 1440
+breachCooldownMinutes = 20
+#Whether blighted land changes blocks: grass and stone turn to Void soil and rock, plants die back or become Void flora. Off: the Thinning still spreads, hazes and opens breaches, but the ground stays as it is.
+blightChangesBlocks = false
+#Keep claim permissions involved in blight propagation. Actual access follows the claim mod rules.
+blightRespectsClaims = true
+#Whether Void Mites crawl out of blighted ground near players.
+voidMitesSpawn = true
+#Whether breaches of the Void send out voidlings (wild ones and those born from feeding a held breach).
+voidlingsSpawn = true
+#Whether land worn all the way thin tears open into a breach of the Void by itself. Breach Hearts and the /hextale command still work.
+breaches = true

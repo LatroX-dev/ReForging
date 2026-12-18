@@ -1,0 +1,75 @@
+{
+  "name": "ReForging ApeX Sanctum",
+  "form": "island",
+  "sky": {
+    "colors": [
+      "#070D14",
+      "#14262E",
+      "#0E1B24",
+      "#09121A",
+      "#04080D"
+    ],
+    "daylit": false,
+    "clouds": {
+      "color": "#1A3236",
+      "opacity": 0.4
+    }
+  },
+  "terrain": {
+    "top": "minecraft:polished_blackstone",
+    "under": "minecraft:deepslate_tiles",
+    "deep": "minecraft:obsidian",
+    "tip": "minecraft:deepslate",
+    "patches": [
+      "minecraft:gilded_blackstone",
+      "minecraft:polished_deepslate"
+    ],
+    "ores": [
+      "minecraft:emerald_block",
+      "minecraft:gold_block",
+      "minecraft:diamond_block"
+    ],
+    "seams": [],
+    "plinth": "minecraft:quartz_block",
+    "bed": "minecraft:obsidian"
+  },
+  "land": {
+    "relief": 0.0,
+    "spread": 0.4,
+    "ponds": -0.5,
+    "river": 0.0,
+    "pond_clear": 2.3
+  },
+  "paths": {
+    "laid": "minecraft:smooth_quartz",
+    "marker": "minecraft:lime_concrete",
+    "loose": "minecraft:polished_diorite"
+  },
+  "pedestal": {
+    "post": "minecraft:polished_blackstone_wall",
+    "cap": "minecraft:smooth_quartz_slab",
+    "goal": "minecraft:gilded_blackstone",
+    "challenge": "minecraft:verdant_froglight",
+    "pad": "minecraft:lodestone"
+  },
+  "banner": "lime",
+  "decorations": [
+    {
+      "type": "feature",
+      "id": "embersquesting:stars"
+    }
+  ],
+  "mobs": [
+    {
+      "type": "minecraft:allay",
+      "move": "fly",
+      "per": 110,
+      "max": 4
+    }
+  ],
+  "particles": {
+    "style": "motes",
+    "count": 42,
+    "color": "#B8F068"
+  }
+}

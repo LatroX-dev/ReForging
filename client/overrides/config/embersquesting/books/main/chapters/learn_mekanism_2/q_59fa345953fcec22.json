@@ -1,0 +1,37 @@
+{
+  "title": "Waste Storage and a Stop Plan",
+  "description": [
+    "Place Radioactive Waste Barrels and plan capacity for Nuclear Waste and Spent Nuclear Waste. Leave the reactor off until its coolant and waste paths are ready. Know how to stop it and how you will monitor temperature, coolant and waste while it runs.",
+    "Do not break tubes, barrels or machines containing radioactive chemicals: this releases radiation. Drain them through their connections first.",
+    "Check your cooling, waste storage and shutdown plan before starting the reactor."
+  ],
+  "icon": "mekanism:radioactive_waste_barrel",
+  "x": 7.0,
+  "y": 1.07,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "I checked coolant, waste capacity and how to stop the reactor"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_mekanism_2/q_a86a4a68186b5156"
+    ]
+  },
+  "subtitle": "Place Radioactive Waste Barrels and plan capacity for Nuclear Waste and Spent."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "구운 스쿼시 호박",
+  "icon": "croptopia:roasted_squash",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:roasted_squash"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "title": "Feed Exactly One Energizing Recipe",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Prevent ingredient handling from stalling the Orb.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Choose a small energizing recipe and inspect its complete ingredient set and energy demand.",
+    "2. Insert one recipe batch and let it finish before adding the next.",
+    "3. When automating, coordinate insertion and extraction so unrelated items or extra batches cannot occupy the Orb indefinitely.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Self-check: two separate energizing batches completed without mixed ingredients."
+  ],
+  "icon": "powah:energizing_rod_starter",
+  "x": -0.5,
+  "y": -2.08,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "two separate energizing batches completed without mixed ingredients."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_powah/q_7a9996a5fd07e1e6"
+    ]
+  },
+  "subtitle": "Prevent ingredient handling from stalling the Orb."
+}

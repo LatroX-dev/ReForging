@@ -1,0 +1,11 @@
+{
+  "type": "emi:info",
+  "stacks": [
+    "item:xps:xp_bucket",
+    "item:minecraft:experience_bottle"
+  ],
+  "text": [
+    "emi.info.reforging.xp_storage_containers.prepare",
+    "emi.info.reforging.xp_storage_containers.fill"
+  ]
+}

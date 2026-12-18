@@ -1,0 +1,10 @@
+{
+  "type": "bakeries:flour_sieve",
+  "ingredient": "#reforging:ingredients/whole_wheat_flour",
+  "results": [
+    {
+      "count": 1,
+      "id": "bakeries:flour"
+    }
+  ]
+}

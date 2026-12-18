@@ -1,0 +1,63 @@
+{
+  "title": "A Reliable Pantry",
+  "description": [
+    "Carry four loaves of bread as a first travel supply. Later chapters introduce complete meals and food quality. Keep seed stock separate from food.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "minecraft:bread"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "callout",
+      "kind": "tip",
+      "title": "Three Food Systems Working Together",
+      "text": "Quality Food boosts hunger & saturation, Dynamic Nutrition grants buffs for a balanced diet, and Spice of Life awards permanent extra hearts as you eat new dishes."
+    }
+  ],
+  "icon": "minecraft:bread",
+  "x": 1.38,
+  "y": 3.78,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 4,
+      "mode": "detect",
+      "item": "minecraft:bread"
+    },
+    {
+      "type": "eat",
+      "tag": "c:foods",
+      "count": 3,
+      "optional": true,
+      "title": "Bonus: eat 3 meals to start building nutrition variety"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "deps": {
+    "all": [
+      "welcome/q_74150c6545a4b031"
+    ]
+  },
+  "subtitle": "Carry four loaves of bread as a first travel supply."
+}

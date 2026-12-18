@@ -1,0 +1,62 @@
+{
+  "title": "Make Factory Status Visible",
+  "description": [
+    "Place a Flow Monitor for your chosen network and select a material that matters to your factory.",
+    "A single useful display is enough for this goal. Use it for Croparium harvests, Oritech output or another supply line you understand."
+  ],
+  "icon": "appliedflowanalytics:flow_monitor",
+  "x": 4.38,
+  "y": -4.62,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "title": "Either network flow monitor",
+      "icon": "refinedflowanalytics:flow_monitor",
+      "count": 1,
+      "mode": "detect",
+      "tag": "reforging:quests/alternatives/analytics_monitor_0"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 15,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_ae2/af_q_76c73d7baa2878e7",
+      "learn_ae2/af_q_fb8941da91c255dd"
+    ]
+  },
+  "routes": {
+    "learn_ae2/af_q_76c73d7baa2878e7": {
+      "points": [
+        {
+          "x": 1.63,
+          "y": -6.76,
+          "in": [
+            -1.82,
+            0.0
+          ],
+          "out": [
+            1.82,
+            0.0
+          ]
+        }
+      ]
+    }
+  },
+  "aliases": [
+    "learn_analytics/q_3844b7ba019ff83d"
+  ],
+  "subtitle": "Place a Flow Monitor for your chosen network and select a material that."
+}

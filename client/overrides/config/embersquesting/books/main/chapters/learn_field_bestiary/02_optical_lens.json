@@ -1,0 +1,44 @@
+{
+  "title": "Survey Through the Spyglass",
+  "description": [
+    "Craft a **Spyglass** to scan distant wildlife, trees, and flora safely—Field Guide automatically scans targets you observe through a Spyglass and adds detailed entries directly to your encyclopedia!",
+    {
+      "type": "recipe",
+      "recipe": "minecraft:spyglass",
+      "align": "center"
+    }
+  ],
+  "icon": "minecraft:spyglass",
+  "x": -2.4,
+  "y": -1.68,
+  "shape": "pentagon",
+  "size": 1.0,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "minecraft:spyglass",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 3,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 35,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_field_bestiary/01_field_guide"
+    ]
+  },
+  "subtitle": "Craft a **Spyglass** to scan distant wildlife."
+}

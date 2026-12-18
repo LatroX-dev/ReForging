@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "animalgarden_butterflies"
+    }
+  ],
+  "type": "justenoughbreeding:breeding",
+  "mod": "animalgarden_butterflies",
+  "input_entity": "animalgarden_butterflies:butterfly",
+  "inputs": "#reforging:jeb/animalgarden_butterfly_food",
+  "spawn_eggs": "animalgarden_butterflies:mob_spawn_egg"
+}

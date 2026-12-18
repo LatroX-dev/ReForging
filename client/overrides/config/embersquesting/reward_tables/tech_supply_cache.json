@@ -1,0 +1,44 @@
+{
+  "id": "tech_supply_cache",
+  "title": "Tech Supply Cache",
+  "icon": "mekanism:alloy_infused",
+  "rolls": 1,
+  "options": [
+    {
+      "type": "item",
+      "item": "mekanism:alloy_infused",
+      "count": 8,
+      "weight": 3
+    },
+    {
+      "type": "item",
+      "item": "ae2:certus_quartz_crystal",
+      "count": 16,
+      "weight": 3
+    },
+    {
+      "type": "item",
+      "item": "fluxnetworks:flux_dust",
+      "count": 16,
+      "weight": 3
+    },
+    {
+      "type": "item",
+      "item": "powah:steel_energized",
+      "count": 6,
+      "weight": 2
+    },
+    {
+      "type": "item",
+      "item": "minecraft:redstone_block",
+      "count": 4,
+      "weight": 2
+    },
+    {
+      "type": "item",
+      "item": "mekanism:alloy_reinforced",
+      "count": 4,
+      "weight": 1
+    }
+  ]
+}

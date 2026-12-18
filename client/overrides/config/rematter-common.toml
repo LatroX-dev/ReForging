@@ -1,0 +1,19 @@
+[synthesis]
+	#Collapse cross-mod duplicate synthesis outputs sharing a synthesis_group to one canonical item per group. Decomposer and Analyzer still accept every variant.
+	unifyOutputs = true
+	#Preferred mod namespace order when selecting the single canonical synthesis output in a synthesis_group. Namespaces not listed fall back to alphabetical order.
+	modPriority = ["minecraft", "resourceunified", "mekanism", "mekmm", "ae2", "extendedae", "ae2omnicells", "refinedstorage", "enderio", "ftbic", "oritech", "energizedpower", "occultism", "colossal_reactors", "infinity_nexus_mod", "appflux", "appgen", "mysticalagriculture", "forbidden_arcanus", "hextale", "thaumaturge", "stellaris", "nautec", "rematter"]
+
+[primal_reactor]
+	#Base Forge Energy (FE) required by a Primal Reactor to condense 1,000 u of Primal Matter into connected Primal Cells.
+	# Default: 2000000
+	# Range: 100000 ~ 100000000
+	energyPer1000Primal = 2000000
+	#Percentage FE discount applied by a Mass Compression Upgrade when condensing Primal Matter with bulk waste matter (0-90%).
+	# Default: 60
+	# Range: 0 ~ 90
+	massCompressionDiscountPercent = 60
+	#Bulk waste matter units (Silica, Soil, Alumina, Calcium Oxide, or Mineral Mix) consumed per 1,000 u Primal Matter when a Mass Compression Upgrade is active.
+	# Default: 4000
+	# Range: 100 ~ 64000
+	massCompressionWasteUnits = 4000

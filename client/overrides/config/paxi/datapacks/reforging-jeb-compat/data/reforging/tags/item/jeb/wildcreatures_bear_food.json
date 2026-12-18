@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:fishes",
+    "minecraft:glow_berries",
+    "minecraft:honeycomb",
+    "minecraft:sweet_berries"
+  ]
+}

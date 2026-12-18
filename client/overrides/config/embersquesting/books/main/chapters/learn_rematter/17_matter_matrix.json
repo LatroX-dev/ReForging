@@ -1,0 +1,125 @@
+{
+  "title": "Matter Keystone",
+  "description": [
+    "Forge the ReForging Matter Keystone, the ReMatter heart of the ReForging ApeX. Choose any of the three complete routes in EMI: Industrial Scale (Decomposer & Synthesizer Reactor Controllers, Primal Crystals, Optical Circuits and a Transmutation Reactor Controller), Reactor Convergence (Chemical & Preparation Reactor Controllers, 256M Matter Cells, 1M Primal Cell and Ender Conductors), or Matter Reconstruction (NeoSync, Beyond Dimensions, Just Dire Things and a ReMatter Primal Matrix Core).",
+    "ReMatter also unlocks dedicated ReMatter routes for both the Power Keystone and Automation Keystone in EMI. Carry the finished Matter Keystone or the ReForging ApeX to complete this milestone.",
+    {
+      "type": "item",
+      "items": [
+        "kubejs:reforging_matter_keystone",
+        "rematter:primal_crystal",
+        "rematter:netherite_sheath"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "callout",
+      "kind": "tip",
+      "title": "3 Matter Keystone Routes in EMI",
+      "text": "Craft the Matter Keystone via ReMatter Industrial, ReMatter Convergence, or Matter Reconstruction (NeoSync + Beyond Dimensions + Just Dire Things + ReMatter Primal Matrix Core)."
+    },
+    {
+      "type": "divider",
+      "style": "line",
+      "color": "#91C846"
+    },
+    {
+      "type": "label",
+      "text": "All Crafting Routes (3 alternative recipes)",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "label",
+      "text": "Route 1: Matter Reconstruction",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:matter_reconstruction",
+      "align": "center"
+    },
+    {
+      "type": "label",
+      "text": "Route 2: Industrial Matter",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:matter_industrial",
+      "align": "center"
+    },
+    {
+      "type": "label",
+      "text": "Route 3: Matter Convergence",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:matter_convergence",
+      "align": "center"
+    },
+    {
+      "type": "button",
+      "buttons": [
+        {
+          "label": "Open ReForging ApeX",
+          "icon": "kubejs:reforging_apex",
+          "click": {
+            "action": "open_chapter",
+            "value": "core"
+          }
+        }
+      ],
+      "align": "center"
+    }
+  ],
+  "icon": "kubejs:reforging_matter_keystone",
+  "x": 12.7,
+  "y": -0.3,
+  "size": 1.5,
+  "shape": "star",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "progression": "free",
+  "tasks": [
+    {
+      "type": "item",
+      "title": "1x Matter Keystone or ReForging ApeX",
+      "icon": "kubejs:reforging_matter_keystone",
+      "count": 1,
+      "mode": "detect",
+      "tag": "reforging:quests/alternatives/matter_keystone_0"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "kubejs:reforging_matter_trophy",
+      "count": 1,
+      "auto": "manual",
+      "team_reward": false,
+      "components": "{\"minecraft:item_name\": {\"text\": \"Matter Keystone Trophy\", \"color\": \"#D97BFF\", \"italic\": false}}"
+    }
+  ],
+  "deps": {
+    "any": [
+      "learn_rematter/14_lava_practice",
+      "learn_rematter/18_endgame_power",
+      "learn_rematter/19_endgame_reactors",
+      "learn_rematter/20_logistics_and_security"
+    ]
+  },
+  "hints": [
+    {
+      "text": "Check all three Matter Keystone recipes in EMI (Industrial Scale, Reactor Convergence, and Matter Reconstruction). Craft spare controllers so your working ReMatter plant stays online while you prepare the ReForging ApeX.",
+      "cost": 0
+    }
+  ],
+  "subtitle": "Forge the ReForging Matter Keystone, the ReMatter heart of the ReForging ApeX."
+}

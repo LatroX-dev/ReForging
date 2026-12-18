@@ -1,0 +1,95 @@
+{
+  "title": "A Garden for Chemtech",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Grow a renewable ingredient for your Chem Still.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Follow the diary to the Lab Bench and research the Crystal Cane strain. Each experiment asks for its own essence mixture and sample; watch heat and pressure before sealing it.",
+    "2. Use the researched Crucible recipe to turn sugar cane into Crystal Cane with crystal and water essence. Plant it, let pods form on its joints, then right-click to collect Crystal Pods.",
+    "3. Expand when the crop works: Steeped Soil, Chem Planters and an Essence Sprinkler support a Chemtech garden. Keep a supply of the brew or sap they consume. Shimmer Bulbs provide another route to raw shimmer.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "hextale:lab_bench",
+        "hextale:crystal_cane",
+        "hextale:crystal_pod"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "hextale:crystal_pod",
+  "x": 6.67,
+  "y": 3.62,
+  "size": 0.88,
+  "shape": "diamond",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "hextale:lab_bench",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "hextale:crystal_pod",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_hextale/q_3c693099a5937bb2"
+    ]
+  },
+  "aliases": [
+    "magic/q_hextale_chemtech_garden"
+  ],
+  "subtitle": "Grow a renewable ingredient for your Chem Still.",
+  "routes": {
+    "learn_hextale/q_3c693099a5937bb2": {
+      "points": [
+        {
+          "x": 9.21,
+          "y": 0.0,
+          "in": [
+            0.0,
+            -1.45
+          ],
+          "out": [
+            0.0,
+            1.45
+          ]
+        }
+      ]
+    }
+  }
+}

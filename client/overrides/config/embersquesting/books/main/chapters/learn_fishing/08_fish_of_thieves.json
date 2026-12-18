@@ -1,0 +1,48 @@
+{
+  "title": "Fish of Thieves Waters",
+  "description": [
+    "Sail across oceans, rivers, and stormy coasts to discover vibrant **Fish of Thieves** species—Splashtails, Pondies, Islehoppers, Stormfish, and tropical coastal treats!",
+    {
+      "type": "item",
+      "items": [
+        "fishofthieves:pineapple_crown",
+        "starcatcher:fisherman_hat_lime"
+      ],
+      "size": 20,
+      "align": "center"
+    }
+  ],
+  "icon": "fishofthieves:pineapple_crown",
+  "x": 3.1,
+  "y": 0.31,
+  "shape": "pentagon",
+  "size": 1.0,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "starcatcher:fisherman_hat_lime",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 3,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 40,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_fishing/05_aquarium_gallery"
+    ]
+  },
+  "subtitle": "Sail across oceans, rivers, and stormy coasts to discover vibrant **Fish."
+}

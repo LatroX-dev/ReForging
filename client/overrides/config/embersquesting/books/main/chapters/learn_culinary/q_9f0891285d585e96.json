@@ -1,0 +1,57 @@
+{
+  "title": "Keep the Quality You Earned",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Test a quality-bearing meal before moving the whole pantry.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Compare the quality star and nutrition tooltip on one representative meal.",
+    "2. Store and retrieve it through your chosen chest or network.",
+    "3. Confirm that the same grade returns. Use distinct storage/filtering for normal and valuable ingredients when your setup requires it.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Self-check: the tested meal kept its quality and tooltip data after storage and retrieval."
+  ],
+  "icon": "minecraft:diamond",
+  "x": 4.67,
+  "y": 1.0,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "the tested meal kept its quality and tooltip data after storage and retrieval."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_culinary/q_099ad6bff29e10bf"
+    ]
+  },
+  "subtitle": "Test a quality-bearing meal before moving the whole pantry."
+}

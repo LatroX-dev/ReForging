@@ -1,0 +1,97 @@
+{
+  "name": "Optional Quests",
+  "category": "patchouli:start",
+  "icon": "minecraft:book",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Open the journal with $(k:key.embersquesting.open) or its button in the upper-left inventory sidebar. The badge marks new quests or rewards ready to claim.$(br2)Choose a chapter and node for tasks and rewards. $(bold)Open Tutorial$() opens the related guide.$(br2)$(c:/reforgingquests welcome)$(bold)$(underline)[ Open Getting Started quests ]$(/c)$()$(br)$(c:/reforgingquests shop_explore)$(bold)$(underline)[ Open Shop ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Item milestones detect and keep your items. Tick manual tasks after completing their instructions, then claim your rewards.$(br2)Where routes branch, choose one complete path. Quests guide your projects; they do not lock normal crafting.$(br2)Need a nudge? Expand a quest's Hint row when one is available. These hints are free."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "recipes_in_journal",
+      "title": "Recipes in the Journal",
+      "text": "Hover an item in a quest to use EMI shortcuts: $(bold)R$() for recipes, $(bold)U$() for uses and $(bold)A$() to add a favorite with the pack defaults.$(br2)Your own bindings take priority. Find them in Controls or Keybind Atlas. Close the recipe view to return to your quest."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Select $(bold)Shop$() beside $(bold)Journal$(). Start with $(bold)Daily Deals$() (six rotating offers drawn daily from a curated pool of 24), or browse $(bold)Gear & Tools$(), $(bold)Food & Cuisine$(), $(bold)Travel & Treasures$(), $(bold)RPG & Combat$(), $(bold)Magic & Arcana$(), $(bold)Logistics & Building$(), and $(bold)Companions & Caches$().$(br2)Hover an offer for details and select it to check quantity, unlock status, cooldown, and RC price. Keep inventory space free before buying; overflow may drop nearby."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "visual_reward_token",
+      "title": "ReForging Coins and XP",
+      "text": "$(bold)RC = ReForging Coins.$() Claim milestone and supply-contract rewards to earn a personal Shop balance. Coins are not inventory items.$(br2)$(bold)XP$() is Minecraft experience for your experience bar.$(br2)Teams share Journal milestone progress, but each player claims and spends their own rewards. The Shop does not buy items back."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "visual_reward_utility",
+      "title": "Choose Your Reward",
+      "text": "This accessory grants a double jump when equipped. Find its offer in Travel & Treasures.",
+      "item": "artifacts:cloud_in_a_bottle"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "visual_arcadia_companion_cache",
+      "title": "LX Companion Cache",
+      "item": "arcadialootbox:lootbox_chest[minecraft:custom_data={LootboxID:\"reforging_companion\"}]",
+      "text": "Right-click this cache in the air to preview its companion rewards. Place it to open."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "reward_inbox",
+      "title": "Collect Your Rewards",
+      "text": "Open the reward inbox to find completed quests with unclaimed rewards. Use Claim all for eligible fixed rewards; select choice rewards individually."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "track_without_clutter",
+      "title": "Track One Project",
+      "text": "Open a quest and use $(bold)Pin$() to track it on your HUD, or $(bold)Unpin$() to remove it. Adjust the tracker in journal Settings. To share a quest in chat, right-click its node on the chapter map and choose $(bold)Share$().$(br2)Search with $(bold)is:available$() for next steps or $(bold)is:ready$() for rewards to claim. Add $(bold)@learn_ae2$(), for example, to search AE2 Storage."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "visual_quality_purchase",
+      "title": "Inspect What You Buy",
+      "item": "farmersdelight:chicken_sandwich[quality_food:quality={type:\"quality_food:diamond\",level:3}]",
+      "text": "Hover this Diamond Quality picnic meal to compare it with the Shop offer. The purchase dialog shows its quantity and price."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "visual_workshop_tool",
+      "title": "A Tool for Your Project",
+      "item": "buildinggadgets2:gadget_copy_paste",
+      "text": "The Copy-Paste Gadget needs energy and building materials. Find it and other building & logistics helpers in Logistics & Building."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "visual_personal_reward",
+      "title": "Something for Your Base",
+      "item": "minecraft:music_disc_creator",
+      "text": "Browse Companions & Caches for records, name tags, pet supplies and other items for your base."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "supply_contracts",
+      "title": "Bounties: Supply & Hunter Boards",
+      "text": "Open the dedicated $(bold)Bounties$() tab beside Journal and Shop for $(bold)Supply Board$() delivery contracts (four daily orders drawn from 24 contracts across Early, Mid, and Late tiers; $(bold)submitted items are consumed$()) and $(bold)Hunter's Board$() combat hunts (three daily hunts from 15 targets). Started orders carry over across daily resets.$(br2)$(c:/reforgingcontracts)$(bold)$(underline)[ Open Supply Board ]$(/c)$()$(br)$(c:/reforgingcontracts hunter)$(bold)$(underline)[ Open Hunter's Board ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "map_readability",
+      "title": "Read the Quest Map",
+      "text": "Hover a quest to read its subtitle before opening it. In journal Settings, $(bold)Quest subtitles$() controls which tooltips show this summary.$(br2)$(bold)Dim locked icons$() changes the map's appearance; it does not unlock quests. $(bold)Mob icons$() can show creatures instead of spawn eggs on kill quests. Leave it off if you prefer a lighter map."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "inventory_entry",
+      "title": "Your Journal Shortcut",
+      "text": "The Journal button sits in the upper-left inventory sidebar, beside the other sidebar controls. Switch between $(bold)Journal$(), $(bold)Shop$(), and $(bold)Bounties$() along the top tabs.$(br2)In journal Settings, Inventory button and Inventory button position let you choose another style, move it or hide it. Book default follows the pack layout. Your saved preferences take priority."
+    }
+  ]
+}

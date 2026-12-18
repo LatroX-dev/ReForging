@@ -1,0 +1,77 @@
+{
+  "title": "Alloy Shipment",
+  "icon": "resourceunified:steel_ingot",
+  "x": -5.38,
+  "y": -1.2,
+  "description": [
+    "Put a surplus of useful alloys to work.",
+    "Accept this order, then Submit its supplies. Submitted items are consumed. Claim your RC after completing every delivery.",
+    "Four offers each day. Started orders carry over.",
+    {
+      "type": "button",
+      "align": "center",
+      "buttons": [
+        {
+          "label": "Browse Rewards",
+          "icon": "minecraft:chest",
+          "click": {
+            "action": "open_chapter",
+            "value": "shop_gear"
+          }
+        }
+      ]
+    }
+  ],
+  "optional": true,
+  "story": false,
+  "visibility": "full",
+  "progression": "flexible",
+  "accept": true,
+  "abandon": true,
+  "repeat": {
+    "reset": "daily",
+    "time": "00:00",
+    "zone": "UTC"
+  },
+  "bounty": {
+    "weight": 1
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "tag": "reforging:interchangeable/ingots/steel",
+      "count": 16,
+      "mode": "consume"
+    },
+    {
+      "type": "item",
+      "tag": "reforging:interchangeable/ingots/bronze",
+      "count": 16,
+      "mode": "consume"
+    },
+    {
+      "type": "item",
+      "tag": "reforging:interchangeable/ingots/electrum",
+      "count": 8,
+      "mode": "consume"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "reputation",
+      "id": "supply_guild",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "size": 0.95,
+  "shape": "rsquare",
+  "subtitle": "Put a surplus of useful alloys to work."
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Roll by Weight",
+  "icon": "sushigocrafting:salmon_maki",
+  "x": 3.25,
+  "y": 1.07,
+  "description": [
+    "Select salmon maki on the roller, load the ingredients and set their weights. Left-click the roller to finish. Read the result tooltip, then change one weight in your next batch to see how it affects the roll."
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "sushigocrafting:salmon_maki",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_sushi/03_prep"
+    ]
+  },
+  "subtitle": "Select salmon maki on the roller, load the ingredients and set their weights.",
+  "shape": "heart"
+}

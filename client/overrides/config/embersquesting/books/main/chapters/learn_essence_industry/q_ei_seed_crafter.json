@@ -1,0 +1,57 @@
+{
+  "title": "Infuse in One Machine",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Move a familiar MA infusion recipe into a Seed Crafter.",
+    {
+      "type": "label",
+      "text": "Build and try",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Craft the Seed Crafter using an Infusion Altar and four Infusion Pedestals.",
+    "2. Supply the exact ingredients from one real MA infusion recipe. This machine replaces the altar arrangement, not its material costs.",
+    "3. Collect the result before queuing more work. For automation, use a matching AE2 processing pattern and leave space for returned items.",
+    {
+      "type": "recipe",
+      "recipe": "essenceindustry:seed_crafter",
+      "align": "center"
+    }
+  ],
+  "icon": "essenceindustry:seed_crafter",
+  "x": -2.38,
+  "y": -3.35,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "essenceindustry:seed_crafter",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_essence_industry/q_ei_seed_library"
+    ]
+  },
+  "subtitle": "Move a familiar MA infusion recipe into a Seed Crafter."
+}

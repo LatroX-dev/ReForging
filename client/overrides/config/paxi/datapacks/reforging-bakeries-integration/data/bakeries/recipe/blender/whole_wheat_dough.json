@@ -1,0 +1,16 @@
+{
+  "type": "bakeries:blender",
+  "ingredients": [
+    "#reforging:ingredients/whole_wheat_flour",
+    "#reforging:ingredients/whole_wheat_flour",
+    "#reforging:ingredients/whole_wheat_flour",
+    "#reforging:ingredients/whole_wheat_flour",
+    "bakeries:bottle_yeast",
+    "#c:salt",
+    "minecraft:water_bucket"
+  ],
+  "result": {
+    "count": 1,
+    "id": "bakeries:whole_wheat_dough"
+  }
+}

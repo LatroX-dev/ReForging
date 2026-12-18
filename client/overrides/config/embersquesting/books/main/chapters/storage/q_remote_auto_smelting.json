@@ -1,0 +1,38 @@
+{
+  "title": "Smelt While You Travel",
+  "description": [
+    "Combine a backpack Auto-Smelting Upgrade with ender pearls, diamonds and redstone. Fit it in your backpack and link a storage network. Choose where to draw fuel and where to send the ingots, then try smelting a piece of raw iron."
+  ],
+  "icon": "sophisticated_backpacks_digital_storages_expansion:remote_auto_smelting_upgrade",
+  "x": -2.58,
+  "y": 0.31,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "title": "Remote Auto-Smelting Upgrade",
+      "item": "sophisticated_backpacks_digital_storages_expansion:remote_auto_smelting_upgrade",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "storage/q_1bfdd3535dfaf32e"
+    ]
+  },
+  "subtitle": "Combine a backpack Auto-Smelting Upgrade with ender pearls, diamonds and redstone."
+}

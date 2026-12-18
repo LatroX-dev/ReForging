@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "livingthings"
+    }
+  ],
+  "type": "justenoughbreeding:breeding",
+  "mod": "livingthings",
+  "input_entity": "livingthings:giraffe",
+  "inputs": "#livingthings:giraffe_food",
+  "spawn_eggs": "livingthings:giraffe_spawn_egg"
+}

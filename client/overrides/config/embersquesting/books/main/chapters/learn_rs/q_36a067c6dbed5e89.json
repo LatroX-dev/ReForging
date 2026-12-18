@@ -1,0 +1,96 @@
+{
+  "title": "Machines Need a Return Route",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Make an external machine recipe finish from the network point of view.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Encode a processing pattern with exact input and output quantities.",
+    "2. Face the Autocrafter toward the correct machine input and return finished items with an Importer or another deliberate route.",
+    "3. Start with one batch; handle containers and secondary outputs explicitly.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "refinedstorage:importer"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "refinedstorage:importer",
+      "align": "center"
+    }
+  ],
+  "icon": "refinedstorage:importer",
+  "x": 11.22,
+  "y": 2.35,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "refinedstorage:importer",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 1,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_rs/q_bf8d5df32e175a4f",
+      "learn_rs/q_1d9f7e2f33df9242"
+    ]
+  },
+  "hints": [
+    {
+      "text": "The Autocrafter delivers ingredients, but the finished product still needs a return route. Check machine sides and the Importer, then request one batch with the exact output count shown in EMI.",
+      "cost": 0
+    }
+  ],
+  "subtitle": "Make an external machine recipe finish from the network point of view."
+}

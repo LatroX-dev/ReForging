@@ -1,0 +1,23 @@
+{
+  "title": "An Unfamiliar Path",
+  "description": [
+    "Choose a magical tradition and obtain its guide. Follow its research and rituals to begin.",
+    "On the Thaumaturge route, prepare for crimson ranger patrols. Their captain can open a portal when it spots you and drops a map to an eldritch obelisk. Patrols can appear in existing worlds too; finding untouched terrain is not required."
+  ],
+  "icon": "minecraft:amethyst_shard",
+  "x": -9.25,
+  "y": -1.82,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "I chose a magical project"
+    }
+  ],
+  "rewards": [],
+  "subtitle": "Choose a magical tradition and obtain its guide."
+}

@@ -1,0 +1,58 @@
+{
+  "title": "Oritech Processing Loop",
+  "description": [
+    "Self-check: request one small job and watch the ingredients reach the machine. Open the provider menu, enable Automatic Output Return with the button beside priority, and check that the finished items or fluids arrive in ME.",
+    "A machine finishing is only half the job: the crafting request must finish too. Check free storage and output routing if it stays waiting.",
+    "Creating a Heart of the Machine consumes extenders and the ME Dock. Interface and Pattern Provider addons, including extended variants, drop back with their stored items, patterns and upgrade cards. Collect the drops and check the new output route before reconnecting automation."
+  ],
+  "icon": "ae2:pattern_provider",
+  "x": 9.41,
+  "y": 4.9,
+  "size": 0.88,
+  "shape": "circle",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Self-check: one requested job returns its output and completes"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 15,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_ae2/ao_q_12ba18cf82a35d79"
+    ]
+  },
+  "aliases": [
+    "learn_applied_oritech/q_1957120e77296299"
+  ],
+  "subtitle": "Self-check: request one small job and watch the ingredients reach the machine.",
+  "routes": {
+    "learn_ae2/ao_q_12ba18cf82a35d79": {
+      "points": [
+        {
+          "x": 12.64,
+          "y": 0.0,
+          "in": [
+            0.0,
+            -1.45
+          ],
+          "out": [
+            0.0,
+            1.45
+          ]
+        }
+      ]
+    }
+  }
+}

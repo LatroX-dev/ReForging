@@ -1,0 +1,68 @@
+{
+  "title": "An Inscriber Route for RS",
+  "description": [
+    "RefinedEnergistics also provides AE2 Inscriber recipes for RS processors: a matching metal or gem, redstone and silicon become a finished processor.",
+    "Power the Inscriber and follow the RS processor recipe shown in EMI."
+  ],
+  "icon": "refinedstorage:basic_processor",
+  "x": 1.12,
+  "y": -3.35,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "title": "Any finished RS processor",
+      "icon": "refinedstorage:basic_processor",
+      "count": 1,
+      "mode": "detect",
+      "tag": "reforging:quests/alternatives/rfe_rs_inscriber_0"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 15,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_ae2/re_q_7d944e5938fa2dfd",
+      "learn_ae2/re_q_3dabcfc3030ae6d4"
+    ]
+  },
+  "routes": {
+    "learn_ae2/re_q_7d944e5938fa2dfd": {
+      "points": [
+        {
+          "x": -3.25,
+          "y": -1.04,
+          "in": [
+            -1.85,
+            0.0
+          ],
+          "out": [
+            1.85,
+            0.0
+          ]
+        }
+      ]
+    }
+  },
+  "aliases": [
+    "learn_refined_energistics/q_720289db4f442f2c"
+  ],
+  "subtitle": "RefinedEnergistics also provides AE2 Inscriber recipes for RS processors."
+}

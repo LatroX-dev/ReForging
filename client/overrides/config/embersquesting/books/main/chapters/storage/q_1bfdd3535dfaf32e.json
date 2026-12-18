@@ -1,0 +1,45 @@
+{
+  "title": "A Short Delivery Route",
+  "description": [
+    "Choose an item transport system. Connect two containers, set extraction and filters, and send a small batch before expanding."
+  ],
+  "icon": "pipez:item_pipe",
+  "x": -6.73,
+  "y": 1.04,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "title": "1x Item Transport Pipe (choose one)",
+      "icon": "pipez:item_pipe",
+      "count": 1,
+      "mode": "detect",
+      "tag": "reforging:quests/alternatives/first_transport_0"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 12,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "deps": {
+    "all": [
+      "storage/q_6992a3334219e179"
+    ]
+  },
+  "subtitle": "Choose an item transport system."
+}

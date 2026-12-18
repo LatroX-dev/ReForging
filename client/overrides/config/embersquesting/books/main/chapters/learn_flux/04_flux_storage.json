@@ -1,0 +1,49 @@
+{
+  "title": "Wireless Energy Buffers",
+  "description": [
+    "Add **Flux Storage** blocks directly onto your network to buffer massive energy spikes—scaling from Basic to Herculean and Gargantuan storage tiers.",
+    {
+      "type": "item",
+      "items": [
+        "fluxnetworks:basic_flux_storage",
+        "fluxnetworks:herculean_flux_storage",
+        "fluxnetworks:gargantuan_flux_storage"
+      ],
+      "size": 20,
+      "align": "center"
+    }
+  ],
+  "icon": "fluxnetworks:herculean_flux_storage",
+  "x": 3.25,
+  "y": -1.93,
+  "shape": "gear",
+  "size": 1.0,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "fluxnetworks:basic_flux_storage",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 4,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 50,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_flux/03_plug_and_point"
+    ]
+  },
+  "subtitle": "Add **Flux Storage** blocks directly onto your network to buffer massive."
+}

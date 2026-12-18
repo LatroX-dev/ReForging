@@ -1,0 +1,56 @@
+{
+  "title": "Advanced Solar Core",
+  "subtitle": "Craft an Advanced Solar Core to sustain continuous Nexus automation.",
+  "icon": "infinity_nexus_mod:advanced_solar_core",
+  "x": 7.0,
+  "y": -0.5,
+  "size": 1.25,
+  "shape": "star",
+  "deps": {
+    "all": [
+      "learn_infinity_nexus/04_compact_miner",
+      "learn_infinity_nexus/05_nexus_miner"
+    ]
+  },
+  "description": [
+    "Complete your Infinity Nexus setup with an Advanced Solar Core—clean passive energy to support miners and assembly lines nonstop.",
+    {
+      "type": "recipe",
+      "recipe": "infinity_nexus_mod:advanced_solar_core",
+      "align": "center"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "infinity_nexus_mod:advanced_solar_core",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 40,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 6,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "table",
+      "table": "tech_supply_cache",
+      "mode": "random",
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

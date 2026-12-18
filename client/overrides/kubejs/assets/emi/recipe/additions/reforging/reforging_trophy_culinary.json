@@ -1,0 +1,11 @@
+{
+  "type": "emi:info",
+  "stacks": [
+    "item:kubejs:reforging_culinary_trophy"
+  ],
+  "text": [
+    "emi.info.reforging.trophy_culinary.source",
+    "emi.info.reforging.trophy_culinary.location",
+    "emi.info.reforging.trophy_culinary.requirement"
+  ]
+}

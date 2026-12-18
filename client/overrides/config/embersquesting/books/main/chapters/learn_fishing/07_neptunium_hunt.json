@@ -1,0 +1,48 @@
+{
+  "title": "Neptunium Treasures",
+  "description": [
+    "Fish up Neptune's Bounty chests to recover Neptunium Ingots and craft the legendary Neptunium Fishing Rod—unmatched for deep-sea expeditions.",
+    {
+      "type": "item",
+      "items": [
+        "aquaculture:neptunium_fishing_rod",
+        "aquaculture:diamond_fillet_knife"
+      ],
+      "size": 20,
+      "align": "center"
+    }
+  ],
+  "icon": "aquaculture:neptunium_fishing_rod",
+  "x": -0.5,
+  "y": 1.85,
+  "shape": "pentagon",
+  "size": 1.0,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "aquaculture:neptunium_fishing_rod",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 6,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 75,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_fishing/06_aquaculture_gear"
+    ]
+  },
+  "subtitle": "Fish up Neptune's Bounty chests to recover Neptunium Ingots and craft."
+}

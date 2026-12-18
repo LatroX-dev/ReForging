@@ -1,0 +1,95 @@
+{
+  "title": "Create the Network First",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Use either storage route to create a dimensional network.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Choose the AE2-component or RS-component Generator recipe; you do not need both systems.",
+    "2. Craft the Generator and use it to create your network.",
+    "3. Find the network action in Controls or Keybind Atlas and open it. Retrieve the starting crystallizations to make your first devices.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Creating a network consumes the Generator. Terminals and adapters connect to that existing network.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "beyonddimensions:net_creater",
+        "beyonddimensions:net_terminal_item"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "beyonddimensions:net_terminal_item",
+      "align": "center"
+    }
+  ],
+  "icon": "beyonddimensions:net_creater",
+  "x": -6.73,
+  "y": -6.95,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "items": [
+        "beyonddimensions:net_creater",
+        "beyonddimensions:net_terminal_item"
+      ],
+      "count": 1,
+      "mode": "detect",
+      "title": "A Generator, or a terminal for your existing network"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 1,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "storage/q_1db0fcd5fae4c593"
+    ]
+  },
+  "subtitle": "Use either storage route to create a dimensional network."
+}

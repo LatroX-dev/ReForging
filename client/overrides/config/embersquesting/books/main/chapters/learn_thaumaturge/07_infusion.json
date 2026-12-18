@@ -1,0 +1,138 @@
+{
+  "title": "Assemble the Altar",
+  "icon": "thaumaturge:infusion_matrix",
+  "x": 3.25,
+  "y": 1.07,
+  "description": [
+    "Carry an infusion matrix, then step through the three layers. The projection shows the altar before activation, when the four pillars are still pairs of arcane stones.",
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "A A",
+          " P ",
+          "A A"
+        ],
+        [
+          "A A",
+          "   ",
+          "A A"
+        ],
+        [
+          "   ",
+          " I ",
+          "   "
+        ]
+      ],
+      "key": {
+        "A": "thaumaturge:stone_arcane",
+        "P": "thaumaturge:pedestal_arcane",
+        "I": "thaumaturge:infusion_matrix"
+      },
+      "slice": "upto",
+      "height": 158,
+      "yaw": -135,
+      "pitch": 28,
+      "interactive": true,
+      "controls": true,
+      "world_preview": true,
+      "materials": true,
+      "frame": true,
+      "timeline": {
+        "duration": 135,
+        "mode": "once",
+        "reveal": {
+          "layers": [
+            {
+              "y": 0,
+              "t": 0
+            },
+            {
+              "y": 1,
+              "t": 35
+            },
+            {
+              "y": 2,
+              "t": 70
+            }
+          ],
+          "length": 8
+        },
+        "captions": [
+          {
+            "t": 0,
+            "until": 35,
+            "text": "Center the pedestal between four corner stones."
+          },
+          {
+            "t": 35,
+            "until": 70,
+            "text": "Add a second arcane stone to each corner."
+          },
+          {
+            "t": 70,
+            "until": 135,
+            "text": "Set the matrix above the center, leaving space over the pedestal."
+          }
+        ]
+      }
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "thaumaturge:infusion_matrix",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "build",
+      "title": "Optional practice: assemble the unactivated altar",
+      "optional": true,
+      "layers": [
+        [
+          "A A",
+          " P ",
+          "A A"
+        ],
+        [
+          "A A",
+          "   ",
+          "A A"
+        ],
+        [
+          "   ",
+          " I ",
+          "   "
+        ]
+      ],
+      "key": {
+        "A": "thaumaturge:stone_arcane",
+        "P": "thaumaturge:pedestal_arcane",
+        "I": "thaumaturge:infusion_matrix"
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_thaumaturge/06_essentia"
+    ]
+  },
+  "subtitle": "Carry an infusion matrix, then step through the three layers.",
+  "shape": "octagon"
+}

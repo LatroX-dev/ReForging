@@ -1,0 +1,83 @@
+{
+  "title": "Stellar Materials",
+  "description": [
+    "Develop your Forbidden and Arcanus forge until it can provide Deorum Blocks, Dark Nether Stars and Stellarite Blocks. These quantities prepare its Arcane Keystone recipe. Follow the mod's own forge and resource progression.",
+    "Keep these endgame ingredients ready to craft the Keystone. Choose one complete recipe route in EMI.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "forbidden_arcanus:deorum_block",
+        "forbidden_arcanus:dark_nether_star",
+        "forbidden_arcanus:stellarite_block"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "forbidden_arcanus:deorum_block_from_deorum_ingot",
+      "align": "center"
+    }
+  ],
+  "icon": "forbidden_arcanus:deorum_block",
+  "x": -6.12,
+  "y": 1.07,
+  "size": 0.88,
+  "shape": "diamond",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 4,
+      "mode": "detect",
+      "item": "forbidden_arcanus:deorum_block"
+    },
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "forbidden_arcanus:dark_nether_star"
+    },
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "forbidden_arcanus:stellarite_block"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 20,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 2
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_forbidden/q_4d4e3ffe02d9a99b"
+    ]
+  },
+  "subtitle": "Develop your Forbidden and Arcanus forge until it can provide Deorum Blocks."
+}

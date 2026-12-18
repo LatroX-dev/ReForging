@@ -1,0 +1,64 @@
+{
+  "title": "Graphite & Reactor Alloys",
+  "subtitle": "Smelt Graphite Ingots and craft Reactor Casings for your first core.",
+  "icon": "colossal_reactors:graphite_ingot",
+  "x": -8.0,
+  "y": -0.5,
+  "size": 0.95,
+  "shape": "gear",
+  "description": [
+    "Colossal Reactors turns uranium, boron, and graphite into modular multiblock power plants with flexible cooling.",
+    {
+      "type": "callout",
+      "kind": "note",
+      "title": "Modular Power Alternative",
+      "text": "Colossal Reactors feeds seamlessly into Flux Networks, ReMatter Energy Cubes, Powah, or Mekanism cables—and counts as an official Power Keystone path in EMI."
+    },
+    {
+      "type": "item",
+      "items": [
+        "colossal_reactors:graphite_ingot",
+        "colossal_reactors:reactor_casing"
+      ],
+      "size": 22,
+      "align": "center"
+    },
+    {
+      "type": "recipe",
+      "recipe": "colossal_reactors:crafting/reactor_casing",
+      "align": "center"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "colossal_reactors:graphite_ingot",
+      "count": 8,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "colossal_reactors:reactor_casing",
+      "count": 8,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 15,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

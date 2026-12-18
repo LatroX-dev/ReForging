@@ -1,0 +1,63 @@
+{
+  "title": "Industrial Optics",
+  "icon": "productivebees:draconic_chunk",
+  "x": -5.38,
+  "y": 10.95,
+  "description": [
+    "The optics lab needs draconic material and finished optical circuits.",
+    "Accept the order, then use Submit to deliver the listed items. Submitted items are consumed.",
+    "Four offers each day. Started orders carry over."
+  ],
+  "optional": true,
+  "story": false,
+  "visibility": "full",
+  "progression": "flexible",
+  "accept": true,
+  "abandon": true,
+  "repeat": {
+    "reset": "daily",
+    "time": "00:00",
+    "zone": "UTC"
+  },
+  "bounty": {
+    "weight": 1,
+    "when": [
+      {
+        "type": "quest",
+        "quest": "learn_rematter/15_industrial_scale"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "productivebees:draconic_chunk",
+      "count": 2,
+      "mode": "consume"
+    },
+    {
+      "type": "item",
+      "item": "rematter:optical_circuit",
+      "count": 2,
+      "mode": "consume"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 6,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "reputation",
+      "id": "supply_guild",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "size": 0.95,
+  "shape": "rsquare",
+  "subtitle": "The optics lab needs draconic material and finished optical circuits."
+}

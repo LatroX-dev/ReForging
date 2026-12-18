@@ -1,0 +1,11 @@
+{
+  "type": "emi:info",
+  "stacks": [
+    "item:kubejs:reforging_arcane_trophy"
+  ],
+  "text": [
+    "emi.info.reforging.trophy_arcane.source",
+    "emi.info.reforging.trophy_arcane.location",
+    "emi.info.reforging.trophy_arcane.requirement"
+  ]
+}

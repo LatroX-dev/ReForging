@@ -1,0 +1,52 @@
+{
+  "title": "Compact Ore Miner",
+  "subtitle": "Deploy a Compact Miner for passive early-midgame ore generation.",
+  "icon": "infinity_nexus_miner:compact_miner",
+  "x": 3.25,
+  "y": -2.1,
+  "size": 0.95,
+  "shape": "gear",
+  "deps": {
+    "all": [
+      "learn_infinity_nexus/03_assembler_line"
+    ]
+  },
+  "description": [
+    "Before building a full multiblock Ore Miner, the Compact Miner generates ores from FE in a single footprint.",
+    {
+      "type": "item",
+      "items": [
+        "infinity_nexus_miner:compact_miner",
+        "infinity_nexus_core:linking_tool"
+      ],
+      "size": 22,
+      "align": "center"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "infinity_nexus_miner:compact_miner",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 20,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

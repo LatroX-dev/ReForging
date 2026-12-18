@@ -1,0 +1,62 @@
+{
+  "title": "Close the Steam Loop",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Run a turbine from reactor steam and return its water.",
+    {
+      "type": "label",
+      "text": "Build and try",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Build the Field Guide's starter turbine with its planner. Provide a steam Input Fluid Port, Energy Port and water Output Fluid Port.",
+    "2. Stop the reactor before switching to Steam mode. Supply its water inlet, extract Essence & Industry steam into the turbine, and return condensate.",
+    "3. Open the turbine valve and engage its coils. Check sustained FE, RPM and water return; larger coils do not create more steam. Full reactor steam storage vents excess steam, so match production to consumption.",
+    "Self-check: My reactor and turbine produced sustained FE with steam delivery and condensate return.",
+    {
+      "type": "recipe",
+      "recipe": "essenceindustry:turbine_controller",
+      "align": "center"
+    }
+  ],
+  "icon": "essenceindustry:turbine_controller",
+  "x": 1.38,
+  "y": 3.78,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "My reactor and turbine produced sustained FE with steam delivery and condensate return."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 8,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_essence_industry/q_ei_reactor"
+    ]
+  },
+  "subtitle": "Run a turbine from reactor steam and return its water."
+}

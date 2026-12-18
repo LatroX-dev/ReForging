@@ -1,0 +1,15 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "#reforging:ingredients/raw_asparagus",
+    "croptopia:cheese",
+    "#c:olive_oils",
+    "croptopia:pepper"
+  ],
+  "result": {
+    "id": "croptopia:cheesy_asparagus",
+    "count": 1
+  }
+}

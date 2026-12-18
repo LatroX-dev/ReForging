@@ -1,0 +1,74 @@
+{
+  "title": "Build a Heated Crucible",
+  "icon": "thaumaturge:crucible",
+  "x": -0.5,
+  "y": -2.08,
+  "description": [
+    "Carry the crucible to record it, then place it over a heat source and add water. The cutaway uses yellow nitor so the heat source stays visible.",
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "H"
+        ],
+        [
+          "C"
+        ]
+      ],
+      "key": {
+        "H": "thaumaturge:nitor_yellow",
+        "C": "thaumaturge:crucible"
+      },
+      "slice": "upto",
+      "height": 158,
+      "yaw": -135,
+      "pitch": 28,
+      "interactive": true,
+      "controls": true,
+      "world_preview": true,
+      "materials": true,
+      "frame": true,
+      "loop": false,
+      "steps": [
+        {
+          "ticks": 65,
+          "caption": "The yellow nitor sits directly below the crucible."
+        },
+        {
+          "ticks": 60,
+          "caption": "Fill the crucible with water and wait for it to boil."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "thaumaturge:crucible",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_thaumaturge/02_survey"
+    ]
+  },
+  "subtitle": "Carry the crucible to record it, then place it over a heat source and add water.",
+  "shape": "octagon"
+}

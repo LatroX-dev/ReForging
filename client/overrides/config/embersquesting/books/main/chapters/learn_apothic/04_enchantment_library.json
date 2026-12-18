@@ -1,0 +1,52 @@
+{
+  "title": "The Enchantment Library",
+  "subtitle": "Store hundreds of enchanted books in one searchable block and withdraw custom combos.",
+  "icon": "apothic_enchanting:library",
+  "x": -0.5,
+  "y": 1.3,
+  "size": 0.95,
+  "shape": "diamond",
+  "deps": {
+    "all": [
+      "learn_apothic/02_hell_and_sea"
+    ]
+  },
+  "description": [
+    "Feed unwanted enchanted books into the Enchantment Library to bank their points, then withdraw exact max-level books whenever you forge new gear.",
+    {
+      "type": "item",
+      "items": [
+        "apothic_enchanting:library",
+        "apothic_enchanting:ender_library"
+      ],
+      "size": 22,
+      "align": "center"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "apothic_enchanting:library",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 25,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 3,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:glass_bottle",
+    "#reforging:ingredients/raw_lime",
+    "#reforging:ingredients/raw_lemon",
+    "croptopia:food_press"
+  ],
+  "result": {
+    "id": "croptopia:limeade"
+  }
+}

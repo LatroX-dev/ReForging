@@ -1,0 +1,66 @@
+{
+  "title": "Store Quantities, Keep the Cell",
+  "description": [
+    "Use powered preparation to make the colored Matrix Crystals that fuel Crystal Generators. Place a Decomposer, Matter Drive and Material Synthesizer in a touching row, all owned by the same player. Insert a Cell into any Drive bay, supply FE, and optionally add an Enrichment Upgrade later for 1.5x raw/mineral/gem/debris ores and 2.5x metal ore blocks (+50% FE; chemical leaching stays exclusive to the Industrial Decomposer and does not stack).",
+    "The Cell stores actual substance quantities and stays in the Drive. Solids, liquids and gases share capacity. There is no individual inventory item for each element. Power both processors with a Crystal Generator (256 FE/t, or 2,048 FE/t Industrial) or any FE source in the pack.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "rematter:material_preparator",
+        "rematter:matter_drive",
+        "rematter:matter_cell_4m"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "rematter:matter_drive",
+  "x": -10.4,
+  "y": -0.24,
+  "size": 0.9,
+  "shape": "octagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "rematter:material_preparator"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "rematter:matter_drive"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "rematter:matter_cell_4m"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_rematter/01_matrix"
+    ]
+  },
+  "subtitle": "Use powered preparation to make the colored Matrix Crystals that fuel Crystal."
+}

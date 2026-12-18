@@ -1,0 +1,62 @@
+{
+  "title": "DrinkBeer Kegs & Craft Brews",
+  "subtitle": "Ferment craft brews in a Beer Barrel and taste your first mug.",
+  "icon": "drinkbeer:beer_barrel",
+  "x": -0.5,
+  "y": -0.5,
+  "size": 0.95,
+  "shape": "heart",
+  "deps": {
+    "all": [
+      "learn_culinary_brewing/02_farming_market",
+      "learn_culinary_brewing/03_fruitful_orchards"
+    ]
+  },
+  "description": [
+    "Fill a Beer Barrel with Empty Beer Mugs, water, and brew ingredients to craft specialty drinks with cozy tavern buffs—then mix custom flights at a Bartending Table.",
+    {
+      "type": "recipe",
+      "recipe": "drinkbeer:beer_barrel",
+      "align": "center"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "drinkbeer:beer_barrel",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "drinkbeer:empty_beer_mug",
+      "count": 4,
+      "mode": "detect"
+    },
+    {
+      "type": "eat",
+      "item": "drinkbeer:beer_mug",
+      "count": 1,
+      "optional": true,
+      "title": "Bonus: Drink a freshly brewed Beer Mug"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 20,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 3,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

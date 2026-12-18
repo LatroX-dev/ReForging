@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "agritechtwo:acacia_crate",
+    "agritechtwo:bamboo_crate",
+    "agritechtwo:birch_crate",
+    "agritechtwo:cherry_crate",
+    "agritechtwo:crimson_crate",
+    "agritechtwo:dark_oak_crate",
+    "agritechtwo:jungle_crate",
+    "agritechtwo:mangrove_crate",
+    "agritechtwo:oak_crate",
+    "agritechtwo:pale_oak_crate",
+    "agritechtwo:spruce_crate",
+    "agritechtwo:warped_crate"
+  ]
+}

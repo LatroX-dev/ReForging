@@ -1,0 +1,22 @@
+{
+  "name": "ReForging: Your Guide",
+  "landing_text": "Welcome, $(playername)! Get started with LatroX's Xtreme Tech ReForging: technology, good food, and a lively world. Choose a chapter below. The goals are ideas for your own adventure.",
+  "version": 1,
+  "subtitle": "LatroX's Xtreme Tech ReForging",
+  "use_resource_pack": false,
+  "show_progress": false,
+  "show_toasts": false,
+  "pause_game": false,
+  "text_overflow_mode": "resize",
+  "book_texture": "reforging:textures/gui/tutorial_book.png",
+  "model": "reforging:tutorial_book",
+  "creative_tab": "minecraft:tools_and_utilities",
+  "filler_texture": "reforging:textures/gui/tutorial_filler.png",
+  "text_color": "22302D",
+  "header_color": "293D32",
+  "nameplate_color": "EAF1D9",
+  "link_color": "426827",
+  "link_hover_color": "294B13",
+  "progress_bar_color": "91C846",
+  "progress_bar_background": "D7DFCF"
+}

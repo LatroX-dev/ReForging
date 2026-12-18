@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "alexsmobs"
+    }
+  ],
+  "type": "justenoughbreeding:breeding",
+  "mod": "alexsmobs",
+  "input_entity": "alexsmobs:triops",
+  "inputs": "#alexsmobs:triops_breedables",
+  "outputs": "alexsmobs:triops_eggs",
+  "spawn_eggs": "alexsmobs:spawn_egg_triops"
+}

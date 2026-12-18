@@ -1,0 +1,27 @@
+{
+  "name": "Renewable Resources",
+  "category": "patchouli:technik",
+  "icon": "minecraft:textures/item/gold_ingot.png",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Grow resources with Mystical Agriculture, Productive Bees, Productive Trees & Farming, or $(l:hostile_neural_networks)Hostile Neural Networks$(/l). Choose a route that fits your base and power.$(br2)For metal forms and machine inputs, see $(l:verarbeitung#material_forms)Metals and Materials$(/l).$(br2)$(c:/reforgingquests learn_agriculture)$(bold)$(underline)[ Open Mystical Agriculture quests ]$(/c)$()$(br)$(c:/reforgingquests learn_bees)$(bold)$(underline)[ Open Productive Bees quests ]$(/c)$()$(br)$(c:/reforgingquests learn_productive_flora)$(bold)$(underline)[ Open Productive Flora quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "matrix_life_routes",
+      "title": "Life: Bees or Crops",
+      "recipe": "reforging_milestones:life_bees",
+      "text": "Choose bees or Mystical Agriculture for the Life Keystone. Follow the required breeding, processing or essence chain.",
+      "recipe2": "reforging_milestones:life_agriculture"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "matrix_life_mixed",
+      "title": "Life: A Shared Project",
+      "recipe": "reforging_milestones:life_pollinated_essence",
+      "text": "This alternative uses both farms. Build a steady supply of the listed resources."
+    }
+  ]
+}

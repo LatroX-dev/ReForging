@@ -1,0 +1,39 @@
+{
+  "title": "A Place to Start",
+  "description": [
+    "Gather logs for tools, storage and your first base. Any wood type counts.",
+    "FTB Ultimine can help with gathering and building. Check its key binding and selection preview before acting. Shapeless mining can include matching normal and deepslate ores; on FramedBlocks, holding Ultimine also applies supported right-click block, hammer and wrench actions to matching frames."
+  ],
+  "icon": "minecraft:oak_log",
+  "x": -2.38,
+  "y": -0.5,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "title": "16x Logs (any wood)",
+      "icon": "minecraft:oak_log",
+      "count": 16,
+      "mode": "detect",
+      "tag": "minecraft:logs"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "deps": {
+    "all": [
+      "welcome/q_06d1aa8c6d085b97"
+    ]
+  },
+  "subtitle": "Gather logs for tools, storage and your first base."
+}

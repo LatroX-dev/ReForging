@@ -1,0 +1,38 @@
+{
+  "name": "Fishing & Starcatcher",
+  "category": "patchouli:leben",
+  "icon": "starcatcher:starcatcher_rod",
+  "sortnum": 18,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "anchor": "start",
+      "title": "Cast Into Living Waters",
+      "text": "$(bold)Starcatcher$(), $(bold)Aquaculture 2$(), and $(bold)Fish of Thieves$() turn every river, swamp, ocean, and cave pool into a rewarding adventure.$(br2)Craft a $(bold)Starcatcher Rod$() and read the $(bold)Starcatcher Guide$() to hit sweet-spot catches, customize hooks, bobbers, and bait, and track every regional species.$(br2)$(c:/reforgingquests learn_fishing)$(bold)$(underline)[ Open Fishing quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "rod_guide",
+      "title": "Rod & Field Guide",
+      "recipe": "starcatcher:starcatcher_rod",
+      "recipe2": "starcatcher:starcatcher_guide",
+      "text": "Upgrade to specialty rods and Azure Crystal gear while tracking catches in your Guide."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "tackle_aquarium",
+      "title": "Tackle & Aquariums",
+      "recipe": "starcatcher:tackle_box",
+      "recipe2": "starcatcher:aquarium",
+      "text": "Store hooks, bobbers, and bait in a Tackle Box and display prized catches in Aquariums."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "aquaculture_keystone",
+      "title": "Aquaculture & Expedition",
+      "recipe": "aquaculture:diamond_fishing_rod",
+      "recipe2": "reforging_milestones:expedition_maritime",
+      "text": "Hunt Neptunium treasures or complete the Maritime Frontier Expedition Keystone route."
+    }
+  ]
+}

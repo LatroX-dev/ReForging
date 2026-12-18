@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "1": "#c:crabs",
+    "2": "#c:water_bottles",
+    "3": "croptopia:cooking_pot"
+  },
+  "pattern": [
+    "1",
+    "2",
+    "3"
+  ],
+  "result": {
+    "id": "croptopia:steamed_crab"
+  }
+}

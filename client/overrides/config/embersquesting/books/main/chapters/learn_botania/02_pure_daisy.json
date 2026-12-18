@@ -1,0 +1,173 @@
+{
+  "title": "Pure Daisy, Livingwood & Livingrock",
+  "description": [
+    "Toss four White Petals and a seed into a water-filled Petal Apothecary to create a Pure Daisy.",
+    "Place wooden logs and stone around the Pure Daisy to transmute them into Livingwood Logs and Livingrock, the foundational building blocks of Botania.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "botania:pure_daisy",
+        "botania:livingwood_log",
+        "botania:livingrock"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "SSS",
+          "SDS",
+          "LLL"
+        ]
+      ],
+      "key": {
+        "D": "botania:pure_daisy",
+        "S": "minecraft:stone",
+        "L": "minecraft:oak_log",
+        "R": "botania:livingrock",
+        "W": "botania:livingwood_log"
+      },
+      "height": 150,
+      "yaw": -135,
+      "pitch": 35,
+      "slice": "off",
+      "materials": true,
+      "world_preview": true,
+      "frame": true,
+      "controls": true,
+      "steps": [
+        {
+          "ticks": 45,
+          "caption": "Surround the Pure Daisy with Stone and Logs (any 8 adjacent blocks)."
+        },
+        {
+          "ticks": 55,
+          "caption": "After ~60 seconds, Stone converts to Livingrock and Logs to Livingwood.",
+          "place": [
+            {
+              "pos": [
+                0,
+                0,
+                0
+              ],
+              "block": "botania:livingrock"
+            },
+            {
+              "pos": [
+                1,
+                0,
+                0
+              ],
+              "block": "botania:livingrock"
+            },
+            {
+              "pos": [
+                2,
+                0,
+                0
+              ],
+              "block": "botania:livingrock"
+            },
+            {
+              "pos": [
+                0,
+                0,
+                1
+              ],
+              "block": "botania:livingrock"
+            },
+            {
+              "pos": [
+                2,
+                0,
+                1
+              ],
+              "block": "botania:livingrock"
+            },
+            {
+              "pos": [
+                0,
+                0,
+                2
+              ],
+              "block": "botania:livingwood_log"
+            },
+            {
+              "pos": [
+                1,
+                0,
+                2
+              ],
+              "block": "botania:livingwood_log"
+            },
+            {
+              "pos": [
+                2,
+                0,
+                2
+              ],
+              "block": "botania:livingwood_log"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "icon": "botania:pure_daisy",
+  "x": -0.5,
+  "y": -3.5,
+  "size": 0.9,
+  "shape": "octagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "botania:pure_daisy"
+    },
+    {
+      "type": "item",
+      "count": 8,
+      "mode": "detect",
+      "item": "botania:livingrock"
+    },
+    {
+      "type": "item",
+      "count": 8,
+      "mode": "detect",
+      "item": "botania:livingwood_log"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_botania/01_lexicon_and_flowers"
+    ]
+  },
+  "subtitle": "Toss four White Petals and a seed into a water-filled Petal Apothecary."
+}

@@ -1,0 +1,86 @@
+ReForging recipe compatibility - third-party notices
+Updated 2026-11-22
+
+These notices apply only to the specifically identified recipe and model adaptations below.
+They do not relicense third-party mod JARs, artwork, other pack files, or worlds.
+Original mod JARs are not modified by this datapack.
+
+Bakeries - restored recipe data
+Authors: Renyigesai and 1-weibai-1.
+Source: https://github.com/Renyigesai/bakery
+Exact source revision: de4956eee7d3a4d892b3d141cbb926d15b0524e1
+Source recipe directory:
+https://github.com/Renyigesai/bakery/tree/de4956eee7d3a4d892b3d141cbb926d15b0524e1/src/main/resources/data/bakeries/recipe
+
+The following files under data/bakeries/recipe are adaptations of the same-named
+upstream recipes: brown_sugar_roll_dough.json, cooked_taro.json,
+cooked_taro_smoking.json, cooked_taro_campfire_cooking.json,
+dirty_choco_croissant.json, honey_butter_spread_country_bread.json, menu.json,
+and focaccia.json. The existing pastry.json compatibility recipe also derives
+from Bakeries and remains covered by the same resource license.
+Changes by ReForging (2026-11-01): converted the old item/tag Ingredient objects
+to the current string encoding. Original material counts, output counts,
+cooking durations, and experience values are preserved.
+These adaptations are distributed under Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0), matching
+the upstream resource license. See licenses/Bakeries-ASSETS-LICENSE.txt and
+https://creativecommons.org/licenses/by-nc-sa/4.0/ . Attribution does not imply
+endorsement by the original authors.
+
+Ecologics - independently authored cabinet compatibility recipes
+Original authors listed by the installed mod: SameButDifferent, Zero_DSRS_VX,
+Drigonis, Crispytwig, Irishjevil, Foquito Azul.
+Project: https://www.curseforge.com/minecraft/mc-mods/ecologics
+Original source: https://github.com/samedifferent/Ecologics
+Reference installation: Ecologics-NeoFab-26.1.2-2.5.7.jar.
+
+The four ReForging recipes for azalea, coconut, flowering azalea and walnut
+cabinets use the native cabinet material convention: six slabs and two
+trapdoors of the matching wood produce one cabinet. The compatibility JSON
+was independently authored with current item IDs, loaded-mod guards, and
+explicit output counts. No Ecologics artwork or resource file is redistributed.
+The original source distinguishes MIT-licensed code from reserved resource
+directories; see licenses/Ecologics-UPSTREAM-LICENSE.txt. These notices do not
+grant permission to redistribute the original assets.
+
+MrCrayfish's Furniture Mod: Refurbished - Pale Oak Hedge compatibility recipe
+Original author: MrCrayfish.
+Project: https://mrcrayfish.com/mods/furniture_refurbished
+Source: https://github.com/MrCrayfish/MrCrayfishFurnitureMod-Refurbished
+Reference installation: refurbished_furniture-neoforge-26.1.2-1.0.23.jar.
+
+The independently authored data/refurbished_furniture/recipe/constructing/
+pale_oak_hedge.json uses the public workbench_constructing serializer and the
+native hedge material convention: six matching leaves produce one hedge.
+No artwork is included. The original project supplies an MIT code license and
+reserves its assets; the original notices are retained in
+licenses/RefurbishedFurniture-MIT.txt and
+licenses/RefurbishedFurniture-ASSETS-LICENSE.txt.
+
+Advanced AE - Wireless Quantum Crafter Terminal recipe
+Author: Pedroksl.
+Source: https://github.com/pedroksl/AdvancedAE
+Reference installation: AdvancedAE-26.1.7.jar; intended recipe in
+net.pedroksl.advanced_ae.datagen.AAERecipeProvider.
+
+The data/advanced_ae/recipe/wireless_quantum_crafter_terminal.json recipe
+expresses the upstream W/T/C recipe whose builder was missing its save call.
+Changes by ReForging (2026-11-01): trimmed the empty leading pattern column,
+added an explicit output count and an Advanced AE loaded-mod guard; corrected
+the terminal ingredient to its registered quantum_crafter_terminal_part item ID.
+This adapted recipe is provided in its complete editable source form under
+LGPL-3.0, matching the original mod metadata. See
+licenses/AdvancedAE-LGPL-3.0.txt and licenses/GPL-3.0.txt.
+
+Ender IO - Basic Capacitor Bank crafting recipe
+Authors: Team Ender IO (CC0 1.0 Public Domain).
+Source: https://github.com/Team-EnderIO/EnderIO
+Reference installation: enderio-9.0.7-alpha.jar.
+
+Ender IO 9.0.7-alpha registers enderio:basic_capacitor_bank and references it in
+data/enderio/recipe/advanced_capacitor_bank_upgrade.json, while MachineRecipeProvider
+omits saving a recipe for CapacitorTier.BASIC. The independently authored
+data/enderio/recipe/basic_capacitor_bank.json and matching unlock advancement
+restore the standard Basic Capacitor Bank recipe (four iron ingots, four basic
+capacitors, one redstone block -> one basic capacitor bank), guarded by
+neoforge:registered on enderio:basic_capacitor_bank.

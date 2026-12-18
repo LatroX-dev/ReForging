@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "alexsmobs"
+    }
+  ],
+  "type": "justenoughbreeding:taming",
+  "mod": "alexsmobs",
+  "input_entity": "alexscaves:flutter",
+  "inputs": "#minecraft:flowers",
+  "spawn_eggs": "alexsmobs:spawn_egg_flutter"
+}

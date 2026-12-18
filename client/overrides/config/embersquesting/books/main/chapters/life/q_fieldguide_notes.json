@@ -1,0 +1,35 @@
+{
+  "title": "Field Notes",
+  "description": [
+    "Scan one creature or plant, then open Field Guide and read its entry. The book records what you have discovered."
+  ],
+  "icon": "fieldguide:field_guide",
+  "x": -2.5,
+  "y": 0.59,
+  "size": 0.88,
+  "shape": "circle",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "I scanned a creature or plant and read its Field Guide entry."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "life/q_fieldguide_spyglass"
+    ]
+  },
+  "subtitle": "Scan one creature or plant, then open Field Guide and read its entry."
+}

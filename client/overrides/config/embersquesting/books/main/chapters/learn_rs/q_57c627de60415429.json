@@ -1,0 +1,124 @@
+{
+  "title": "A Powered Home for the Disk",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Make the first disk part of a working storage network.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Power the Controller and connect a Disk Drive and Grid.",
+    "2. Insert the disk, then store and retrieve a counted stack.",
+    "3. When a device is dark, inspect power and connectivity before crafting a larger disk.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "refinedstorage:controller",
+        "refinedstorage:disk_drive"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "refinedstorage:controller",
+      "align": "center"
+    },
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "CDG"
+        ]
+      ],
+      "key": {
+        "C": "refinedstorage:controller",
+        "D": "refinedstorage:disk_drive",
+        "G": "refinedstorage:grid"
+      },
+      "height": 145,
+      "yaw": -135,
+      "pitch": 25,
+      "interactive": true,
+      "controls": true,
+      "world_preview": true,
+      "materials": true,
+      "frame": true,
+      "slice": "upto",
+      "steps": [
+        {
+          "ticks": 60,
+          "caption": "Connect a powered Controller directly to your Disk Drive and Grid."
+        }
+      ]
+    }
+  ],
+  "icon": "refinedstorage:controller",
+  "x": -8.88,
+  "y": -2.02,
+  "size": 0.88,
+  "shape": "octagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "refinedstorage:controller",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "refinedstorage:disk_drive",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 1,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_rs/q_4a9c07155e7c0eee"
+    ]
+  },
+  "subtitle": "Make the first disk part of a working storage network."
+}

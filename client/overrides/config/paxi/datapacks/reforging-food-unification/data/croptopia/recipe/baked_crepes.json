@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "1": "minecraft:egg",
+    "2": "#c:flour",
+    "3": "#c:milks",
+    "5": "#reforging:ingredients/raw_spinach",
+    "6": "#c:cheeses",
+    "7": "croptopia:frying_pan"
+  },
+  "pattern": [
+    "121",
+    "356",
+    " 7 "
+  ],
+  "result": {
+    "id": "croptopia:baked_crepes"
+  }
+}

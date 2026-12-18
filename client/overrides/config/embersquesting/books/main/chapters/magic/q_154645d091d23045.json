@@ -1,0 +1,57 @@
+{
+  "title": "A Crucible of Ideas",
+  "description": [
+    "Make a Thaumaturge Crucible. Read the unlocked research before adding materials, and prepare a safe work area for your experiments.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "thaumaturge:crucible"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "thaumaturge:crucible",
+  "x": -2.25,
+  "y": -2.58,
+  "size": 0.88,
+  "shape": "diamond",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "thaumaturge:crucible"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 15,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 2
+    }
+  ],
+  "deps": {
+    "all": [
+      "magic/q_4b9f4164a2431719"
+    ]
+  },
+  "subtitle": "Make a Thaumaturge Crucible."
+}

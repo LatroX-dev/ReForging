@@ -1,0 +1,46 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    "croptopia:corn"
+  ],
+  "result": [
+    {
+      "item": {
+        "id": "croptopia:corn_seed",
+        "count": 1
+      },
+      "chance": 1.0
+    },
+    {
+      "item": {
+        "id": "croptopia:corn_seed",
+        "count": 1
+      },
+      "chance": 0.5
+    },
+    {
+      "item": {
+        "id": "croptopia:corn_husk",
+        "count": 1
+      },
+      "chance": 0.25
+    },
+    {
+      "item": {
+        "id": "croptopia:flour",
+        "count": 1
+      },
+      "chance": 0.1
+    }
+  ],
+  "tool": {
+    "neoforge:ingredient_type": "neoforge:compound",
+    "children": [
+      {
+        "neoforge:ingredient_type": "farmersdelight:item_ability",
+        "action": "knife_dig"
+      },
+      "#croptopiadelight:tools/knives"
+    ]
+  }
+}

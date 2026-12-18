@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "alexsmobs"
+    }
+  ],
+  "type": "justenoughbreeding:breeding",
+  "mod": "alexsmobs",
+  "input_entity": "alexsmobs:warped_toad",
+  "inputs": "#alexsmobs:warped_toad_breedables",
+  "spawn_eggs": "alexsmobs:spawn_egg_warped_toad",
+  "tamed": true
+}

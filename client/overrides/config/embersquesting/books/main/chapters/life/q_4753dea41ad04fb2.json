@@ -1,0 +1,30 @@
+{
+  "title": "Room to Live",
+  "description": [
+    "Build a suitable enclosure for animals you have actually found. Learn their food and behavior, keep breeding stock safe, and leave space for movement. Unfamiliar wildlife may need very different care."
+  ],
+  "icon": "minecraft:lead",
+  "x": -6.5,
+  "y": -3.97,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "I built and supplied a suitable animal enclosure"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 8,
+      "levels": 0
+    }
+  ],
+  "subtitle": "Build a suitable enclosure for animals you have actually found."
+}

@@ -1,0 +1,3 @@
+# Pack default for new Nautec SERVER configs (despite the common filename).
+# The guide is already inside the once-per-player Eccentric Tome.
+spawnBookInInventory = false

@@ -1,0 +1,52 @@
+{
+  "title": "Advance Beyond Foliots",
+  "description": [
+    "Progress through the Dictionary to the unbound Afrit ritual. Its ingredients include Iesnium, netherrack, flint and steel, and gunpowder; the ritual also specifies a sacrifice and the bound Afrit activation book.",
+    "An unbound Afrit is hostile. Prepare a contained fighting area away from villagers, animals and your base, then obtain its essence. The essence supports the chalk and summoning progression toward stronger spirits.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "occultism:afrit_essence"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "occultism:afrit_essence",
+  "x": 1.38,
+  "y": -0.5,
+  "size": 0.88,
+  "shape": "diamond",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "occultism:afrit_essence"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_occultism/q_923ce4089bf85093"
+    ]
+  },
+  "subtitle": "Progress through the Dictionary to the unbound Afrit ritual."
+}

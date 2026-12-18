@@ -1,0 +1,325 @@
+{
+  "title": "Beyond the ApeX",
+  "icon": "minecraft:painting",
+  "order": 2,
+  "scope": "team",
+  "visibility": "visible",
+  "group": "",
+  "world_reveal": false,
+  "defaults": {
+    "progression": "flexible",
+    "hide_lock_icon": true,
+    "lines_in": "always",
+    "lines_out": "always"
+  },
+  "links": [
+    {
+      "quest": "core/q_058f6babfe0847f3",
+      "x": -4.25,
+      "y": -0.5
+    }
+  ],
+  "decorations": [
+    {
+      "x": -7.25,
+      "y": -9.95,
+      "width": 14.5,
+      "height": 2.2,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "image",
+        "texture": "reforging:textures/gui/chapter_header_gold.png",
+        "width": 512,
+        "height": 96,
+        "align": "center",
+        "opacity": 1.0
+      }
+    },
+    {
+      "x": -6.55,
+      "y": -9.57,
+      "width": 13.1,
+      "height": 0.72,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§lBEYOND THE APEX",
+        "align": "center",
+        "scale": 1.04,
+        "shadow": false,
+        "color": "#FFE27A"
+      }
+    },
+    {
+      "x": -6.55,
+      "y": -8.74,
+      "width": 13.1,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Follow the connected milestones left to right · Hover or click any node for details",
+        "align": "center",
+        "scale": 0.72,
+        "shadow": false,
+        "color": "#B9C8CF"
+      }
+    },
+    {
+      "x": -5.71,
+      "y": 1.25,
+      "width": 2.55,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "The ReForging ApeX",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#8FD8E8"
+      }
+    },
+    {
+      "x": -1.42,
+      "y": -6.83,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Your Next Chapter",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -1.42,
+      "y": -1.53,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Living Reserve",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -1.42,
+      "y": 0.59,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Living Reserve",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -0.74,
+      "y": 3.44,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Grand Banquet",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -1.42,
+      "y": 6.29,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§b[3D] §rFactory Campus",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 2.17,
+      "y": 0.59,
+      "width": 3.15,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Maintain What You Built",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -10.77,
+      "y": 7.63,
+      "width": 21.54,
+      "height": 0.3,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "divider",
+        "style": "line",
+        "color": "#3A5563"
+      }
+    },
+    {
+      "x": -10.37,
+      "y": 8.27,
+      "width": 4.5,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "core"
+      },
+      "tooltip": [
+        "Open ReForging ApeX"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "ReForging ApeX",
+            "icon": "kubejs:reforging_apex",
+            "click": {
+              "action": "open_chapter",
+              "value": "core"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": -5.09,
+      "y": 8.27,
+      "width": 4.9,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "shop_daily"
+      },
+      "tooltip": [
+        "Open Daily Deals Shop"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Daily Deals Shop",
+            "icon": "minecraft:clock",
+            "click": {
+              "action": "open_chapter",
+              "value": "shop_daily"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": 0.59,
+      "y": 8.27,
+      "width": 4.5,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "supply_board"
+      },
+      "tooltip": [
+        "Open Supply Board"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Supply Board",
+            "icon": "embersquesting:bounty_board",
+            "click": {
+              "action": "open_chapter",
+              "value": "supply_board"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": 5.87,
+      "y": 8.27,
+      "width": 4.5,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "hunter_board"
+      },
+      "tooltip": [
+        "Open Hunter's Board"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Hunter's Board",
+            "icon": "kubejs:reforging_combat_keystone",
+            "click": {
+              "action": "open_chapter",
+              "value": "hunter_board"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "world": "reforging:reforging_apex",
+  "celebration": {
+    "count": 5,
+    "colors": [
+      "#FFE27A",
+      "#91C846",
+      "#6FA6FF"
+    ],
+    "shape": "large_ball",
+    "trail": true,
+    "twinkle": true
+  }
+}

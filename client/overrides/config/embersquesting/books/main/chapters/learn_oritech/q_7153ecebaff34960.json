@@ -1,0 +1,52 @@
+{
+  "title": "Manufacture Electronics",
+  "description": [
+    "The Assembler combines plastic plates, carbon fibre, electrum ingots and redstone into a Processing Unit. Set up each input as a separate supply so a missing material is easy to find.",
+    "Processing Units lead into Flux Gates and advanced computers. Make a small reusable electronics line now; the later Atomic Forge chain builds on these components.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "oritech:processing_unit"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "oritech:processing_unit",
+  "x": 5.12,
+  "y": -3.65,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "oritech:processing_unit"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_oritech/q_290e9029e9f7602d"
+    ]
+  },
+  "subtitle": "The Assembler combines plastic plates."
+}

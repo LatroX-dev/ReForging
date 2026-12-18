@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "wildcreatures:cooked_duck_egg",
+      "required": false
+    },
+    {
+      "id": "hybrid_birds:cooked_egg",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:boiled_emu_egg",
+      "required": false
+    }
+  ]
+}

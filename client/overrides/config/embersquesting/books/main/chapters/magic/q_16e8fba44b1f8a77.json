@@ -1,0 +1,57 @@
+{
+  "title": "The Infusion Chamber",
+  "description": [
+    "Craft an Infusion Matrix and use the Thaumonomicon to plan its structure, pedestals and supplies.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "thaumaturge:infusion_matrix"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "thaumaturge:infusion_matrix",
+  "x": 1.25,
+  "y": -3.13,
+  "size": 0.88,
+  "shape": "diamond",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "thaumaturge:infusion_matrix"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 25,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 2
+    }
+  ],
+  "deps": {
+    "all": [
+      "magic/q_154645d091d23045"
+    ]
+  },
+  "subtitle": "Craft an Infusion Matrix and use the Thaumonomicon to plan its structure."
+}

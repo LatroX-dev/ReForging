@@ -1,0 +1,11 @@
+{
+  "name": "Thịt bò hầm",
+  "icon": "croptopia:beef_stew",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:beef_stew"
+    }
+  ]
+}

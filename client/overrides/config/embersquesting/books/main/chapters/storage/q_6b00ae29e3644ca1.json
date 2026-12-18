@@ -1,0 +1,94 @@
+{
+  "title": "Two Networks, One Base",
+  "description": [
+    "Prepare two AE2 256k Cell Components and Engineering Processors, plus two Refined Storage 64k Storage Parts and Autocrafters.",
+    "The incoming lines connect the relevant learning paths. They are guidance: these material tasks remain available if you obtain the ingredients before completing those lessons.",
+    "Use this recipe if your base produces both AE2 and Refined Storage parts. The networks can stay separate.",
+    "Keep these endgame ingredients ready to craft the Keystone. Choose one complete recipe route in EMI.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "ae2:cell_component_256k",
+        "refinedstorage:64k_storage_part",
+        "ae2:engineering_processor",
+        "refinedstorage:autocrafter"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "ae2:network/cells/item_storage_components_cell_256k_part",
+      "align": "center"
+    }
+  ],
+  "icon": "ae2:cell_component_256k",
+  "x": -6.73,
+  "y": -3.09,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "progression": "free",
+  "tasks": [
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "ae2:cell_component_256k"
+    },
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "refinedstorage:64k_storage_part"
+    },
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "ae2:engineering_processor"
+    },
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "refinedstorage:autocrafter"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 20,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 2
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_ae2/q_365ab1b858987961",
+      "learn_rs/q_47a9a5c52f748516"
+    ]
+  },
+  "subtitle": "Prepare two AE2 256k Cell Components and Engineering Processors."
+}

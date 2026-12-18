@@ -1,0 +1,15 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "#croptopiadelight:nuts",
+    "#croptopiadelight:nuts",
+    "croptopia:flour",
+    "minecraft:sugar"
+  ],
+  "result": {
+    "id": "croptopia:nutty_cookie",
+    "count": 4
+  }
+}

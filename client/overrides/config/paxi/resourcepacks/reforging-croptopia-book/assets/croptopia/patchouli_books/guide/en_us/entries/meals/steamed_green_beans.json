@@ -1,0 +1,11 @@
+{
+  "name": "Steamed Green Beans",
+  "icon": "croptopia:steamed_green_beans",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:steamed_green_beans"
+    }
+  ]
+}

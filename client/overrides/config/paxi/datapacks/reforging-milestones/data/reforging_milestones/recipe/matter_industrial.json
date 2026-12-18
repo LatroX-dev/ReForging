@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABA",
+    "CSC",
+    "DBD"
+  ],
+  "key": {
+    "A": "rematter:decomposer_reactor_controller",
+    "B": "rematter:primal_crystal",
+    "C": "rematter:optical_circuit",
+    "D": "rematter:synthesizer_reactor_controller",
+    "S": "rematter:transmutation_reactor_controller"
+  },
+  "result": {
+    "id": "kubejs:reforging_matter_keystone",
+    "count": 1
+  }
+}

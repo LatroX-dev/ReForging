@@ -1,0 +1,11 @@
+{
+  "name": "당밀 타르트",
+  "icon": "croptopia:treacle_tart",
+  "category": "croptopia:desserts",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:treacle_tart"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "A Balanced Diet",
+  "category": "patchouli:leben",
+  "icon": "minecraft:textures/item/apple.png",
+  "sortnum": 13,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Dynamic Nutrition tracks the nutrients in your meals. A balanced diet grants beneficial effects.$(br2)Food tooltips show each dish's nutritional profile. Hold a food to preview its effect on your nutrient bars before eating."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "read_finished_food",
+      "title": "Read the Finished Dish",
+      "text": "Open nutrition with $(k:key.dynamicnutrition.open_screen). Use the food finder to compare dishes for a nutrient you need; hover a food to inspect its tooltip.$(br2)Hover Well Nourished beside your inventory to see the active benefits. Plan complementary dishes and grow the ingredients they share."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "meal_planning",
+      "title": "Build a Useful Menu",
+      "text": "This pack rewards nutrient balance without low-nutrient debuffs or a repeat-food nutrition penalty. High strength and haste tiers also scale ranged and spell combat.$(br2)Quality, food variety and nutrient balance offer different benefits. See $(l:kueche)the kitchen$(/l) and $(l:qualitaet)food quality$(/l). A varied menu helps you cover the nutrients your usual meal lacks."
+    }
+  ]
+}

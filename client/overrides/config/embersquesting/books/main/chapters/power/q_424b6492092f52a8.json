@@ -1,0 +1,40 @@
+{
+  "title": "Your First Spark",
+  "description": [
+    "Choose one generator from these starting options. Check its fuel and connections in EMI, then place it where you can expand. Only the generator item is detected here."
+  ],
+  "icon": "mekanismgenerators:heat_generator",
+  "x": -8.1,
+  "y": -0.93,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "title": "1x Starting Generator (choose one)",
+      "icon": "mekanismgenerators:heat_generator",
+      "count": 1,
+      "mode": "detect",
+      "tag": "reforging:quests/alternatives/first_generator_0"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 12,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "subtitle": "Choose one generator from these starting options."
+}

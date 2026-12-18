@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "animalgarden_northerncardinal"
+    }
+  ],
+  "type": "justenoughbreeding:taming",
+  "mod": "animalgarden_northerncardinal",
+  "input_entity": "animalgarden_northerncardinal:northerncardinal",
+  "inputs": "#animalgarden_northerncardinal:tame_food_items",
+  "spawn_eggs": "animalgarden_northerncardinal:mob_spawn_egg"
+}

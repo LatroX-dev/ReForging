@@ -1,0 +1,8 @@
+#Industrial turbine steam throughput and steam-storage multiplier. Energy per mB stays unchanged. Higher generation requires proportionally more steam. 1 restores the previous throughput.
+# Default: 1
+# Range: 1 ~ 1000
+turbineThroughputMultiplier = 1
+#Turbine power multiplier, applied to both actual generation and its maximum reading. Does not increase the steam rate. 1 restores the previous energy per mB.
+# Default: 100
+# Range: 1 ~ 1000
+turbineGenerationMultiplier = 100

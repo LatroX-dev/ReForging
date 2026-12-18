@@ -1,0 +1,8 @@
+{
+	"health": 8.0,
+	"movementSpeed": 0.25,
+	"temptRange": 10.0,
+	"maxSpawnedInChunk": 5,
+	"talkInterval": 200,
+	"spawnBiomes": []
+}

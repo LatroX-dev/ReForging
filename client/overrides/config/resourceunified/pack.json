@@ -1,0 +1,60 @@
+{
+  "defaults": {
+    "ignored_prototype_components": [
+      "minecraft:rarity"
+    ]
+  },
+  "profile_id": "reforging",
+  "protected_mods": [
+    "mysticalagriculture",
+    "mysticalagradditions"
+  ],
+  "recipe_adapters": [
+    {
+      "item_result_paths": [
+        "outputs[]"
+      ],
+      "recipe_type": "productivebees:centrifuge"
+    },
+    {
+      "ingredient_paths": [
+        "ingredients[]"
+      ],
+      "item_result_paths": [
+        "output"
+      ],
+      "recipe_type": "infinity_nexus_mod:assembler"
+    },
+    {
+      "item_result_paths": [
+        "result"
+      ],
+      "recipe_type": "growable_ores_extension:cane_converter"
+    }
+  ],
+  "require_client_config_match": false,
+  "schema_version": 1,
+  "selections": [
+    {
+      "material": "steel",
+      "form": "ingot",
+      "supplier_preference": [
+        "resourceunified"
+      ],
+      "exclude_items": [
+        "oritech:biosteel_ingot"
+      ]
+    },
+    {
+      "material": "silver",
+      "form": "ingot",
+      "supplier_preference": [
+        "resourceunified"
+      ],
+      "ignored_prototype_components": [
+        "minecraft:provides_trim_material",
+        "minecraft:rarity"
+      ]
+    }
+  ]
+}

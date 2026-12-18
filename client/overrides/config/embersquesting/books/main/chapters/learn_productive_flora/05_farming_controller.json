@@ -1,0 +1,53 @@
+{
+  "title": "Productive Farming Multiblock",
+  "description": [
+    "Discover **Productive Farming**! Build a **Farm Controller** paired with a **Farm Hatch** to manage specialty crops, gourmet tomatoes, grapes, teas, berries, and truffles at scale.",
+    {
+      "type": "item",
+      "items": [
+        "productivefarming:farm_controller",
+        "productivefarming:farm_hatch"
+      ],
+      "size": 20,
+      "align": "center"
+    }
+  ],
+  "icon": "productivefarming:farm_controller",
+  "x": -4.1,
+  "y": 0.72,
+  "shape": "heart",
+  "size": 1.0,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "productivefarming:farm_controller",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "productivefarming:farm_hatch",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 4,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 45,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_productive_flora/01_tree_guide"
+    ]
+  },
+  "subtitle": "Discover **Productive Farming**!"
+}

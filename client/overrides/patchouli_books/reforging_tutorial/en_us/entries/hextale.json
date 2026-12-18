@@ -1,0 +1,222 @@
+{
+  "name": "Hextale Lab",
+  "category": "patchouli:welt",
+  "icon": "hextale:researchers_diary",
+  "sortnum": 39,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "anchor": "start",
+      "title": "Follow the Evidence",
+      "text": "Research essences, rituals and magical machinery in Hextale. Use the Researcher's Diary for discoveries and research requirements, from crystal cutting to a chemtech garden and HexTale's dedicated $(bold)Arcane Keystone$() route.$(br2)$(c:/reforgingquests learn_hextale)$(bold)$(underline)[ Open HexTale quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "diary",
+      "title": "Your Own Diary",
+      "recipe": "hextale:researchers_diary",
+      "text": "Craft and open your diary to record discoveries. Type over its map to search visible steps; Enter finds the next match and Escape clears it.$(br2)Click an item picture to follow its making step. The back arrow returns to where you came from."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "workbench",
+      "title": "Wake the Workbench",
+      "item": "hextale:hex_workbench",
+      "text": "Find unstable hextech in struck geodes or use lightning with amethyst. Throw an orb to obtain dust, then use the dust on a crafting table.$(br2)An orb in the socket supplies charge. Follow the diary for its exact setup and recipes; perform lightning experiments away from buildings and animals."
+    },
+    {
+      "type": "patchouli:smelting",
+      "anchor": "materials",
+      "title": "Zinc and Brass",
+      "recipe": "hextale:zinc_ingot_from_smelting_sphalerite_ore",
+      "text": "Smelt sphalerite into zinc. The Awakened Furnace combines three copper ingots and one zinc into four brass ingots; matching metals from other mods also work."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "essences",
+      "title": "Distil and Keep",
+      "item": "hextale:alembic",
+      "text": "Study ingredients in the diary before distilling them. Give the Alembic water and heat below, then collect its essences in an Essence Jar.$(br2)Label jars and connect Brass Pipes. Unstudied ingredients can produce murk. A Separator helps isolate useful essences; the diary explains the process."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "research",
+      "title": "Research First",
+      "item": "hextale:research_table",
+      "text": "Put your signed diary, paper and the required materials into the Research Table. Solve the drawing puzzle and prepare its inks.$(br2)EMI shows recipes and structures so you can plan ahead. Seeing a recipe does not unlock it: complete its research before crafting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "altar",
+      "title": "Prepare the Altar",
+      "item": "hextale:hextech_altar",
+      "text": "Research the Ritual Altar after learning about inks, magic stone and Stabilizing Chalk. Arrange Pedestals and essence jars as the diary shows.$(br2)Sneak-use the Altar with an empty hand to start or stop. Prepare the whole recipe before beginning; make a Cutting Disc for crystal cutting."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "cutting",
+      "title": "Cut the First Crystal",
+      "item": "hextale:hex_lapidary",
+      "text": "After building your ritual circle, research the Lapidary and make a Cutting Disc through infusion.$(br2)Cut unstable hextech with short, controlled strokes and watch the heat. Obtain a Hextech Crystal before planning workbench runes and advanced machines. Further diary branches remain open after these lessons."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "automation",
+      "title": "Connect with Care",
+      "item": "hextale:brass_pipe",
+      "text": "Move essences with Brass Pipes and labelled jars. Pure essence also works with suitable fluid pipes; mixtures need Hextale equipment.$(br2)Use a bucket to move 1,000 mB of one pure essence between a Big Essence Jar and compatible tanks. Essence buckets do not pour into the world."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "thinning",
+      "title": "Respect the Thinning",
+      "text": "Essence work can thin the surrounding land, causing haze, Void Mites and breaches. Breaches can release hostile creatures.$(br2)In this pack, blight does not replace terrain blocks or plants. The Thinning and its creatures remain dangerous: set up a dedicated work area and learn how to heal the land."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "rune_circle",
+      "title": "Write Runes Separately",
+      "item": "hextale:rune_circle",
+      "text": "Use a Rune Circle to write runes onto tools and devices. Place the item in its center and Rune Steles around it, then supply the required essences.$(br2)Choose a rune's star level on its stele. Higher tool tiers allow more runes. The Ritual Altar and Hexcore make items; the Rune Circle writes runes."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "arsenal",
+      "title": "Build Your Arsenal",
+      "item": "hextale:hexcore",
+      "text": "Continue the diary toward Refined, Radiant and Riftforged tools, Bulwark armor and the Strike Gauntlet.$(br2)Upgrade the Ritual Altar into a Hexcore for advanced rituals. Its recipe now uses a Rune Stele in place of a Crystal Battery. Prepare every pedestal ingredient and keep the work area clear."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "chemtech",
+      "title": "Begin Chemtech",
+      "item": "hextale:lab_bench",
+      "text": "Continue the diary to the Lab Bench. Drip pure essences into its flask, control the heat and pressure, then seal the requested result with its sample to make Research Notes.$(br2)This opens the chemtech branches for brews, gardens, transmutation and fuel-powered equipment."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "chem_garden",
+      "title": "Grow Your Reagents",
+      "item": "hextale:chem_planter",
+      "text": "Soak farmland with Growth Tonic, raw shimmer or sap to make Steeped Soil. A Chem Planter grows its plant on doses from its tank, day or night.$(br2)A Sap Tap collects from a living tree. An Essence Sprinkler waters nearby farmland and refills soaked beds and planters with brew or piped sap."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "crystal_pods",
+      "title": "Feed the Chem Still",
+      "item": "hextale:crystal_pod",
+      "text": "Research Crystal Cane and make it from sugar cane in a Crucible with crystal and water essence. Grow it and right-click to pick its Crystal Pods.$(br2)The Chem Still uses one pod per cycle; Steam Runes may yield an extra vial. Supply pods by hand or hopper from the top or sides, raw shimmer, and a lit Chem Burner below."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "transmutation",
+      "title": "Change and Refine",
+      "item": "hextale:shimmer_bulb",
+      "text": "Research transmutation at the Lab Bench. The Crucible changes related materials in either direction; each recipe needs its own essences. Browse both directions in EMI before preparing the bath.$(br2)Grow Shimmer Bulbs for raw shimmer, or Ember Wheat for Ember Oil. Use their Crucible recipes to turn your garden harvest into fuel."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "chem_vat",
+      "title": "Temper Chem-Steel",
+      "item": "hextale:chem_vat",
+      "text": "Build the Chem Vat over a Chem Burner and seal it with acid, following the diary's structure. Keep acid and refined shimmer in its bath and fuel vials in its fire.$(br2)It tempers two iron ingots and one netherite scrap into a Chem-Steel Ingot. Check EMI for bath costs and collect the finished metal from the valve."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "chem_equipment",
+      "title": "Keep Your Tank Filled",
+      "item": "hextale:chem_tank",
+      "text": "Chem-steel tools and armor use fuel from a worn Chem Tank instead of durability and do not take runes. An empty tank leaves them weak.$(br2)Carry one fuel at a time and compare its effect in the gear tooltip. The Chem-Steel Tank Chestplate combines armor and fuel storage; a placed tank can refill the tank you wear."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "workbench_runes",
+      "title": "Charge Your Base",
+      "text": "Inscribe up to three runes on an Awakened Workbench at the altar. Hoard stores more charge, Chain Lightning shares it with nearby benches, Thrift sometimes gives extra charge from Unstable Hextech or Synthetic Crystals, and Sunlight Cell charges in daylight under open sky or glass.$(br2)A comparator reads stored charge. Breaking the bench preserves its runes and charge.",
+      "item": "hextale:hex_workbench"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "old_batteries",
+      "title": "Existing Batteries",
+      "text": "Crystal Batteries are retired from crafting. Existing batteries still work; the Awakened Workbench now provides the charge-storage and sharing upgrades.$(br2)Breaking an old battery returns its runes as Rune Scrolls and its charge as Unstable Hextech. Use a Rune Stele for the Hexcore recipe.",
+      "item": "hextale:crystal_battery"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "carboy",
+      "title": "A Shared Brew Supply",
+      "text": "Research the Chem Carboy at the Lab Bench. Each two-block flask stores one brew, up to 256 doses. Fill it with vials, pipes or a neighboring Crucible.$(br2)Nearby burners, stills, vats, braziers and placed tanks draw from it within five blocks. Burners choose weaker fuel first and do not automatically burn refined shimmer.",
+      "item": "hextale:chem_carboy"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "chem_jets",
+      "title": "Fuel Your Flight",
+      "text": "Research Chem Jets and combine a Chem Tank with Jet Nozzles at the Awakened Workbench. The upgrade keeps its fuel.$(br2)Hold Jump in the air to climb. The hover key holds height; Jump rises and Sneak descends. Landing ends hover. Check Controls for your current bindings and keep enough fuel for the trip.",
+      "item": "hextale:chem_jet_tank"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "herdkeeper",
+      "title": "Keep the Herd Alive",
+      "text": "Research a Herdkeeper at the Lab Bench. Supply Life Essence in nearby jars and put an output container beside the trough.$(br2)It gathers produce from grown passive animals without killing them. Each animal rests before it can produce again. More animals and suitable runes expand the farm; drops depend on the species.",
+      "item": "hextale:herdkeeper"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "hex_vault",
+      "title": "Build a Vault Gate",
+      "text": "Research the Hex Vault after the Hexcore and Rift Gate, then make it on the Hexcore. Follow the diary or EMI structure: a 7 by 5 stone platform, two White Gold Pillars and White Gold Inlay under the door.$(br2)Place the vault between the pillars and awaken the gate with Hextech Dust. A broken gate permits withdrawals only.",
+      "item": "hextale:hex_vault"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "vault_network",
+      "title": "Use Your Vault",
+      "text": "Items share a capacity measured by essence weight. Storage Cubes extend it; filled containers cannot go inside. Pipes and hoppers can use the vault itself.$(br2)Sneak-use Unstable Hextech on the vault to obtain a Rift Link Crystal, then use it on a terminal. Remote withdrawals need Rift Essence nearby or slow down. The terminal is not a pipe endpoint.",
+      "item": "hextale:hex_terminal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "unmaking",
+      "title": "Take Materials Apart",
+      "text": "Research Unmaking after Transmutation at the Lab Bench. Its Crucible recipes recover materials such as string from wool, sand from glass and clay from bricks.$(br2)Each conversion needs its own essence mixture. Browse the exact output and cost in EMI; this is not a universal machine-disassembly system.",
+      "item": "hextale:crucible"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "shimmer_mutations",
+      "title": "Temporary Animal Gifts",
+      "text": "Research Shimmer Mutation and fill a Shimmer Injector with refined shimmer. One dose changes a supported adult animal you have tamed.$(br2)The gift lasts five in-game days unless refreshed. Sneak-use the injector to see the time left. A mutation does not end under a rider, and applying a dose adds some Thinning.",
+      "item": "hextale:shimmer_injector"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "void_crystals",
+      "title": "Grow Void Crystals",
+      "text": "Look for Budding Void Crystal past the Threshold in the Void. New formations appear in newly generated terrain.$(br2)Leave space for buds to grow into full clusters, then harvest the clusters. Keep the budding block intact: it cannot be moved and drops nothing. Fortune improves crystal drops; Silk Touch keeps the cluster.",
+      "item": "hextale:budding_void_crystal"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "prosector",
+      "title": "Call the Prosector",
+      "text": "Follow the Void discoveries in the diary, research a Seer's Eye and craft it through infusion. Using the eye on the ground spends it and summons the Prosector there; it cannot be summoned on Peaceful.$(br2)Choose an open fighting area and prepare several damage types. The boss stays near the summoning spot.",
+      "item": "hextale:seers_eye"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "prosector_fight",
+      "title": "Break Its Specimens",
+      "text": "The Prosector studies the damage you deal and creates floating Specimens. A living Specimen makes its damage type less effective and helps the boss recover health.$(br2)Break the jars to expose it again. Read the ground markings before each attack and adapt through its phases. Leaving the area lets it rest at its last milestone; returning resumes the fight."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "arcane_keystone_hextale",
+      "title": "Arcane Keystone: HexTale",
+      "recipe": "reforging_milestones:arcane_hextale",
+      "text": "Combine a Hextech Altar, Hex Vaults, Radiant Alloy, Charged Hexsteel, and Riftmetal to forge the Arcane Keystone directly through HexTale."
+    }
+  ]
+}

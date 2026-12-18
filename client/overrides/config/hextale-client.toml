@@ -1,0 +1,7 @@
+#Whether the camera flies to a breach of the Void that tears open nearby and shows it opening.
+breachCinematic = true
+#Whether the researcher's diary shows the devices still being worked out (WIP steps).
+showWipSteps = false
+#Which rune signs are drawn when a rune works: ALL, NOT_MINE (not on your own tools and clothes) or NONE.
+#Allowed Values: ALL, NOT_MINE, NONE
+runeSigns = "ALL"

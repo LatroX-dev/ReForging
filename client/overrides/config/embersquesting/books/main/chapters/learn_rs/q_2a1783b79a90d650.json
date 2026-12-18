@@ -1,0 +1,70 @@
+{
+  "title": "Write Clear Patterns",
+  "description": [
+    "Upgrade a Grid into a Pattern Grid and prepare blank patterns. Encode a small crafting recipe, then place the pattern in an Autocrafter connected to your network.",
+    "For an external machine choose a processing pattern and specify the exact input and output amounts. The network plans from those numbers; it cannot infer what a machine produced differently.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "refinedstorage:pattern_grid",
+        "refinedstorage:pattern"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "refinedstorage:pattern_grid",
+      "align": "center"
+    }
+  ],
+  "icon": "refinedstorage:pattern_grid",
+  "x": 1.17,
+  "y": -0.7,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "refinedstorage:pattern_grid"
+    },
+    {
+      "type": "item",
+      "count": 4,
+      "mode": "detect",
+      "item": "refinedstorage:pattern"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_rs/q_641b2a6475b05210"
+    ]
+  },
+  "subtitle": "Upgrade a Grid into a Pattern Grid and prepare blank patterns."
+}

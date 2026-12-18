@@ -1,0 +1,65 @@
+{
+  "title": "Gather Harvests in a Silo",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Give several ATE planters a shared collection point.",
+    {
+      "type": "label",
+      "text": "Build and test",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Place and power a Silo close enough to the ATE Basic or Advanced Planters it should serve.",
+    "2. Check its output inventory after a harvest before increasing its range.",
+    "3. A Silo collects from ATE Planters. Use a Crate to collect from AT2 Raised Beds.",
+    {
+      "type": "item",
+      "items": [
+        "agritechevolved:silo"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "recipe",
+      "recipe": "agritechevolved:silo",
+      "align": "center"
+    }
+  ],
+  "icon": "agritechevolved:silo",
+  "x": -2.25,
+  "y": 3.08,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "agritechevolved:silo",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 8,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_agritech_evolved/q_ate_first_growth"
+    ]
+  },
+  "subtitle": "Give several ATE planters a shared collection point."
+}

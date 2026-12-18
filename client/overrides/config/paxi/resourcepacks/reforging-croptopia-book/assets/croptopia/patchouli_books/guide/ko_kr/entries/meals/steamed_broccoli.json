@@ -1,0 +1,11 @@
+{
+  "name": "찐 브로콜리",
+  "icon": "croptopia:steamed_broccoli",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:steamed_broccoli"
+    }
+  ]
+}

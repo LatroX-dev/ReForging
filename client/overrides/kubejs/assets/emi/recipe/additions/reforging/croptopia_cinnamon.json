@@ -1,0 +1,5 @@
+{
+  "type": "emi:info",
+  "stacks": ["item:croptopia:cinnamon"],
+  "text": ["emi.info.reforging.croptopia_cinnamon.process"]
+}

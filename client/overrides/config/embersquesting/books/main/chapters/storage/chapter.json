@@ -1,0 +1,566 @@
+{
+  "title": "Automation & Storage",
+  "icon": "kubejs:reforging_automation_keystone",
+  "order": 2,
+  "scope": "team",
+  "visibility": "visible",
+  "group": "matrix_routes",
+  "world_reveal": false,
+  "defaults": {
+    "progression": "flexible",
+    "hide_lock_icon": true,
+    "lines_in": "always",
+    "lines_out": "always"
+  },
+  "links": [
+    {
+      "quest": "learn_ae2/q_365ab1b858987961",
+      "x": -10.88,
+      "y": -2.0
+    },
+    {
+      "quest": "learn_rematter/15_industrial_scale",
+      "x": 5.73,
+      "y": 2.77
+    },
+    {
+      "quest": "learn_rs/q_47a9a5c52f748516",
+      "x": -10.88,
+      "y": -4.35
+    },
+    {
+      "quest": "learn_hnn/06_data_center",
+      "x": 5.73,
+      "y": 0.59
+    },
+    {
+      "quest": "learn_drawers/07_network_bridge",
+      "x": 5.73,
+      "y": -3.77
+    }
+  ],
+  "decorations": [
+    {
+      "x": -13.0,
+      "y": -11.42,
+      "width": 26.0,
+      "height": 2.2,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "image",
+        "texture": "reforging:textures/gui/chapter_header_cyan.png",
+        "width": 512,
+        "height": 96,
+        "align": "center",
+        "opacity": 1.0
+      }
+    },
+    {
+      "x": -12.3,
+      "y": -11.04,
+      "width": 24.6,
+      "height": 0.72,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§lAUTOMATION & STORAGE",
+        "align": "center",
+        "scale": 1.04,
+        "shadow": false,
+        "color": "#45C7D8"
+      }
+    },
+    {
+      "x": -12.3,
+      "y": -10.22,
+      "width": 24.6,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Follow the connected milestones left to right · Hover or click any node for details",
+        "align": "center",
+        "scale": 0.72,
+        "shadow": false,
+        "color": "#B9C8CF"
+      }
+    },
+    {
+      "x": 4.81,
+      "y": -7.05,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "A Deliberate Transfer",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -11.93,
+      "y": -6.27,
+      "width": 3.1,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§l▶ A Patient Experiment",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#C8F088"
+      }
+    },
+    {
+      "x": 0.87,
+      "y": -6.12,
+      "width": 2.42,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Connect AE2 or RS",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -7.78,
+      "y": -5.87,
+      "width": 3.1,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Create the Network First",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -3.5,
+      "y": -4.99,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Your Dimensional Network",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 4.68,
+      "y": -4.87,
+      "width": 3.1,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Decide Who Holds the Keys",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -11.8,
+      "y": -3.26,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "RS Autocrafting",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#8FD8E8"
+      }
+    },
+    {
+      "x": 4.68,
+      "y": -2.68,
+      "width": 3.1,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Everything Has a Place",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#8FD8E8"
+      }
+    },
+    {
+      "x": -7.65,
+      "y": -2.01,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Two Networks, One Base",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -11.81,
+      "y": -0.91,
+      "width": 2.85,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "A Patient Experiment",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#8FD8E8"
+      }
+    },
+    {
+      "x": 4.81,
+      "y": -0.51,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Test the Stack",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 8.89,
+      "y": 0.09,
+      "width": 2.98,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§l★ Automation Keystone",
+        "align": "center",
+        "scale": 0.74,
+        "shadow": false,
+        "color": "#91C846"
+      }
+    },
+    {
+      "x": -11.93,
+      "y": 1.43,
+      "width": 3.1,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§l▶ Everything Has a Place",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#C8F088"
+      }
+    },
+    {
+      "x": 4.81,
+      "y": 1.68,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Neural Data Center",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#8FD8E8"
+      }
+    },
+    {
+      "x": -7.65,
+      "y": 2.12,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "A Short Delivery Route",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 4.81,
+      "y": 3.86,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "ReMatter Synthesis",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#8FD8E8"
+      }
+    },
+    {
+      "x": 0.93,
+      "y": 4.29,
+      "width": 2.3,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Control the Flow",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 5.02,
+      "y": 6.03,
+      "width": 2.42,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Read, Decide, Act",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 5.15,
+      "y": 8.21,
+      "width": 2.17,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Made on Request",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -13.0,
+      "y": 9.6,
+      "width": 26.0,
+      "height": 0.3,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "divider",
+        "style": "line",
+        "color": "#3A5563"
+      }
+    },
+    {
+      "x": -7.4,
+      "y": 10.25,
+      "width": 4.5,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "core"
+      },
+      "tooltip": [
+        "Open ReForging ApeX"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "ReForging ApeX",
+            "icon": "kubejs:reforging_apex",
+            "click": {
+              "action": "open_chapter",
+              "value": "core"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": -2.35,
+      "y": 10.25,
+      "width": 4.5,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "learn_ae2"
+      },
+      "tooltip": [
+        "Open AE2 & Addons"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "AE2 & Addons",
+            "icon": "ae2:controller",
+            "click": {
+              "action": "open_chapter",
+              "value": "learn_ae2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": 2.7,
+      "y": 10.25,
+      "width": 4.69,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "learn_rs"
+      },
+      "tooltip": [
+        "Open Refined Storage"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Refined Storage",
+            "icon": "refinedstorage:controller",
+            "click": {
+              "action": "open_chapter",
+              "value": "learn_rs"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": -5.03,
+      "y": 11.73,
+      "width": 4.5,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "learn_drawers"
+      },
+      "tooltip": [
+        "Open Drawers & Bulk"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Drawers & Bulk",
+            "icon": "functionalstorage:storage_controller",
+            "click": {
+              "action": "open_chapter",
+              "value": "learn_drawers"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": 0.02,
+      "y": 11.73,
+      "width": 5.0,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "learn_hnn"
+      },
+      "tooltip": [
+        "Open Hostile Neural Net"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Hostile Neural Net",
+            "icon": "hostilenetworks:sim_chamber",
+            "click": {
+              "action": "open_chapter",
+              "value": "learn_hnn"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "world": "reforging:reforging_lab",
+  "celebration": {
+    "count": 4,
+    "colors": [
+      "#45C7D8",
+      "#91C846",
+      "#FFFFFF"
+    ],
+    "shape": "large_ball",
+    "trail": true,
+    "twinkle": true
+  }
+}

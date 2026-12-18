@@ -1,0 +1,70 @@
+{
+  "title": "Choose Your Rewards",
+  "description": [
+    "Selected item milestones award ReForging Coins (RC) to your personal balance. Open the Shop tab beside Journal and browse its six categories (Travel & Treasures, Tools & Food, RPG & Combat, Magic & Arcana, Logistics & Building, and Companions & Caches). Hover the real item to inspect it, then open its purchase dialog. XP rewards are ordinary Minecraft experience; they are separate from RC.",
+    "Your team shares quest progress. Each player claims rewards once and spends their own ReForging Coins (RC) in the Shop.",
+    "Make room before buying; overflow may drop at your feet. Purchases spend the displayed price immediately. The shop does not buy items back. Save for the rewards that suit your next project.",
+    "For extra RC, visit the two daily boards in the Shop: Supply Board (four daily supply orders; submitted items are consumed) and Hunter's Board (three daily combat hunts with RC and supply bonuses).",
+    {
+      "type": "button",
+      "buttons": [
+        {
+          "label": "Open Supply Board",
+          "icon": "embersquesting:bounty_board",
+          "click": {
+            "action": "run_command",
+            "value": "reforgingcontracts",
+            "permission": 0
+          }
+        },
+        {
+          "label": "Open Hunter's Board",
+          "icon": "minecraft:iron_sword",
+          "click": {
+            "action": "run_command",
+            "value": "reforgingcontracts hunter",
+            "permission": 0
+          }
+        }
+      ],
+      "align": "center"
+    },
+    {
+      "type": "callout",
+      "kind": "tip",
+      "title": "Guild Reputation & In-World Quest Blocks",
+      "text": "Completing daily Supply Board and Hunter's Board contracts raises your Guild Reputation rank alongside earning ReForging Coins. You can also craft a Bounty Board, Quest Screen, or Quest Port to bring quests directly into your base!"
+    },
+    {
+      "type": "item",
+      "items": [
+        "embersquesting:bounty_board",
+        "embersquesting:quest_screen",
+        "embersquesting:quest_port"
+      ],
+      "size": 22,
+      "align": "center"
+    }
+  ],
+  "icon": "minecraft:emerald",
+  "x": -2.38,
+  "y": 2.35,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "I understand the Shop, RC and XP"
+    }
+  ],
+  "rewards": [],
+  "deps": {
+    "all": [
+      "welcome/q_06d1aa8c6d085b97"
+    ]
+  },
+  "subtitle": "Selected item milestones award ReForging Coins (RC) to your personal balance."
+}

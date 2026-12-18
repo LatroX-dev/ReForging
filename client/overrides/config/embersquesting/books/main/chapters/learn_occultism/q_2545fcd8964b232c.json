@@ -1,0 +1,83 @@
+{
+  "title": "Marid Mastery",
+  "description": [
+    "Continue through the Dictionary of Spirits to Marid Essence and Iesnium. Together with Spirit Attuned Gems, the listed quantities prepare the Occultism Arcane Keystone recipe. Research and rituals still follow Occultism's normal progression.",
+    "Keep these endgame ingredients ready to craft the Keystone. Choose one complete recipe route in EMI.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "occultism:marid_essence",
+        "occultism:iesnium_block",
+        "occultism:spirit_attuned_gem"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "occultism:crafting/iesnium_block",
+      "align": "center"
+    }
+  ],
+  "icon": "occultism:marid_essence",
+  "x": 1.38,
+  "y": 2.65,
+  "size": 0.88,
+  "shape": "diamond",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 4,
+      "mode": "detect",
+      "item": "occultism:marid_essence"
+    },
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "occultism:iesnium_block"
+    },
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "occultism:spirit_attuned_gem"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 20,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 2
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_occultism/q_5fc09ede41751794"
+    ]
+  },
+  "subtitle": "Continue through the Dictionary of Spirits to Marid Essence and Iesnium."
+}

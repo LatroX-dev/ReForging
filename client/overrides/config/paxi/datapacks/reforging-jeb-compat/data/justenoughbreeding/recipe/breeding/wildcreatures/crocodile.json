@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "wildcreatures"
+    }
+  ],
+  "type": "justenoughbreeding:breeding",
+  "mod": "wildcreatures",
+  "input_entity": "wildcreatures:crocodile",
+  "inputs": "#minecraft:meat",
+  "spawn_eggs": "wildcreatures:crocodile_spawn_egg"
+}

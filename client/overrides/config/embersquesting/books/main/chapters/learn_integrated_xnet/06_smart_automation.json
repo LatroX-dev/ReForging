@@ -1,0 +1,61 @@
+{
+  "title": "Wireless Logic Network",
+  "subtitle": "Deploy a Wireless XNet Router & Antenna Base for clean cross-base logistics.",
+  "icon": "xnet:wireless_router",
+  "x": 7.0,
+  "y": -0.5,
+  "size": 1.25,
+  "shape": "star",
+  "deps": {
+    "all": [
+      "learn_integrated_xnet/05_xnet_routing"
+    ]
+  },
+  "description": [
+    "Combine XNet's Wireless Router with an Antenna Base to link remote farms, miners, and reactors without laying trenches of cable.",
+    {
+      "type": "recipe",
+      "recipe": "xnet:wireless_router",
+      "align": "center"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "xnet:wireless_router",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "xnet:antenna_base",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 35,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "table",
+      "table": "tech_supply_cache",
+      "mode": "random",
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

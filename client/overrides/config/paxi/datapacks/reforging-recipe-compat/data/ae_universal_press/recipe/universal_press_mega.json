@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ingots/sky_steel"
+      }
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cde",
+    "afa"
+  ],
+  "key": {
+    "a": "#c:ingots/sky_steel",
+    "b": "ae2:calculation_processor_press",
+    "c": "ae2:engineering_processor_press",
+    "d": "#c:slimeballs",
+    "e": "ae2:logic_processor_press",
+    "f": "ae2:silicon_press"
+  },
+  "result": {
+    "id": "ae_universal_press:universal_inscriber_press",
+    "count": 1
+  }
+}

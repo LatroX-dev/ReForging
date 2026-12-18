@@ -1,0 +1,112 @@
+{
+  "title": "Manasteel & the Runic Altar",
+  "description": [
+    "Drop Iron Ingots into a filled Mana Pool to infuse them into Manasteel, then craft a Runic Altar to forge elemental and sin runes.",
+    "Aim a Mana Spreader into the Runic Altar, place the recipe ingredients on top, wait until the mana charge completes, drop Livingrock on the altar, and right-click with your Wand of the Forest.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "botania:manasteel_ingot",
+        "botania:runic_altar"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "Key recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "botania:runic_altar",
+      "align": "center"
+    },
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "P S A"
+        ]
+      ],
+      "key": {
+        "P": "botania:mana_pool",
+        "S": "botania:mana_spreader",
+        "A": "botania:runic_altar"
+      },
+      "height": 145,
+      "yaw": -145,
+      "pitch": 28,
+      "slice": "off",
+      "materials": true,
+      "world_preview": true,
+      "frame": true,
+      "controls": true,
+      "steps": [
+        {
+          "ticks": 45,
+          "caption": "Place a Mana Spreader next to your Mana Pool."
+        },
+        {
+          "ticks": 55,
+          "caption": "Bind the Spreader with the Wand of the Forest to aim directly into the Runic Altar.",
+          "camera": {
+            "yaw": -105,
+            "pitch": 24,
+            "ticks": 25
+          }
+        }
+      ]
+    }
+  ],
+  "icon": "botania:runic_altar",
+  "x": 3.25,
+  "y": 1.08,
+  "size": 0.9,
+  "shape": "octagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 4,
+      "mode": "detect",
+      "item": "botania:manasteel_ingot"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "botania:runic_altar"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 15,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_botania/03_mana_generation"
+    ]
+  },
+  "subtitle": "Drop Iron Ingots into a filled Mana Pool to infuse them into Manasteel."
+}

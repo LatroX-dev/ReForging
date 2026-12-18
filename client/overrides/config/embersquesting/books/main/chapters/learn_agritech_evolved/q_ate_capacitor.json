@@ -1,0 +1,78 @@
+{
+  "title": "Buffer the Farm",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Separate stored energy from the rate at which machines consume it.",
+    {
+      "type": "label",
+      "text": "Build and test",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Place a Tier 1 Capacitor between generation and the farm, or connect it to your existing compatible network.",
+    "2. Watch its stored energy during a complete harvest or composting cycle.",
+    "3. A larger buffer cannot fix a continuous production deficit. Add capacity or higher tiers only after checking throughput.",
+    {
+      "type": "item",
+      "items": [
+        "agritechevolved:capacitor_tier1"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "recipe",
+      "recipe": "agritechevolved:capacitor_tier1",
+      "align": "center"
+    }
+  ],
+  "icon": "agritechevolved:capacitor_tier1",
+  "x": 8.25,
+  "y": -3.02,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "agritechevolved:capacitor_tier1",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 8,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "table",
+      "table": "tech_supply_cache",
+      "mode": "random",
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_agritech_evolved/q_ate_burner"
+    ]
+  },
+  "subtitle": "Separate stored energy from the rate at which machines consume it."
+}

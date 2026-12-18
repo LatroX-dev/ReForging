@@ -1,0 +1,57 @@
+{
+  "title": "Check the Companion before Moving It",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Treat a valued companion as more than an ordinary item stack.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Read the pet's stats and its pickup and storage instructions.",
+    "2. Test any transport or storage arrangement on a noncritical suitable example first.",
+    "3. Keep track of ownership, skills and training when moving a pet. Use its own pickup method for valuable companions.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Self-check: I know how to pick up and store my companion."
+  ],
+  "icon": "arcadia_pets:pet_pedestal",
+  "x": 3.3,
+  "y": 1.05,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "I know how to pick up and store my companion."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_arcadia/q_28b7e926309bffc7"
+    ]
+  },
+  "subtitle": "Treat a valued companion as more than an ordinary item stack."
+}

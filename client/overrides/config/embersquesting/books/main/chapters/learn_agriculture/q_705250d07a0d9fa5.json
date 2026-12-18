@@ -1,0 +1,59 @@
+{
+  "title": "Follow the Essence Ladder",
+  "description": [
+    "The chain runs Inferium, Prudentium, Tertium, Imperium and Supremium. Each step combines four of the previous essence around an Infusion Crystal, so the low-tier supply expands quickly as the target tier rises.",
+    "Produce a sample of Tertium and Supremium, then calculate the stock needed by your intended recipe. Keep farming and crystal replacement sustainable before ordering blocks of high-tier essence.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "mysticalagriculture:tertium_essence",
+        "mysticalagriculture:supremium_essence"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "mysticalagriculture:tertium_essence",
+  "x": 5.12,
+  "y": -2.08,
+  "size": 0.88,
+  "shape": "heart",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "mysticalagriculture:supremium_essence"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_agriculture/q_55ed2c0c77dd5843"
+    ]
+  },
+  "subtitle": "The chain runs Inferium, Prudentium, Tertium, Imperium and Supremium."
+}

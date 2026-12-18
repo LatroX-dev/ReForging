@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  },
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "#reforging:ingredients/raw_strawberry",
+    "#reforging:ingredients/raw_banana",
+    "#c:crops/grape",
+    "minecraft:apple"
+  ],
+  "result": {
+    "id": "croptopia:fruit_salad",
+    "count": 1
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Bigger Projects",
+  "category": "patchouli:start",
+  "icon": "kubejs:reforging_apex",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Unite all nine Keystones in a complete 3x3 grid around $(l:rematter)ReMatter's Matter Keystone$(/l): $(l:energie)Power$(/l), $(l:lager)Automation$(/l), $(l:ressourcen)Life$(/l), $(l:magie)Arcane$(/l), $(l:kueche)Culinary$(/l), $(l:erkunden)Expedition$(/l), $(l:rpg_combat)Combat$(/l), and $(l:stellaris)Cosmos$(/l).$(br2)Every Keystone offers multiple mod paths in EMI (44 total milestone recipes). Open $(bold)ReForging ApeX$() in the journal to follow every milestone.$(br2)$(c:/reforgingquests core)$(bold)$(underline)[ Open ReForging ApeX quests ]$(/c)$()$(br)$(c:/reforgingquests learn_rematter)$(bold)$(underline)[ Open ReMatter quests ]$(/c)$()$(br)$(c:/reforgingquests beyond)$(bold)$(underline)[ Open Beyond the ApeX quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "visual_core_recipe",
+      "title": "The ReForging ApeX",
+      "text": "Unite all nine discipline Keystones in a full 3x3 assembly with the Matter Keystone at the center.",
+      "recipe": "reforging_milestones:apex"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "visual_core_milestone",
+      "title": "The ApeX Milestone",
+      "text": "A Legendary long-term nine-keystone milestone for your base, framed in gold in Tooltip Overhaul. Keep building, exploring or following Beyond the ApeX afterwards.",
+      "item": "kubejs:reforging_apex"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "milestone_trophies",
+      "title": "Placeable 3D Trophies",
+      "text": "Every discipline Keystone quest and the ReForging ApeX finale award a placeable 3D Trophy (10 trophies total) mounted on a rotatable obsidian pedestal. Showcase your mastery across your base or trophy hall.",
+      "item": "kubejs:reforging_apex_trophy"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "six_projects_one_core",
+      "title": "Nine Keystones, One ApeX",
+      "text": "All nine Keystones feature multiple crafting routes across the pack's power, Flux Networks, automation, drawers, farming, orchards, culinary, sushi, magic, HexTale, RPG combat, maritime expedition, and space mods—check EMI or hover embedded quest recipes to pick your favorite path."
+    }
+  ]
+}

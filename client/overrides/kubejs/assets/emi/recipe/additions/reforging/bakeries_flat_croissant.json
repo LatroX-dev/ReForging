@@ -1,0 +1,5 @@
+{
+  "type": "emi:info",
+  "stacks": ["item:bakeries:flat_croissant"],
+  "text": ["emi.info.reforging.bakeries_flat_croissant.process"]
+}

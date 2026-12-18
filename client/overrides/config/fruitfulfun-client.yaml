@@ -1,0 +1,10 @@
+# Use Cloth Config mod for the descriptions.
+---
+cherryParticle: Modded
+moddedCherryParticleFrequency: 32
+food:
+  specialEffectTooltip: true
+  statusEffectTooltip: true
+market:
+  priceUpColor: 16733525
+  priceDownColor: 5635925

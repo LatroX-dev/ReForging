@@ -1,0 +1,14 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "#reforging:ingredients/bottled_milk",
+    "#c:crops/vanilla",
+    "minecraft:sugar"
+  ],
+  "result": {
+    "id": "croptopia:whipping_cream",
+    "count": 4
+  }
+}

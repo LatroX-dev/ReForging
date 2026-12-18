@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:seagrass",
+    "#croptopia:fishes",
+    "#reforging:ingredients/raw_rice"
+  ],
+  "result": {
+    "id": "croptopia:sushi"
+  }
+}

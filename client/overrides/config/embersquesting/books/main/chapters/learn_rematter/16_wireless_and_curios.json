@@ -1,0 +1,86 @@
+{
+  "title": "Wireless Access, Curios & Auto-Eject",
+  "description": [
+    "Connect a Wireless Access Point to your owned Matter Network and FE to reach stored matter and queue synthesis from 128 blocks away, up to 512 blocks with 16 Wireless Boosters, or across dimensions with a Dimensional Card. Right-click or dock a Wireless Matter Terminal in the Access Point to link and charge it.",
+    "Both the Wireless Matter Terminal and the 4M FE Portable Energy Cell fit into Curios Charm and Belt slots. Bind Open Wireless Matter Terminal under Controls -> ReMatter to open your Matter Network with one key, and sneak-right-click a Portable Energy Cell to auto-recharge FE gear across your inventory and Curios.",
+    "For shared or private bases, use the Security Card and /rematter trust to manage Public, Trusted, and Private access, and add Matter Cable Relays, Dimensional Entangled Links, or Auto-eject (Settings -> Access) for clean cross-base logistics.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "rematter:wireless_access_point",
+        "rematter:wireless_matter_terminal",
+        "rematter:portable_energy_cell"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "rematter:wireless_matter_terminal",
+  "x": 6.1,
+  "y": 2.77,
+  "size": 0.9,
+  "shape": "octagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "rematter:wireless_matter_terminal"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "rematter:portable_energy_cell"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_rematter/12_transfer_and_partition",
+      "learn_rematter/13_energy_cubes"
+    ]
+  },
+  "routes": {
+    "learn_rematter/12_transfer_and_partition": {
+      "points": [
+        {
+          "x": 3.3,
+          "y": 4.96,
+          "in": [
+            -1.8,
+            0.0
+          ],
+          "out": [
+            1.8,
+            0.0
+          ]
+        }
+      ]
+    }
+  },
+  "subtitle": "Connect a Wireless Access Point to your owned Matter Network and FE to reach."
+}

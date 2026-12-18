@@ -1,0 +1,63 @@
+{
+  "title": "Prepare the Seed Materials",
+  "description": [
+    "Collect eight Terra Embryo Shards. A basic AE2 seed recipe surrounds one original AE2 resource with eight shards.",
+    "Prepare the soil too: right-click stone or cobblestone with a pickaxe to make Cobblestone Farmland and place water nearby. Ordinary farmland is not the same soil.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "cp_lib:overworld_embryo_shard"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "cp_lib:overworld_block_to_embryo",
+      "align": "center"
+    }
+  ],
+  "icon": "cp_lib:overworld_embryo_shard",
+  "x": -2.3,
+  "y": -2.0,
+  "size": 0.88,
+  "shape": "heart",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 8,
+      "mode": "detect",
+      "item": "cp_lib:overworld_embryo_shard"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 15,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_croparium/q_2e48b9744b35d020"
+    ]
+  },
+  "subtitle": "Collect eight Terra Embryo Shards."
+}

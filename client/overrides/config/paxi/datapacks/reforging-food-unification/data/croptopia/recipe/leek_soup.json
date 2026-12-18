@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:bowl",
+    "#reforging:ingredients/raw_leek",
+    "minecraft:potato",
+    "#c:milks"
+  ],
+  "result": {
+    "id": "croptopia:leek_soup"
+  }
+}

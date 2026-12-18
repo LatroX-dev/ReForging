@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABA",
+    "CSC",
+    "DED"
+  ],
+  "key": {
+    "A": "nautec:flawless_prismarine_crystal",
+    "B": "minecraft:heart_of_the_sea",
+    "C": "nautec:deep_steel_plating",
+    "S": "nautec:prismatic_emitter",
+    "D": "minecraft:echo_shard",
+    "E": "minecraft:dragon_breath"
+  },
+  "result": {
+    "id": "kubejs:reforging_expedition_keystone",
+    "count": 1
+  }
+}

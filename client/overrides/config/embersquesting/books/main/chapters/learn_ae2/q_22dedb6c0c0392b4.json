@@ -1,0 +1,70 @@
+{
+  "title": "Teach a Recipe",
+  "description": [
+    "Add a Pattern Encoding Terminal to your powered network and prepare blank patterns. Encode an ordinary crafting recipe first so its inputs and output can be checked without another machine in the chain.",
+    "Crafting patterns describe crafting-grid operations. Processing patterns describe an external machine's inputs and outputs; select that mode deliberately instead of expecting an assembler to operate a furnace.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "ae2:pattern_encoding_terminal",
+        "ae2:blank_pattern"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "ae2:network/parts/terminals_pattern_encoding",
+      "align": "center"
+    }
+  ],
+  "icon": "ae2:pattern_encoding_terminal",
+  "x": 1.12,
+  "y": -0.8,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "ae2:pattern_encoding_terminal"
+    },
+    {
+      "type": "item",
+      "count": 4,
+      "mode": "detect",
+      "item": "ae2:blank_pattern"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_ae2/q_fbfd4488539655b1"
+    ]
+  },
+  "subtitle": "Add a Pattern Encoding Terminal to your powered network and prepare blank patterns."
+}

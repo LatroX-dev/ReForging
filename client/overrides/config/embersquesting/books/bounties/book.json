@@ -1,0 +1,32 @@
+{
+  "title": "Bounties",
+  "icon": "embersquesting:bounty_board",
+  "order": 2,
+  "tab": true,
+  "key": false,
+  "opens_on_join": false,
+  "editor_permission": 2,
+  "world_toggle": false,
+  "item": {
+    "name": "ReForging Bounties",
+    "color": "#2B2418",
+    "base": "angled",
+    "emblem": {
+      "shape": "sword"
+    },
+    "glint": false,
+    "glint_color": "#E6B34B",
+    "lore": [
+      "Daily rotating supply deliveries and monster hunts.",
+      "Earn ReForging Coins and Guild Reputation."
+    ],
+    "spawn": {
+      "give": false,
+      "respawn": false
+    }
+  },
+  "inventory": {
+    "mode": "none"
+  },
+  "style": "reforging:bounty_board"
+}

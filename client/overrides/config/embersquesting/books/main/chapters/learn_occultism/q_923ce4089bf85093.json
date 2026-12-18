@@ -1,0 +1,57 @@
+{
+  "title": "Give a Spirit a Specific Job",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Learn one useful spirit workflow before advancing the ritual tiers.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Choose a ritual for the job you want, then prepare its circle, chalk and binding book.",
+    "2. Prepare its ingredients and a clear work area.",
+    "3. Follow the Dictionary of Spirits for the summoned worker's assignment and limits; a binding book by itself is not a worker.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Self-check: I followed one spirit-job ritual and understand its assignment."
+  ],
+  "icon": "occultism:book_of_binding_foliot",
+  "x": 5.12,
+  "y": -0.5,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "I followed one spirit-job ritual and understand its assignment."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_occultism/q_0aa82ab85af9ee44"
+    ]
+  },
+  "subtitle": "Learn one useful spirit workflow before advancing the ritual tiers."
+}

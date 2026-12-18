@@ -1,0 +1,62 @@
+{
+  "title": "Prepare Simulator Farmland",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Reach the Supremium farmland needed for the Crop Simulator recipe.",
+    {
+      "type": "label",
+      "text": "Build and try",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Make Vitalizing Fertilizer and combine it with dirt and Supremium Essence for Tier 5 Vitalized Farmland.",
+    "2. An existing lower-tier Vitalized Farmland can also be upgraded with Supremium Essence. Check the recipe before spending more fertilizer.",
+    "3. Prepare two Tier 5 blocks for the simulator craft; save suitable growing soil for its crop slot too.",
+    {
+      "type": "recipe",
+      "recipe": "essenceindustry:vitalized_farmland_tier_5",
+      "align": "center"
+    },
+    {
+      "type": "recipe",
+      "recipe": "essenceindustry:upgrade_vitalized_farmland_tier_5",
+      "align": "center"
+    }
+  ],
+  "icon": "essenceindustry:vitalized_farmland_tier_5",
+  "x": 1.38,
+  "y": -4.78,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "essenceindustry:vitalized_farmland_tier_5",
+      "count": 2,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_essence_industry/q_ei_seed_crafter"
+    ]
+  },
+  "subtitle": "Reach the Supremium farmland needed for the Crop Simulator recipe."
+}

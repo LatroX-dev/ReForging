@@ -1,0 +1,194 @@
+{
+  "oreMultiplier": 1,
+  "ores": [
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 16,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 100
+            },
+            "min_inclusive": {
+              "absolute": 10
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 8,
+      "targets": [
+        {
+          "state": {
+            "Name": "mysticalagradditions:end_inferium_ore"
+          },
+          "target": {
+            "block": "minecraft:end_stone",
+            "predicate_type": "minecraft:block_match"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 8,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 80
+            },
+            "min_inclusive": {
+              "absolute": 2
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 10,
+      "targets": [
+        {
+          "state": {
+            "Name": "rftoolsbase:dimensionalshard_end"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:end_stones"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 12,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 100
+            },
+            "min_inclusive": {
+              "absolute": 10
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 8,
+      "targets": [
+        {
+          "state": {
+            "Name": "mysticalagradditions:end_prosperity_ore"
+          },
+          "target": {
+            "block": "minecraft:end_stone",
+            "predicate_type": "minecraft:block_match"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 12,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 80
+            },
+            "min_inclusive": {
+              "absolute": 0
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 16,
+      "targets": [
+        {
+          "state": {
+            "Name": "colossal_reactors:californium_end_ore"
+          },
+          "target": {
+            "block": "minecraft:end_stone",
+            "predicate_type": "minecraft:block_match"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.3,
+      "modifiers": [
+        {
+          "count": 40,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "below_top": 10
+            },
+            "min_inclusive": {
+              "above_bottom": 10
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 5,
+      "targets": [
+        {
+          "state": {
+            "Name": "oritech:deepslate_platinum_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "oritech:endstone_platinum_ore"
+          },
+          "target": {
+            "block": "minecraft:end_stone",
+            "predicate_type": "minecraft:block_match"
+          }
+        }
+      ]
+    }
+  ]
+}

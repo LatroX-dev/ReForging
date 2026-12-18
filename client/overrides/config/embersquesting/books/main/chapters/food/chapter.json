@@ -1,0 +1,362 @@
+{
+  "title": "Culinary",
+  "icon": "kubejs:reforging_culinary_keystone",
+  "order": 4,
+  "scope": "team",
+  "visibility": "visible",
+  "group": "matrix_routes",
+  "world_reveal": false,
+  "defaults": {
+    "progression": "flexible",
+    "hide_lock_icon": true,
+    "lines_in": "always",
+    "lines_out": "always"
+  },
+  "links": [
+    {
+      "quest": "learn_bakery/q_31e79c42e7451a77",
+      "x": -0.5,
+      "y": 2.95
+    },
+    {
+      "quest": "learn_culinary/q_9f0891285d585e96",
+      "x": -4.5,
+      "y": -0.41
+    }
+  ],
+  "decorations": [
+    {
+      "x": -11.32,
+      "y": -8.24,
+      "width": 22.65,
+      "height": 2.2,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "image",
+        "texture": "reforging:textures/gui/chapter_header_amber.png",
+        "width": 512,
+        "height": 96,
+        "align": "center",
+        "opacity": 1.0
+      }
+    },
+    {
+      "x": -10.62,
+      "y": -7.86,
+      "width": 21.25,
+      "height": 0.72,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§lCULINARY",
+        "align": "center",
+        "scale": 1.04,
+        "shadow": false,
+        "color": "#E8A442"
+      }
+    },
+    {
+      "x": -10.62,
+      "y": -7.04,
+      "width": 21.25,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Follow the connected milestones left to right · Hover or click any node for details",
+        "align": "center",
+        "scale": 0.72,
+        "shadow": false,
+        "color": "#B9C8CF"
+      }
+    },
+    {
+      "x": -5.33,
+      "y": -3.87,
+      "width": 2.67,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§l▶ Rice Is Rice",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#C8F088"
+      }
+    },
+    {
+      "x": -1.57,
+      "y": -3.02,
+      "width": 3.15,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Raw Rice Is Not a Cooked",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -5.42,
+      "y": -1.51,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§l▶ A World Menu",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#C8F088"
+      }
+    },
+    {
+      "x": -1.4,
+      "y": -0.67,
+      "width": 2.8,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "A World on One Table",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 2.58,
+      "y": 0.66,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§l★ Culinary Keystone",
+        "align": "center",
+        "scale": 0.74,
+        "shadow": false,
+        "color": "#91C846"
+      }
+    },
+    {
+      "x": -5.49,
+      "y": 0.68,
+      "width": 2.98,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Five Different Dishes",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#8FD8E8"
+      }
+    },
+    {
+      "x": -1.57,
+      "y": 1.68,
+      "width": 3.15,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Plan a Week of Different",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -5.58,
+      "y": 2.85,
+      "width": 3.15,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§l▶ Five Different Dishes",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#C8F088"
+      }
+    },
+    {
+      "x": -1.27,
+      "y": 4.04,
+      "width": 2.55,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "The Signature Menu",
+        "align": "center",
+        "scale": 0.66,
+        "shadow": false,
+        "color": "#8FD8E8"
+      }
+    },
+    {
+      "x": -11.32,
+      "y": 5.74,
+      "width": 22.65,
+      "height": 0.3,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "divider",
+        "style": "line",
+        "color": "#3A5563"
+      }
+    },
+    {
+      "x": -10.27,
+      "y": 6.39,
+      "width": 4.5,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "core"
+      },
+      "tooltip": [
+        "Open ReForging ApeX"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "ReForging ApeX",
+            "icon": "kubejs:reforging_apex",
+            "click": {
+              "action": "open_chapter",
+              "value": "core"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": -5.22,
+      "y": 6.39,
+      "width": 4.9,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "learn_culinary"
+      },
+      "tooltip": [
+        "Open Farmer's Delight"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Farmer's Delight",
+            "icon": "farmersdelight:cooking_pot",
+            "click": {
+              "action": "open_chapter",
+              "value": "learn_culinary"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": 0.23,
+      "y": 6.39,
+      "width": 4.5,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "learn_bakery"
+      },
+      "tooltip": [
+        "Open Bakeries"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Bakeries",
+            "icon": "farmersdelight:stove",
+            "click": {
+              "action": "open_chapter",
+              "value": "learn_bakery"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": 5.28,
+      "y": 6.39,
+      "width": 5.0,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "learn_sushi"
+      },
+      "tooltip": [
+        "Open Sushi Go Crafting"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Sushi Go Crafting",
+            "icon": "sushigocrafting:roller",
+            "click": {
+              "action": "open_chapter",
+              "value": "learn_sushi"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "world": "reforging:reforging_botanic",
+  "celebration": {
+    "count": 4,
+    "colors": [
+      "#E8A442",
+      "#FFE09A",
+      "#FFFFFF"
+    ],
+    "shape": "large_ball",
+    "trail": true,
+    "twinkle": true
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "title": "Complete the Processing Pair",
+  "description": [
+    "Add the Powered Furnace to process supported results from the Macerator. Keep input and output separate and test one complete processing cycle.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "ftbic:powered_furnace"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "recipe",
+      "recipe": "ftbic:shaped/electric_furnace",
+      "align": "center"
+    }
+  ],
+  "icon": "ftbic:powered_furnace",
+  "x": -0.5,
+  "y": 1.07,
+  "size": 0.85,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "ftbic:powered_furnace",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_ftbic/q_b1c8c31b1ca6b6d1"
+    ]
+  },
+  "subtitle": "Add the Powered Furnace to process supported results from the Macerator."
+}

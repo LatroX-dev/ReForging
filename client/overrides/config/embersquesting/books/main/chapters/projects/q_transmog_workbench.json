@@ -1,0 +1,37 @@
+{
+  "title": "A New Look",
+  "description": [
+    "Craft a void fragment, then use it to build the transmogrification table. Bring an amethyst shard to restyle worn armor and held tools or weapons; Curios accessory slots are not affected."
+  ],
+  "icon": "transmog:transmogrification_table",
+  "x": 7.1,
+  "y": 3.2,
+  "size": 0.88,
+  "shape": "pentagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "transmog:transmogrification_table",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "projects/q_4c164665f1954f66"
+    ]
+  },
+  "subtitle": "Craft a void fragment, then use it to build the transmogrification table."
+}

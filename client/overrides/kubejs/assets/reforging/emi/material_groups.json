@@ -1,0 +1,4890 @@
+{
+  "groups": [
+    {
+      "canonical": "advanced_ae:quantum_alloy",
+      "members": [
+        "advanced_ae:quantum_alloy",
+        "resourceunified:quantum_alloy_alloy"
+      ]
+    },
+    {
+      "canonical": "advanced_ae:quantum_alloy_block",
+      "members": [
+        "advanced_ae:quantum_alloy_block",
+        "resourceunified:quantum_alloy_block"
+      ]
+    },
+    {
+      "canonical": "advanced_ae:quantum_alloy_plate",
+      "members": [
+        "advanced_ae:quantum_alloy_plate",
+        "resourceunified:quantum_alloy_plate"
+      ]
+    },
+    {
+      "canonical": "advanced_ae:quantum_infused_dust",
+      "members": [
+        "advanced_ae:quantum_infused_dust",
+        "resourceunified:shattered_singularity_dust"
+      ]
+    },
+    {
+      "canonical": "ae2:certus_quartz_dust",
+      "members": [
+        "ae2:certus_quartz_dust",
+        "resourceunified:certus_quartz_dust"
+      ]
+    },
+    {
+      "canonical": "ae2:fluix_block",
+      "members": [
+        "ae2:fluix_block",
+        "resourceunified:fluix_block"
+      ]
+    },
+    {
+      "canonical": "ae2:fluix_crystal",
+      "members": [
+        "ae2:fluix_crystal",
+        "resourceunified:fluix_gem"
+      ]
+    },
+    {
+      "canonical": "ae2:fluix_dust",
+      "members": [
+        "ae2:fluix_dust",
+        "resourceunified:fluix_dust"
+      ]
+    },
+    {
+      "canonical": "ae2:quartz_block",
+      "members": [
+        "ae2:quartz_block",
+        "resourceunified:certus_quartz_block"
+      ]
+    },
+    {
+      "canonical": "ae2:sky_dust",
+      "members": [
+        "ae2:sky_dust",
+        "resourceunified:sky_stone_dust"
+      ]
+    },
+    {
+      "canonical": "ae2omnicells:charged_ender_ingot",
+      "members": [
+        "ae2omnicells:charged_ender_ingot",
+        "resourceunified:charged_ender_ingot"
+      ]
+    },
+    {
+      "canonical": "ae2omnicells:ender_ingot",
+      "members": [
+        "ae2omnicells:ender_ingot",
+        "resourceunified:ender_ingot"
+      ]
+    },
+    {
+      "canonical": "ae2omnicells:ender_ingot_block",
+      "members": [
+        "ae2omnicells:ender_ingot_block",
+        "resourceunified:ender_block"
+      ]
+    },
+    {
+      "canonical": "ae2omnicells:ender_nugget",
+      "members": [
+        "ae2omnicells:ender_nugget",
+        "resourceunified:ender_nugget"
+      ]
+    },
+    {
+      "canonical": "ae2omnicells:netherite_scrap_block",
+      "members": [
+        "ae2omnicells:netherite_scrap_block",
+        "resourceunified:netherite_scrap_block"
+      ]
+    },
+    {
+      "canonical": "appflux:charged_redstone",
+      "members": [
+        "appflux:charged_redstone",
+        "resourceunified:charged_redstone_gem"
+      ]
+    },
+    {
+      "canonical": "appflux:harden_insulating_resin",
+      "members": [
+        "appflux:harden_insulating_resin",
+        "resourceunified:insulating_resin_ingot"
+      ]
+    },
+    {
+      "canonical": "appflux:redstone_crystal",
+      "members": [
+        "appflux:redstone_crystal",
+        "resourceunified:redstone_gem"
+      ]
+    },
+    {
+      "canonical": "appgen:ember_block",
+      "members": [
+        "appgen:ember_block",
+        "resourceunified:ember_block"
+      ]
+    },
+    {
+      "canonical": "appgen:ember_crystal",
+      "members": [
+        "appgen:ember_crystal",
+        "resourceunified:ember_gem"
+      ]
+    },
+    {
+      "canonical": "appgen:ember_dust",
+      "members": [
+        "appgen:ember_dust",
+        "resourceunified:ember_dust"
+      ]
+    },
+    {
+      "canonical": "appliedbotanicalmachinery:aureate_ingot",
+      "members": [
+        "appliedbotanicalmachinery:aureate_ingot",
+        "resourceunified:aureate_ingot"
+      ]
+    },
+    {
+      "canonical": "appliedbotanicalmachinery:aureate_ingot_block",
+      "members": [
+        "appliedbotanicalmachinery:aureate_ingot_block",
+        "resourceunified:aureate_block"
+      ]
+    },
+    {
+      "canonical": "appliedbotanicalmachinery:crimson_ingot",
+      "members": [
+        "appliedbotanicalmachinery:crimson_ingot",
+        "resourceunified:crimson_ingot"
+      ]
+    },
+    {
+      "canonical": "appliedbotanicalmachinery:crimson_ingot_block",
+      "members": [
+        "appliedbotanicalmachinery:crimson_ingot_block",
+        "resourceunified:crimson_block"
+      ]
+    },
+    {
+      "canonical": "appliedbotanicalmachinery:crystal_ingot",
+      "members": [
+        "appliedbotanicalmachinery:crystal_ingot",
+        "resourceunified:crystal_ingot"
+      ]
+    },
+    {
+      "canonical": "appliedbotanicalmachinery:crystal_ingot_block",
+      "members": [
+        "appliedbotanicalmachinery:crystal_ingot_block",
+        "resourceunified:crystal_block"
+      ]
+    },
+    {
+      "canonical": "appliedbotanicalmachinery:malachite_ingot",
+      "members": [
+        "appliedbotanicalmachinery:malachite_ingot",
+        "resourceunified:malachite_ingot"
+      ]
+    },
+    {
+      "canonical": "appliedbotanicalmachinery:malachite_ingot_block",
+      "members": [
+        "appliedbotanicalmachinery:malachite_ingot_block",
+        "resourceunified:malachite_block"
+      ]
+    },
+    {
+      "canonical": "appliedbotanicalmachinery:mazarine_ingot",
+      "members": [
+        "appliedbotanicalmachinery:mazarine_ingot",
+        "resourceunified:mazarine_ingot"
+      ]
+    },
+    {
+      "canonical": "appliedbotanicalmachinery:mazarine_ingot_block",
+      "members": [
+        "appliedbotanicalmachinery:mazarine_ingot_block",
+        "resourceunified:mazarine_block"
+      ]
+    },
+    {
+      "canonical": "appliedbotanicalmachinery:saffron_ingot",
+      "members": [
+        "appliedbotanicalmachinery:saffron_ingot",
+        "resourceunified:saffron_ingot"
+      ]
+    },
+    {
+      "canonical": "appliedbotanicalmachinery:saffron_ingot_block",
+      "members": [
+        "appliedbotanicalmachinery:saffron_ingot_block",
+        "resourceunified:saffron_block"
+      ]
+    },
+    {
+      "canonical": "appliedbotanicalmachinery:shadow_ingot",
+      "members": [
+        "appliedbotanicalmachinery:shadow_ingot",
+        "resourceunified:shadow_ingot"
+      ]
+    },
+    {
+      "canonical": "appliedbotanicalmachinery:shadow_ingot_block",
+      "members": [
+        "appliedbotanicalmachinery:shadow_ingot_block",
+        "resourceunified:shadow_block"
+      ]
+    },
+    {
+      "canonical": "aquaculture:neptunium_block",
+      "members": [
+        "aquaculture:neptunium_block",
+        "resourceunified:neptunium_block"
+      ]
+    },
+    {
+      "canonical": "aquaculture:neptunium_ingot",
+      "members": [
+        "aquaculture:neptunium_ingot",
+        "resourceunified:neptunium_ingot"
+      ]
+    },
+    {
+      "canonical": "aquaculture:neptunium_nugget",
+      "members": [
+        "aquaculture:neptunium_nugget",
+        "resourceunified:neptunium_nugget"
+      ]
+    },
+    {
+      "canonical": "bakeries:raw_salt_block",
+      "members": [
+        "bakeries:raw_salt_block",
+        "resourceunified:raw_salt_block"
+      ]
+    },
+    {
+      "canonical": "botania:blaze_block",
+      "members": [
+        "botania:blaze_block",
+        "resourceunified:blaze_rod_block"
+      ]
+    },
+    {
+      "canonical": "botania:dragonstone",
+      "members": [
+        "botania:dragonstone",
+        "resourceunified:dragonstone_gem"
+      ]
+    },
+    {
+      "canonical": "botania:dragonstone_block",
+      "members": [
+        "botania:dragonstone_block",
+        "resourceunified:dragonstone_block"
+      ]
+    },
+    {
+      "canonical": "botania:elementium_block",
+      "members": [
+        "botania:elementium_block",
+        "resourceunified:elementium_block"
+      ]
+    },
+    {
+      "canonical": "botania:elementium_ingot",
+      "members": [
+        "botania:elementium_ingot",
+        "resourceunified:elementium_ingot"
+      ]
+    },
+    {
+      "canonical": "botania:elementium_nugget",
+      "members": [
+        "botania:elementium_nugget",
+        "resourceunified:elementium_nugget"
+      ]
+    },
+    {
+      "canonical": "botania:mana_diamond",
+      "members": [
+        "botania:mana_diamond",
+        "resourceunified:mana_diamond_gem"
+      ]
+    },
+    {
+      "canonical": "botania:mana_diamond_block",
+      "members": [
+        "botania:mana_diamond_block",
+        "resourceunified:mana_diamond_block"
+      ]
+    },
+    {
+      "canonical": "botania:mana_powder",
+      "members": [
+        "botania:mana_powder",
+        "resourceunified:mana_dust"
+      ]
+    },
+    {
+      "canonical": "botania:manasteel_block",
+      "members": [
+        "botania:manasteel_block",
+        "resourceunified:manasteel_block"
+      ]
+    },
+    {
+      "canonical": "botania:manasteel_ingot",
+      "members": [
+        "botania:manasteel_ingot",
+        "resourceunified:manasteel_ingot"
+      ]
+    },
+    {
+      "canonical": "botania:manasteel_nugget",
+      "members": [
+        "botania:manasteel_nugget",
+        "resourceunified:manasteel_nugget"
+      ]
+    },
+    {
+      "canonical": "colossal_reactors:azurite_block",
+      "members": [
+        "colossal_reactors:azurite_block",
+        "resourceunified:azurite_block"
+      ]
+    },
+    {
+      "canonical": "colossal_reactors:azurite_ingot",
+      "members": [
+        "colossal_reactors:azurite_ingot",
+        "resourceunified:azurite_ingot"
+      ]
+    },
+    {
+      "canonical": "colossal_reactors:boron_block",
+      "members": [
+        "colossal_reactors:boron_block",
+        "resourceunified:boron_block"
+      ]
+    },
+    {
+      "canonical": "colossal_reactors:boron_clump",
+      "members": [
+        "colossal_reactors:boron_clump",
+        "resourceunified:boron_clump"
+      ]
+    },
+    {
+      "canonical": "colossal_reactors:boron_crystal",
+      "members": [
+        "colossal_reactors:boron_crystal",
+        "resourceunified:boron_crystal"
+      ]
+    },
+    {
+      "canonical": "colossal_reactors:boron_dirty_dust",
+      "members": [
+        "colossal_reactors:boron_dirty_dust",
+        "resourceunified:boron_dirty_dust"
+      ]
+    },
+    {
+      "canonical": "colossal_reactors:boron_dust",
+      "members": [
+        "colossal_reactors:boron_dust",
+        "resourceunified:boron_dust"
+      ]
+    },
+    {
+      "canonical": "colossal_reactors:boron_ingot",
+      "members": [
+        "colossal_reactors:boron_ingot",
+        "resourceunified:boron_ingot"
+      ]
+    },
+    {
+      "canonical": "colossal_reactors:boron_ore",
+      "members": [
+        "colossal_reactors:boron_ore",
+        "resourceunified:boron_ore"
+      ]
+    },
+    {
+      "canonical": "colossal_reactors:boron_raw",
+      "members": [
+        "colossal_reactors:boron_raw",
+        "resourceunified:raw_boron"
+      ]
+    },
+    {
+      "canonical": "colossal_reactors:boron_shard",
+      "members": [
+        "colossal_reactors:boron_shard",
+        "resourceunified:boron_shard"
+      ]
+    },
+    {
+      "canonical": "colossal_reactors:californium_crystals",
+      "members": [
+        "colossal_reactors:californium_crystals",
+        "resourceunified:californium_crystal"
+      ]
+    },
+    {
+      "canonical": "colossal_reactors:californium_end_ore",
+      "members": [
+        "colossal_reactors:californium_end_ore",
+        "resourceunified:end_californium_ore"
+      ]
+    },
+    {
+      "canonical": "colossal_reactors:chromium_block",
+      "members": [
+        "colossal_reactors:chromium_block",
+        "resourceunified:chromium_block"
+      ]
+    },
+    {
+      "canonical": "colossal_reactors:chromium_clump",
+      "members": [
+        "colossal_reactors:chromium_clump",
+        "resourceunified:chromium_clump"
+      ]
+    },
+    {
+      "canonical": "colossal_reactors:chromium_crystal",
+      "members": [
+        "colossal_reactors:chromium_crystal",
+        "resourceunified:chromium_crystal"
+      ]
+    },
+    {
+      "canonical": "colossal_reactors:chromium_dust",
+      "members": [
+        "colossal_reactors:chromium_dust",
+        "resourceunified:chromium_dust"
+      ]
+    },
+    {
+      "canonical": "colossal_reactors:chromium_dust_dirty",
+      "members": [
+        "colossal_reactors:chromium_dust_dirty",
+        "resourceunified:chromium_dirty_dust"
+      ]
+    },
+    {
+      "canonical": "colossal_reactors:chromium_ingot",
+      "members": [
+        "colossal_reactors:chromium_ingot",
+        "resourceunified:chromium_ingot"
+      ]
+    },
+    {
+      "canonical": "colossal_reactors:chromium_ore",
+      "members": [
+        "colossal_reactors:chromium_ore",
+        "resourceunified:chromium_ore"
+      ]
+    },
+    {
+      "canonical": "colossal_reactors:chromium_raw",
+      "members": [
+        "colossal_reactors:chromium_raw",
+        "resourceunified:raw_chromium"
+      ]
+    },
+    {
+      "canonical": "colossal_reactors:chromium_raw_block",
+      "members": [
+        "colossal_reactors:chromium_raw_block",
+        "resourceunified:raw_chromium_block"
+      ]
+    },
+    {
+      "canonical": "colossal_reactors:chromium_shard",
+      "members": [
+        "colossal_reactors:chromium_shard",
+        "resourceunified:chromium_shard"
+      ]
+    },
+    {
+      "canonical": "colossal_reactors:deep_boron_ore",
+      "members": [
+        "colossal_reactors:deep_boron_ore",
+        "resourceunified:deepslate_boron_ore"
+      ]
+    },
+    {
+      "canonical": "colossal_reactors:deep_chromium_ore",
+      "members": [
+        "colossal_reactors:deep_chromium_ore",
+        "resourceunified:deepslate_chromium_ore"
+      ]
+    },
+    {
+      "canonical": "colossal_reactors:graphite_block",
+      "members": [
+        "colossal_reactors:graphite_block",
+        "resourceunified:graphite_block"
+      ]
+    },
+    {
+      "canonical": "colossal_reactors:raw_boron_block",
+      "members": [
+        "colossal_reactors:raw_boron_block",
+        "resourceunified:raw_boron_block"
+      ]
+    },
+    {
+      "canonical": "colossal_reactors:stainless_steel_block",
+      "members": [
+        "colossal_reactors:stainless_steel_block",
+        "resourceunified:stainless_steel_block"
+      ]
+    },
+    {
+      "canonical": "colossal_reactors:stainless_steel_ingot",
+      "members": [
+        "colossal_reactors:stainless_steel_ingot",
+        "resourceunified:stainless_steel_ingot"
+      ]
+    },
+    {
+      "canonical": "colossal_reactors:tough_alloy_block",
+      "members": [
+        "colossal_reactors:tough_alloy_block",
+        "resourceunified:tough_alloy_block"
+      ]
+    },
+    {
+      "canonical": "colossal_reactors:tough_alloy_ingot",
+      "members": [
+        "colossal_reactors:tough_alloy_ingot",
+        "resourceunified:tough_alloy_ingot"
+      ]
+    },
+    {
+      "canonical": "colossal_reactors:unrefined_tough_alloy",
+      "members": [
+        "colossal_reactors:unrefined_tough_alloy",
+        "resourceunified:tough_alloy_unrefined_alloy"
+      ]
+    },
+    {
+      "canonical": "croptopia:salt",
+      "members": [
+        "bakeries:salt",
+        "croptopia:salt",
+        "mekanism:salt",
+        "nautec:salt",
+        "resourceunified:salt_dust"
+      ]
+    },
+    {
+      "canonical": "croptopia:salt_ore",
+      "members": [
+        "croptopia:salt_ore",
+        "resourceunified:salt_ore"
+      ]
+    },
+    {
+      "canonical": "enderio:conductive_alloy_block",
+      "members": [
+        "enderio:conductive_alloy_block",
+        "resourceunified:conductive_alloy_block"
+      ]
+    },
+    {
+      "canonical": "enderio:conductive_alloy_ingot",
+      "members": [
+        "enderio:conductive_alloy_ingot",
+        "resourceunified:conductive_alloy_ingot"
+      ]
+    },
+    {
+      "canonical": "enderio:conductive_alloy_nugget",
+      "members": [
+        "enderio:conductive_alloy_nugget",
+        "resourceunified:conductive_alloy_nugget"
+      ]
+    },
+    {
+      "canonical": "enderio:dark_bimetal_gear",
+      "members": [
+        "enderio:dark_bimetal_gear",
+        "resourceunified:dark_steel_gear"
+      ]
+    },
+    {
+      "canonical": "enderio:dark_steel_block",
+      "members": [
+        "enderio:dark_steel_block",
+        "resourceunified:dark_steel_block"
+      ]
+    },
+    {
+      "canonical": "enderio:dark_steel_ingot",
+      "members": [
+        "enderio:dark_steel_ingot",
+        "resourceunified:dark_steel_ingot"
+      ]
+    },
+    {
+      "canonical": "enderio:dark_steel_nugget",
+      "members": [
+        "enderio:dark_steel_nugget",
+        "resourceunified:dark_steel_nugget"
+      ]
+    },
+    {
+      "canonical": "enderio:end_steel_block",
+      "members": [
+        "enderio:end_steel_block",
+        "resourceunified:end_steel_block"
+      ]
+    },
+    {
+      "canonical": "enderio:end_steel_ingot",
+      "members": [
+        "enderio:end_steel_ingot",
+        "resourceunified:end_steel_ingot"
+      ]
+    },
+    {
+      "canonical": "enderio:end_steel_nugget",
+      "members": [
+        "enderio:end_steel_nugget",
+        "resourceunified:end_steel_nugget"
+      ]
+    },
+    {
+      "canonical": "enderio:ender_crystal_powder",
+      "members": [
+        "enderio:ender_crystal_powder",
+        "resourceunified:grains_of_the_end_dust"
+      ]
+    },
+    {
+      "canonical": "enderio:energetic_alloy_block",
+      "members": [
+        "enderio:energetic_alloy_block",
+        "resourceunified:energetic_alloy_block"
+      ]
+    },
+    {
+      "canonical": "enderio:energetic_alloy_ingot",
+      "members": [
+        "enderio:energetic_alloy_ingot",
+        "resourceunified:energetic_alloy_ingot"
+      ]
+    },
+    {
+      "canonical": "enderio:energetic_alloy_nugget",
+      "members": [
+        "enderio:energetic_alloy_nugget",
+        "resourceunified:energetic_alloy_nugget"
+      ]
+    },
+    {
+      "canonical": "enderio:energized_gear",
+      "members": [
+        "enderio:energized_gear",
+        "resourceunified:energized_gear"
+      ]
+    },
+    {
+      "canonical": "enderio:grains_of_infinity",
+      "members": [
+        "enderio:grains_of_infinity",
+        "resourceunified:grains_of_infinity_dust"
+      ]
+    },
+    {
+      "canonical": "enderio:prescient_powder",
+      "members": [
+        "enderio:prescient_powder",
+        "resourceunified:grains_of_prescience_dust"
+      ]
+    },
+    {
+      "canonical": "enderio:pulsating_alloy_block",
+      "members": [
+        "enderio:pulsating_alloy_block",
+        "resourceunified:pulsating_alloy_block"
+      ]
+    },
+    {
+      "canonical": "enderio:pulsating_alloy_ingot",
+      "members": [
+        "enderio:pulsating_alloy_ingot",
+        "resourceunified:pulsating_alloy_ingot"
+      ]
+    },
+    {
+      "canonical": "enderio:pulsating_alloy_nugget",
+      "members": [
+        "enderio:pulsating_alloy_nugget",
+        "resourceunified:pulsating_alloy_nugget"
+      ]
+    },
+    {
+      "canonical": "enderio:pulsating_powder",
+      "members": [
+        "enderio:pulsating_powder",
+        "resourceunified:grains_of_pizeallity_dust"
+      ]
+    },
+    {
+      "canonical": "enderio:redstone_alloy_block",
+      "members": [
+        "enderio:redstone_alloy_block",
+        "resourceunified:redstone_alloy_block"
+      ]
+    },
+    {
+      "canonical": "enderio:redstone_alloy_nugget",
+      "members": [
+        "enderio:redstone_alloy_nugget",
+        "resourceunified:redstone_alloy_nugget"
+      ]
+    },
+    {
+      "canonical": "enderio:soularium_block",
+      "members": [
+        "enderio:soularium_block",
+        "resourceunified:soularium_block"
+      ]
+    },
+    {
+      "canonical": "enderio:soularium_ingot",
+      "members": [
+        "enderio:soularium_ingot",
+        "resourceunified:soularium_ingot"
+      ]
+    },
+    {
+      "canonical": "enderio:soularium_nugget",
+      "members": [
+        "enderio:soularium_nugget",
+        "resourceunified:soularium_nugget"
+      ]
+    },
+    {
+      "canonical": "enderio:vibrant_alloy_block",
+      "members": [
+        "enderio:vibrant_alloy_block",
+        "resourceunified:vibrant_alloy_block"
+      ]
+    },
+    {
+      "canonical": "enderio:vibrant_alloy_ingot",
+      "members": [
+        "enderio:vibrant_alloy_ingot",
+        "resourceunified:vibrant_alloy_ingot"
+      ]
+    },
+    {
+      "canonical": "enderio:vibrant_alloy_nugget",
+      "members": [
+        "enderio:vibrant_alloy_nugget",
+        "resourceunified:vibrant_alloy_nugget"
+      ]
+    },
+    {
+      "canonical": "enderio:vibrant_gear",
+      "members": [
+        "enderio:vibrant_gear",
+        "resourceunified:vibrant_gear"
+      ]
+    },
+    {
+      "canonical": "enderio:vibrant_powder",
+      "members": [
+        "enderio:vibrant_powder",
+        "resourceunified:grains_of_vibrancy_dust"
+      ]
+    },
+    {
+      "canonical": "energizedpower:advanced_alloy_block",
+      "members": [
+        "energizedpower:advanced_alloy_block",
+        "resourceunified:advanced_alloy_block"
+      ]
+    },
+    {
+      "canonical": "energizedpower:advanced_alloy_ingot",
+      "members": [
+        "energizedpower:advanced_alloy_ingot",
+        "resourceunified:advanced_alloy_ingot"
+      ]
+    },
+    {
+      "canonical": "energizedpower:advanced_alloy_plate",
+      "members": [
+        "energizedpower:advanced_alloy_plate",
+        "resourceunified:advanced_alloy_plate"
+      ]
+    },
+    {
+      "canonical": "energizedpower:crystallized_alloy_ingot",
+      "members": [
+        "energizedpower:crystallized_alloy_ingot",
+        "resourceunified:crystallized_alloy_ingot"
+      ]
+    },
+    {
+      "canonical": "energizedpower:crystallized_alloy_plate",
+      "members": [
+        "energizedpower:crystallized_alloy_plate",
+        "resourceunified:crystallized_alloy_plate"
+      ]
+    },
+    {
+      "canonical": "energizedpower:crystallized_lapis_lazuli",
+      "members": [
+        "energizedpower:crystallized_lapis_lazuli",
+        "resourceunified:crystallized_lapis_lazuli_gem"
+      ]
+    },
+    {
+      "canonical": "energizedpower:energized_alloy_ingot",
+      "members": [
+        "energizedpower:energized_alloy_ingot",
+        "resourceunified:energized_alloy_ingot"
+      ]
+    },
+    {
+      "canonical": "energizedpower:energized_alloy_plate",
+      "members": [
+        "energizedpower:energized_alloy_plate",
+        "resourceunified:energized_alloy_plate"
+      ]
+    },
+    {
+      "canonical": "energizedpower:energized_copper_ingot",
+      "members": [
+        "energizedpower:energized_copper_ingot",
+        "resourceunified:energized_copper_ingot"
+      ]
+    },
+    {
+      "canonical": "energizedpower:energized_copper_plate",
+      "members": [
+        "energizedpower:energized_copper_plate",
+        "resourceunified:energized_copper_plate"
+      ]
+    },
+    {
+      "canonical": "energizedpower:energized_copper_wire",
+      "members": [
+        "energizedpower:energized_copper_wire",
+        "resourceunified:energized_copper_wire"
+      ]
+    },
+    {
+      "canonical": "energizedpower:energized_gold_ingot",
+      "members": [
+        "energizedpower:energized_gold_ingot",
+        "resourceunified:energized_gold_ingot"
+      ]
+    },
+    {
+      "canonical": "energizedpower:energized_gold_plate",
+      "members": [
+        "energizedpower:energized_gold_plate",
+        "resourceunified:energized_gold_plate"
+      ]
+    },
+    {
+      "canonical": "energizedpower:energized_gold_wire",
+      "members": [
+        "energizedpower:energized_gold_wire",
+        "resourceunified:energized_gold_wire"
+      ]
+    },
+    {
+      "canonical": "energizedpower:superconductor",
+      "members": [
+        "energizedpower:superconductor",
+        "resourceunified:superconductor_wire"
+      ]
+    },
+    {
+      "canonical": "exdeorum:aluminum_ore_chunk",
+      "members": [
+        "exdeorum:aluminum_ore_chunk",
+        "resourceunified:aluminum_ore_chunk"
+      ]
+    },
+    {
+      "canonical": "exdeorum:boron_ore_chunk",
+      "members": [
+        "exdeorum:boron_ore_chunk",
+        "resourceunified:boron_ore_chunk"
+      ]
+    },
+    {
+      "canonical": "exdeorum:copper_ore_chunk",
+      "members": [
+        "exdeorum:copper_ore_chunk",
+        "resourceunified:copper_ore_chunk"
+      ]
+    },
+    {
+      "canonical": "exdeorum:gold_ore_chunk",
+      "members": [
+        "exdeorum:gold_ore_chunk",
+        "resourceunified:gold_ore_chunk"
+      ]
+    },
+    {
+      "canonical": "exdeorum:iridium_ore_chunk",
+      "members": [
+        "exdeorum:iridium_ore_chunk",
+        "resourceunified:iridium_ore_chunk"
+      ]
+    },
+    {
+      "canonical": "exdeorum:iron_ore_chunk",
+      "members": [
+        "exdeorum:iron_ore_chunk",
+        "resourceunified:iron_ore_chunk"
+      ]
+    },
+    {
+      "canonical": "exdeorum:lead_ore_chunk",
+      "members": [
+        "exdeorum:lead_ore_chunk",
+        "resourceunified:lead_ore_chunk"
+      ]
+    },
+    {
+      "canonical": "exdeorum:nickel_ore_chunk",
+      "members": [
+        "exdeorum:nickel_ore_chunk",
+        "resourceunified:nickel_ore_chunk"
+      ]
+    },
+    {
+      "canonical": "exdeorum:osmium_ore_chunk",
+      "members": [
+        "exdeorum:osmium_ore_chunk",
+        "resourceunified:osmium_ore_chunk"
+      ]
+    },
+    {
+      "canonical": "exdeorum:platinum_ore_chunk",
+      "members": [
+        "exdeorum:platinum_ore_chunk",
+        "resourceunified:platinum_ore_chunk"
+      ]
+    },
+    {
+      "canonical": "exdeorum:silver_ore_chunk",
+      "members": [
+        "exdeorum:silver_ore_chunk",
+        "resourceunified:silver_ore_chunk"
+      ]
+    },
+    {
+      "canonical": "exdeorum:tin_ore_chunk",
+      "members": [
+        "exdeorum:tin_ore_chunk",
+        "resourceunified:tin_ore_chunk"
+      ]
+    },
+    {
+      "canonical": "exdeorum:uranium_ore_chunk",
+      "members": [
+        "exdeorum:uranium_ore_chunk",
+        "resourceunified:uranium_ore_chunk"
+      ]
+    },
+    {
+      "canonical": "exdeorum:zinc_ore_chunk",
+      "members": [
+        "exdeorum:zinc_ore_chunk",
+        "resourceunified:zinc_ore_chunk"
+      ]
+    },
+    {
+      "canonical": "extendedae:entro_block",
+      "members": [
+        "extendedae:entro_block",
+        "resourceunified:entro_block"
+      ]
+    },
+    {
+      "canonical": "extendedae:entro_crystal",
+      "members": [
+        "extendedae:entro_crystal",
+        "resourceunified:entro_gem"
+      ]
+    },
+    {
+      "canonical": "extendedae:entro_dust",
+      "members": [
+        "extendedae:entro_dust",
+        "resourceunified:entro_dust"
+      ]
+    },
+    {
+      "canonical": "extendedae:entro_ingot",
+      "members": [
+        "extendedae:entro_ingot",
+        "resourceunified:infused_entro_ingot"
+      ]
+    },
+    {
+      "canonical": "extendedae:entro_shard",
+      "members": [
+        "extendedae:entro_shard",
+        "resourceunified:entro_shard"
+      ]
+    },
+    {
+      "canonical": "forbidden_arcanus:arcane_crystal_block",
+      "members": [
+        "forbidden_arcanus:arcane_crystal_block",
+        "resourceunified:arcane_crystal_block"
+      ]
+    },
+    {
+      "canonical": "forbidden_arcanus:arcane_crystal_dust",
+      "members": [
+        "forbidden_arcanus:arcane_crystal_dust",
+        "resourceunified:arcane_crystal_dust"
+      ]
+    },
+    {
+      "canonical": "forbidden_arcanus:arcane_crystal_dust_speck",
+      "members": [
+        "forbidden_arcanus:arcane_crystal_dust_speck",
+        "resourceunified:arcane_crystal_tiny_dust"
+      ]
+    },
+    {
+      "canonical": "forbidden_arcanus:asterite_block",
+      "members": [
+        "forbidden_arcanus:asterite_block",
+        "resourceunified:asterite_block"
+      ]
+    },
+    {
+      "canonical": "forbidden_arcanus:asterite_chunk",
+      "members": [
+        "forbidden_arcanus:asterite_chunk",
+        "resourceunified:asterite_ore_chunk"
+      ]
+    },
+    {
+      "canonical": "forbidden_arcanus:corrupted_arcane_crystal_block",
+      "members": [
+        "forbidden_arcanus:corrupted_arcane_crystal_block",
+        "resourceunified:corrupted_arcane_crystal_block"
+      ]
+    },
+    {
+      "canonical": "forbidden_arcanus:corrupti_dust",
+      "members": [
+        "forbidden_arcanus:corrupti_dust",
+        "resourceunified:corrupti_dust"
+      ]
+    },
+    {
+      "canonical": "forbidden_arcanus:deorum_block",
+      "members": [
+        "forbidden_arcanus:deorum_block",
+        "resourceunified:deorum_block"
+      ]
+    },
+    {
+      "canonical": "forbidden_arcanus:deorum_nugget",
+      "members": [
+        "forbidden_arcanus:deorum_nugget",
+        "resourceunified:deorum_nugget"
+      ]
+    },
+    {
+      "canonical": "forbidden_arcanus:ender_pearl_fragment",
+      "members": [
+        "forbidden_arcanus:ender_pearl_fragment",
+        "resourceunified:ender_pearl_fragment"
+      ]
+    },
+    {
+      "canonical": "forbidden_arcanus:stellarite_block",
+      "members": [
+        "forbidden_arcanus:stellarite_block",
+        "resourceunified:stellarite_block"
+      ]
+    },
+    {
+      "canonical": "forbidden_arcanus:stellarite_piece",
+      "members": [
+        "forbidden_arcanus:stellarite_piece",
+        "resourceunified:stellarite_fragment"
+      ]
+    },
+    {
+      "canonical": "forbidden_arcanus:stygian_steel_block",
+      "members": [
+        "forbidden_arcanus:stygian_steel_block",
+        "resourceunified:stygian_steel_block"
+      ]
+    },
+    {
+      "canonical": "ftbic:constantan_block",
+      "members": [
+        "ftbic:constantan_block",
+        "resourceunified:constantan_block"
+      ]
+    },
+    {
+      "canonical": "ftbic:constantan_dust",
+      "members": [
+        "ftbic:constantan_dust",
+        "resourceunified:constantan_dust"
+      ]
+    },
+    {
+      "canonical": "ftbic:constantan_gear",
+      "members": [
+        "ftbic:constantan_gear",
+        "resourceunified:constantan_gear"
+      ]
+    },
+    {
+      "canonical": "ftbic:constantan_ingot",
+      "members": [
+        "ftbic:constantan_ingot",
+        "resourceunified:constantan_ingot"
+      ]
+    },
+    {
+      "canonical": "ftbic:constantan_plate",
+      "members": [
+        "ftbic:constantan_plate",
+        "resourceunified:constantan_plate"
+      ]
+    },
+    {
+      "canonical": "ftbic:constantan_rod",
+      "members": [
+        "ftbic:constantan_rod",
+        "resourceunified:constantan_rod"
+      ]
+    },
+    {
+      "canonical": "ftbic:constantan_wire",
+      "members": [
+        "ftbic:constantan_wire",
+        "resourceunified:constantan_wire"
+      ]
+    },
+    {
+      "canonical": "ftbic:electrum_rod",
+      "members": [
+        "ftbic:electrum_rod",
+        "resourceunified:electrum_rod"
+      ]
+    },
+    {
+      "canonical": "ftbic:enderium_block",
+      "members": [
+        "ftbic:enderium_block",
+        "resourceunified:enderium_block"
+      ]
+    },
+    {
+      "canonical": "ftbic:enderium_dust",
+      "members": [
+        "ftbic:enderium_dust",
+        "resourceunified:enderium_dust"
+      ]
+    },
+    {
+      "canonical": "ftbic:enderium_gear",
+      "members": [
+        "ftbic:enderium_gear",
+        "resourceunified:enderium_gear"
+      ]
+    },
+    {
+      "canonical": "ftbic:enderium_ingot",
+      "members": [
+        "ftbic:enderium_ingot",
+        "resourceunified:enderium_ingot"
+      ]
+    },
+    {
+      "canonical": "ftbic:enderium_nugget",
+      "members": [
+        "ftbic:enderium_nugget",
+        "resourceunified:enderium_nugget"
+      ]
+    },
+    {
+      "canonical": "ftbic:enderium_plate",
+      "members": [
+        "ftbic:enderium_plate",
+        "resourceunified:enderium_plate"
+      ]
+    },
+    {
+      "canonical": "ftbic:enderium_rod",
+      "members": [
+        "ftbic:enderium_rod",
+        "resourceunified:enderium_rod"
+      ]
+    },
+    {
+      "canonical": "ftbic:enderium_wire",
+      "members": [
+        "ftbic:enderium_wire",
+        "resourceunified:enderium_wire"
+      ]
+    },
+    {
+      "canonical": "ftbic:invar_block",
+      "members": [
+        "ftbic:invar_block",
+        "resourceunified:invar_block"
+      ]
+    },
+    {
+      "canonical": "ftbic:invar_rod",
+      "members": [
+        "ftbic:invar_rod",
+        "resourceunified:invar_rod"
+      ]
+    },
+    {
+      "canonical": "ftbic:iridium_block",
+      "members": [
+        "ftbic:iridium_block",
+        "resourceunified:iridium_block"
+      ]
+    },
+    {
+      "canonical": "ftbic:iridium_deepslate_ore",
+      "members": [
+        "ftbic:iridium_deepslate_ore",
+        "resourceunified:deepslate_iridium_ore"
+      ]
+    },
+    {
+      "canonical": "ftbic:iridium_dust",
+      "members": [
+        "ftbic:iridium_dust",
+        "resourceunified:iridium_dust"
+      ]
+    },
+    {
+      "canonical": "ftbic:iridium_gear",
+      "members": [
+        "ftbic:iridium_gear",
+        "resourceunified:iridium_gear"
+      ]
+    },
+    {
+      "canonical": "ftbic:iridium_ingot",
+      "members": [
+        "ftbic:iridium_ingot",
+        "infinity_nexus_mod:iridium_ingot",
+        "resourceunified:iridium_ingot"
+      ]
+    },
+    {
+      "canonical": "ftbic:iridium_plate",
+      "members": [
+        "ftbic:iridium_plate",
+        "resourceunified:iridium_plate"
+      ]
+    },
+    {
+      "canonical": "ftbic:iridium_raw_block",
+      "members": [
+        "ftbic:iridium_raw_block",
+        "resourceunified:raw_iridium_block"
+      ]
+    },
+    {
+      "canonical": "ftbic:iridium_raw_ore",
+      "members": [
+        "ftbic:iridium_raw_ore",
+        "resourceunified:raw_iridium"
+      ]
+    },
+    {
+      "canonical": "ftbic:iridium_rod",
+      "members": [
+        "ftbic:iridium_rod",
+        "resourceunified:iridium_rod"
+      ]
+    },
+    {
+      "canonical": "ftbic:iridium_stone_ore",
+      "members": [
+        "ftbic:iridium_stone_ore",
+        "resourceunified:iridium_ore"
+      ]
+    },
+    {
+      "canonical": "ftbic:iridium_wire",
+      "members": [
+        "ftbic:iridium_wire",
+        "resourceunified:iridium_wire"
+      ]
+    },
+    {
+      "canonical": "ftbic:netherite_rod",
+      "members": [
+        "ftbic:netherite_rod",
+        "resourceunified:netherite_rod"
+      ]
+    },
+    {
+      "canonical": "ftbic:obsidian_rod",
+      "members": [
+        "ftbic:obsidian_rod",
+        "resourceunified:obsidian_rod"
+      ]
+    },
+    {
+      "canonical": "ftbic:plutonium_block",
+      "members": [
+        "ftbic:plutonium_block",
+        "resourceunified:plutonium_block"
+      ]
+    },
+    {
+      "canonical": "ftbic:plutonium_dust",
+      "members": [
+        "ftbic:plutonium_dust",
+        "oritech:plutonium_dust",
+        "resourceunified:plutonium_dust"
+      ]
+    },
+    {
+      "canonical": "ftbic:plutonium_gear",
+      "members": [
+        "ftbic:plutonium_gear",
+        "resourceunified:plutonium_gear"
+      ]
+    },
+    {
+      "canonical": "ftbic:plutonium_ingot",
+      "members": [
+        "ftbic:plutonium_ingot",
+        "resourceunified:plutonium_ingot"
+      ]
+    },
+    {
+      "canonical": "ftbic:plutonium_plate",
+      "members": [
+        "ftbic:plutonium_plate",
+        "resourceunified:plutonium_plate"
+      ]
+    },
+    {
+      "canonical": "ftbic:plutonium_raw_block",
+      "members": [
+        "ftbic:plutonium_raw_block",
+        "resourceunified:raw_plutonium_block"
+      ]
+    },
+    {
+      "canonical": "ftbic:plutonium_raw_ore",
+      "members": [
+        "ftbic:plutonium_raw_ore",
+        "resourceunified:raw_plutonium"
+      ]
+    },
+    {
+      "canonical": "ftbic:plutonium_rod",
+      "members": [
+        "ftbic:plutonium_rod",
+        "resourceunified:plutonium_rod"
+      ]
+    },
+    {
+      "canonical": "ftbic:plutonium_wire",
+      "members": [
+        "ftbic:plutonium_wire",
+        "resourceunified:plutonium_wire"
+      ]
+    },
+    {
+      "canonical": "ftbic:rubber",
+      "members": [
+        "ftbic:rubber",
+        "productivetrees:cured_rubber",
+        "resourceunified:rubber"
+      ]
+    },
+    {
+      "canonical": "ftbic:uranium_rod",
+      "members": [
+        "ftbic:uranium_rod",
+        "resourceunified:uranium_rod"
+      ]
+    },
+    {
+      "canonical": "hextale:charged_hexsteel_block",
+      "members": [
+        "hextale:charged_hexsteel_block",
+        "resourceunified:charged_hexsteel_block"
+      ]
+    },
+    {
+      "canonical": "hextale:charged_hexsteel_ingot",
+      "members": [
+        "hextale:charged_hexsteel_ingot",
+        "resourceunified:charged_hexsteel_ingot"
+      ]
+    },
+    {
+      "canonical": "hextale:chem_steel_block",
+      "members": [
+        "hextale:chem_steel_block",
+        "resourceunified:chem_steel_block"
+      ]
+    },
+    {
+      "canonical": "hextale:chem_steel_ingot",
+      "members": [
+        "hextale:chem_steel_ingot",
+        "resourceunified:chem_steel_ingot"
+      ]
+    },
+    {
+      "canonical": "hextale:hexsteel_block",
+      "members": [
+        "hextale:hexsteel_block",
+        "resourceunified:hexsteel_block"
+      ]
+    },
+    {
+      "canonical": "hextale:hexsteel_ingot",
+      "members": [
+        "hextale:hexsteel_ingot",
+        "resourceunified:hexsteel_ingot"
+      ]
+    },
+    {
+      "canonical": "hextale:radiant_alloy_block",
+      "members": [
+        "hextale:radiant_alloy_block",
+        "resourceunified:radiant_alloy_block"
+      ]
+    },
+    {
+      "canonical": "infinity_nexus_mod:aluminum_nugget",
+      "members": [
+        "infinity_nexus_mod:aluminum_nugget",
+        "resourceunified:aluminum_nugget"
+      ]
+    },
+    {
+      "canonical": "infinity_nexus_mod:aluminum_screw",
+      "members": [
+        "infinity_nexus_mod:aluminum_screw",
+        "resourceunified:aluminum_screw"
+      ]
+    },
+    {
+      "canonical": "infinity_nexus_mod:brass_dust",
+      "members": [
+        "infinity_nexus_mod:brass_dust",
+        "resourceunified:brass_dust"
+      ]
+    },
+    {
+      "canonical": "infinity_nexus_mod:copper_screw",
+      "members": [
+        "infinity_nexus_mod:copper_screw",
+        "resourceunified:copper_screw"
+      ]
+    },
+    {
+      "canonical": "infinity_nexus_mod:deepslate_infinity_ore",
+      "members": [
+        "infinity_nexus_mod:deepslate_infinity_ore",
+        "resourceunified:deepslate_infinity_ore"
+      ]
+    },
+    {
+      "canonical": "infinity_nexus_mod:graphite_dust",
+      "members": [
+        "infinity_nexus_mod:graphite_dust",
+        "resourceunified:carbon_dust"
+      ]
+    },
+    {
+      "canonical": "infinity_nexus_mod:infinity_block",
+      "members": [
+        "infinity_nexus_mod:infinity_block",
+        "resourceunified:infinity_block"
+      ]
+    },
+    {
+      "canonical": "infinity_nexus_mod:infinity_dust",
+      "members": [
+        "infinity_nexus_mod:infinity_dust",
+        "resourceunified:infinity_dust"
+      ]
+    },
+    {
+      "canonical": "infinity_nexus_mod:infinity_ingot",
+      "members": [
+        "infinity_nexus_mod:infinity_ingot",
+        "resourceunified:infinity_ingot"
+      ]
+    },
+    {
+      "canonical": "infinity_nexus_mod:infinity_nugget",
+      "members": [
+        "infinity_nexus_mod:infinity_nugget",
+        "resourceunified:infinity_nugget"
+      ]
+    },
+    {
+      "canonical": "infinity_nexus_mod:infinity_ore",
+      "members": [
+        "infinity_nexus_mod:infinity_ore",
+        "resourceunified:infinity_ore"
+      ]
+    },
+    {
+      "canonical": "infinity_nexus_mod:infinium_stellarum_block",
+      "members": [
+        "infinity_nexus_mod:infinium_stellarum_block",
+        "resourceunified:infinium_stellarum_block"
+      ]
+    },
+    {
+      "canonical": "infinity_nexus_mod:infinium_stellarum_ingot",
+      "members": [
+        "infinity_nexus_mod:infinium_stellarum_ingot",
+        "resourceunified:infinium_stellarum_ingot"
+      ]
+    },
+    {
+      "canonical": "infinity_nexus_mod:invar_nugget",
+      "members": [
+        "infinity_nexus_mod:invar_nugget",
+        "resourceunified:invar_nugget"
+      ]
+    },
+    {
+      "canonical": "infinity_nexus_mod:lead_screw",
+      "members": [
+        "infinity_nexus_mod:lead_screw",
+        "resourceunified:lead_screw"
+      ]
+    },
+    {
+      "canonical": "infinity_nexus_mod:raw_infinity",
+      "members": [
+        "infinity_nexus_mod:raw_infinity",
+        "resourceunified:raw_infinity"
+      ]
+    },
+    {
+      "canonical": "infinity_nexus_mod:raw_infinity_block",
+      "members": [
+        "infinity_nexus_mod:raw_infinity_block",
+        "resourceunified:raw_infinity_block"
+      ]
+    },
+    {
+      "canonical": "infinity_nexus_mod:tin_screw",
+      "members": [
+        "infinity_nexus_mod:tin_screw",
+        "resourceunified:tin_screw"
+      ]
+    },
+    {
+      "canonical": "infinity_nexus_mod:zinc_dust",
+      "members": [
+        "infinity_nexus_mod:zinc_dust",
+        "resourceunified:zinc_dust"
+      ]
+    },
+    {
+      "canonical": "justdirethings:blazegold_block",
+      "members": [
+        "justdirethings:blazegold_block",
+        "resourceunified:blazegold_block"
+      ]
+    },
+    {
+      "canonical": "justdirethings:celestigem_block",
+      "members": [
+        "justdirethings:celestigem_block",
+        "resourceunified:celestigem_block"
+      ]
+    },
+    {
+      "canonical": "justdirethings:eclipsealloy_block",
+      "members": [
+        "justdirethings:eclipsealloy_block",
+        "resourceunified:eclipsealloy_block"
+      ]
+    },
+    {
+      "canonical": "justdirethings:ferricore_block",
+      "members": [
+        "justdirethings:ferricore_block",
+        "resourceunified:ferricore_block"
+      ]
+    },
+    {
+      "canonical": "mekanism:bio_fuel",
+      "members": [
+        "mekanism:bio_fuel",
+        "resourceunified:bio_fuel"
+      ]
+    },
+    {
+      "canonical": "mekanism:block_fluorite",
+      "members": [
+        "mekanism:block_fluorite",
+        "resourceunified:fluorite_block"
+      ]
+    },
+    {
+      "canonical": "mekanism:block_osmium",
+      "members": [
+        "mekanism:block_osmium",
+        "resourceunified:osmium_block"
+      ]
+    },
+    {
+      "canonical": "mekanism:block_raw_osmium",
+      "members": [
+        "mekanism:block_raw_osmium",
+        "resourceunified:raw_osmium_block"
+      ]
+    },
+    {
+      "canonical": "mekanism:block_refined_glowstone",
+      "members": [
+        "mekanism:block_refined_glowstone",
+        "resourceunified:refined_glowstone_block"
+      ]
+    },
+    {
+      "canonical": "mekanism:block_salt",
+      "members": [
+        "mekanism:block_salt",
+        "resourceunified:salt_block"
+      ]
+    },
+    {
+      "canonical": "mekanism:clump_copper",
+      "members": [
+        "mekanism:clump_copper",
+        "resourceunified:copper_clump"
+      ]
+    },
+    {
+      "canonical": "mekanism:clump_gold",
+      "members": [
+        "mekanism:clump_gold",
+        "resourceunified:gold_clump"
+      ]
+    },
+    {
+      "canonical": "mekanism:clump_iron",
+      "members": [
+        "mekanism:clump_iron",
+        "resourceunified:iron_clump"
+      ]
+    },
+    {
+      "canonical": "mekanism:clump_lead",
+      "members": [
+        "mekanism:clump_lead",
+        "resourceunified:lead_clump"
+      ]
+    },
+    {
+      "canonical": "mekanism:clump_osmium",
+      "members": [
+        "mekanism:clump_osmium",
+        "resourceunified:osmium_clump"
+      ]
+    },
+    {
+      "canonical": "mekanism:clump_tin",
+      "members": [
+        "mekanism:clump_tin",
+        "resourceunified:tin_clump"
+      ]
+    },
+    {
+      "canonical": "mekanism:clump_uranium",
+      "members": [
+        "mekanism:clump_uranium",
+        "resourceunified:uranium_clump"
+      ]
+    },
+    {
+      "canonical": "mekanism:crystal_copper",
+      "members": [
+        "mekanism:crystal_copper",
+        "resourceunified:copper_crystal"
+      ]
+    },
+    {
+      "canonical": "mekanism:crystal_gold",
+      "members": [
+        "mekanism:crystal_gold",
+        "resourceunified:gold_crystal"
+      ]
+    },
+    {
+      "canonical": "mekanism:crystal_iron",
+      "members": [
+        "mekanism:crystal_iron",
+        "resourceunified:iron_crystal"
+      ]
+    },
+    {
+      "canonical": "mekanism:crystal_lead",
+      "members": [
+        "mekanism:crystal_lead",
+        "resourceunified:lead_crystal"
+      ]
+    },
+    {
+      "canonical": "mekanism:crystal_osmium",
+      "members": [
+        "mekanism:crystal_osmium",
+        "resourceunified:osmium_crystal"
+      ]
+    },
+    {
+      "canonical": "mekanism:crystal_tin",
+      "members": [
+        "mekanism:crystal_tin",
+        "resourceunified:tin_crystal"
+      ]
+    },
+    {
+      "canonical": "mekanism:crystal_uranium",
+      "members": [
+        "mekanism:crystal_uranium",
+        "resourceunified:uranium_crystal"
+      ]
+    },
+    {
+      "canonical": "mekanism:deepslate_fluorite_ore",
+      "members": [
+        "mekanism:deepslate_fluorite_ore",
+        "resourceunified:deepslate_fluorite_ore"
+      ]
+    },
+    {
+      "canonical": "mekanism:deepslate_osmium_ore",
+      "members": [
+        "mekanism:deepslate_osmium_ore",
+        "resourceunified:deepslate_osmium_ore"
+      ]
+    },
+    {
+      "canonical": "mekanism:dirty_dust_copper",
+      "members": [
+        "mekanism:dirty_dust_copper",
+        "resourceunified:copper_dirty_dust"
+      ]
+    },
+    {
+      "canonical": "mekanism:dirty_dust_gold",
+      "members": [
+        "mekanism:dirty_dust_gold",
+        "resourceunified:gold_dirty_dust"
+      ]
+    },
+    {
+      "canonical": "mekanism:dirty_dust_iron",
+      "members": [
+        "mekanism:dirty_dust_iron",
+        "resourceunified:iron_dirty_dust"
+      ]
+    },
+    {
+      "canonical": "mekanism:dirty_dust_lead",
+      "members": [
+        "mekanism:dirty_dust_lead",
+        "resourceunified:lead_dirty_dust"
+      ]
+    },
+    {
+      "canonical": "mekanism:dirty_dust_osmium",
+      "members": [
+        "mekanism:dirty_dust_osmium",
+        "resourceunified:osmium_dirty_dust"
+      ]
+    },
+    {
+      "canonical": "mekanism:dirty_dust_tin",
+      "members": [
+        "mekanism:dirty_dust_tin",
+        "resourceunified:tin_dirty_dust"
+      ]
+    },
+    {
+      "canonical": "mekanism:dirty_dust_uranium",
+      "members": [
+        "mekanism:dirty_dust_uranium",
+        "resourceunified:uranium_dirty_dust"
+      ]
+    },
+    {
+      "canonical": "mekanism:dust_fluorite",
+      "members": [
+        "mekanism:dust_fluorite",
+        "resourceunified:fluorite_dust"
+      ]
+    },
+    {
+      "canonical": "mekanism:dust_lithium",
+      "members": [
+        "mekanism:dust_lithium",
+        "resourceunified:lithium_dust"
+      ]
+    },
+    {
+      "canonical": "mekanism:dust_osmium",
+      "members": [
+        "mekanism:dust_osmium",
+        "resourceunified:osmium_dust"
+      ]
+    },
+    {
+      "canonical": "mekanism:dust_refined_obsidian",
+      "members": [
+        "mekanism:dust_refined_obsidian",
+        "resourceunified:refined_obsidian_dust"
+      ]
+    },
+    {
+      "canonical": "mekanism:dust_sulfur",
+      "members": [
+        "mekanism:dust_sulfur",
+        "resourceunified:sulfur_dust"
+      ]
+    },
+    {
+      "canonical": "mekanism:enriched_carbon",
+      "members": [
+        "mekanism:enriched_carbon",
+        "resourceunified:carbon_enriched"
+      ]
+    },
+    {
+      "canonical": "mekanism:enriched_diamond",
+      "members": [
+        "mekanism:enriched_diamond",
+        "resourceunified:diamond_enriched"
+      ]
+    },
+    {
+      "canonical": "mekanism:enriched_gold",
+      "members": [
+        "mekanism:enriched_gold",
+        "resourceunified:gold_enriched"
+      ]
+    },
+    {
+      "canonical": "mekanism:enriched_iron",
+      "members": [
+        "mekanism:enriched_iron",
+        "resourceunified:iron_enriched"
+      ]
+    },
+    {
+      "canonical": "mekanism:enriched_redstone",
+      "members": [
+        "mekanism:enriched_redstone",
+        "resourceunified:redstone_enriched"
+      ]
+    },
+    {
+      "canonical": "mekanism:enriched_refined_obsidian",
+      "members": [
+        "mekanism:enriched_refined_obsidian",
+        "resourceunified:obsidian_enriched"
+      ]
+    },
+    {
+      "canonical": "mekanism:enriched_tin",
+      "members": [
+        "mekanism:enriched_tin",
+        "resourceunified:tin_enriched"
+      ]
+    },
+    {
+      "canonical": "mekanism:fluorite_gem",
+      "members": [
+        "mekanism:fluorite_gem",
+        "resourceunified:fluorite_gem"
+      ]
+    },
+    {
+      "canonical": "mekanism:fluorite_ore",
+      "members": [
+        "mekanism:fluorite_ore",
+        "resourceunified:fluorite_ore"
+      ]
+    },
+    {
+      "canonical": "mekanism:ingot_osmium",
+      "members": [
+        "mekanism:ingot_osmium",
+        "resourceunified:osmium_ingot"
+      ]
+    },
+    {
+      "canonical": "mekanism:nugget_osmium",
+      "members": [
+        "mekanism:nugget_osmium",
+        "resourceunified:osmium_nugget"
+      ]
+    },
+    {
+      "canonical": "mekanism:nugget_refined_glowstone",
+      "members": [
+        "mekanism:nugget_refined_glowstone",
+        "resourceunified:refined_glowstone_nugget"
+      ]
+    },
+    {
+      "canonical": "mekanism:osmium_ore",
+      "members": [
+        "mekanism:osmium_ore",
+        "resourceunified:osmium_ore"
+      ]
+    },
+    {
+      "canonical": "mekanism:pellet_antimatter",
+      "members": [
+        "mekanism:pellet_antimatter",
+        "resourceunified:antimatter_pellet"
+      ]
+    },
+    {
+      "canonical": "mekanism:pellet_plutonium",
+      "members": [
+        "mekanism:pellet_plutonium",
+        "resourceunified:plutonium_pellet"
+      ]
+    },
+    {
+      "canonical": "mekanism:pellet_polonium",
+      "members": [
+        "mekanism:pellet_polonium",
+        "resourceunified:polonium_pellet"
+      ]
+    },
+    {
+      "canonical": "mekanism:raw_osmium",
+      "members": [
+        "mekanism:raw_osmium",
+        "resourceunified:raw_osmium"
+      ]
+    },
+    {
+      "canonical": "mekanism:shard_copper",
+      "members": [
+        "mekanism:shard_copper",
+        "resourceunified:copper_shard"
+      ]
+    },
+    {
+      "canonical": "mekanism:shard_gold",
+      "members": [
+        "mekanism:shard_gold",
+        "resourceunified:gold_shard"
+      ]
+    },
+    {
+      "canonical": "mekanism:shard_iron",
+      "members": [
+        "mekanism:shard_iron",
+        "resourceunified:iron_shard"
+      ]
+    },
+    {
+      "canonical": "mekanism:shard_lead",
+      "members": [
+        "mekanism:shard_lead",
+        "resourceunified:lead_shard"
+      ]
+    },
+    {
+      "canonical": "mekanism:shard_osmium",
+      "members": [
+        "mekanism:shard_osmium",
+        "resourceunified:osmium_shard"
+      ]
+    },
+    {
+      "canonical": "mekanism:shard_tin",
+      "members": [
+        "mekanism:shard_tin",
+        "resourceunified:tin_shard"
+      ]
+    },
+    {
+      "canonical": "mekanism:shard_uranium",
+      "members": [
+        "mekanism:shard_uranium",
+        "resourceunified:uranium_shard"
+      ]
+    },
+    {
+      "canonical": "mekanism_extras:block_naquadah",
+      "members": [
+        "mekanism_extras:block_naquadah",
+        "resourceunified:naquadah_block"
+      ]
+    },
+    {
+      "canonical": "mekanism_extras:block_raw_naquadah",
+      "members": [
+        "mekanism_extras:block_raw_naquadah",
+        "resourceunified:raw_naquadah_block"
+      ]
+    },
+    {
+      "canonical": "mekanism_extras:clump_naquadah",
+      "members": [
+        "mekanism_extras:clump_naquadah",
+        "resourceunified:naquadah_clump"
+      ]
+    },
+    {
+      "canonical": "mekanism_extras:crystal_naquadah",
+      "members": [
+        "mekanism_extras:crystal_naquadah",
+        "resourceunified:naquadah_crystal"
+      ]
+    },
+    {
+      "canonical": "mekanism_extras:dirty_dust_naquadah",
+      "members": [
+        "mekanism_extras:dirty_dust_naquadah",
+        "resourceunified:naquadah_dirty_dust"
+      ]
+    },
+    {
+      "canonical": "mekanism_extras:dust_naquadah",
+      "members": [
+        "mekanism_extras:dust_naquadah",
+        "resourceunified:naquadah_dust"
+      ]
+    },
+    {
+      "canonical": "mekanism_extras:dust_radiance",
+      "members": [
+        "mekanism_extras:dust_radiance",
+        "resourceunified:radiance_dust"
+      ]
+    },
+    {
+      "canonical": "mekanism_extras:end_naquadah_ore",
+      "members": [
+        "mekanism_extras:end_naquadah_ore",
+        "resourceunified:end_naquadah_ore"
+      ]
+    },
+    {
+      "canonical": "mekanism_extras:enriched_lead",
+      "members": [
+        "mekanism_extras:enriched_lead",
+        "resourceunified:lead_enriched"
+      ]
+    },
+    {
+      "canonical": "mekanism_extras:enriched_osmium",
+      "members": [
+        "mekanism_extras:enriched_osmium",
+        "resourceunified:osmium_enriched"
+      ]
+    },
+    {
+      "canonical": "mekanism_extras:enriched_radiance",
+      "members": [
+        "mekanism_extras:enriched_radiance",
+        "resourceunified:radiance_enriched"
+      ]
+    },
+    {
+      "canonical": "mekanism_extras:ingot_naquadah",
+      "members": [
+        "mekanism_extras:ingot_naquadah",
+        "resourceunified:naquadah_ingot"
+      ]
+    },
+    {
+      "canonical": "mekanism_extras:naquadah_ore",
+      "members": [
+        "mekanism_extras:naquadah_ore",
+        "resourceunified:deepslate_naquadah_ore"
+      ]
+    },
+    {
+      "canonical": "mekanism_extras:nugget_naquadah",
+      "members": [
+        "mekanism_extras:nugget_naquadah",
+        "resourceunified:naquadah_nugget"
+      ]
+    },
+    {
+      "canonical": "mekanism_extras:raw_naquadah",
+      "members": [
+        "mekanism_extras:raw_naquadah",
+        "resourceunified:raw_naquadah"
+      ]
+    },
+    {
+      "canonical": "mekanism_extras:shard_naquadah",
+      "members": [
+        "mekanism_extras:shard_naquadah",
+        "resourceunified:naquadah_shard"
+      ]
+    },
+    {
+      "canonical": "mekmm:clump_silver",
+      "members": [
+        "mekmm:clump_silver",
+        "resourceunified:silver_clump"
+      ]
+    },
+    {
+      "canonical": "mekmm:crystal_silver",
+      "members": [
+        "mekmm:crystal_silver",
+        "resourceunified:silver_crystal"
+      ]
+    },
+    {
+      "canonical": "mekmm:dirty_dust_silver",
+      "members": [
+        "mekmm:dirty_dust_silver",
+        "resourceunified:silver_dirty_dust"
+      ]
+    },
+    {
+      "canonical": "mekmm:shard_silver",
+      "members": [
+        "mekmm:shard_silver",
+        "resourceunified:silver_shard"
+      ]
+    },
+    {
+      "canonical": "mysticalagradditions:end_prosperity_ore",
+      "members": [
+        "mysticalagradditions:end_prosperity_ore",
+        "resourceunified:end_prosperity_ore"
+      ]
+    },
+    {
+      "canonical": "mysticalagradditions:insanium_block",
+      "members": [
+        "mysticalagradditions:insanium_block",
+        "resourceunified:insanium_essence_block"
+      ]
+    },
+    {
+      "canonical": "mysticalagradditions:insanium_gemstone",
+      "members": [
+        "mysticalagradditions:insanium_gemstone",
+        "resourceunified:insanium_gem"
+      ]
+    },
+    {
+      "canonical": "mysticalagradditions:insanium_gemstone_block",
+      "members": [
+        "mysticalagradditions:insanium_gemstone_block",
+        "resourceunified:insanium_gem_block"
+      ]
+    },
+    {
+      "canonical": "mysticalagradditions:insanium_ingot",
+      "members": [
+        "mysticalagradditions:insanium_ingot",
+        "resourceunified:insanium_ingot"
+      ]
+    },
+    {
+      "canonical": "mysticalagradditions:insanium_ingot_block",
+      "members": [
+        "mysticalagradditions:insanium_ingot_block",
+        "resourceunified:insanium_block"
+      ]
+    },
+    {
+      "canonical": "mysticalagradditions:insanium_nugget",
+      "members": [
+        "mysticalagradditions:insanium_nugget",
+        "resourceunified:insanium_nugget"
+      ]
+    },
+    {
+      "canonical": "mysticalagradditions:nether_prosperity_ore",
+      "members": [
+        "mysticalagradditions:nether_prosperity_ore",
+        "resourceunified:nether_prosperity_ore"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:awakened_supremium_block",
+      "members": [
+        "mysticalagriculture:awakened_supremium_block",
+        "resourceunified:awakened_supremium_essence_block"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:awakened_supremium_gemstone",
+      "members": [
+        "mysticalagriculture:awakened_supremium_gemstone",
+        "resourceunified:awakened_supremium_gem"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:awakened_supremium_gemstone_block",
+      "members": [
+        "mysticalagriculture:awakened_supremium_gemstone_block",
+        "resourceunified:awakened_supremium_gem_block"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:awakened_supremium_ingot",
+      "members": [
+        "mysticalagriculture:awakened_supremium_ingot",
+        "resourceunified:awakened_supremium_ingot"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:awakened_supremium_ingot_block",
+      "members": [
+        "mysticalagriculture:awakened_supremium_ingot_block",
+        "resourceunified:awakened_supremium_block"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:awakened_supremium_nugget",
+      "members": [
+        "mysticalagriculture:awakened_supremium_nugget",
+        "resourceunified:awakened_supremium_nugget"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:deepslate_prosperity_ore",
+      "members": [
+        "mysticalagriculture:deepslate_prosperity_ore",
+        "resourceunified:deepslate_prosperity_ore"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:imperium_block",
+      "members": [
+        "mysticalagriculture:imperium_block",
+        "resourceunified:imperium_essence_block"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:imperium_gemstone",
+      "members": [
+        "mysticalagriculture:imperium_gemstone",
+        "resourceunified:imperium_gem"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:imperium_gemstone_block",
+      "members": [
+        "mysticalagriculture:imperium_gemstone_block",
+        "resourceunified:imperium_gem_block"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:imperium_ingot",
+      "members": [
+        "mysticalagriculture:imperium_ingot",
+        "resourceunified:imperium_ingot"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:imperium_ingot_block",
+      "members": [
+        "mysticalagriculture:imperium_ingot_block",
+        "resourceunified:imperium_block"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:imperium_nugget",
+      "members": [
+        "mysticalagriculture:imperium_nugget",
+        "resourceunified:imperium_nugget"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:inferium_block",
+      "members": [
+        "mysticalagriculture:inferium_block",
+        "resourceunified:inferium_essence_block"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:inferium_gemstone",
+      "members": [
+        "mysticalagriculture:inferium_gemstone",
+        "resourceunified:inferium_gem"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:inferium_gemstone_block",
+      "members": [
+        "mysticalagriculture:inferium_gemstone_block",
+        "resourceunified:inferium_gem_block"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:inferium_ingot",
+      "members": [
+        "mysticalagriculture:inferium_ingot",
+        "resourceunified:inferium_ingot"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:inferium_ingot_block",
+      "members": [
+        "mysticalagriculture:inferium_ingot_block",
+        "resourceunified:inferium_block"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:inferium_nugget",
+      "members": [
+        "mysticalagriculture:inferium_nugget",
+        "resourceunified:inferium_nugget"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:prosperity_block",
+      "members": [
+        "mysticalagriculture:prosperity_block",
+        "resourceunified:prosperity_shard_block"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:prosperity_gemstone",
+      "members": [
+        "mysticalagriculture:prosperity_gemstone",
+        "resourceunified:prosperity_gem"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:prosperity_gemstone_block",
+      "members": [
+        "mysticalagriculture:prosperity_gemstone_block",
+        "resourceunified:prosperity_gem_block"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:prosperity_ingot",
+      "members": [
+        "mysticalagriculture:prosperity_ingot",
+        "resourceunified:prosperity_ingot"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:prosperity_ingot_block",
+      "members": [
+        "mysticalagriculture:prosperity_ingot_block",
+        "resourceunified:prosperity_block"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:prosperity_nugget",
+      "members": [
+        "mysticalagriculture:prosperity_nugget",
+        "resourceunified:prosperity_nugget"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:prosperity_ore",
+      "members": [
+        "mysticalagriculture:prosperity_ore",
+        "resourceunified:prosperity_ore"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:prosperity_shard",
+      "members": [
+        "mysticalagriculture:prosperity_shard",
+        "resourceunified:prosperity_shard"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:prudentium_block",
+      "members": [
+        "mysticalagriculture:prudentium_block",
+        "resourceunified:prudentium_essence_block"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:prudentium_gemstone",
+      "members": [
+        "mysticalagriculture:prudentium_gemstone",
+        "resourceunified:prudentium_gem"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:prudentium_gemstone_block",
+      "members": [
+        "mysticalagriculture:prudentium_gemstone_block",
+        "resourceunified:prudentium_gem_block"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:prudentium_ingot",
+      "members": [
+        "mysticalagriculture:prudentium_ingot",
+        "resourceunified:prudentium_ingot"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:prudentium_ingot_block",
+      "members": [
+        "mysticalagriculture:prudentium_ingot_block",
+        "resourceunified:prudentium_block"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:prudentium_nugget",
+      "members": [
+        "mysticalagriculture:prudentium_nugget",
+        "resourceunified:prudentium_nugget"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:soulium_block",
+      "members": [
+        "mysticalagriculture:soulium_block",
+        "resourceunified:soulium_dust_block"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:soulium_dust",
+      "members": [
+        "mysticalagriculture:soulium_dust",
+        "resourceunified:soulium_dust"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:soulium_gemstone",
+      "members": [
+        "mysticalagriculture:soulium_gemstone",
+        "resourceunified:soulium_gem"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:soulium_gemstone_block",
+      "members": [
+        "mysticalagriculture:soulium_gemstone_block",
+        "resourceunified:soulium_gem_block"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:soulium_ingot",
+      "members": [
+        "mysticalagriculture:soulium_ingot",
+        "resourceunified:soulium_ingot"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:soulium_ingot_block",
+      "members": [
+        "mysticalagriculture:soulium_ingot_block",
+        "resourceunified:soulium_block"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:soulium_nugget",
+      "members": [
+        "mysticalagriculture:soulium_nugget",
+        "resourceunified:soulium_nugget"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:soulium_ore",
+      "members": [
+        "mysticalagriculture:soulium_ore",
+        "resourceunified:soulium_ore"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:supremium_block",
+      "members": [
+        "mysticalagriculture:supremium_block",
+        "resourceunified:supremium_essence_block"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:supremium_gemstone",
+      "members": [
+        "mysticalagriculture:supremium_gemstone",
+        "resourceunified:supremium_gem"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:supremium_gemstone_block",
+      "members": [
+        "mysticalagriculture:supremium_gemstone_block",
+        "resourceunified:supremium_gem_block"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:supremium_ingot",
+      "members": [
+        "mysticalagriculture:supremium_ingot",
+        "resourceunified:supremium_ingot"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:supremium_ingot_block",
+      "members": [
+        "mysticalagriculture:supremium_ingot_block",
+        "resourceunified:supremium_block"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:supremium_nugget",
+      "members": [
+        "mysticalagriculture:supremium_nugget",
+        "resourceunified:supremium_nugget"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:tertium_block",
+      "members": [
+        "mysticalagriculture:tertium_block",
+        "resourceunified:tertium_essence_block"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:tertium_gemstone",
+      "members": [
+        "mysticalagriculture:tertium_gemstone",
+        "resourceunified:tertium_gem"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:tertium_gemstone_block",
+      "members": [
+        "mysticalagriculture:tertium_gemstone_block",
+        "resourceunified:tertium_gem_block"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:tertium_ingot",
+      "members": [
+        "mysticalagriculture:tertium_ingot",
+        "resourceunified:tertium_ingot"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:tertium_ingot_block",
+      "members": [
+        "mysticalagriculture:tertium_ingot_block",
+        "resourceunified:tertium_block"
+      ]
+    },
+    {
+      "canonical": "mysticalagriculture:tertium_nugget",
+      "members": [
+        "mysticalagriculture:tertium_nugget",
+        "resourceunified:tertium_nugget"
+      ]
+    },
+    {
+      "canonical": "nautec:aquarine_copper_block",
+      "members": [
+        "nautec:aquarine_copper_block",
+        "resourceunified:aquarine_copper_block"
+      ]
+    },
+    {
+      "canonical": "nautec:aquarine_copper_ingot",
+      "members": [
+        "nautec:aquarine_copper_ingot",
+        "resourceunified:aquarine_copper_ingot"
+      ]
+    },
+    {
+      "canonical": "nautec:aquarine_copper_nugget",
+      "members": [
+        "nautec:aquarine_copper_nugget",
+        "resourceunified:aquarine_copper_nugget"
+      ]
+    },
+    {
+      "canonical": "nautec:aquarine_steel_block",
+      "members": [
+        "nautec:aquarine_steel_block",
+        "resourceunified:aquarine_steel_block"
+      ]
+    },
+    {
+      "canonical": "nautec:aquarine_steel_ingot",
+      "members": [
+        "nautec:aquarine_steel_ingot",
+        "resourceunified:aquarine_steel_ingot"
+      ]
+    },
+    {
+      "canonical": "nautec:atlantic_gold_ingot",
+      "members": [
+        "nautec:atlantic_gold_ingot",
+        "resourceunified:atlantic_gold_ingot"
+      ]
+    },
+    {
+      "canonical": "nautec:atlantic_gold_nugget",
+      "members": [
+        "nautec:atlantic_gold_nugget",
+        "resourceunified:atlantic_gold_nugget"
+      ]
+    },
+    {
+      "canonical": "nautec:cast_iron_block",
+      "members": [
+        "nautec:cast_iron_block",
+        "resourceunified:cast_iron_block"
+      ]
+    },
+    {
+      "canonical": "nautec:cast_iron_ingot",
+      "members": [
+        "nautec:cast_iron_ingot",
+        "resourceunified:cast_iron_ingot"
+      ]
+    },
+    {
+      "canonical": "nautec:cast_iron_nugget",
+      "members": [
+        "nautec:cast_iron_nugget",
+        "resourceunified:cast_iron_nugget"
+      ]
+    },
+    {
+      "canonical": "nautec:cast_iron_rod",
+      "members": [
+        "nautec:cast_iron_rod",
+        "resourceunified:cast_iron_rod"
+      ]
+    },
+    {
+      "canonical": "occultism:amethyst_dust",
+      "members": [
+        "occultism:amethyst_dust",
+        "resourceunified:amethyst_dust"
+      ]
+    },
+    {
+      "canonical": "occultism:burnt_otherrock",
+      "members": [
+        "occultism:burnt_otherrock",
+        "resourceunified:otherrock_dust"
+      ]
+    },
+    {
+      "canonical": "occultism:burnt_otherstone",
+      "members": [
+        "occultism:burnt_otherstone",
+        "resourceunified:otherstone_dust"
+      ]
+    },
+    {
+      "canonical": "occultism:crushed_blackstone",
+      "members": [
+        "occultism:crushed_blackstone",
+        "resourceunified:blackstone_dust"
+      ]
+    },
+    {
+      "canonical": "occultism:crushed_blue_ice",
+      "members": [
+        "occultism:crushed_blue_ice",
+        "resourceunified:blue_ice_dust"
+      ]
+    },
+    {
+      "canonical": "occultism:crushed_calcite",
+      "members": [
+        "occultism:crushed_calcite",
+        "resourceunified:calcite_dust"
+      ]
+    },
+    {
+      "canonical": "occultism:crushed_end_stone",
+      "members": [
+        "occultism:crushed_end_stone",
+        "resourceunified:end_stone_dust"
+      ]
+    },
+    {
+      "canonical": "occultism:crushed_ice",
+      "members": [
+        "occultism:crushed_ice",
+        "resourceunified:ice_dust"
+      ]
+    },
+    {
+      "canonical": "occultism:crushed_packed_ice",
+      "members": [
+        "occultism:crushed_packed_ice",
+        "resourceunified:packed_ice_dust"
+      ]
+    },
+    {
+      "canonical": "occultism:iesnium_block",
+      "members": [
+        "occultism:iesnium_block",
+        "resourceunified:iesnium_block"
+      ]
+    },
+    {
+      "canonical": "occultism:iesnium_dust",
+      "members": [
+        "occultism:iesnium_dust",
+        "resourceunified:iesnium_dust"
+      ]
+    },
+    {
+      "canonical": "occultism:iesnium_nugget",
+      "members": [
+        "occultism:iesnium_nugget",
+        "resourceunified:iesnium_nugget"
+      ]
+    },
+    {
+      "canonical": "occultism:netherite_scrap_dust",
+      "members": [
+        "occultism:netherite_scrap_dust",
+        "resourceunified:netherite_scrap_dust"
+      ]
+    },
+    {
+      "canonical": "occultism:otherworld_ashes",
+      "members": [
+        "occultism:otherworld_ashes",
+        "resourceunified:otherworld_wood_dust"
+      ]
+    },
+    {
+      "canonical": "occultism:raw_iesnium",
+      "members": [
+        "occultism:raw_iesnium",
+        "resourceunified:raw_iesnium"
+      ]
+    },
+    {
+      "canonical": "occultism:raw_iesnium_block",
+      "members": [
+        "occultism:raw_iesnium_block",
+        "resourceunified:raw_iesnium_block"
+      ]
+    },
+    {
+      "canonical": "occultism:research_fragment_dust",
+      "members": [
+        "occultism:research_fragment_dust",
+        "resourceunified:research_dust"
+      ]
+    },
+    {
+      "canonical": "occultism:spirit_attuned_block",
+      "members": [
+        "occultism:spirit_attuned_block",
+        "resourceunified:spirit_attuned_block"
+      ]
+    },
+    {
+      "canonical": "oritech:adamant",
+      "members": [
+        "oritech:adamant",
+        "resourceunified:adamant_block"
+      ]
+    },
+    {
+      "canonical": "oritech:adamant_dust",
+      "members": [
+        "oritech:adamant_dust",
+        "resourceunified:adamant_dust"
+      ]
+    },
+    {
+      "canonical": "oritech:adamant_ingot",
+      "members": [
+        "oritech:adamant_ingot",
+        "resourceunified:adamant_ingot"
+      ]
+    },
+    {
+      "canonical": "oritech:biosteel",
+      "members": [
+        "oritech:biosteel",
+        "resourceunified:biosteel_block"
+      ]
+    },
+    {
+      "canonical": "oritech:biosteel_dust",
+      "members": [
+        "oritech:biosteel_dust",
+        "resourceunified:biosteel_dust"
+      ]
+    },
+    {
+      "canonical": "oritech:copper_clump",
+      "members": [
+        "oritech:copper_clump",
+        "resourceunified:copper_processing_clump"
+      ]
+    },
+    {
+      "canonical": "oritech:copper_gem",
+      "members": [
+        "oritech:copper_gem",
+        "resourceunified:copper_processing_gem"
+      ]
+    },
+    {
+      "canonical": "oritech:deepslate_platinum_ore",
+      "members": [
+        "oritech:deepslate_platinum_ore",
+        "resourceunified:deepslate_platinum_ore"
+      ]
+    },
+    {
+      "canonical": "oritech:duratium",
+      "members": [
+        "oritech:duratium",
+        "resourceunified:duratium_block"
+      ]
+    },
+    {
+      "canonical": "oritech:duratium_dust",
+      "members": [
+        "oritech:duratium_dust",
+        "resourceunified:duratium_dust"
+      ]
+    },
+    {
+      "canonical": "oritech:duratium_ingot",
+      "members": [
+        "oritech:duratium_ingot",
+        "resourceunified:duratium_ingot"
+      ]
+    },
+    {
+      "canonical": "oritech:endstone_platinum_ore",
+      "members": [
+        "oritech:endstone_platinum_ore",
+        "resourceunified:end_platinum_ore"
+      ]
+    },
+    {
+      "canonical": "oritech:energite",
+      "members": [
+        "oritech:energite",
+        "resourceunified:energite_block"
+      ]
+    },
+    {
+      "canonical": "oritech:energite_dust",
+      "members": [
+        "oritech:energite_dust",
+        "resourceunified:energite_dust"
+      ]
+    },
+    {
+      "canonical": "oritech:energite_ingot",
+      "members": [
+        "oritech:energite_ingot",
+        "resourceunified:energite_ingot"
+      ]
+    },
+    {
+      "canonical": "oritech:fluxite",
+      "members": [
+        "oritech:fluxite",
+        "resourceunified:fluxite_gem"
+      ]
+    },
+    {
+      "canonical": "oritech:fluxite_block",
+      "members": [
+        "oritech:fluxite_block",
+        "resourceunified:fluxite_block"
+      ]
+    },
+    {
+      "canonical": "oritech:gold_clump",
+      "members": [
+        "oritech:gold_clump",
+        "resourceunified:gold_processing_clump"
+      ]
+    },
+    {
+      "canonical": "oritech:gold_gem",
+      "members": [
+        "oritech:gold_gem",
+        "resourceunified:gold_processing_gem"
+      ]
+    },
+    {
+      "canonical": "oritech:iron_clump",
+      "members": [
+        "oritech:iron_clump",
+        "resourceunified:iron_processing_clump"
+      ]
+    },
+    {
+      "canonical": "oritech:iron_gem",
+      "members": [
+        "oritech:iron_gem",
+        "resourceunified:iron_processing_gem"
+      ]
+    },
+    {
+      "canonical": "oritech:nickel_clump",
+      "members": [
+        "oritech:nickel_clump",
+        "resourceunified:nickel_processing_clump"
+      ]
+    },
+    {
+      "canonical": "oritech:nickel_gem",
+      "members": [
+        "oritech:nickel_gem",
+        "resourceunified:nickel_processing_gem"
+      ]
+    },
+    {
+      "canonical": "oritech:plastic",
+      "members": [
+        "oritech:plastic",
+        "resourceunified:plastic_block"
+      ]
+    },
+    {
+      "canonical": "oritech:plastic_sheet",
+      "members": [
+        "oritech:plastic_sheet",
+        "resourceunified:plastic_plate"
+      ]
+    },
+    {
+      "canonical": "oritech:platinum",
+      "members": [
+        "oritech:platinum",
+        "resourceunified:platinum_block"
+      ]
+    },
+    {
+      "canonical": "oritech:platinum_clump",
+      "members": [
+        "oritech:platinum_clump",
+        "resourceunified:platinum_processing_clump"
+      ]
+    },
+    {
+      "canonical": "oritech:platinum_dust",
+      "members": [
+        "oritech:platinum_dust",
+        "resourceunified:platinum_dust"
+      ]
+    },
+    {
+      "canonical": "oritech:platinum_gem",
+      "members": [
+        "oritech:platinum_gem",
+        "resourceunified:platinum_processing_gem"
+      ]
+    },
+    {
+      "canonical": "oritech:platinum_ingot",
+      "members": [
+        "oritech:platinum_ingot",
+        "resourceunified:platinum_ingot"
+      ]
+    },
+    {
+      "canonical": "oritech:platinum_nugget",
+      "members": [
+        "oritech:platinum_nugget",
+        "resourceunified:platinum_nugget"
+      ]
+    },
+    {
+      "canonical": "oritech:plutonium_pellet",
+      "members": [
+        "oritech:plutonium_pellet",
+        "resourceunified:plutonium_fuel_pellet"
+      ]
+    },
+    {
+      "canonical": "oritech:raw_platinum",
+      "members": [
+        "oritech:raw_platinum",
+        "resourceunified:raw_platinum"
+      ]
+    },
+    {
+      "canonical": "oritech:raw_platinum_block",
+      "members": [
+        "oritech:raw_platinum_block",
+        "resourceunified:raw_platinum_block"
+      ]
+    },
+    {
+      "canonical": "oritech:raw_silicon",
+      "members": [
+        "oritech:raw_silicon",
+        "resourceunified:raw_silicon"
+      ]
+    },
+    {
+      "canonical": "oritech:small_copper_clump",
+      "members": [
+        "oritech:small_copper_clump",
+        "resourceunified:copper_small_processing_clump"
+      ]
+    },
+    {
+      "canonical": "oritech:small_copper_dust",
+      "members": [
+        "oritech:small_copper_dust",
+        "resourceunified:copper_small_dust"
+      ]
+    },
+    {
+      "canonical": "oritech:small_gold_clump",
+      "members": [
+        "oritech:small_gold_clump",
+        "resourceunified:gold_small_processing_clump"
+      ]
+    },
+    {
+      "canonical": "oritech:small_gold_dust",
+      "members": [
+        "oritech:small_gold_dust",
+        "resourceunified:gold_small_dust"
+      ]
+    },
+    {
+      "canonical": "oritech:small_iron_clump",
+      "members": [
+        "oritech:small_iron_clump",
+        "resourceunified:iron_small_processing_clump"
+      ]
+    },
+    {
+      "canonical": "oritech:small_iron_dust",
+      "members": [
+        "oritech:small_iron_dust",
+        "resourceunified:iron_small_dust"
+      ]
+    },
+    {
+      "canonical": "oritech:small_nickel_clump",
+      "members": [
+        "oritech:small_nickel_clump",
+        "resourceunified:nickel_small_processing_clump"
+      ]
+    },
+    {
+      "canonical": "oritech:small_nickel_dust",
+      "members": [
+        "oritech:small_nickel_dust",
+        "resourceunified:nickel_small_dust"
+      ]
+    },
+    {
+      "canonical": "oritech:small_platinum_clump",
+      "members": [
+        "oritech:small_platinum_clump",
+        "resourceunified:platinum_small_processing_clump"
+      ]
+    },
+    {
+      "canonical": "oritech:small_platinum_dust",
+      "members": [
+        "oritech:small_platinum_dust",
+        "resourceunified:platinum_small_dust"
+      ]
+    },
+    {
+      "canonical": "oritech:small_plutonium_dust",
+      "members": [
+        "oritech:small_plutonium_dust",
+        "resourceunified:plutonium_small_dust"
+      ]
+    },
+    {
+      "canonical": "oritech:small_plutonium_pellet",
+      "members": [
+        "oritech:small_plutonium_pellet",
+        "resourceunified:plutonium_small_pellet"
+      ]
+    },
+    {
+      "canonical": "oritech:small_uranium_dust",
+      "members": [
+        "oritech:small_uranium_dust",
+        "resourceunified:uranium_small_dust"
+      ]
+    },
+    {
+      "canonical": "oritech:small_uranium_pellet",
+      "members": [
+        "oritech:small_uranium_pellet",
+        "resourceunified:uranium_small_pellet"
+      ]
+    },
+    {
+      "canonical": "oritech:uranium",
+      "members": [
+        "oritech:uranium",
+        "resourceunified:uranium_dust_block"
+      ]
+    },
+    {
+      "canonical": "oritech:uranium_gem",
+      "members": [
+        "oritech:uranium_gem",
+        "resourceunified:uranium_processing_gem"
+      ]
+    },
+    {
+      "canonical": "oritech:uranium_pellet",
+      "members": [
+        "oritech:uranium_pellet",
+        "resourceunified:uranium_fuel_pellet"
+      ]
+    },
+    {
+      "canonical": "powah:uraninite_block",
+      "members": [
+        "powah:uraninite_block",
+        "resourceunified:uraninite_block"
+      ]
+    },
+    {
+      "canonical": "productivebees:draconic_chunk",
+      "members": [
+        "productivebees:draconic_chunk",
+        "resourceunified:draconic_fragment"
+      ]
+    },
+    {
+      "canonical": "productivebees:draconic_dust",
+      "members": [
+        "productivebees:draconic_dust",
+        "resourceunified:draconic_dust"
+      ]
+    },
+    {
+      "canonical": "productivebees:obsidian_shard",
+      "members": [
+        "productivebees:obsidian_shard",
+        "resourceunified:obsidian_shard"
+      ]
+    },
+    {
+      "canonical": "productivebees:wither_skull_chip",
+      "members": [
+        "productivebees:wither_skull_chip",
+        "resourceunified:wither_skull_fragment"
+      ]
+    },
+    {
+      "canonical": "rematter:lumivex_dust",
+      "members": [
+        "rematter:lumivex_dust",
+        "resourceunified:lumivex_dust"
+      ]
+    },
+    {
+      "canonical": "rematter:lumivex_ingot",
+      "members": [
+        "rematter:lumivex_ingot",
+        "resourceunified:lumivex_ingot"
+      ]
+    },
+    {
+      "canonical": "rematter:rhevon_dust",
+      "members": [
+        "rematter:rhevon_dust",
+        "resourceunified:rhevon_dust"
+      ]
+    },
+    {
+      "canonical": "rematter:rhevon_ingot",
+      "members": [
+        "rematter:rhevon_ingot",
+        "resourceunified:rhevon_ingot"
+      ]
+    },
+    {
+      "canonical": "resourceunified:aluminum_block",
+      "members": [
+        "ftbic:aluminum_block",
+        "infinity_nexus_mod:aluminum_block",
+        "resourceunified:aluminum_block"
+      ]
+    },
+    {
+      "canonical": "resourceunified:aluminum_dust",
+      "members": [
+        "ftbic:aluminum_dust",
+        "infinity_nexus_mod:aluminum_dust",
+        "resourceunified:aluminum_dust"
+      ]
+    },
+    {
+      "canonical": "resourceunified:aluminum_gear",
+      "members": [
+        "ftbic:aluminum_gear",
+        "resourceunified:aluminum_gear"
+      ]
+    },
+    {
+      "canonical": "resourceunified:aluminum_ingot",
+      "members": [
+        "ftbic:aluminum_ingot",
+        "infinity_nexus_mod:aluminum_ingot",
+        "resourceunified:aluminum_ingot"
+      ]
+    },
+    {
+      "canonical": "resourceunified:aluminum_ore",
+      "members": [
+        "ftbic:aluminum_stone_ore",
+        "infinity_nexus_mod:aluminum_ore",
+        "resourceunified:aluminum_ore"
+      ]
+    },
+    {
+      "canonical": "resourceunified:aluminum_plate",
+      "members": [
+        "ftbic:aluminum_plate",
+        "infinity_nexus_mod:aluminum_sheet",
+        "resourceunified:aluminum_plate"
+      ]
+    },
+    {
+      "canonical": "resourceunified:aluminum_rod",
+      "members": [
+        "ftbic:aluminum_rod",
+        "infinity_nexus_mod:aluminum_rod",
+        "resourceunified:aluminum_rod"
+      ]
+    },
+    {
+      "canonical": "resourceunified:aluminum_wire",
+      "members": [
+        "ftbic:aluminum_wire",
+        "infinity_nexus_mod:aluminum_wire",
+        "resourceunified:aluminum_wire"
+      ]
+    },
+    {
+      "canonical": "resourceunified:bio_block",
+      "members": [
+        "mekanism:block_bio_fuel",
+        "oritech:biomass_block",
+        "resourceunified:bio_block"
+      ]
+    },
+    {
+      "canonical": "resourceunified:brass_block",
+      "members": [
+        "hextale:brass_block",
+        "infinity_nexus_mod:brass_block",
+        "resourceunified:brass_block",
+        "thaumaturge:metal_brass"
+      ]
+    },
+    {
+      "canonical": "resourceunified:brass_ingot",
+      "members": [
+        "hextale:brass_ingot",
+        "infinity_nexus_mod:brass_ingot",
+        "resourceunified:brass_ingot"
+      ]
+    },
+    {
+      "canonical": "resourceunified:brass_nugget",
+      "members": [
+        "hextale:brass_nugget",
+        "infinity_nexus_mod:brass_nugget",
+        "resourceunified:brass_nugget",
+        "thaumaturge:nugget_brass"
+      ]
+    },
+    {
+      "canonical": "resourceunified:brass_plate",
+      "members": [
+        "infinity_nexus_mod:brass_sheet",
+        "resourceunified:brass_plate",
+        "thaumaturge:plate_brass"
+      ]
+    },
+    {
+      "canonical": "resourceunified:bronze_block",
+      "members": [
+        "ftbic:bronze_block",
+        "infinity_nexus_mod:bronze_block",
+        "mekanism:block_bronze",
+        "resourceunified:bronze_block"
+      ]
+    },
+    {
+      "canonical": "resourceunified:bronze_dust",
+      "members": [
+        "ftbic:bronze_dust",
+        "infinity_nexus_mod:bronze_dust",
+        "mekanism:dust_bronze",
+        "resourceunified:bronze_dust"
+      ]
+    },
+    {
+      "canonical": "resourceunified:bronze_gear",
+      "members": [
+        "ftbic:bronze_gear",
+        "resourceunified:bronze_gear"
+      ]
+    },
+    {
+      "canonical": "resourceunified:bronze_ingot",
+      "members": [
+        "ftbic:bronze_ingot",
+        "infinity_nexus_mod:bronze_ingot",
+        "mekanism:ingot_bronze",
+        "resourceunified:bronze_ingot"
+      ]
+    },
+    {
+      "canonical": "resourceunified:bronze_nugget",
+      "members": [
+        "infinity_nexus_mod:bronze_nugget",
+        "mekanism:nugget_bronze",
+        "resourceunified:bronze_nugget"
+      ]
+    },
+    {
+      "canonical": "resourceunified:bronze_plate",
+      "members": [
+        "ftbic:bronze_plate",
+        "infinity_nexus_mod:bronze_sheet",
+        "resourceunified:bronze_plate"
+      ]
+    },
+    {
+      "canonical": "resourceunified:bronze_rod",
+      "members": [
+        "ftbic:bronze_rod",
+        "infinity_nexus_mod:bronze_rod",
+        "resourceunified:bronze_rod"
+      ]
+    },
+    {
+      "canonical": "resourceunified:bronze_wire",
+      "members": [
+        "ftbic:bronze_wire",
+        "resourceunified:bronze_wire"
+      ]
+    },
+    {
+      "canonical": "resourceunified:carbon_plate",
+      "members": [
+        "ftbic:carbon_plate",
+        "infinity_nexus_mod:carbon_plate",
+        "resourceunified:carbon_plate"
+      ]
+    },
+    {
+      "canonical": "resourceunified:charcoal_block",
+      "members": [
+        "justdirethings:charcoal",
+        "mekanism:block_charcoal",
+        "resourceunified:charcoal_block"
+      ]
+    },
+    {
+      "canonical": "resourceunified:charcoal_dust",
+      "members": [
+        "energizedpower:charcoal_dust",
+        "ftbic:charcoal_dust",
+        "mekanism:dust_charcoal",
+        "resourceunified:charcoal_dust"
+      ]
+    },
+    {
+      "canonical": "resourceunified:coal_dust",
+      "members": [
+        "enderio:powdered_coal",
+        "ftbic:coal_dust",
+        "mekanism:dust_coal",
+        "oritech:coal_dust",
+        "resourceunified:coal_dust"
+      ]
+    },
+    {
+      "canonical": "resourceunified:copper_dust",
+      "members": [
+        "appgen:copper_dust",
+        "enderio:powdered_copper",
+        "energizedpower:copper_dust",
+        "ftbic:copper_dust",
+        "infinity_nexus_mod:copper_dust",
+        "mekanism:dust_copper",
+        "occultism:copper_dust",
+        "oritech:copper_dust",
+        "resourceunified:copper_dust"
+      ]
+    },
+    {
+      "canonical": "resourceunified:copper_gear",
+      "members": [
+        "ftbic:copper_gear",
+        "resourceunified:copper_gear"
+      ]
+    },
+    {
+      "canonical": "resourceunified:copper_plate",
+      "members": [
+        "energizedpower:copper_plate",
+        "ftbic:copper_plate",
+        "infinity_nexus_mod:copper_sheet",
+        "resourceunified:copper_plate"
+      ]
+    },
+    {
+      "canonical": "resourceunified:copper_rod",
+      "members": [
+        "ftbic:copper_rod",
+        "infinity_nexus_mod:copper_rod",
+        "resourceunified:copper_rod"
+      ]
+    },
+    {
+      "canonical": "resourceunified:copper_wire",
+      "members": [
+        "energizedpower:copper_wire",
+        "ftbic:copper_wire",
+        "infinity_nexus_mod:copper_wire",
+        "resourceunified:copper_wire"
+      ]
+    },
+    {
+      "canonical": "resourceunified:deepslate_aluminum_ore",
+      "members": [
+        "ftbic:aluminum_deepslate_ore",
+        "infinity_nexus_mod:deepslate_aluminum_ore",
+        "resourceunified:deepslate_aluminum_ore"
+      ]
+    },
+    {
+      "canonical": "resourceunified:deepslate_lead_ore",
+      "members": [
+        "colossal_reactors:deep_lead_ore",
+        "ftbic:lead_deepslate_ore",
+        "infinity_nexus_mod:deepslate_lead_ore",
+        "mekanism:deepslate_lead_ore",
+        "resourceunified:deepslate_lead_ore"
+      ]
+    },
+    {
+      "canonical": "resourceunified:deepslate_nickel_ore",
+      "members": [
+        "ftbic:nickel_deepslate_ore",
+        "infinity_nexus_mod:deepslate_nickel_ore",
+        "oritech:deepslate_nickel_ore",
+        "resourceunified:deepslate_nickel_ore"
+      ]
+    },
+    {
+      "canonical": "resourceunified:deepslate_silver_ore",
+      "members": [
+        "ftbic:silver_deepslate_ore",
+        "infinity_nexus_mod:deepslate_silver_ore",
+        "mekmm:deepslate_silver_ore",
+        "occultism:silver_ore_deepslate",
+        "resourceunified:deepslate_silver_ore"
+      ]
+    },
+    {
+      "canonical": "resourceunified:deepslate_tin_ore",
+      "members": [
+        "energizedpower:deepslate_tin_ore",
+        "ftbic:tin_deepslate_ore",
+        "infinity_nexus_mod:deepslate_tin_ore",
+        "mekanism:deepslate_tin_ore",
+        "resourceunified:deepslate_tin_ore"
+      ]
+    },
+    {
+      "canonical": "resourceunified:deepslate_uranium_ore",
+      "members": [
+        "colossal_reactors:deep_uranium_ore",
+        "ftbic:uranium_deepslate_ore",
+        "infinity_nexus_mod:deepslate_uranium_ore",
+        "mekanism:deepslate_uranium_ore",
+        "oritech:deepslate_uranium_ore",
+        "resourceunified:deepslate_uranium_ore"
+      ]
+    },
+    {
+      "canonical": "resourceunified:deepslate_zinc_ore",
+      "members": [
+        "hextale:deepslate_sphalerite_ore",
+        "infinity_nexus_mod:deepslate_zinc_ore",
+        "resourceunified:deepslate_zinc_ore"
+      ]
+    },
+    {
+      "canonical": "resourceunified:diamond_dust",
+      "members": [
+        "appflux:diamond_dust",
+        "ftbic:diamond_dust",
+        "infinity_nexus_mod:diamond_dust",
+        "mekanism:dust_diamond",
+        "resourceunified:diamond_dust"
+      ]
+    },
+    {
+      "canonical": "resourceunified:electrum_block",
+      "members": [
+        "ftbic:electrum_block",
+        "oritech:electrum",
+        "resourceunified:electrum_block"
+      ]
+    },
+    {
+      "canonical": "resourceunified:electrum_dust",
+      "members": [
+        "ftbic:electrum_dust",
+        "oritech:electrum_dust",
+        "resourceunified:electrum_dust"
+      ]
+    },
+    {
+      "canonical": "resourceunified:electrum_gear",
+      "members": [
+        "ftbic:electrum_gear",
+        "resourceunified:electrum_gear"
+      ]
+    },
+    {
+      "canonical": "resourceunified:electrum_ingot",
+      "members": [
+        "ftbic:electrum_ingot",
+        "oritech:electrum_ingot",
+        "resourceunified:electrum_ingot"
+      ]
+    },
+    {
+      "canonical": "resourceunified:electrum_plate",
+      "members": [
+        "ftbic:electrum_plate",
+        "resourceunified:electrum_plate"
+      ]
+    },
+    {
+      "canonical": "resourceunified:electrum_wire",
+      "members": [
+        "ftbic:electrum_wire",
+        "resourceunified:electrum_wire"
+      ]
+    },
+    {
+      "canonical": "resourceunified:emerald_dust",
+      "members": [
+        "appflux:emerald_dust",
+        "ftbic:emerald_dust",
+        "mekanism:dust_emerald",
+        "occultism:emerald_dust",
+        "resourceunified:emerald_dust"
+      ]
+    },
+    {
+      "canonical": "resourceunified:ender_pearl_dust",
+      "members": [
+        "ae2:ender_dust",
+        "enderio:powdered_ender_pearl",
+        "resourceunified:ender_pearl_dust"
+      ]
+    },
+    {
+      "canonical": "resourceunified:gold_dust",
+      "members": [
+        "appgen:gold_dust",
+        "enderio:powdered_gold",
+        "energizedpower:gold_dust",
+        "ftbic:gold_dust",
+        "infinity_nexus_mod:gold_dust",
+        "mekanism:dust_gold",
+        "occultism:gold_dust",
+        "oritech:gold_dust",
+        "resourceunified:gold_dust"
+      ]
+    },
+    {
+      "canonical": "resourceunified:gold_gear",
+      "members": [
+        "ftbic:gold_gear",
+        "resourceunified:gold_gear"
+      ]
+    },
+    {
+      "canonical": "resourceunified:gold_plate",
+      "members": [
+        "energizedpower:gold_plate",
+        "ftbic:gold_plate",
+        "resourceunified:gold_plate"
+      ]
+    },
+    {
+      "canonical": "resourceunified:gold_rod",
+      "members": [
+        "ftbic:gold_rod",
+        "infinity_nexus_mod:gold_rod",
+        "resourceunified:gold_rod"
+      ]
+    },
+    {
+      "canonical": "resourceunified:gold_wire",
+      "members": [
+        "energizedpower:gold_wire",
+        "ftbic:gold_wire",
+        "resourceunified:gold_wire"
+      ]
+    },
+    {
+      "canonical": "resourceunified:graphite_ingot",
+      "members": [
+        "colossal_reactors:graphite_ingot",
+        "infinity_nexus_mod:graphite_ingot",
+        "resourceunified:graphite_ingot"
+      ]
+    },
+    {
+      "canonical": "resourceunified:invar_dust",
+      "members": [
+        "ftbic:invar_dust",
+        "infinity_nexus_mod:invar_dust",
+        "resourceunified:invar_dust"
+      ]
+    },
+    {
+      "canonical": "resourceunified:invar_gear",
+      "members": [
+        "ftbic:invar_gear",
+        "resourceunified:invar_gear"
+      ]
+    },
+    {
+      "canonical": "resourceunified:invar_ingot",
+      "members": [
+        "ftbic:invar_ingot",
+        "infinity_nexus_mod:invar_ingot",
+        "resourceunified:invar_ingot"
+      ]
+    },
+    {
+      "canonical": "resourceunified:invar_plate",
+      "members": [
+        "ftbic:invar_plate",
+        "resourceunified:invar_plate"
+      ]
+    },
+    {
+      "canonical": "resourceunified:invar_wire",
+      "members": [
+        "ftbic:invar_wire",
+        "resourceunified:invar_wire"
+      ]
+    },
+    {
+      "canonical": "resourceunified:iron_dust",
+      "members": [
+        "enderio:powdered_iron",
+        "energizedpower:iron_dust",
+        "ftbic:iron_dust",
+        "infinity_nexus_mod:iron_dust",
+        "mekanism:dust_iron",
+        "occultism:iron_dust",
+        "oritech:iron_dust",
+        "resourceunified:iron_dust"
+      ]
+    },
+    {
+      "canonical": "resourceunified:iron_gear",
+      "members": [
+        "enderio:iron_gear",
+        "energizedpower:iron_gear",
+        "ftbic:iron_gear",
+        "resourceunified:iron_gear"
+      ]
+    },
+    {
+      "canonical": "resourceunified:iron_plate",
+      "members": [
+        "energizedpower:iron_plate",
+        "ftbic:iron_plate",
+        "resourceunified:iron_plate",
+        "thaumaturge:plate_iron"
+      ]
+    },
+    {
+      "canonical": "resourceunified:iron_rod",
+      "members": [
+        "energizedpower:iron_rod",
+        "ftbic:iron_rod",
+        "resourceunified:iron_rod"
+      ]
+    },
+    {
+      "canonical": "resourceunified:iron_wire",
+      "members": [
+        "ftbic:iron_wire",
+        "resourceunified:iron_wire"
+      ]
+    },
+    {
+      "canonical": "resourceunified:lapis_dust",
+      "members": [
+        "enderio:powdered_lapis_lazuli",
+        "ftbic:lapis_lazuli_dust",
+        "mekanism:dust_lapis_lazuli",
+        "occultism:lapis_dust",
+        "resourceunified:lapis_dust"
+      ]
+    },
+    {
+      "canonical": "resourceunified:lead_block",
+      "members": [
+        "colossal_reactors:lead_block",
+        "ftbic:lead_block",
+        "infinity_nexus_mod:lead_block",
+        "mekanism:block_lead",
+        "resourceunified:lead_block"
+      ]
+    },
+    {
+      "canonical": "resourceunified:lead_dust",
+      "members": [
+        "colossal_reactors:lead_dust",
+        "ftbic:lead_dust",
+        "infinity_nexus_mod:lead_dust",
+        "mekanism:dust_lead",
+        "resourceunified:lead_dust"
+      ]
+    },
+    {
+      "canonical": "resourceunified:lead_gear",
+      "members": [
+        "ftbic:lead_gear",
+        "resourceunified:lead_gear"
+      ]
+    },
+    {
+      "canonical": "resourceunified:lead_ingot",
+      "members": [
+        "colossal_reactors:lead_ingot",
+        "ftbic:lead_ingot",
+        "infinity_nexus_mod:lead_ingot",
+        "mekanism:ingot_lead",
+        "resourceunified:lead_ingot"
+      ]
+    },
+    {
+      "canonical": "resourceunified:lead_nugget",
+      "members": [
+        "infinity_nexus_mod:lead_nugget",
+        "mekanism:nugget_lead",
+        "resourceunified:lead_nugget"
+      ]
+    },
+    {
+      "canonical": "resourceunified:lead_ore",
+      "members": [
+        "colossal_reactors:lead_ore",
+        "ftbic:lead_stone_ore",
+        "infinity_nexus_mod:lead_ore",
+        "mekanism:lead_ore",
+        "resourceunified:lead_ore"
+      ]
+    },
+    {
+      "canonical": "resourceunified:lead_plate",
+      "members": [
+        "ftbic:lead_plate",
+        "infinity_nexus_mod:lead_sheet",
+        "resourceunified:lead_plate"
+      ]
+    },
+    {
+      "canonical": "resourceunified:lead_rod",
+      "members": [
+        "ftbic:lead_rod",
+        "infinity_nexus_mod:lead_rod",
+        "resourceunified:lead_rod"
+      ]
+    },
+    {
+      "canonical": "resourceunified:lead_wire",
+      "members": [
+        "ftbic:lead_wire",
+        "infinity_nexus_mod:lead_wire",
+        "resourceunified:lead_wire"
+      ]
+    },
+    {
+      "canonical": "resourceunified:netherite_dust",
+      "members": [
+        "ftbic:netherite_dust",
+        "mekanism:dust_netherite",
+        "occultism:netherite_dust",
+        "resourceunified:netherite_dust"
+      ]
+    },
+    {
+      "canonical": "resourceunified:netherite_gear",
+      "members": [
+        "ftbic:netherite_gear",
+        "resourceunified:netherite_gear"
+      ]
+    },
+    {
+      "canonical": "resourceunified:netherite_plate",
+      "members": [
+        "ftbic:netherite_plate",
+        "resourceunified:netherite_plate"
+      ]
+    },
+    {
+      "canonical": "resourceunified:netherite_wire",
+      "members": [
+        "ftbic:netherite_wire",
+        "resourceunified:netherite_wire"
+      ]
+    },
+    {
+      "canonical": "resourceunified:nickel_block",
+      "members": [
+        "ftbic:nickel_block",
+        "infinity_nexus_mod:nickel_block",
+        "oritech:nickel",
+        "resourceunified:nickel_block"
+      ]
+    },
+    {
+      "canonical": "resourceunified:nickel_dust",
+      "members": [
+        "ftbic:nickel_dust",
+        "infinity_nexus_mod:nickel_dust",
+        "oritech:nickel_dust",
+        "resourceunified:nickel_dust"
+      ]
+    },
+    {
+      "canonical": "resourceunified:nickel_gear",
+      "members": [
+        "ftbic:nickel_gear",
+        "resourceunified:nickel_gear"
+      ]
+    },
+    {
+      "canonical": "resourceunified:nickel_ingot",
+      "members": [
+        "ftbic:nickel_ingot",
+        "infinity_nexus_mod:nickel_ingot",
+        "oritech:nickel_ingot",
+        "resourceunified:nickel_ingot"
+      ]
+    },
+    {
+      "canonical": "resourceunified:nickel_nugget",
+      "members": [
+        "infinity_nexus_mod:nickel_nugget",
+        "oritech:nickel_nugget",
+        "resourceunified:nickel_nugget"
+      ]
+    },
+    {
+      "canonical": "resourceunified:nickel_ore",
+      "members": [
+        "ftbic:nickel_stone_ore",
+        "infinity_nexus_mod:nickel_ore",
+        "oritech:nickel_ore",
+        "resourceunified:nickel_ore"
+      ]
+    },
+    {
+      "canonical": "resourceunified:nickel_plate",
+      "members": [
+        "ftbic:nickel_plate",
+        "infinity_nexus_mod:nickel_sheet",
+        "resourceunified:nickel_plate"
+      ]
+    },
+    {
+      "canonical": "resourceunified:nickel_rod",
+      "members": [
+        "ftbic:nickel_rod",
+        "infinity_nexus_mod:nickel_rod",
+        "resourceunified:nickel_rod"
+      ]
+    },
+    {
+      "canonical": "resourceunified:nickel_wire",
+      "members": [
+        "ftbic:nickel_wire",
+        "resourceunified:nickel_wire"
+      ]
+    },
+    {
+      "canonical": "resourceunified:obsidian_dust",
+      "members": [
+        "enderio:powdered_obsidian",
+        "ftbic:obsidian_dust",
+        "mekanism:dust_obsidian",
+        "occultism:obsidian_dust",
+        "resourceunified:obsidian_dust"
+      ]
+    },
+    {
+      "canonical": "resourceunified:obsidian_gear",
+      "members": [
+        "ftbic:obsidian_gear",
+        "resourceunified:obsidian_gear"
+      ]
+    },
+    {
+      "canonical": "resourceunified:obsidian_plate",
+      "members": [
+        "ftbic:obsidian_plate",
+        "resourceunified:obsidian_plate"
+      ]
+    },
+    {
+      "canonical": "resourceunified:obsidian_wire",
+      "members": [
+        "ftbic:obsidian_wire",
+        "resourceunified:obsidian_wire"
+      ]
+    },
+    {
+      "canonical": "resourceunified:quartz_dust",
+      "members": [
+        "enderio:powdered_quartz",
+        "ftbic:quartz_dust",
+        "mekanism:dust_quartz",
+        "oritech:quartz_dust",
+        "resourceunified:quartz_dust"
+      ]
+    },
+    {
+      "canonical": "resourceunified:raw_aluminum",
+      "members": [
+        "ftbic:aluminum_raw_ore",
+        "infinity_nexus_mod:raw_aluminum",
+        "resourceunified:raw_aluminum"
+      ]
+    },
+    {
+      "canonical": "resourceunified:raw_aluminum_block",
+      "members": [
+        "ftbic:aluminum_raw_block",
+        "infinity_nexus_mod:raw_aluminum_block",
+        "resourceunified:raw_aluminum_block"
+      ]
+    },
+    {
+      "canonical": "resourceunified:raw_lead",
+      "members": [
+        "colossal_reactors:lead_raw",
+        "ftbic:lead_raw_ore",
+        "infinity_nexus_mod:raw_lead",
+        "mekanism:raw_lead",
+        "resourceunified:raw_lead"
+      ]
+    },
+    {
+      "canonical": "resourceunified:raw_lead_block",
+      "members": [
+        "colossal_reactors:raw_lead_block",
+        "ftbic:lead_raw_block",
+        "infinity_nexus_mod:raw_lead_block",
+        "mekanism:block_raw_lead",
+        "resourceunified:raw_lead_block"
+      ]
+    },
+    {
+      "canonical": "resourceunified:raw_nickel",
+      "members": [
+        "ftbic:nickel_raw_ore",
+        "infinity_nexus_mod:raw_nickel",
+        "oritech:raw_nickel",
+        "resourceunified:raw_nickel"
+      ]
+    },
+    {
+      "canonical": "resourceunified:raw_nickel_block",
+      "members": [
+        "ftbic:nickel_raw_block",
+        "infinity_nexus_mod:raw_nickel_block",
+        "oritech:raw_nickel_block",
+        "resourceunified:raw_nickel_block"
+      ]
+    },
+    {
+      "canonical": "resourceunified:raw_silver",
+      "members": [
+        "ftbic:silver_raw_ore",
+        "infinity_nexus_mod:raw_silver",
+        "mekmm:raw_silver",
+        "occultism:raw_silver",
+        "resourceunified:raw_silver"
+      ]
+    },
+    {
+      "canonical": "resourceunified:raw_silver_block",
+      "members": [
+        "ftbic:silver_raw_block",
+        "infinity_nexus_mod:raw_silver_block",
+        "mekmm:block_raw_silver",
+        "occultism:raw_silver_block",
+        "resourceunified:raw_silver_block"
+      ]
+    },
+    {
+      "canonical": "resourceunified:raw_tin",
+      "members": [
+        "energizedpower:raw_tin",
+        "ftbic:tin_raw_ore",
+        "infinity_nexus_mod:raw_tin",
+        "mekanism:raw_tin",
+        "resourceunified:raw_tin"
+      ]
+    },
+    {
+      "canonical": "resourceunified:raw_tin_block",
+      "members": [
+        "energizedpower:raw_tin_block",
+        "ftbic:tin_raw_block",
+        "infinity_nexus_mod:raw_tin_block",
+        "mekanism:block_raw_tin",
+        "resourceunified:raw_tin_block"
+      ]
+    },
+    {
+      "canonical": "resourceunified:raw_uranium",
+      "members": [
+        "colossal_reactors:raw_uranium",
+        "ftbic:uranium_raw_ore",
+        "infinity_nexus_mod:raw_uranium",
+        "mekanism:raw_uranium",
+        "oritech:raw_uranium",
+        "resourceunified:raw_uranium"
+      ]
+    },
+    {
+      "canonical": "resourceunified:raw_uranium_block",
+      "members": [
+        "colossal_reactors:uranium_raw_block",
+        "ftbic:uranium_raw_block",
+        "infinity_nexus_mod:raw_uranium_block",
+        "mekanism:block_raw_uranium",
+        "oritech:raw_uranium_block",
+        "resourceunified:raw_uranium_block"
+      ]
+    },
+    {
+      "canonical": "resourceunified:raw_zinc",
+      "members": [
+        "hextale:raw_zinc",
+        "infinity_nexus_mod:raw_zinc",
+        "resourceunified:raw_zinc"
+      ]
+    },
+    {
+      "canonical": "resourceunified:raw_zinc_block",
+      "members": [
+        "hextale:raw_zinc_block",
+        "infinity_nexus_mod:raw_zinc_block",
+        "resourceunified:raw_zinc_block"
+      ]
+    },
+    {
+      "canonical": "resourceunified:redstone_alloy_ingot",
+      "members": [
+        "enderio:redstone_alloy_ingot",
+        "energizedpower:redstone_alloy_ingot",
+        "resourceunified:redstone_alloy_ingot"
+      ]
+    },
+    {
+      "canonical": "resourceunified:silicon",
+      "members": [
+        "ae2:silicon",
+        "enderio:silicon",
+        "energizedpower:silicon",
+        "oritech:silicon",
+        "refinedstorage:silicon",
+        "resourceunified:silicon",
+        "stellaris:silicon"
+      ]
+    },
+    {
+      "canonical": "resourceunified:silicon_block",
+      "members": [
+        "energizedpower:silicon_block",
+        "extendedae:silicon_block",
+        "resourceunified:silicon_block"
+      ]
+    },
+    {
+      "canonical": "resourceunified:silicon_gem",
+      "members": [
+        "ftbic:silicon_gem",
+        "resourceunified:silicon_gem"
+      ]
+    },
+    {
+      "canonical": "resourceunified:silver_block",
+      "members": [
+        "ftbic:silver_block",
+        "infinity_nexus_mod:silver_block",
+        "mekmm:block_silver",
+        "occultism:silver_block",
+        "resourceunified:silver_block"
+      ]
+    },
+    {
+      "canonical": "resourceunified:silver_dust",
+      "members": [
+        "ftbic:silver_dust",
+        "infinity_nexus_mod:silver_dust",
+        "mekmm:dust_silver",
+        "occultism:silver_dust",
+        "resourceunified:silver_dust"
+      ]
+    },
+    {
+      "canonical": "resourceunified:silver_enriched",
+      "members": [
+        "mekmm:enriched_silver",
+        "resourceunified:silver_enriched"
+      ]
+    },
+    {
+      "canonical": "resourceunified:silver_gear",
+      "members": [
+        "ftbic:silver_gear",
+        "resourceunified:silver_gear"
+      ]
+    },
+    {
+      "canonical": "resourceunified:silver_ingot",
+      "members": [
+        "ftbic:silver_ingot",
+        "infinity_nexus_mod:silver_ingot",
+        "mekmm:ingot_silver",
+        "occultism:silver_ingot",
+        "resourceunified:silver_ingot"
+      ]
+    },
+    {
+      "canonical": "resourceunified:silver_nugget",
+      "members": [
+        "infinity_nexus_mod:silver_nugget",
+        "mekmm:nugget_silver",
+        "occultism:silver_nugget",
+        "resourceunified:silver_nugget"
+      ]
+    },
+    {
+      "canonical": "resourceunified:silver_ore",
+      "members": [
+        "ftbic:silver_stone_ore",
+        "infinity_nexus_mod:silver_ore",
+        "mekmm:silver_ore",
+        "occultism:silver_ore",
+        "resourceunified:silver_ore"
+      ]
+    },
+    {
+      "canonical": "resourceunified:silver_plate",
+      "members": [
+        "ftbic:silver_plate",
+        "infinity_nexus_mod:silver_sheet",
+        "resourceunified:silver_plate"
+      ]
+    },
+    {
+      "canonical": "resourceunified:silver_rod",
+      "members": [
+        "ftbic:silver_rod",
+        "infinity_nexus_mod:silver_rod",
+        "resourceunified:silver_rod"
+      ]
+    },
+    {
+      "canonical": "resourceunified:silver_wire",
+      "members": [
+        "ftbic:silver_wire",
+        "resourceunified:silver_wire"
+      ]
+    },
+    {
+      "canonical": "resourceunified:steel_block",
+      "members": [
+        "energizedpower:steel_block",
+        "ftbic:steel_block",
+        "infinity_nexus_mod:steel_block",
+        "mekanism:block_steel",
+        "oritech:steel",
+        "resourceunified:steel_block"
+      ]
+    },
+    {
+      "canonical": "resourceunified:steel_dust",
+      "members": [
+        "ftbic:steel_dust",
+        "infinity_nexus_mod:steel_dust",
+        "mekanism:dust_steel",
+        "oritech:steel_dust",
+        "resourceunified:steel_dust"
+      ]
+    },
+    {
+      "canonical": "resourceunified:steel_gear",
+      "members": [
+        "energizedpower:steel_gear",
+        "ftbic:steel_gear",
+        "resourceunified:steel_gear"
+      ]
+    },
+    {
+      "canonical": "resourceunified:steel_ingot",
+      "members": [
+        "energizedpower:steel_ingot",
+        "ftbic:steel_ingot",
+        "infinity_nexus_mod:steel_ingot",
+        "mekanism:ingot_steel",
+        "oritech:steel_ingot",
+        "resourceunified:steel_ingot"
+      ]
+    },
+    {
+      "canonical": "resourceunified:steel_nugget",
+      "members": [
+        "energizedpower:steel_nugget",
+        "infinity_nexus_mod:steel_nugget",
+        "mekanism:nugget_steel",
+        "resourceunified:steel_nugget"
+      ]
+    },
+    {
+      "canonical": "resourceunified:steel_plate",
+      "members": [
+        "energizedpower:steel_plate",
+        "ftbic:steel_plate",
+        "resourceunified:steel_plate"
+      ]
+    },
+    {
+      "canonical": "resourceunified:steel_rod",
+      "members": [
+        "energizedpower:steel_rod",
+        "ftbic:steel_rod",
+        "resourceunified:steel_rod"
+      ]
+    },
+    {
+      "canonical": "resourceunified:steel_wire",
+      "members": [
+        "ftbic:steel_wire",
+        "resourceunified:steel_wire"
+      ]
+    },
+    {
+      "canonical": "resourceunified:tin_block",
+      "members": [
+        "energizedpower:tin_block",
+        "ftbic:tin_block",
+        "infinity_nexus_mod:tin_block",
+        "mekanism:block_tin",
+        "resourceunified:tin_block"
+      ]
+    },
+    {
+      "canonical": "resourceunified:tin_dust",
+      "members": [
+        "enderio:powdered_tin",
+        "energizedpower:tin_dust",
+        "ftbic:tin_dust",
+        "infinity_nexus_mod:tin_dust",
+        "mekanism:dust_tin",
+        "resourceunified:tin_dust"
+      ]
+    },
+    {
+      "canonical": "resourceunified:tin_gear",
+      "members": [
+        "ftbic:tin_gear",
+        "resourceunified:tin_gear"
+      ]
+    },
+    {
+      "canonical": "resourceunified:tin_ingot",
+      "members": [
+        "energizedpower:tin_ingot",
+        "ftbic:tin_ingot",
+        "infinity_nexus_mod:tin_ingot",
+        "mekanism:ingot_tin",
+        "resourceunified:tin_ingot"
+      ]
+    },
+    {
+      "canonical": "resourceunified:tin_nugget",
+      "members": [
+        "energizedpower:tin_nugget",
+        "ftbic:tin_nugget",
+        "infinity_nexus_mod:tin_nugget",
+        "mekanism:nugget_tin",
+        "resourceunified:tin_nugget"
+      ]
+    },
+    {
+      "canonical": "resourceunified:tin_ore",
+      "members": [
+        "energizedpower:tin_ore",
+        "ftbic:tin_stone_ore",
+        "infinity_nexus_mod:tin_ore",
+        "mekanism:tin_ore",
+        "resourceunified:tin_ore"
+      ]
+    },
+    {
+      "canonical": "resourceunified:tin_plate",
+      "members": [
+        "energizedpower:tin_plate",
+        "ftbic:tin_plate",
+        "infinity_nexus_mod:tin_sheet",
+        "resourceunified:tin_plate"
+      ]
+    },
+    {
+      "canonical": "resourceunified:tin_rod",
+      "members": [
+        "ftbic:tin_rod",
+        "infinity_nexus_mod:tin_rod",
+        "resourceunified:tin_rod"
+      ]
+    },
+    {
+      "canonical": "resourceunified:tin_wire",
+      "members": [
+        "energizedpower:tin_wire",
+        "ftbic:tin_wire",
+        "infinity_nexus_mod:tin_wire",
+        "resourceunified:tin_wire"
+      ]
+    },
+    {
+      "canonical": "resourceunified:uranium_block",
+      "members": [
+        "colossal_reactors:uranium_block",
+        "ftbic:uranium_block",
+        "infinity_nexus_mod:uranium_block",
+        "mekanism:block_uranium",
+        "resourceunified:uranium_block"
+      ]
+    },
+    {
+      "canonical": "resourceunified:uranium_dust",
+      "members": [
+        "colossal_reactors:uranium_dust",
+        "ftbic:uranium_dust",
+        "infinity_nexus_mod:uranium_dust",
+        "mekanism:dust_uranium",
+        "oritech:uranium_dust",
+        "resourceunified:uranium_dust"
+      ]
+    },
+    {
+      "canonical": "resourceunified:uranium_gear",
+      "members": [
+        "ftbic:uranium_gear",
+        "resourceunified:uranium_gear"
+      ]
+    },
+    {
+      "canonical": "resourceunified:uranium_ingot",
+      "members": [
+        "colossal_reactors:uranium_ingot",
+        "ftbic:uranium_ingot",
+        "infinity_nexus_mod:uranium_ingot",
+        "mekanism:ingot_uranium",
+        "resourceunified:uranium_ingot"
+      ]
+    },
+    {
+      "canonical": "resourceunified:uranium_nugget",
+      "members": [
+        "infinity_nexus_mod:uranium_nugget",
+        "mekanism:nugget_uranium",
+        "resourceunified:uranium_nugget"
+      ]
+    },
+    {
+      "canonical": "resourceunified:uranium_ore",
+      "members": [
+        "colossal_reactors:uranium_ore",
+        "ftbic:uranium_stone_ore",
+        "infinity_nexus_mod:uranium_ore",
+        "mekanism:uranium_ore",
+        "resourceunified:uranium_ore"
+      ]
+    },
+    {
+      "canonical": "resourceunified:uranium_plate",
+      "members": [
+        "ftbic:uranium_plate",
+        "resourceunified:uranium_plate"
+      ]
+    },
+    {
+      "canonical": "resourceunified:uranium_wire",
+      "members": [
+        "ftbic:uranium_wire",
+        "resourceunified:uranium_wire"
+      ]
+    },
+    {
+      "canonical": "resourceunified:wood_dust",
+      "members": [
+        "energizedpower:sawdust",
+        "mekanism:sawdust",
+        "productivetrees:sawdust",
+        "resourceunified:wood_dust"
+      ]
+    },
+    {
+      "canonical": "resourceunified:zinc_block",
+      "members": [
+        "hextale:zinc_block",
+        "infinity_nexus_mod:zinc_block",
+        "resourceunified:zinc_block"
+      ]
+    },
+    {
+      "canonical": "resourceunified:zinc_ingot",
+      "members": [
+        "hextale:zinc_ingot",
+        "infinity_nexus_mod:zinc_ingot",
+        "resourceunified:zinc_ingot"
+      ]
+    },
+    {
+      "canonical": "resourceunified:zinc_nugget",
+      "members": [
+        "hextale:zinc_nugget",
+        "infinity_nexus_mod:zinc_nugget",
+        "resourceunified:zinc_nugget"
+      ]
+    },
+    {
+      "canonical": "resourceunified:zinc_ore",
+      "members": [
+        "hextale:sphalerite_ore",
+        "infinity_nexus_mod:zinc_ore",
+        "resourceunified:zinc_ore"
+      ]
+    },
+    {
+      "canonical": "rftoolsbase:dimensionalshard",
+      "members": [
+        "resourceunified:dimensional_shard_shard",
+        "rftoolsbase:dimensionalshard"
+      ]
+    },
+    {
+      "canonical": "rftoolsbase:dimensionalshard_end",
+      "members": [
+        "resourceunified:end_dimensional_shard_ore",
+        "rftoolsbase:dimensionalshard_end"
+      ]
+    },
+    {
+      "canonical": "rftoolsbase:dimensionalshard_nether",
+      "members": [
+        "resourceunified:nether_dimensional_shard_ore",
+        "rftoolsbase:dimensionalshard_nether"
+      ]
+    },
+    {
+      "canonical": "rftoolsbase:dimensionalshard_overworld",
+      "members": [
+        "resourceunified:dimensional_shard_ore",
+        "rftoolsbase:dimensionalshard_overworld"
+      ]
+    },
+    {
+      "canonical": "stellaris:deepslate_titanium_ore",
+      "members": [
+        "resourceunified:deepslate_titanium_ore",
+        "stellaris:deepslate_titanium_ore"
+      ]
+    },
+    {
+      "canonical": "stellaris:desh_block",
+      "members": [
+        "resourceunified:desh_block",
+        "stellaris:desh_block"
+      ]
+    },
+    {
+      "canonical": "stellaris:desh_ingot",
+      "members": [
+        "resourceunified:desh_ingot",
+        "stellaris:desh_ingot"
+      ]
+    },
+    {
+      "canonical": "stellaris:moon_desh_ore",
+      "members": [
+        "resourceunified:moon_desh_ore",
+        "stellaris:moon_desh_ore"
+      ]
+    },
+    {
+      "canonical": "stellaris:moon_stone_iron_ore",
+      "members": [
+        "resourceunified:moon_iron_ore",
+        "stellaris:moon_stone_iron_ore"
+      ]
+    },
+    {
+      "canonical": "stellaris:moon_titanium_ore",
+      "members": [
+        "resourceunified:moon_titanium_ore",
+        "stellaris:moon_titanium_ore"
+      ]
+    },
+    {
+      "canonical": "stellaris:novite_block",
+      "members": [
+        "resourceunified:novite_block",
+        "stellaris:novite_block"
+      ]
+    },
+    {
+      "canonical": "stellaris:novite_ingot",
+      "members": [
+        "resourceunified:novite_ingot",
+        "stellaris:novite_ingot"
+      ]
+    },
+    {
+      "canonical": "stellaris:novite_ore",
+      "members": [
+        "resourceunified:novite_ore",
+        "stellaris:novite_ore"
+      ]
+    },
+    {
+      "canonical": "stellaris:raw_desh",
+      "members": [
+        "resourceunified:raw_desh",
+        "stellaris:raw_desh"
+      ]
+    },
+    {
+      "canonical": "stellaris:raw_desh_block",
+      "members": [
+        "resourceunified:raw_desh_block",
+        "stellaris:raw_desh_block"
+      ]
+    },
+    {
+      "canonical": "stellaris:raw_novite",
+      "members": [
+        "resourceunified:raw_novite",
+        "stellaris:raw_novite"
+      ]
+    },
+    {
+      "canonical": "stellaris:raw_novite_block",
+      "members": [
+        "resourceunified:raw_novite_block",
+        "stellaris:raw_novite_block"
+      ]
+    },
+    {
+      "canonical": "stellaris:raw_titanium",
+      "members": [
+        "resourceunified:raw_titanium",
+        "stellaris:raw_titanium"
+      ]
+    },
+    {
+      "canonical": "stellaris:raw_titanium_block",
+      "members": [
+        "resourceunified:raw_titanium_block",
+        "stellaris:raw_titanium_block"
+      ]
+    },
+    {
+      "canonical": "stellaris:titanium_block",
+      "members": [
+        "resourceunified:titanium_block",
+        "stellaris:titanium_block"
+      ]
+    },
+    {
+      "canonical": "stellaris:titanium_ingot",
+      "members": [
+        "resourceunified:titanium_ingot",
+        "stellaris:titanium_ingot"
+      ]
+    },
+    {
+      "canonical": "stellaris:titanium_nugget",
+      "members": [
+        "resourceunified:titanium_nugget",
+        "stellaris:titanium_nugget"
+      ]
+    },
+    {
+      "canonical": "stellaris:titanium_ore",
+      "members": [
+        "resourceunified:titanium_ore",
+        "stellaris:titanium_ore"
+      ]
+    },
+    {
+      "canonical": "thaumaturge:amber",
+      "members": [
+        "resourceunified:amber_gem",
+        "thaumaturge:amber"
+      ]
+    },
+    {
+      "canonical": "thaumaturge:amber_block",
+      "members": [
+        "resourceunified:amber_block",
+        "thaumaturge:amber_block"
+      ]
+    },
+    {
+      "canonical": "thaumaturge:cluster_cinnabar",
+      "members": [
+        "resourceunified:cinnabar_arcane_cluster",
+        "thaumaturge:cluster_cinnabar"
+      ]
+    },
+    {
+      "canonical": "thaumaturge:cluster_copper",
+      "members": [
+        "resourceunified:copper_arcane_cluster",
+        "thaumaturge:cluster_copper"
+      ]
+    },
+    {
+      "canonical": "thaumaturge:cluster_gold",
+      "members": [
+        "resourceunified:gold_arcane_cluster",
+        "thaumaturge:cluster_gold"
+      ]
+    },
+    {
+      "canonical": "thaumaturge:cluster_iron",
+      "members": [
+        "resourceunified:iron_arcane_cluster",
+        "thaumaturge:cluster_iron"
+      ]
+    },
+    {
+      "canonical": "thaumaturge:cluster_lead",
+      "members": [
+        "resourceunified:lead_arcane_cluster",
+        "thaumaturge:cluster_lead"
+      ]
+    },
+    {
+      "canonical": "thaumaturge:cluster_quartz",
+      "members": [
+        "resourceunified:quartz_arcane_cluster",
+        "thaumaturge:cluster_quartz"
+      ]
+    },
+    {
+      "canonical": "thaumaturge:cluster_silver",
+      "members": [
+        "resourceunified:silver_arcane_cluster",
+        "thaumaturge:cluster_silver"
+      ]
+    },
+    {
+      "canonical": "thaumaturge:cluster_tin",
+      "members": [
+        "resourceunified:tin_arcane_cluster",
+        "thaumaturge:cluster_tin"
+      ]
+    },
+    {
+      "canonical": "thaumaturge:deepslate_ore_cinnabar",
+      "members": [
+        "resourceunified:deepslate_raw_cinnabar_ore",
+        "thaumaturge:deepslate_ore_cinnabar"
+      ]
+    },
+    {
+      "canonical": "thaumaturge:deepslate_ore_quartz",
+      "members": [
+        "resourceunified:deepslate_quartz_ore",
+        "thaumaturge:deepslate_ore_quartz"
+      ]
+    },
+    {
+      "canonical": "thaumaturge:metal_thaumium",
+      "members": [
+        "resourceunified:thaumium_block",
+        "thaumaturge:metal_thaumium"
+      ]
+    },
+    {
+      "canonical": "thaumaturge:metal_void",
+      "members": [
+        "resourceunified:void_metal_block",
+        "thaumaturge:metal_void"
+      ]
+    },
+    {
+      "canonical": "thaumaturge:nugget_quartz",
+      "members": [
+        "resourceunified:quartz_nugget",
+        "thaumaturge:nugget_quartz"
+      ]
+    },
+    {
+      "canonical": "thaumaturge:nugget_quicksilver",
+      "members": [
+        "resourceunified:quicksilver_nugget",
+        "thaumaturge:nugget_quicksilver"
+      ]
+    },
+    {
+      "canonical": "thaumaturge:nugget_thaumium",
+      "members": [
+        "resourceunified:thaumium_nugget",
+        "thaumaturge:nugget_thaumium"
+      ]
+    },
+    {
+      "canonical": "thaumaturge:nugget_void",
+      "members": [
+        "resourceunified:void_metal_nugget",
+        "thaumaturge:nugget_void"
+      ]
+    },
+    {
+      "canonical": "thaumaturge:ore_cinnabar",
+      "members": [
+        "resourceunified:raw_cinnabar_ore",
+        "thaumaturge:ore_cinnabar"
+      ]
+    },
+    {
+      "canonical": "thaumaturge:ore_quartz",
+      "members": [
+        "resourceunified:quartz_ore",
+        "thaumaturge:ore_quartz"
+      ]
+    },
+    {
+      "canonical": "thaumaturge:plate_thaumium",
+      "members": [
+        "resourceunified:thaumium_plate",
+        "thaumaturge:plate_thaumium"
+      ]
+    },
+    {
+      "canonical": "thaumaturge:plate_void",
+      "members": [
+        "resourceunified:void_metal_plate",
+        "thaumaturge:plate_void"
+      ]
+    },
+    {
+      "canonical": "thaumaturge:quicksilver",
+      "members": [
+        "resourceunified:quicksilver_gem",
+        "thaumaturge:quicksilver"
+      ]
+    },
+    {
+      "canonical": "thaumaturge:raw_cinnabar",
+      "members": [
+        "resourceunified:raw_cinnabar",
+        "thaumaturge:raw_cinnabar"
+      ]
+    },
+    {
+      "canonical": "xps:block_soul_copper",
+      "members": [
+        "resourceunified:soul_copper_block",
+        "xps:block_soul_copper"
+      ]
+    },
+    {
+      "canonical": "xps:soul_copper_ingot",
+      "members": [
+        "resourceunified:soul_copper_ingot",
+        "xps:soul_copper_ingot"
+      ]
+    },
+    {
+      "canonical": "xps:soul_copper_nugget",
+      "members": [
+        "resourceunified:soul_copper_nugget",
+        "xps:soul_copper_nugget"
+      ]
+    }
+  ],
+  "schema": 1
+}

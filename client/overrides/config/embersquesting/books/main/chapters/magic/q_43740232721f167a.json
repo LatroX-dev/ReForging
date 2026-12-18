@@ -1,0 +1,94 @@
+{
+  "title": "Arcane Convergence",
+  "description": [
+    "Bring two Marid Essence and two Iesnium Blocks from Occultism together with two Deorum Blocks and two Stellarite Blocks from Forbidden and Arcanus.",
+    "The incoming lines connect the relevant learning paths. They are guidance: these material tasks remain available if you obtain the ingredients before completing those lessons.",
+    "Complete the research, rituals and material production in each mod, then combine their finished products in the Keystone recipe.",
+    "Keep these endgame ingredients ready to craft the Keystone. Choose one complete recipe route in EMI.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "occultism:marid_essence",
+        "occultism:iesnium_block",
+        "forbidden_arcanus:deorum_block",
+        "forbidden_arcanus:stellarite_block"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "occultism:crafting/iesnium_block",
+      "align": "center"
+    }
+  ],
+  "icon": "occultism:marid_essence",
+  "x": 4.75,
+  "y": -0.22,
+  "size": 0.88,
+  "shape": "diamond",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "progression": "free",
+  "tasks": [
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "occultism:marid_essence"
+    },
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "occultism:iesnium_block"
+    },
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "forbidden_arcanus:deorum_block"
+    },
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "forbidden_arcanus:stellarite_block"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 20,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 2
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_occultism/q_2545fcd8964b232c",
+      "learn_forbidden/q_7f1de5a32cbf7bd7"
+    ]
+  },
+  "subtitle": "Bring two Marid Essence and two Iesnium Blocks from Occultism together."
+}

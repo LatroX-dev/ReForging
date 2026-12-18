@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "rematter:rhevon_ingot",
+      "required": false
+    },
+    {
+      "id": "rematter:rhevon_dust",
+      "required": false
+    },
+    {
+      "id": "rematter:lumivex_ingot",
+      "required": false
+    },
+    {
+      "id": "rematter:lumivex_dust",
+      "required": false
+    },
+    {
+      "id": "rematter:ender_pearl_powder",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "alexsmobs"
+    }
+  ],
+  "type": "justenoughbreeding:breeding",
+  "mod": "alexsmobs",
+  "input_entity": "alexsmobs:anaconda",
+  "inputs": "#alexsmobs:anaconda_foodstuffs",
+  "spawn_eggs": "alexsmobs:spawn_egg_anaconda"
+}

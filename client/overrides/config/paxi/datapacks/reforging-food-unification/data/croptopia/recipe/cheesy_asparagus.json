@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "1": "#reforging:ingredients/raw_asparagus",
+    "2": "#c:olive_oils",
+    "3": "#c:cheeses",
+    "4": "croptopia:pepper"
+  },
+  "pattern": [
+    " 1 ",
+    "324"
+  ],
+  "result": {
+    "id": "croptopia:cheesy_asparagus"
+  }
+}

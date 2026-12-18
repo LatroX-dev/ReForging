@@ -1,0 +1,76 @@
+{
+  "name": "Arcane Sanctum",
+  "form": "island",
+  "sky": {
+    "colors": [
+      "#0F0A1C",
+      "#241740",
+      "#19102E",
+      "#100A1F",
+      "#07040F"
+    ],
+    "daylit": false,
+    "clouds": {
+      "color": "#2E1E4F",
+      "opacity": 0.55
+    }
+  },
+  "terrain": {
+    "top": "minecraft:deepslate_bricks",
+    "under": "minecraft:deepslate",
+    "deep": "minecraft:obsidian",
+    "tip": "minecraft:crying_obsidian",
+    "patches": [
+      "minecraft:amethyst_block",
+      "minecraft:calcite",
+      "minecraft:polished_deepslate"
+    ],
+    "ores": [
+      "minecraft:budding_amethyst",
+      "minecraft:crying_obsidian",
+      "minecraft:deepslate_lapis_ore"
+    ],
+    "seams": [],
+    "plinth": "minecraft:purpur_block",
+    "bed": "minecraft:calcite"
+  },
+  "land": {
+    "relief": 0.5,
+    "spread": 0.4,
+    "ponds": -0.5,
+    "river": 0.0,
+    "pond_clear": 2.3
+  },
+  "paths": {
+    "laid": "minecraft:purpur_block",
+    "marker": "minecraft:amethyst_block",
+    "loose": "minecraft:polished_deepslate"
+  },
+  "pedestal": {
+    "post": "minecraft:deepslate_brick_wall",
+    "cap": "minecraft:purpur_slab",
+    "goal": "minecraft:chiseled_deepslate",
+    "challenge": "minecraft:pearlescent_froglight",
+    "pad": "minecraft:lodestone"
+  },
+  "banner": "purple",
+  "decorations": [
+    {
+      "type": "feature",
+      "id": "embersquesting:geode"
+    }
+  ],
+  "mobs": [
+    {
+      "type": "minecraft:allay",
+      "move": "fly",
+      "per": 120,
+      "max": 4
+    }
+  ],
+  "particles": {
+    "style": "motes",
+    "count": 38,
+    "color": "#B884FF"
+  }
+}

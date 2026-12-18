@@ -1,0 +1,49 @@
+{
+  "title": "Flux Cores & Blocks",
+  "description": [
+    "Combine Flux Dust, Obsidian, and Eyes of Ender into **Flux Cores** and **Flux Blocks**—the backbone of zero-loss wireless energy.",
+    {
+      "type": "recipe",
+      "recipe": "fluxnetworks:flux_core",
+      "align": "center"
+    }
+  ],
+  "icon": "fluxnetworks:flux_core",
+  "x": -4.25,
+  "y": -0.5,
+  "shape": "gear",
+  "size": 1.0,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "fluxnetworks:flux_core",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "fluxnetworks:flux_block",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 3,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 35,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_flux/01_flux_dust"
+    ]
+  },
+  "subtitle": "Combine Flux Dust, Obsidian, and Eyes of Ender into **Flux Cores** and **Flux."
+}

@@ -1,0 +1,274 @@
+{
+  "title": "Cosmos",
+  "icon": "kubejs:reforging_cosmos_keystone",
+  "order": 8,
+  "scope": "team",
+  "visibility": "visible",
+  "group": "matrix_routes",
+  "world_reveal": false,
+  "defaults": {
+    "progression": "flexible",
+    "hide_lock_icon": true,
+    "lines_in": "always",
+    "lines_out": "always"
+  },
+  "links": [],
+  "decorations": [
+    {
+      "x": -7.25,
+      "y": -7.1,
+      "width": 14.5,
+      "height": 2.2,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "image",
+        "texture": "reforging:textures/gui/chapter_header_sapphire.png",
+        "width": 512,
+        "height": 96,
+        "align": "center",
+        "opacity": 1.0
+      }
+    },
+    {
+      "x": -6.55,
+      "y": -6.72,
+      "width": 13.1,
+      "height": 0.72,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§lCOSMOS",
+        "align": "center",
+        "scale": 1.04,
+        "shadow": false,
+        "color": "#7BB0FF"
+      }
+    },
+    {
+      "x": -6.55,
+      "y": -5.89,
+      "width": 13.1,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Follow the connected milestones left to right · Hover or click any node for details",
+        "align": "center",
+        "scale": 0.72,
+        "shadow": false,
+        "color": "#B9C8CF"
+      }
+    },
+    {
+      "x": -5.33,
+      "y": -0.8,
+      "width": 3.15,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§l▶ Launch Infrastructure",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#C8F088"
+      }
+    },
+    {
+      "x": -1.27,
+      "y": -4.02,
+      "width": 2.55,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Orbital Propulsion",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -5.17,
+      "y": 2.05,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§l▶ Dimensional Nexus",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#C8F088"
+      }
+    },
+    {
+      "x": -1.42,
+      "y": 0.62,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Space-Time & Sync Cores",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": -1.42,
+      "y": 3.48,
+      "width": 2.84,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Eclipse Alloy &",
+        "align": "center",
+        "scale": 0.68,
+        "shadow": false,
+        "color": "#D8E5DD"
+      }
+    },
+    {
+      "x": 3.09,
+      "y": 0.9,
+      "width": 2.67,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§l★ Cosmos Keystone",
+        "align": "center",
+        "scale": 0.74,
+        "shadow": false,
+        "color": "#91C846"
+      }
+    },
+    {
+      "x": -8.13,
+      "y": 4.82,
+      "width": 16.26,
+      "height": 0.3,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "divider",
+        "style": "line",
+        "color": "#3A5563"
+      }
+    },
+    {
+      "x": -7.73,
+      "y": 5.46,
+      "width": 4.5,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "core"
+      },
+      "tooltip": [
+        "Open ReForging ApeX"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "ReForging ApeX",
+            "icon": "kubejs:reforging_apex",
+            "click": {
+              "action": "open_chapter",
+              "value": "core"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": -2.45,
+      "y": 5.46,
+      "width": 4.5,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "learn_stellaris"
+      },
+      "tooltip": [
+        "Open Stellaris"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Stellaris",
+            "icon": "stellaris:rocket",
+            "click": {
+              "action": "open_chapter",
+              "value": "learn_stellaris"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": 2.83,
+      "y": 5.46,
+      "width": 4.9,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "projects"
+      },
+      "tooltip": [
+        "Open Expedition Route"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Expedition Route",
+            "icon": "kubejs:reforging_expedition_keystone",
+            "click": {
+              "action": "open_chapter",
+              "value": "projects"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "world": "reforging:reforging_cosmos",
+  "celebration": {
+    "count": 4,
+    "colors": [
+      "#7BB0FF",
+      "#FFE27A",
+      "#FFFFFF"
+    ],
+    "shape": "star",
+    "trail": true,
+    "twinkle": true
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "title": "Extend the Fuel Cycle",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Choose enrichment or spent-fuel recovery when your first reactor is working.",
+    {
+      "type": "label",
+      "text": "Build and try",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. The Enricher turns nine uranium ingots into one Enriched Uranium Fuel and eight Depleted Uranium. Follow its own multiblock guide.",
+    "2. For recovery, collect eight matching spent-fuel items before feeding a Reprocessor. Store its Nuclear Waste as well as recovered material.",
+    "3. Use a Fabricator for prepared fuels. Select its intended mode before automation, include all byproducts in processing patterns, and keep output space available. Ordinary uranium needs none of these plants.",
+    {
+      "type": "recipe",
+      "recipe": "essenceindustry:fuel_enricher",
+      "align": "center"
+    },
+    {
+      "type": "recipe",
+      "recipe": "essenceindustry:fuel_reprocessor",
+      "align": "center"
+    },
+    {
+      "type": "recipe",
+      "recipe": "essenceindustry:fuel_fabricator",
+      "align": "center"
+    }
+  ],
+  "icon": "essenceindustry:fuel_reprocessor",
+  "x": 1.38,
+  "y": 0.92,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "essenceindustry:fuel_reprocessor",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_essence_industry/q_ei_reactor"
+    ]
+  },
+  "subtitle": "Choose enrichment or spent-fuel recovery when your first reactor is working."
+}

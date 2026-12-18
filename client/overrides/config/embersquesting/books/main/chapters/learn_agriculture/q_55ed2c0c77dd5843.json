@@ -1,0 +1,57 @@
+{
+  "title": "Keep the Next Planting",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Make the essence farm renewable before spending the harvest.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Keep a reserve of seeds and the required soil or growth setup.",
+    "2. Run a harvest and replant cycle, then inspect whether automation removes anything needed for the next cycle.",
+    "3. Choose one resource seed that serves a real factory need before multiplying every crop.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Self-check: the chosen crop completed two cycles while keeping its next planting available."
+  ],
+  "icon": "mysticalagriculture:inferium_seeds",
+  "x": 1.38,
+  "y": -2.08,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "the chosen crop completed two cycles while keeping its next planting available."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_agriculture/q_4d3ccc70a74d6690"
+    ]
+  },
+  "subtitle": "Make the essence farm renewable before spending the harvest."
+}

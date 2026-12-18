@@ -1,0 +1,67 @@
+{
+  "title": "Prepare the Cold Service",
+  "description": [
+    "Fruit Salad combines apple, two melon slices, two berries, pumpkin slice and a bowl. Prepare and inspect a Diamond-quality serving just as you did for the hot dishes; crafting a salad does not automatically give it the right grade.",
+    "Add Diamond-quality Beef Stew and Vegetable Noodles, then choose the Bakeries Signature Menu or Croptopia World Menu for the Culinary Keystone.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "farmersdelight:fruit_salad"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    "Check the quality required by each dish before crafting.",
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "farmersdelight:fruit_salad",
+      "align": "center"
+    }
+  ],
+  "icon": "farmersdelight:fruit_salad",
+  "x": 1.22,
+  "y": 1.0,
+  "size": 0.88,
+  "shape": "heart",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "title": "Diamond-quality Fruit Salad",
+      "count": 1,
+      "mode": "detect",
+      "item": "farmersdelight:fruit_salad",
+      "components": "{\"quality_food:quality\":{\"type\":\"quality_food:diamond\",\"level\":3}}",
+      "match_components": "fuzzy"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_culinary/q_9f0891285d585e96"
+    ]
+  },
+  "subtitle": "Fruit Salad combines apple, two melon slices, two berries, pumpkin slice and a bowl."
+}

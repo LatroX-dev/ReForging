@@ -1,0 +1,63 @@
+{
+  "title": "Reserve Stellarite",
+  "description": [
+    "Find Stellarite Pieces and save nine for a Stellarite Block. Check EMI for mining and production options.",
+    "Stellarite also appears in forge upgrades and rituals such as Eternal Stella. Decide what keeps your production useful before allocating the blocks needed by the Arcane Keystone.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "forbidden_arcanus:stellarite_piece"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "forbidden_arcanus:stellarite_piece_from_stellarite_block",
+      "align": "center"
+    }
+  ],
+  "icon": "forbidden_arcanus:stellarite_piece",
+  "x": 1.38,
+  "y": 1.07,
+  "size": 0.88,
+  "shape": "diamond",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 9,
+      "mode": "detect",
+      "item": "forbidden_arcanus:stellarite_piece"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_forbidden/q_7e47f52575bbbe1f"
+    ]
+  },
+  "subtitle": "Find Stellarite Pieces and save nine for a Stellarite Block."
+}

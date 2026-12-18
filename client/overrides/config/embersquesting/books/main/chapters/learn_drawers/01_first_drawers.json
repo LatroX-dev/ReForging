@@ -1,0 +1,43 @@
+{
+  "title": "Bulk Drawer Walls",
+  "description": [
+    "Before filling digital disks with cobblestone, ingots, and farm crops, offload bulk items into **Storage Drawers** or **Functional Storage** walls! Both mods let you see counts at a glance and attach cleanly to AE2 or Refined Storage.",
+    {
+      "type": "item",
+      "items": [
+        "functionalstorage:oak_1",
+        "storagedrawers:oak_full_drawers_1"
+      ],
+      "size": 20,
+      "align": "center"
+    }
+  ],
+  "icon": "functionalstorage:oak_1",
+  "x": -7.7,
+  "y": -0.63,
+  "shape": "hexagon",
+  "size": 1.0,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "functionalstorage:oak_1",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 25,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "subtitle": "Before filling digital disks with cobblestone."
+}

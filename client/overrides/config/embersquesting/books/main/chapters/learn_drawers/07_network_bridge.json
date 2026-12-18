@@ -1,0 +1,47 @@
+{
+  "title": "Bridge Drawers to AE2 / RS",
+  "description": [
+    "Attach ONE high-priority **AE2 Storage Bus** or **Refined Storage External Storage** to your Drawer Controller! Your entire bulk wall instantly becomes searchable, auto-craftable digital storage without wasting a single drive bay.",
+    {
+      "type": "callout",
+      "kind": "tip",
+      "title": "Pro Priority Rule",
+      "text": "Set the Storage Bus / External Storage priority to +100 and lock every drawer with a Configuration Tool or Drawer Key so bulk items always route into drawers first."
+    }
+  ],
+  "icon": "functionalstorage:netherite_upgrade",
+  "x": 6.7,
+  "y": -0.33,
+  "shape": "star",
+  "size": 1.25,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "functionalstorage:netherite_upgrade",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 6,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 75,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "any": [
+      "learn_drawers/04_functional_specials",
+      "learn_drawers/06_sd_upgrades"
+    ]
+  },
+  "progression": "free",
+  "subtitle": "Attach ONE high-priority **AE2 Storage Bus** or **Refined Storage External."
+}

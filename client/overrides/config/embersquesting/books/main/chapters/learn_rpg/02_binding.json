@@ -1,0 +1,40 @@
+{
+  "title": "Bind a Spell",
+  "icon": "spell_engine:spell_binding",
+  "x": 4.75,
+  "y": 3.02,
+  "description": [
+    "Set up a spell binding table and inspect the bindings available to your discipline. You can return to this branch whenever you begin using spells."
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "spell_engine:spell_binding",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_rpg/01_loadout"
+    ]
+  },
+  "optional": true,
+  "subtitle": "Set up a spell binding table and inspect the bindings available to your discipline.",
+  "shape": "shield"
+}

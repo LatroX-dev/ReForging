@@ -1,0 +1,21 @@
+{
+  "level": 2,
+  "chance": 0.03,
+  "weight": 2,
+  "min_weight": 1,
+  "nutrition_multiplier": 1.5,
+  "saturation_multiplier": 1.3,
+  "duration_multiplier": 1.5,
+  "probability_multiplier": 1,
+  "amplifier_modifier": 0,
+  "crafting_bonus": 0.4,
+  "cooking_bonus": 1,
+  "crop_multiplier": 0.9,
+  "seed_multiplier": 0.9,
+  "potential_bonus": 0.1,
+  "icon": "quality_food:quality_icon/gold",
+  "name": {
+    "color": "gold",
+    "translate": "quality_type.quality_food.gold"
+  }
+}

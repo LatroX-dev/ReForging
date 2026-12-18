@@ -1,0 +1,578 @@
+{
+  "title": "ReForging ApeX",
+  "icon": "kubejs:reforging_apex",
+  "order": 1,
+  "scope": "team",
+  "visibility": "visible",
+  "group": "",
+  "world_reveal": false,
+  "defaults": {
+    "progression": "flexible",
+    "hide_lock_icon": true,
+    "lines_in": "always",
+    "lines_out": "always"
+  },
+  "links": [
+    {
+      "quest": "storage/q_0ecf4a1646fb4cd9",
+      "x": -0.5,
+      "y": -6.34
+    },
+    {
+      "quest": "food/q_29251f25f4eecf5c",
+      "x": 3.25,
+      "y": -4.97
+    },
+    {
+      "quest": "life/q_4da6883163408ea7",
+      "x": 5.25,
+      "y": -1.51
+    },
+    {
+      "quest": "learn_rpg/10_combat_matrix",
+      "x": 4.56,
+      "y": 2.42
+    },
+    {
+      "quest": "magic/q_6fca440f435d8f04",
+      "x": 1.5,
+      "y": 4.99
+    },
+    {
+      "quest": "cosmos/q_cosmos_matrix",
+      "x": -2.5,
+      "y": 4.99
+    },
+    {
+      "quest": "projects/q_7db726e2252c94da",
+      "x": -5.56,
+      "y": 2.42
+    },
+    {
+      "quest": "learn_rematter/17_matter_matrix",
+      "x": -6.25,
+      "y": -1.51
+    },
+    {
+      "quest": "power/q_206c26272a4f5f8d",
+      "x": -4.25,
+      "y": -4.97
+    }
+  ],
+  "decorations": [
+    {
+      "x": -10.5,
+      "y": -12.5,
+      "width": 21.0,
+      "height": 2.4,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "image",
+        "texture": "reforging:textures/gui/chapter_header_gold.png",
+        "width": 512,
+        "height": 96,
+        "align": "center",
+        "opacity": 1.0
+      }
+    },
+    {
+      "x": -9.8,
+      "y": -12.08,
+      "width": 19.6,
+      "height": 0.72,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§lTHE REFORGING APEX",
+        "align": "center",
+        "scale": 1.1,
+        "shadow": false,
+        "color": "#FFE27A"
+      }
+    },
+    {
+      "x": -9.8,
+      "y": -11.2,
+      "width": 19.6,
+      "height": 0.68,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Unite all nine discipline Keystones in a 3x3 grid. Click any Keystone button below to open its route.",
+        "align": "center",
+        "scale": 0.76,
+        "shadow": false,
+        "color": "#B9C8CF"
+      }
+    },
+    {
+      "x": -5.5,
+      "y": -9.95,
+      "width": 11.0,
+      "height": 0.6,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§l★ REFORGING APEX FORGED ★",
+        "align": "center",
+        "scale": 0.85,
+        "shadow": false,
+        "color": "#FFB830"
+      },
+      "show_quest": "core/q_058f6babfe0847f3",
+      "show_when": "complete"
+    },
+    {
+      "x": -7.25,
+      "y": -7.25,
+      "width": 14.5,
+      "height": 14.5,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "image",
+        "texture": "reforging:textures/gui/core_mandala.png",
+        "width": 512,
+        "height": 512,
+        "align": "center",
+        "opacity": 0.96
+      }
+    },
+    {
+      "x": -2.88,
+      "y": -8.14,
+      "width": 5.75,
+      "height": 1.1,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "storage"
+      },
+      "tooltip": [
+        "Open Automation & Storage Keystone Route"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Automation & Storage",
+            "icon": "kubejs:reforging_automation_keystone",
+            "click": {
+              "action": "open_chapter",
+              "value": "storage"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": 5.1,
+      "y": -5.02,
+      "width": 4.5,
+      "height": 1.1,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "food"
+      },
+      "tooltip": [
+        "Open Culinary Keystone Route"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Culinary",
+            "icon": "kubejs:reforging_culinary_keystone",
+            "click": {
+              "action": "open_chapter",
+              "value": "food"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": 7.1,
+      "y": -1.56,
+      "width": 4.5,
+      "height": 1.1,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "life"
+      },
+      "tooltip": [
+        "Open Life & Farming Keystone Route"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Life & Farming",
+            "icon": "kubejs:reforging_life_keystone",
+            "click": {
+              "action": "open_chapter",
+              "value": "life"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": 6.41,
+      "y": 2.37,
+      "width": 4.5,
+      "height": 1.1,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "learn_rpg"
+      },
+      "tooltip": [
+        "Open Combat Keystone Route"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Combat",
+            "icon": "kubejs:reforging_combat_keystone",
+            "click": {
+              "action": "open_chapter",
+              "value": "learn_rpg"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": 2.5,
+      "y": 6.59,
+      "width": 4.5,
+      "height": 1.1,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "magic"
+      },
+      "tooltip": [
+        "Open Arcane & Magic Keystone Route"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Arcane & Magic",
+            "icon": "kubejs:reforging_arcane_keystone",
+            "click": {
+              "action": "open_chapter",
+              "value": "magic"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": -7.0,
+      "y": 6.59,
+      "width": 4.5,
+      "height": 1.1,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "cosmos"
+      },
+      "tooltip": [
+        "Open Cosmos Keystone Route"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Cosmos",
+            "icon": "kubejs:reforging_cosmos_keystone",
+            "click": {
+              "action": "open_chapter",
+              "value": "cosmos"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": -10.91,
+      "y": 2.37,
+      "width": 4.5,
+      "height": 1.1,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "projects"
+      },
+      "tooltip": [
+        "Open Expedition Keystone Route"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Expedition",
+            "icon": "kubejs:reforging_expedition_keystone",
+            "click": {
+              "action": "open_chapter",
+              "value": "projects"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": -12.21,
+      "y": -1.56,
+      "width": 5.11,
+      "height": 1.1,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "learn_rematter"
+      },
+      "tooltip": [
+        "Open Matter (ReMatter) Keystone Route"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Matter (ReMatter)",
+            "icon": "kubejs:reforging_matter_keystone",
+            "click": {
+              "action": "open_chapter",
+              "value": "learn_rematter"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": -9.6,
+      "y": -5.02,
+      "width": 4.5,
+      "height": 1.1,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "power"
+      },
+      "tooltip": [
+        "Open Power & Tech Keystone Route"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Power & Tech",
+            "icon": "kubejs:reforging_power_keystone",
+            "click": {
+              "action": "open_chapter",
+              "value": "power"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": -13.38,
+      "y": 8.45,
+      "width": 26.76,
+      "height": 0.3,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "divider",
+        "style": "line",
+        "color": "#3A5563"
+      }
+    },
+    {
+      "x": -12.88,
+      "y": 9.09,
+      "width": 4.69,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "welcome"
+      },
+      "tooltip": [
+        "Open Getting Started"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Getting Started",
+            "icon": "minecraft:compass",
+            "click": {
+              "action": "open_chapter",
+              "value": "welcome"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": -7.47,
+      "y": 9.09,
+      "width": 4.69,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "beyond"
+      },
+      "tooltip": [
+        "Open Beyond the ApeX"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Beyond the ApeX",
+            "icon": "minecraft:painting",
+            "click": {
+              "action": "open_chapter",
+              "value": "beyond"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": -2.06,
+      "y": 9.09,
+      "width": 4.5,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "shop_daily"
+      },
+      "tooltip": [
+        "Open Daily Deals"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Daily Deals",
+            "icon": "minecraft:clock",
+            "click": {
+              "action": "open_chapter",
+              "value": "shop_daily"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": 3.16,
+      "y": 9.09,
+      "width": 4.5,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "supply_board"
+      },
+      "tooltip": [
+        "Open Supply Board"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Supply Board",
+            "icon": "embersquesting:bounty_board",
+            "click": {
+              "action": "open_chapter",
+              "value": "supply_board"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": 8.38,
+      "y": 9.09,
+      "width": 4.5,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "hunter_board"
+      },
+      "tooltip": [
+        "Open Hunter's Board"
+      ],
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Hunter's Board",
+            "icon": "kubejs:reforging_combat_keystone",
+            "click": {
+              "action": "open_chapter",
+              "value": "hunter_board"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "world": "reforging:reforging_apex",
+  "celebration": {
+    "count": 6,
+    "colors": [
+      "#91C846",
+      "#FFE27A",
+      "#FFFFFF",
+      "#45C7D8"
+    ],
+    "shape": "star",
+    "trail": true,
+    "twinkle": true
+  }
+}

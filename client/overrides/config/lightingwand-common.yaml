@@ -1,0 +1,6 @@
+# Use Cloth Config mod for the descriptions.
+---
+shootProjectile: true
+energyPerUse: 200
+wandDurability: 255
+defaultLightColor: -683

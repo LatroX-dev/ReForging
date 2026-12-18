@@ -1,0 +1,564 @@
+{
+  "bakeries:bagel": {
+    "carbohydrates": 17,
+    "fat": 2,
+    "protein": 4,
+    "minerals": 3,
+    "vitamins": 1
+  },
+  "bakeries:bagel_dough": {
+    "carbohydrates": 14,
+    "fat": 3,
+    "protein": 3,
+    "minerals": 2,
+    "vitamins": 1
+  },
+  "bakeries:bagel_filled_sauce": {
+    "carbohydrates": 16,
+    "fat": 8,
+    "protein": 6,
+    "minerals": 5,
+    "vitamins": 3
+  },
+  "bakeries:baguette": {
+    "carbohydrates": 17,
+    "fat": 2,
+    "protein": 4,
+    "minerals": 3,
+    "vitamins": 1
+  },
+  "bakeries:baguette_dough": {
+    "carbohydrates": 14,
+    "fat": 3,
+    "protein": 3,
+    "minerals": 2,
+    "vitamins": 1
+  },
+  "bakeries:baguette_with_filling": {
+    "carbohydrates": 15,
+    "fat": 8,
+    "protein": 12,
+    "minerals": 6,
+    "vitamins": 3
+  },
+  "bakeries:bake_sliced_toast": {
+    "carbohydrates": 8,
+    "fat": 1,
+    "protein": 2,
+    "minerals": 2,
+    "vitamins": 1
+  },
+  "bakeries:bearnaise": {
+    "carbohydrates": 1,
+    "fat": 10,
+    "protein": 3,
+    "minerals": 2,
+    "vitamins": 1
+  },
+  "bakeries:berry_bagel": {
+    "carbohydrates": 13,
+    "fat": 3,
+    "protein": 3,
+    "minerals": 3,
+    "vitamins": 7
+  },
+  "bakeries:berry_bread": {
+    "carbohydrates": 13,
+    "fat": 3,
+    "protein": 3,
+    "minerals": 3,
+    "vitamins": 7
+  },
+  "bakeries:bottle_butter": {
+    "fat": 12,
+    "vitamins": 1
+  },
+  "bakeries:bottle_cream": {
+    "carbohydrates": 1,
+    "fat": 12,
+    "protein": 1,
+    "minerals": 1,
+    "vitamins": 1
+  },
+  "bakeries:bottle_milk": {
+    "carbohydrates": 3,
+    "fat": 3,
+    "protein": 4,
+    "minerals": 5,
+    "vitamins": 1
+  },
+  "bakeries:bottle_yeast": {
+    "carbohydrates": 2,
+    "protein": 1,
+    "minerals": 2
+  },
+  "bakeries:brown_sugar_cube": {
+    "carbohydrates": 20,
+    "minerals": 1
+  },
+  "bakeries:brown_sugar_latte": {
+    "carbohydrates": 7,
+    "fat": 2,
+    "protein": 2,
+    "minerals": 3
+  },
+  "bakeries:brown_sugar_roll": {
+    "carbohydrates": 20,
+    "fat": 7,
+    "protein": 3,
+    "minerals": 2,
+    "vitamins": 1
+  },
+  "bakeries:brown_sugar_roll_dough": {
+    "carbohydrates": 14,
+    "fat": 3,
+    "protein": 3,
+    "minerals": 2,
+    "vitamins": 1
+  },
+  "bakeries:butter_cube": {
+    "fat": 12,
+    "vitamins": 1
+  },
+  "bakeries:butter_flour_sand": {
+    "carbohydrates": 14,
+    "fat": 3,
+    "protein": 3,
+    "minerals": 2,
+    "vitamins": 1
+  },
+  "bakeries:cheese_cream": {
+    "carbohydrates": 1,
+    "fat": 12,
+    "protein": 9,
+    "minerals": 7,
+    "vitamins": 1
+  },
+  "bakeries:cheese_cream_bread": {
+    "carbohydrates": 16,
+    "fat": 9,
+    "protein": 6,
+    "minerals": 5,
+    "vitamins": 2
+  },
+  "bakeries:cheese_cube": {
+    "carbohydrates": 1,
+    "fat": 12,
+    "protein": 9,
+    "minerals": 7,
+    "vitamins": 1
+  },
+  "bakeries:ciabatta": {
+    "carbohydrates": 12,
+    "fat": 2,
+    "protein": 3,
+    "minerals": 3,
+    "vitamins": 1
+  },
+  "bakeries:ciabatta_dough": {
+    "carbohydrates": 14,
+    "fat": 3,
+    "protein": 3,
+    "minerals": 2,
+    "vitamins": 1
+  },
+  "bakeries:cocoa_dough": {
+    "carbohydrates": 14,
+    "fat": 3,
+    "protein": 3,
+    "minerals": 2,
+    "vitamins": 1
+  },
+  "bakeries:cocoa_powder": {
+    "carbohydrates": 5,
+    "fat": 5,
+    "protein": 3,
+    "minerals": 5
+  },
+  "bakeries:coffee_bean": {
+    "carbohydrates": 4,
+    "fat": 3,
+    "protein": 2,
+    "minerals": 4
+  },
+  "bakeries:cooked_taro": {
+    "carbohydrates": 14,
+    "protein": 2,
+    "minerals": 5,
+    "vitamins": 5
+  },
+  "bakeries:country_bread": {
+    "carbohydrates": 12,
+    "fat": 2,
+    "protein": 3,
+    "minerals": 3,
+    "vitamins": 1
+  },
+  "bakeries:country_bread_dough": {
+    "carbohydrates": 14,
+    "fat": 3,
+    "protein": 3,
+    "minerals": 2,
+    "vitamins": 1
+  },
+  "bakeries:country_bread_slice": {
+    "carbohydrates": 12,
+    "fat": 2,
+    "protein": 3,
+    "minerals": 3,
+    "vitamins": 1
+  },
+  "bakeries:cream_bingle_coffee": {
+    "carbohydrates": 4,
+    "fat": 5,
+    "protein": 2,
+    "minerals": 2
+  },
+  "bakeries:croissant": {
+    "carbohydrates": 15,
+    "fat": 9,
+    "protein": 3,
+    "minerals": 3,
+    "vitamins": 1
+  },
+  "bakeries:croissant_dough": {
+    "carbohydrates": 14,
+    "fat": 3,
+    "protein": 3,
+    "minerals": 2,
+    "vitamins": 1
+  },
+  "bakeries:dirty_choco_croissant": {
+    "carbohydrates": 20,
+    "fat": 10,
+    "protein": 4,
+    "minerals": 5,
+    "vitamins": 1
+  },
+  "bakeries:egg_tart": {
+    "carbohydrates": 15,
+    "fat": 8,
+    "protein": 5,
+    "minerals": 4,
+    "vitamins": 2
+  },
+  "bakeries:egg_tart_shell": {
+    "carbohydrates": 14,
+    "fat": 3,
+    "protein": 3,
+    "minerals": 2,
+    "vitamins": 1
+  },
+  "bakeries:flat_croissant": {
+    "carbohydrates": 15,
+    "fat": 9,
+    "protein": 3,
+    "minerals": 3,
+    "vitamins": 1
+  },
+  "bakeries:flour": {
+    "carbohydrates": 21,
+    "protein": 4,
+    "minerals": 2,
+    "vitamins": 1
+  },
+  "bakeries:foamed_cream": {
+    "carbohydrates": 1,
+    "fat": 12,
+    "protein": 1,
+    "minerals": 1,
+    "vitamins": 1
+  },
+  "bakeries:focaccia": {
+    "carbohydrates": 17,
+    "fat": 9,
+    "protein": 4,
+    "minerals": 5,
+    "vitamins": 3
+  },
+  "bakeries:focaccia_dough": {
+    "carbohydrates": 14,
+    "fat": 3,
+    "protein": 3,
+    "minerals": 2,
+    "vitamins": 1
+  },
+  "bakeries:fresh_cheese_cube": {
+    "carbohydrates": 1,
+    "fat": 12,
+    "protein": 9,
+    "minerals": 7,
+    "vitamins": 1
+  },
+  "bakeries:ground_coffee": {
+    "carbohydrates": 4,
+    "fat": 3,
+    "protein": 2,
+    "minerals": 4
+  },
+  "bakeries:honey_butter": {
+    "carbohydrates": 12,
+    "fat": 8,
+    "minerals": 1,
+    "vitamins": 1
+  },
+  "bakeries:honey_butter_spread_country_bread": {
+    "carbohydrates": 16,
+    "fat": 7,
+    "protein": 2,
+    "minerals": 2,
+    "vitamins": 1
+  },
+  "bakeries:honey_butter_spread_toast": {
+    "carbohydrates": 16,
+    "fat": 7,
+    "protein": 2,
+    "minerals": 2,
+    "vitamins": 1
+  },
+  "bakeries:iced_american": {
+    "minerals": 1
+  },
+  "bakeries:iced_latte": {
+    "carbohydrates": 2,
+    "fat": 2,
+    "protein": 2,
+    "minerals": 3
+  },
+  "bakeries:mashed_taro": {
+    "carbohydrates": 14,
+    "protein": 2,
+    "minerals": 5,
+    "vitamins": 5
+  },
+  "bakeries:matcha_latte": {
+    "carbohydrates": 3,
+    "fat": 2,
+    "protein": 2,
+    "minerals": 3,
+    "vitamins": 2
+  },
+  "bakeries:matcha_parfait": {
+    "carbohydrates": 7,
+    "fat": 5,
+    "protein": 2,
+    "minerals": 2,
+    "vitamins": 2
+  },
+  "bakeries:matcha_powder": {
+    "carbohydrates": 1,
+    "protein": 1,
+    "minerals": 3,
+    "vitamins": 4
+  },
+  "bakeries:meat_floss": {
+    "fat": 8,
+    "protein": 16,
+    "minerals": 7,
+    "vitamins": 2
+  },
+  "bakeries:meat_floss_bread_roll": {
+    "carbohydrates": 15,
+    "fat": 8,
+    "protein": 12,
+    "minerals": 6,
+    "vitamins": 3
+  },
+  "bakeries:moka_pot_fill": {
+    "minerals": 1
+  },
+  "bakeries:olive": {
+    "carbohydrates": 1,
+    "fat": 7,
+    "protein": 1,
+    "minerals": 3,
+    "vitamins": 3
+  },
+  "bakeries:olive_oil": {
+    "fat": 13,
+    "vitamins": 1
+  },
+  "bakeries:pastry": {
+    "carbohydrates": 14,
+    "fat": 3,
+    "protein": 3,
+    "minerals": 2,
+    "vitamins": 1
+  },
+  "bakeries:pineapple_bun": {
+    "carbohydrates": 20,
+    "fat": 7,
+    "protein": 3,
+    "minerals": 2,
+    "vitamins": 1
+  },
+  "bakeries:pineapple_bun_dough": {
+    "carbohydrates": 14,
+    "fat": 3,
+    "protein": 3,
+    "minerals": 2,
+    "vitamins": 1
+  },
+  "bakeries:pineapple_oil": {
+    "carbohydrates": 20,
+    "fat": 11,
+    "protein": 3,
+    "minerals": 2,
+    "vitamins": 1
+  },
+  "bakeries:raw_coffee_bean": {
+    "carbohydrates": 4,
+    "fat": 3,
+    "protein": 2,
+    "minerals": 4
+  },
+  "bakeries:raw_egg_tart": {
+    "carbohydrates": 14,
+    "fat": 3,
+    "protein": 3,
+    "minerals": 2,
+    "vitamins": 1
+  },
+  "bakeries:raw_egg_yolk": {
+    "fat": 6,
+    "protein": 7,
+    "minerals": 4,
+    "vitamins": 2
+  },
+  "bakeries:raw_protein": {
+    "protein": 7,
+    "minerals": 1
+  },
+  "bakeries:round_bread": {
+    "carbohydrates": 12,
+    "fat": 2,
+    "protein": 3,
+    "minerals": 3,
+    "vitamins": 1
+  },
+  "bakeries:round_bread_dough": {
+    "carbohydrates": 14,
+    "fat": 3,
+    "protein": 3,
+    "minerals": 2,
+    "vitamins": 1
+  },
+  "bakeries:salt": {
+    "minerals": 12
+  },
+  "bakeries:salt_croissant": {
+    "carbohydrates": 15,
+    "fat": 9,
+    "protein": 3,
+    "minerals": 3,
+    "vitamins": 1
+  },
+  "bakeries:salt_croissant_dough": {
+    "carbohydrates": 14,
+    "fat": 3,
+    "protein": 3,
+    "minerals": 2,
+    "vitamins": 1
+  },
+  "bakeries:salt_yolk": {
+    "fat": 6,
+    "protein": 7,
+    "minerals": 4,
+    "vitamins": 2
+  },
+  "bakeries:salted_dough": {
+    "carbohydrates": 14,
+    "fat": 3,
+    "protein": 3,
+    "minerals": 2,
+    "vitamins": 1
+  },
+  "bakeries:sliced_cheese_cocoa_toast": {
+    "carbohydrates": 10,
+    "fat": 6,
+    "protein": 4,
+    "minerals": 4,
+    "vitamins": 1
+  },
+  "bakeries:sliced_toast": {
+    "carbohydrates": 8,
+    "fat": 1,
+    "protein": 2,
+    "minerals": 2,
+    "vitamins": 1
+  },
+  "bakeries:sweet_dough": {
+    "carbohydrates": 14,
+    "fat": 3,
+    "protein": 3,
+    "minerals": 2,
+    "vitamins": 1
+  },
+  "bakeries:taro": {
+    "carbohydrates": 14,
+    "protein": 2,
+    "minerals": 5,
+    "vitamins": 5
+  },
+  "bakeries:taro_milk": {
+    "carbohydrates": 5,
+    "fat": 2,
+    "protein": 2,
+    "minerals": 3,
+    "vitamins": 2
+  },
+  "bakeries:taro_salt_yolk_bread": {
+    "carbohydrates": 18,
+    "fat": 6,
+    "protein": 7,
+    "minerals": 6,
+    "vitamins": 4
+  },
+  "bakeries:tomato": {
+    "carbohydrates": 2,
+    "protein": 1,
+    "minerals": 3,
+    "vitamins": 9
+  },
+  "bakeries:tomato_cheese_croissant_sandwich": {
+    "carbohydrates": 15,
+    "fat": 9,
+    "protein": 9,
+    "minerals": 8,
+    "vitamins": 10
+  },
+  "bakeries:whole_egg": {
+    "fat": 6,
+    "protein": 7,
+    "minerals": 4,
+    "vitamins": 2
+  },
+  "bakeries:whole_wheat_bagel": {
+    "carbohydrates": 17,
+    "fat": 2,
+    "protein": 5,
+    "minerals": 7,
+    "vitamins": 2
+  },
+  "bakeries:whole_wheat_bagel_dough": {
+    "carbohydrates": 14,
+    "fat": 3,
+    "protein": 3,
+    "minerals": 2,
+    "vitamins": 1
+  },
+  "bakeries:whole_wheat_dough": {
+    "carbohydrates": 14,
+    "fat": 3,
+    "protein": 3,
+    "minerals": 2,
+    "vitamins": 1
+  },
+  "bakeries:whole_wheat_flour": {
+    "carbohydrates": 20,
+    "fat": 1,
+    "protein": 5,
+    "minerals": 5,
+    "vitamins": 2
+  }
+}

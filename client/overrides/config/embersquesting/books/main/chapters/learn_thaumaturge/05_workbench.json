@@ -1,0 +1,45 @@
+{
+  "title": "Work with Vis",
+  "icon": "thaumaturge:arcane_workbench",
+  "x": 7.0,
+  "y": -2.08,
+  "description": [
+    "Prepare an arcane workbench and a thaumium ingot. Consult the Thaumonomicon for the vis requirements of your next workbench recipe."
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "thaumaturge:arcane_workbench",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "thaumaturge:ingot_thaumium",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_thaumaturge/04_alchemy"
+    ]
+  },
+  "subtitle": "Prepare an arcane workbench and a thaumium ingot.",
+  "shape": "diamond"
+}

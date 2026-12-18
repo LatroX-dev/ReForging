@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "ingredients": [
+    "#reforging:ingredients/raw_tomato",
+    "#reforging:ingredients/raw_onion",
+    "#c:crops/beetroot",
+    {
+      "neoforge:ingredient_type": "neoforge:difference",
+      "base": "#c:foods/vegetable",
+      "subtracted": "minecraft:melon_slice"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "farmersdelight:ratatouille"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "title": "Burn a Small Fuel Batch",
+  "description": [
+    "Build a Coal Engine. It generates energy from burnable items; supply a small batch and observe its energy storage.",
+    "Put the first powered consumer nearby. Save advanced generation and large fuel automation until you can show a stable input and output cycle.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "energizedpower:coal_engine"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "recipe",
+      "recipe": "energizedpower:crafting/coal_engine",
+      "align": "center"
+    }
+  ],
+  "icon": "energizedpower:coal_engine",
+  "x": 3.25,
+  "y": -2.08,
+  "size": 0.85,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "energizedpower:coal_engine",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_energized_power/q_4036831dbce80d9b"
+    ]
+  },
+  "subtitle": "Build a Coal Engine."
+}

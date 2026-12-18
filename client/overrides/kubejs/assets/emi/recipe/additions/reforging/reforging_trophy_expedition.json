@@ -1,0 +1,11 @@
+{
+  "type": "emi:info",
+  "stacks": [
+    "item:kubejs:reforging_expedition_trophy"
+  ],
+  "text": [
+    "emi.info.reforging.trophy_expedition.source",
+    "emi.info.reforging.trophy_expedition.location",
+    "emi.info.reforging.trophy_expedition.requirement"
+  ]
+}

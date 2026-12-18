@@ -1,0 +1,81 @@
+{
+  "title": "Break the Illager Warband",
+  "icon": "minecraft:crossbow",
+  "x": -4.15,
+  "y": 6.9,
+  "description": [
+    "Defeat pillagers and evokers. Both targets count toward the same contract.",
+    {
+      "type": "entity",
+      "entity": "minecraft:pillager",
+      "pose": "idle",
+      "height": 72,
+      "spin": true
+    },
+    {
+      "type": "entity",
+      "entity": "minecraft:evoker",
+      "pose": "idle",
+      "height": 72,
+      "spin": true
+    },
+    "Accept the hunt before engaging the targets. Three hunts are offered each day at 00:00 UTC."
+  ],
+  "optional": true,
+  "story": false,
+  "visibility": "full",
+  "progression": "flexible",
+  "accept": true,
+  "abandon": true,
+  "repeat": {
+    "reset": "daily",
+    "time": "00:00",
+    "zone": "UTC"
+  },
+  "bounty": {
+    "weight": 1,
+    "when": [
+      {
+        "type": "quest",
+        "quest": "learn_rpg/09_champion"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "type": "kill",
+      "entity": "minecraft:pillager",
+      "count": 6
+    },
+    {
+      "type": "kill",
+      "entity": "minecraft:evoker",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "table",
+      "table": "hunter_supplies",
+      "mode": "random",
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "reputation",
+      "id": "hunter_guild",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "size": 0.95,
+  "shape": "shield",
+  "subtitle": "Defeat pillagers and evokers."
+}

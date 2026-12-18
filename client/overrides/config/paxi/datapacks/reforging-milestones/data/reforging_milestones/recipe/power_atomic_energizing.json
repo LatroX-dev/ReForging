@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABA",
+    "CSC",
+    "DBD"
+  ],
+  "key": {
+    "A": "oritech:prometheum_ingot",
+    "B": "powah:nitro_crystal_block",
+    "C": "oritech:superconductor",
+    "D": "oritech:machine_core_7",
+    "S": "oritech:enderic_laser"
+  },
+  "result": {
+    "id": "kubejs:reforging_power_keystone",
+    "count": 1
+  }
+}

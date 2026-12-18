@@ -1,0 +1,104 @@
+{
+  "title": "Buffer and Observe",
+  "description": [
+    "Build a Battery Box once the direct generator-to-crusher test works. Charge it, then stop generation and observe the machine drawing from the stored reserve.",
+    "Keep input and output chests distinct, and record what happens when the reserve empties. Storage smooths demand; it does not create energy.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "energizedpower:battery_box"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "recipe",
+      "recipe": "energizedpower:crafting/battery_box",
+      "align": "center"
+    },
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "EBCS"
+        ]
+      ],
+      "key": {
+        "E": "energizedpower:coal_engine",
+        "B": "energizedpower:battery_box",
+        "C": "energizedpower:crusher",
+        "S": "energizedpower:sawmill"
+      },
+      "slice": "off",
+      "height": 146,
+      "yaw": -135,
+      "pitch": 26,
+      "interactive": true,
+      "controls": true,
+      "world_preview": true,
+      "materials": true,
+      "frame": true,
+      "loop": false,
+      "steps": [
+        {
+          "ticks": 55,
+          "caption": "Buffer Coal Engine power in a Battery Box before feeding your Crusher and Sawmill."
+        }
+      ]
+    }
+  ],
+  "icon": "energizedpower:battery_box",
+  "x": -4.25,
+  "y": 1.07,
+  "size": 0.85,
+  "shape": "octagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "energizedpower:battery_box",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "checkmark",
+      "title": "I observed the Crusher run from stored energy and pause when it ran out"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "table",
+      "table": "tech_supply_cache",
+      "mode": "random",
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_energized_power/q_83743b0cd4183b11"
+    ]
+  },
+  "subtitle": "Build a Battery Box once the direct generator-to-crusher test works."
+}

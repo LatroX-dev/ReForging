@@ -1,0 +1,44 @@
+{
+  "title": "Deep Learner & Blank Models",
+  "description": [
+    "Start **Hostile Neural Networks** by crafting a **Deep Learner** and **Blank Data Models**. Right-click a mob with a Blank Data Model to attune it, slot it into your Deep Learner, and defeat a few mobs to reach Basic tier.",
+    {
+      "type": "recipe",
+      "recipe": "hostilenetworks:deep_learner",
+      "align": "center"
+    }
+  ],
+  "icon": "hostilenetworks:deep_learner",
+  "x": -4.25,
+  "y": -2.08,
+  "shape": "hexagon",
+  "size": 1.0,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "hostilenetworks:deep_learner",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "hostilenetworks:blank_data_model",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 3,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 35,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "subtitle": "Start **Hostile Neural Networks** by crafting a **Deep Learner** and **Blank."
+}

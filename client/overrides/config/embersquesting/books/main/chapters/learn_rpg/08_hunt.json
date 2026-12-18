@@ -1,0 +1,60 @@
+{
+  "title": "Enter the Fortress",
+  "icon": "minecraft:blaze_rod",
+  "x": 1.25,
+  "y": -0.8,
+  "description": [
+    "Hunt three blazes. Move between solid cover while they fire, then use the opening after a volley. Finishing this hunt unlocks the mid-tier contracts on the Hunter’s Board.",
+    {
+      "type": "entity",
+      "entity": "minecraft:blaze",
+      "pose": "idle",
+      "height": 72,
+      "spin": true
+    },
+    {
+      "type": "button",
+      "align": "center",
+      "buttons": [
+        {
+          "label": "Open Hunter’s Board",
+          "icon": "minecraft:iron_sword",
+          "click": {
+            "action": "run_command",
+            "value": "reforgingcontracts hunter",
+            "permission": 0
+          }
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "type": "kill",
+      "entity": "minecraft:blaze",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_rpg/03_practice"
+    ]
+  },
+  "subtitle": "Hunt three blazes.",
+  "shape": "shield"
+}

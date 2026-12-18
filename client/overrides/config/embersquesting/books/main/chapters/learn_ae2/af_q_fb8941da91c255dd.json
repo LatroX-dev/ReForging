@@ -1,0 +1,60 @@
+{
+  "title": "Keep a Before-and-After Record",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Measure an improvement with comparable conditions.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Choose one material and a fixed observation interval.",
+    "2. Record stored amount, inflow and outflow while the same production workload runs.",
+    "3. Change one suspected bottleneck and repeat the interval; a bigger stock alone does not prove higher throughput.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Self-check: I compared the same workload before and after one change."
+  ],
+  "icon": "minecraft:paper",
+  "x": 1.12,
+  "y": -5.9,
+  "size": 0.88,
+  "shape": "circle",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "I compared the same workload before and after one change."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_ae2/af_q_76c73d7baa2878e7"
+    ]
+  },
+  "aliases": [
+    "learn_analytics/q_fb8941da91c255dd"
+  ],
+  "subtitle": "Measure an improvement with comparable conditions."
+}

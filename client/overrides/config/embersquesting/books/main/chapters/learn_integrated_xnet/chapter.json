@@ -1,0 +1,228 @@
+{
+  "title": "Integrated Dynamics & XNet",
+  "icon": "integrateddynamics:logic_programmer",
+  "order": 6,
+  "scope": "team",
+  "visibility": "visible",
+  "group": "learn_storage_and_automation",
+  "world": "reforging:reforging_lab",
+  "world_reveal": false,
+  "defaults": {
+    "progression": "flexible",
+    "hide_lock_icon": true,
+    "lines_in": "always",
+    "lines_out": "always"
+  },
+  "links": [],
+  "decorations": [
+    {
+      "x": -10.75,
+      "y": -6.4,
+      "width": 21.5,
+      "height": 2.2,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "image",
+        "texture": "reforging:textures/gui/chapter_header_cyan.png",
+        "width": 512,
+        "height": 96,
+        "align": "center",
+        "opacity": 1.0
+      }
+    },
+    {
+      "x": -10.05,
+      "y": -6.02,
+      "width": 20.1,
+      "height": 0.72,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§lINTEGRATED DYNAMICS & XNET",
+        "align": "center",
+        "scale": 1.04,
+        "shadow": false,
+        "color": "#45C7D8"
+      }
+    },
+    {
+      "x": -10.05,
+      "y": -5.2,
+      "width": 20.1,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Build ultra-fast zero-lag item, fluid, energy, and logic routing networks",
+        "align": "center",
+        "scale": 0.72,
+        "shadow": false,
+        "color": "#B9C8CF"
+      }
+    },
+    {
+      "x": -8.9,
+      "y": 0.65,
+      "width": 2.81,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§l▶ Menril Processing",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#C8F088"
+      }
+    },
+    {
+      "x": -5.03,
+      "y": 0.65,
+      "width": 2.55,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§b[3D] §rLogic Workbench",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#E8EFF2"
+      }
+    },
+    {
+      "x": -1.47,
+      "y": -0.95,
+      "width": 2.94,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Integrated Tunnels",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#DCE7EC"
+      }
+    },
+    {
+      "x": -1.27,
+      "y": 2.45,
+      "width": 2.55,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "XNet Controller",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#DCE7EC"
+      }
+    },
+    {
+      "x": 2.65,
+      "y": 0.65,
+      "width": 2.2,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "XNet Routers",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#DCE7EC"
+      }
+    },
+    {
+      "x": 6.16,
+      "y": 0.65,
+      "width": 2.68,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§l★ Wireless Routing",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#FFE27A"
+      }
+    },
+    {
+      "x": -10.75,
+      "y": 3.65,
+      "width": 21.5,
+      "height": 0.3,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "divider",
+        "style": "line",
+        "color": "#374B56"
+      }
+    },
+    {
+      "x": -5.28,
+      "y": 4.3,
+      "width": 4.9,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "storage"
+      },
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Automation Route",
+            "icon": "kubejs:reforging_automation_keystone",
+            "click": {
+              "action": "open_chapter",
+              "value": "storage"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": 0.38,
+      "y": 4.3,
+      "width": 4.9,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "learn_ae2"
+      },
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "AE2 Guide",
+            "icon": "ae2:controller",
+            "click": {
+              "action": "open_chapter",
+              "value": "learn_ae2"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

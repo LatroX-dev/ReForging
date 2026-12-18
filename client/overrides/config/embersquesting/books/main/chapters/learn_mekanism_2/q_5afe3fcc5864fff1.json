@@ -1,0 +1,146 @@
+{
+  "title": "Plan the Fission Multiblock",
+  "description": [
+    "Prepare reactor casing, ports, fuel assemblies, control rods and a logic adapter. Use the Mekanism guide and multiblock viewer to calculate the full quantities for your reactor size.",
+    "The reactor makes heat and Nuclear Waste. For useful electricity, plan the cooling loop and an Industrial Turbine as well. Check coolant delivery, heated-coolant removal and waste output before activation; the next lesson covers the operating plan.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "mekanismgenerators:fission_reactor_casing",
+        "mekanismgenerators:fission_reactor_port",
+        "mekanismgenerators:fission_fuel_assembly",
+        "mekanismgenerators:control_rod_assembly",
+        "mekanismgenerators:fission_reactor_logic_adapter"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "mekanismgenerators:fission_reactor/casing",
+      "align": "center"
+    },
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "CCC",
+          "CCC",
+          "CCC"
+        ],
+        [
+          "CPC",
+          "CFC",
+          "CPC"
+        ],
+        [
+          "CCC",
+          "CRC",
+          "CCC"
+        ],
+        [
+          "CCC",
+          "CCC",
+          "CCC"
+        ]
+      ],
+      "key": {
+        "C": "mekanismgenerators:fission_reactor_casing",
+        "P": "mekanismgenerators:fission_reactor_port",
+        "F": "mekanismgenerators:fission_fuel_assembly",
+        "R": "mekanismgenerators:control_rod_assembly"
+      },
+      "height": 175,
+      "yaw": -135,
+      "pitch": 25,
+      "slice": "upto",
+      "materials": true,
+      "world_preview": false,
+      "frame": true,
+      "controls": true,
+      "steps": [
+        {
+          "ticks": 45,
+          "caption": "Outer frame of Fission Reactor Casing with Ports for Fuel, Coolant, Steam, and Waste."
+        },
+        {
+          "ticks": 55,
+          "caption": "Stack Fission Fuel Assemblies inside and cap every column with a Control Rod Assembly (never touching the ceiling)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "danger",
+      "title": "Coolant & Auto-Scram First!",
+      "text": "Never activate a Fission Reactor without full Water/Sodium coolant supply, a Steam output/Turbine, Radioactive Waste storage, and a Redstone Logic Adapter scram circuit."
+    }
+  ],
+  "icon": "mekanismgenerators:fission_reactor_casing",
+  "x": 3.25,
+  "y": -2.08,
+  "size": 0.88,
+  "shape": "octagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "mekanismgenerators:fission_reactor_casing"
+    },
+    {
+      "type": "item",
+      "count": 4,
+      "mode": "detect",
+      "item": "mekanismgenerators:fission_reactor_port"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "mekanismgenerators:fission_fuel_assembly"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "mekanismgenerators:control_rod_assembly"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "mekanismgenerators:fission_reactor_logic_adapter"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_mekanism_2/q_16551a8ab62e0a6c"
+    ]
+  },
+  "subtitle": "Prepare reactor casing, ports, fuel assemblies, control rods and a logic adapter."
+}

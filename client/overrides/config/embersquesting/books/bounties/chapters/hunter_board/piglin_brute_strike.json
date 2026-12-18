@@ -1,0 +1,56 @@
+{
+  "title": "Bastion Brute Strike",
+  "description": [
+    "Neutralize armored Piglin Brutes guarding Nether Bastion vaults."
+  ],
+  "icon": "minecraft:golden_axe",
+  "x": 3.15,
+  "y": 2.85,
+  "shape": "shield",
+  "size": 0.95,
+  "bounty": {
+    "weight": 8
+  },
+  "tasks": [
+    {
+      "type": "kill",
+      "entity": "minecraft:piglin_brute",
+      "count": 6,
+      "title": "Defeat 6 Piglin Brutes"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 9,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 75,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "reputation",
+      "id": "hunter_guild",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "optional": true,
+  "story": false,
+  "visibility": "full",
+  "progression": "flexible",
+  "accept": true,
+  "abandon": true,
+  "repeat": {
+    "reset": "daily",
+    "time": "00:00",
+    "zone": "UTC"
+  },
+  "subtitle": "Neutralize armored Piglin Brutes guarding Nether Bastion vaults."
+}

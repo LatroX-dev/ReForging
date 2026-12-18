@@ -1,0 +1,14 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "#c:olive_oils",
+    "#reforging:ingredients/culinary_salt",
+    "minecraft:potato"
+  ],
+  "result": {
+    "id": "croptopia:french_fries",
+    "count": 1
+  }
+}

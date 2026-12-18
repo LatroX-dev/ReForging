@@ -1,0 +1,155 @@
+{
+  "title": "Plan a Brine Supply",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Learn the thermal-evaporation stage before attempting more chemical processing.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Follow the Mekanism guide to assemble a Thermal Evaporation Plant.",
+    "2. Give it water and a suitable heat plan; inspect temperature and output rather than assuming size alone sets the rate.",
+    "3. Keep the brine destination available and compare its rate with the next machine demand.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "mekanism:thermal_evaporation_controller",
+        "mekanism:thermal_evaporation_valve"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "mekanism:thermal_evaporation/controller",
+      "align": "center"
+    },
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "BBBB",
+          "BBBB",
+          "BBBB",
+          "BBBB"
+        ],
+        [
+          "BCVB",
+          "B  B",
+          "B  B",
+          "BVBB"
+        ],
+        [
+          "BBBB",
+          "B  B",
+          "B  B",
+          "BBBB"
+        ],
+        [
+          "BBBB",
+          "B  B",
+          "B  B",
+          "BBBB"
+        ]
+      ],
+      "key": {
+        "B": "mekanism:thermal_evaporation_block",
+        "C": "mekanism:thermal_evaporation_controller",
+        "V": "mekanism:thermal_evaporation_valve"
+      },
+      "height": 170,
+      "yaw": -135,
+      "pitch": 26,
+      "slice": "upto",
+      "materials": true,
+      "world_preview": true,
+      "frame": true,
+      "controls": true,
+      "steps": [
+        {
+          "ticks": 45,
+          "caption": "Solid 4x4 floor of Thermal Evaporation Blocks, hollow interior."
+        },
+        {
+          "ticks": 55,
+          "caption": "Place the Controller and at least two Valves on the walls; extend height up to 18 blocks for max speed."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "kind": "tip",
+      "title": "Variable Tower Height",
+      "text": "The preview shows a compact 4-high starter tower. You can stack additional wall rings up to 18 blocks tall and add Solar Generators or a Resistive Heater on a Valve for rapid Brine production."
+    }
+  ],
+  "icon": "mekanism:thermal_evaporation_controller",
+  "x": 1.38,
+  "y": 4.22,
+  "size": 0.88,
+  "shape": "octagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "mekanism:thermal_evaporation_controller",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "mekanism:thermal_evaporation_valve",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 1,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_mekanism/q_876a39274d5057d8",
+      "learn_mekanism/q_1968097d1b1e8687"
+    ]
+  },
+  "subtitle": "Learn the thermal-evaporation stage before attempting more chemical processing."
+}

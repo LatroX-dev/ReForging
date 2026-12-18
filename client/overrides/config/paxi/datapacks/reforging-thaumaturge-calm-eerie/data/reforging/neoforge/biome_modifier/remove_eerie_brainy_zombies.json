@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturge"
+    }
+  ],
+  "type": "neoforge:remove_spawns",
+  "biomes": "thaumaturge:eerie",
+  "entity_types": [
+    "thaumaturge:brainy_zombie",
+    "thaumaturge:giant_brainy_zombie"
+  ]
+}

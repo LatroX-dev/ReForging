@@ -1,0 +1,16 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "#croptopiadelight:nuts",
+    "#reforging:ingredients/raw_banana",
+    "croptopia:flour",
+    "croptopia:cinnamon",
+    "minecraft:sugar"
+  ],
+  "result": {
+    "id": "croptopia:banana_nut_bread",
+    "count": 2
+  }
+}

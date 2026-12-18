@@ -1,0 +1,11 @@
+{
+  "type": "emi:info",
+  "stacks": [
+    "item:bakeries:taro",
+    "item:bakeries:tomato",
+    "item:bakeries:olive"
+  ],
+  "text": [
+    "emi.info.reforging.bakeries_farm_crops.process"
+  ]
+}

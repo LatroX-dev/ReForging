@@ -1,0 +1,70 @@
+{
+  "title": "Prometheum and Tier Seven",
+  "description": [
+    "Fuse one Heisenberg Compensator with two Overcharged Crystals in the Atomic Forge to make Prometheum. A tier-seven Machine Core then uses eight Prometheum Ingots around one Superconductor.",
+    "The core is a separate manufactured product: count its eight ingots in addition to any loose Prometheum demanded by the final recipe. Prepare spare components without removing the cores your working factory still needs.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "oritech:prometheum_ingot",
+        "oritech:machine_core_7"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "oritech:crafting/core7",
+      "align": "center"
+    }
+  ],
+  "icon": "oritech:prometheum_ingot",
+  "x": -2.38,
+  "y": 2.65,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "oritech:prometheum_ingot"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "oritech:machine_core_7"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_oritech/q_38c3d4d0e3c20e2a"
+    ]
+  },
+  "subtitle": "Fuse one Heisenberg Compensator with two Overcharged Crystals in the Atomic."
+}

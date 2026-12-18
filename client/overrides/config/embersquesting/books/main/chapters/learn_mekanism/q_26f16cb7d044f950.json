@@ -1,0 +1,64 @@
+{
+  "title": "Steel for Industry",
+  "description": [
+    "Mekanism steel starts with carbon infusion: iron becomes Enriched Iron, then a second carbon infusion produces Steel Dust. Smelt the dust into ingots. Give this chain its own buffer so a missing carbon supply cannot stop every machine project.",
+    "Prepare eight Steel Ingots for your base.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "resourceunified:steel_ingot"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "mekanism:processing/steel/ingot/from_block",
+      "align": "center"
+    }
+  ],
+  "icon": "resourceunified:steel_ingot",
+  "x": 5.12,
+  "y": -5.22,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 8,
+      "mode": "detect",
+      "tag": "reforging:interchangeable/ingots/steel",
+      "icon": "resourceunified:steel_ingot"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_mekanism/q_0ec472041628ded8"
+    ]
+  },
+  "subtitle": "Mekanism steel starts with carbon infusion."
+}

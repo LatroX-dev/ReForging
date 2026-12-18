@@ -1,0 +1,250 @@
+#Define a quantidade de energia a Montadora pode armazenar
+# Default: 600000
+# Range: > 1
+assembler_energy_capacity = 600000
+#Define a quantidade de energia a Montadora pode receber por tick
+# Default: 600000
+# Range: > 1
+assembler_energy_transfer = 600000
+#Define a quantidade de energia a Montadora vai gastar por estágio da receita
+# Default: 32
+# Range: > 1
+assembler_energy_request = 32
+#Define a quantidade de líquido a Montadora pode armazenar
+# Default: 10000
+# Range: > 1
+assembler_fluid_capacity = 10000
+#Define a menor velocidade que a Montadora pode trabalhar
+# Default: 1
+# Range: > 1
+assembler_minimum_tick = 1
+#Define a quantidade de energia o Triturador pode armazenar
+# Default: 600000
+# Range: > 1
+crusher_energy_capacity = 600000
+#Define a quantidade de energia o Triturador pode receber por tick
+# Default: 600000
+# Range: > 1
+crusher_energy_transfer = 600000
+#Define a quantidade de energia o Triturador vai gastar por estágio da receita
+# Default: 32
+# Range: > 1
+crusher_energy_request = 32
+#Define a menor velocidade que o Triturador pode trabalhar
+# Default: 1
+# Range: > 1
+crusher_minimum_tick = 1
+#Define a quantidade de energia a Factory pode armazenar
+# Default: 600000
+# Range: > 1
+factory_energy_capacity = 600000
+#Define a quantidade de energia a Factory pode receber por tick
+# Default: 600000
+# Range: > 1
+factory_energy_transfer = 600000
+#Define a quantidade de energia a Factory vai gastar por estágio da receita
+# Default: 32
+# Range: > 1
+factory_energy_request = 32
+#Define a menor velocidade que a Factory pode trabalhar
+# Default: 1
+# Range: > 1
+factory_minimum_tick = 1
+#Define a quantidade de energia o Gerador pode armazenar
+# Default: 600000
+# Range: > 1
+generator_energy_capacity = 600000
+#Define a quantidade de energia o Gerador pode receber por tick
+# Default: 600000
+# Range: > 1
+generator_energy_transfer = 600000
+#Define a quantidade de energia o Condensador de Máteria pode armazenar
+# Default: 2147483640
+# Range: > 1
+matter_condenser_energy_capacity = 2147483640
+#Define a quantidade de energia o Condensador de Máteria pode receber por tick
+# Default: 214748364
+# Range: > 1
+matter_condenser_energy_transfer = 214748364
+#Define a quantidade de energia o Condensador de Máteria vai gastar por estágio da receita
+# Default: 1
+# Range: > 1
+matter_condenser_energy_request = 1
+#Define a quantidade de Materia Residual que o Condensador de Máteria pode armazenar
+# Default: 500000
+# Range: > 1
+matter_condenser_maximum_catalyst_storage = 500000
+#Define a quantidade de energia a Mineradora pode armazenar
+# Default: 600000
+# Range: > 1
+miner_energy_capacity = 600000
+#Define a quantidade de energia a Mineradora pode receber por tick
+# Default: 600000
+# Range: > 1
+miner_energy_transfer = 600000
+#Define a quantidade de experiência a Mineradora pode armazenar
+# Default: 10000
+# Range: > 1
+miner_experience_capacity = 10000
+#1% sobre este valor vezes o nivel da Mineradora, define a porcentagem de chances de gerar o cristal do próximo level
+# Default: 100
+# Range: > 1
+miner_tier_crystal_chance = 100
+#O minel da Mineradora vezes este valor
+# Default: 100
+# Range: > 1
+miner_old_tier_crystal_chance = 100
+#Define a menor velocidade que a Mineradora pode trabalhar
+# Default: 1
+# Range: > 1
+miner_minimum_tick = 1
+#Define a quantidade de energia o Matador de Mobs pode armazenar
+# Default: 600000
+# Range: > 1
+mob_crusher_energy_capacity = 600000
+#Define a quantidade de energia o Matador de Mobs pode receber por tick
+# Default: 600000
+# Range: > 1
+mob_crusher_energy_transfer = 600000
+#Define a quantidade de energia o Matador de Mobs vai gastar por estágio da receita
+# Default: 600000
+# Range: > 1
+mob_crusher_energy_require = 600000
+#Define a quantidade de experiência o Matador de Mobs pode armazenar
+# Default: 10000
+# Range: > 1
+mob_crusher_experience_capacity = 10000
+#Define a velocidade que o Matador de Mobs pode trabalhar em tick
+# Default: 20
+# Range: > 1
+mob_crusher_work_slow = 20
+#Se verdadeiro, o Matador de Mobs vai matar todos os mobs nomeados
+mob_crusher_kill_named_mobs = false
+#Define a quantidade de energia a Prensa pode armazenar
+# Default: 600000
+# Range: > 1
+press_energy_capacity = 600000
+#Define a quantidade de energia a Prensa pode receber por tick
+# Default: 600000
+# Range: > 1
+press_energy_transfer = 600000
+#Define a menor velocidade que a Prensa pode trabalhar
+# Default: 1
+# Range: > 1
+press_minimum_tick = 1
+#Define a quantidade de energia o Reciclador pode armazenar
+# Default: 600000
+# Range: > 1
+recycler_energy_capacity = 600000
+#Define a quantidade de energia o Reciclador pode receber por tick
+# Default: 320000
+# Range: > 1
+recycler_energy_transfer = 320000
+#Define a quantidade de energia o Reciclador vai gastar por estágio da receita
+# Default: 1500
+# Range: > 1
+recycler_energy_require = 1500
+#Define a menor velocidade que o Reciclador pode trabalhar
+# Default: 1
+# Range: > 1
+recycler_minimum_tick = 1
+#Define a quantidade de energia a Fundidora pode armazenar
+# Default: 600000
+# Range: > 1
+smelter_energy_capacity = 600000
+#Define a quantidade de energia a Fundidora pode receber por tick
+# Default: 320000
+# Range: > 1
+smelter_energy_transfer = 320000
+#Define a quantidade de energia a Fundidora vai gastar por estágio da receita
+# Default: 32
+# Range: > 1
+smelter_energy_require = 32
+#Define a menor velocidade que a Fundidora pode trabalhar
+# Default: 1
+# Range: > 1
+smelter_minimum_tick = 1
+#Define a quantidade de energia o Painel Solar pode armazenar
+# Default: 64000
+# Range: > 1
+solar_energy_capacity = 64000
+#Define a quantidade de energia o Painel Solar pode receber por tick
+# Default: 512000
+# Range: > 1
+solar_energy_transfer = 512000
+#Define a quantidade de energia a Bateria pode armazenar
+# Default: 540000000
+# Range: > 1
+battery_energy_capacity = 540000000
+#Define a quantidade de energia a Bateria pode receber por tick
+# Default: 512000
+# Range: > 1
+battery_energy_transfer = 512000
+#Define a quantidade de energia o Auto Compactor pode armazenar
+# Default: 64000
+# Range: > 1
+compactor_auto_energy_capacity = 64000
+#Define a quantidade de energia o Auto Compactor pode receber por tick
+# Default: 512000
+# Range: > 1
+compactor_auto_energy_transfer = 512000
+#Define a quantidade de energia o Espremedor pode armazenar
+# Default: 600000
+# Range: > 1
+squeezer_energy_capacity = 600000
+#Define a quantidade de energia o Espremedor pode receber por tick
+# Default: 600000
+# Range: > 1
+squeezer_energy_transfer = 600000
+#Define a quantidade de líquido o Espremedor pode armazenar
+# Default: 10000
+# Range: > 1
+squeezer_fluid_capacity = 10000
+#Define a menor velocidade que o Espremedor pode trabalhar
+# Default: 1
+# Range: > 1
+squeezer_minimum_tick = 1
+#Lista de Itens que o Placer não pode colocar no chão.
+list_of_non_placeable_blocks = ["minecraft:redstone"]
+#Define o multiplicador da velocidade de rotação dos itens no display
+# Default: 0.05
+# Range: 0.0 ~ 1.0
+display_rotation_speed_multiplier = 0.05
+#Define a quantidade de itens que o tanque pode armazenar
+# Default: 16000000
+# Range: > 1
+tank_capacity = 16000000
+#Define se o tanque pode ficar com líquido infinito quando cheio
+tank_can_endless = true
+#False = blacklist, True = whitelist
+blacklist_tank_fluids_toggle = false
+#Lista de líquidos que o tanque não pode tornar infinito.
+blacklist_tank_fluids = ["infinity_nexus_mod:sugarcane_juice_water_fluid", "infinity_nexus_mod:wine_water_fluid", "infinity_nexus_mod:potato_juice_water_fluid", "infinity_nexus_mod:vinegar_water_fluid"]
+#Define a quantidade de ticks entre uma operação e outra
+# Default: 20
+# Range: > 1
+translocator_delay = 20
+#Define a distância máxima que o translocador pode enviar
+# Default: 100
+# Range: > 1
+translocator_range_limit = 100
+#Define a quantidade de ticks ignorados quando recebe um item de outro translocador
+# Default: 15
+# Range: > 1
+translocator_skip_progress = 15
+#Lista de estruturas que serão sincronizadas entre o cliente e o servidor
+list_of_structures_to_sync = ["hephestus_forge"]
+#Lista de propriedades que serão ignoradas ao colar uma estrutura
+list_of_ignored_blockstates = ["age", "stage", "moisture", "growth", "germinating", "level", "layers", "honey_level", "eggs", "pickles", "bites", "berries", "charges", "flower_amount", "power", "triggered", "enabled", "lit", "signal_fire", "has_book", "has_record", "damage", "rotation", "note", "attachment", "hanging", "drag", "shrieking", "bloom", "candles", "conditional", "delay", "locked", "mode", "scroll", "shape", "short", "unstable"]
+#true = enable, false = disable
+enable_creativity_orb = true
+#true = enable, false = disable
+enable_decorative_orb = true
+#true = enable, false = disable
+enable_exploration_orb = true
+#true = enable, false = disable
+enable_magic_orb = true
+#true = enable, false = disable
+enable_resource_orb = true
+#true = enable, false = disable
+enable_technology_orb = true

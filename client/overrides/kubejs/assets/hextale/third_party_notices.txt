@@ -1,0 +1,10 @@
+Hextale model overrides
+
+Original models: HexTale 1.10.0 by Pocky, licensed under the MIT License.
+Source: https://github.com/Pocky-l/HexTale
+Distribution: https://www.curseforge.com/minecraft/mc-mods/hextale/files/9492125
+
+Modified model files: models/block/vault_hub.json, vault_bar.json, vault_petal.json, vault_lamp.json.
+ReForging changes only each particle texture to reference the corresponding existing Hextale texture key. Model geometry, UVs, face textures and upstream texture files are unchanged.
+
+The original copyright and permission notice are retained in license-hextale.txt.

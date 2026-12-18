@@ -1,0 +1,53 @@
+{
+  "title": "Circuits & Machine Casings",
+  "subtitle": "Craft Basic Circuits and a Battery to begin Infinity Nexus machinery.",
+  "icon": "infinity_nexus_mod:basic_circuit",
+  "x": -8.0,
+  "y": -0.5,
+  "size": 0.95,
+  "shape": "gear",
+  "description": [
+    "Infinity Nexus pairs tiered industrial processors with high-yield automated ore miners. Start by crafting Basic Circuits and buffering FE in a Battery.",
+    {
+      "type": "item",
+      "items": [
+        "infinity_nexus_mod:basic_circuit",
+        "infinity_nexus_mod:battery"
+      ],
+      "size": 22,
+      "align": "center"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "infinity_nexus_mod:basic_circuit",
+      "count": 4,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "infinity_nexus_mod:battery",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 15,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

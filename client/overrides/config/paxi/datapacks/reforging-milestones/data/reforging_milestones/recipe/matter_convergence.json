@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABA",
+    "CSC",
+    "DBD"
+  ],
+  "key": {
+    "A": "rematter:chemical_reactor_controller",
+    "B": "rematter:matter_cell_256m",
+    "C": "rematter:ender_conductor",
+    "D": "rematter:preparation_reactor_controller",
+    "S": "rematter:primal_cell_1m"
+  },
+  "result": {
+    "id": "kubejs:reforging_matter_keystone",
+    "count": 1
+  }
+}

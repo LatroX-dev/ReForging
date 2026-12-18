@@ -1,0 +1,123 @@
+{
+  "title": "Transmutation, Primal Reactor & Deep-Core",
+  "description": [
+    "Push chemistry to industrial endgame with the Transmutation Reactor (20 element transmutation routes powered by Particle Emitters and Field Coils, including astrion, beryllium, fluorine, magnesium, phosphorus, quantium, and vitalium), the Primal Reactor (atomic Primal Condensation into 4M Primal Cells), and the bedrock-probing Deep-Core Extractor.",
+    "Install Bore Cores and Extraction Focus Upgrades in the Deep-Core Extractor over bedrock to drill concentrated geological filtrates for high-yield refining; the Matter Terminal batch planner also supports liquid and gas Deep-Core sources when a valid Stratum Probe target is configured.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "rematter:transmutation_reactor_controller",
+        "rematter:primal_reactor_controller",
+        "rematter:deep_extractor",
+        "rematter:primal_cell_4m"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "Key recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "rematter:transmutation_reactor_controller",
+      "align": "center"
+    },
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "CCC",
+          "CCC",
+          "CCC"
+        ],
+        [
+          "CGC",
+          "G G",
+          "CPC"
+        ],
+        [
+          "CKC",
+          "CCC",
+          "CCC"
+        ]
+      ],
+      "key": {
+        "C": "rematter:energy_reactor_casing",
+        "G": "rematter:energy_reactor_glass",
+        "P": "rematter:energy_reactor_port",
+        "K": "rematter:energy_reactor_controller"
+      },
+      "height": 165,
+      "yaw": -135,
+      "pitch": 26,
+      "slice": "upto",
+      "materials": true,
+      "world_preview": false,
+      "frame": true,
+      "controls": true,
+      "steps": [
+        {
+          "ticks": 45,
+          "caption": "Build a clean ReMatter Energy Reactor shell with Casing, Glass, Controller, and Ports."
+        },
+        {
+          "ticks": 50,
+          "caption": "Keep each ReMatter reactor type dedicated to its matching casings and controller."
+        }
+      ]
+    }
+  ],
+  "icon": "rematter:transmutation_reactor_controller",
+  "x": 9.4,
+  "y": -3.55,
+  "size": 0.9,
+  "shape": "octagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "rematter:deep_extractor"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "rematter:transmutation_reactor_controller"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 30,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 3
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_rematter/11_primal",
+      "learn_rematter/15_industrial_scale"
+    ]
+  },
+  "subtitle": "Push chemistry to industrial endgame with the Transmutation Reactor (20."
+}

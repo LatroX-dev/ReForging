@@ -1,0 +1,46 @@
+{
+  "title": "Connect AE2 or RS",
+  "description": [
+    "Choose ONE adapter: a Dimensional ME Storage Cell for AE2, or a Dimensional Network RS Pathway for Refined Storage. Both routes expose the dimensional network you already created.",
+    "Bind the adapter, keep your chosen AE2 or RS network powered, and move a few ordinary items through it first. You do not need to build both storage systems. An adapter does not create a second dimensional network."
+  ],
+  "icon": "beyonddimensions:net_ae_storage_cell",
+  "x": 1.58,
+  "y": -7.2,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "title": "1x AE2 Cell or RS Pathway",
+      "icon": "beyonddimensions:net_ae_storage_cell",
+      "count": 1,
+      "mode": "detect",
+      "tag": "reforging:quests/alternatives/beyond_dimensions_adapter"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 16,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "deps": {
+    "all": [
+      "storage/q_398090fa582f16b5"
+    ]
+  },
+  "subtitle": "Choose ONE adapter: a Dimensional ME Storage Cell for AE2."
+}

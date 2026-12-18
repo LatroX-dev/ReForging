@@ -1,0 +1,16 @@
+{
+  "type": "bakeries:blender",
+  "ingredients": [
+    "#reforging:ingredients/refined_wheat_flour",
+    "#reforging:ingredients/refined_wheat_flour",
+    "#reforging:ingredients/refined_wheat_flour",
+    "#reforging:ingredients/refined_wheat_flour",
+    "minecraft:water_bucket",
+    "bakeries:bottle_yeast",
+    "#c:salt"
+  ],
+  "result": {
+    "count": 1,
+    "id": "bakeries:salted_dough"
+  }
+}

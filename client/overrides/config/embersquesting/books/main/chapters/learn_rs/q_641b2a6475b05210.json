@@ -1,0 +1,90 @@
+{
+  "title": "Give External Storage a Clear Role",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Integrate a bulk inventory without duplicating the same storage path.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Attach External Storage to a chosen inventory and set the intended access mode, priority and filters.",
+    "2. Insert a small batch and inspect which storage accepted it.",
+    "3. Do not expose the network back into itself through another bridge.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Test one representative item before attaching every drawer or chest.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "refinedstorage:external_storage"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "refinedstorage:external_storage",
+      "align": "center"
+    }
+  ],
+  "icon": "refinedstorage:external_storage",
+  "x": -2.18,
+  "y": -0.7,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "refinedstorage:external_storage",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 1,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_rs/q_6061219eae8c641f"
+    ]
+  },
+  "subtitle": "Integrate a bulk inventory without duplicating the same storage path."
+}

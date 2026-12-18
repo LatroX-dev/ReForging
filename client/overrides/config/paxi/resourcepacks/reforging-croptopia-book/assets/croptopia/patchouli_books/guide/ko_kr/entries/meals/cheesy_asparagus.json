@@ -1,0 +1,11 @@
+{
+  "name": "치즈 아스파라거스",
+  "icon": "croptopia:cheesy_asparagus",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:cheesy_asparagus"
+    }
+  ]
+}

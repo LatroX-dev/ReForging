@@ -1,0 +1,84 @@
+{
+  "title": "A Menu Across Mods",
+  "description": [
+    "Prepare two Beef Stews, two Croptopia Pizzas and two Croissants. This is a small menu spanning cooking systems. All three dishes remain yours to eat or share.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "farmersdelight:beef_stew",
+        "croptopia:pizza",
+        "bakeries:croissant"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "croptopia:pizza",
+      "align": "center"
+    }
+  ],
+  "icon": "farmersdelight:beef_stew",
+  "x": 4.9,
+  "y": 1.05,
+  "size": 0.88,
+  "shape": "heart",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "farmersdelight:beef_stew"
+    },
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "croptopia:pizza"
+    },
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "bakeries:croissant"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 25,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 2
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_culinary/q_128a0ac7f885a98e",
+      "learn_bakery/q_5c3192d8a9560a08",
+      "learn_bakery/q_07f63ac8dbd6845d"
+    ]
+  },
+  "subtitle": "Prepare two Beef Stews, two Croptopia Pizzas and two Croissants."
+}

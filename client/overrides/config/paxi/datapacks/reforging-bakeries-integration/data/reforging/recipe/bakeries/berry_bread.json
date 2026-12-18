@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "bakeries:round_bread",
+    "minecraft:sweet_berries"
+  ],
+  "result": {
+    "id": "bakeries:berry_bread",
+    "count": 1
+  }
+}

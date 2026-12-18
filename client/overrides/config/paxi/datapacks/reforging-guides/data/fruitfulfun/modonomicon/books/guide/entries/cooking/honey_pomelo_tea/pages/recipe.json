@@ -1,0 +1,27 @@
+{
+  "type": "modonomicon:viewer_recipe",
+  "condition": {
+    "type": "modonomicon:none"
+  },
+  "id": "recipe",
+  "sort_number": 1,
+  "title1": "book.fruitfulfun.guide.cooking.honey_pomelo_tea.recipe.title",
+  "recipe1": {
+    "output": [
+      {
+        "type": "item_stack",
+        "value": {
+          "id": "fruitfulfun:honey_pomelo_tea"
+        }
+      }
+    ],
+    "workstation": [
+      {
+        "type": "item_stack",
+        "value": {
+          "id": "farmersdelight:cooking_pot"
+        }
+      }
+    ]
+  }
+}

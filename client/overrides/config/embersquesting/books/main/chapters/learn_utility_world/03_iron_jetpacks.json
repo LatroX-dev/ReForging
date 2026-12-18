@@ -1,0 +1,54 @@
+{
+  "title": "Flight with Iron Jetpacks",
+  "subtitle": "Craft a Strap and Coil to build a rechargeable personal Jetpack.",
+  "icon": "ironjetpacks:jetpack",
+  "x": -4.25,
+  "y": -2.1,
+  "size": 0.95,
+  "shape": "gear",
+  "deps": {
+    "all": [
+      "learn_utility_world/01_photography"
+    ]
+  },
+  "description": [
+    "Iron Jetpacks provides tiered rechargeable flight from Iron all the way up to Emerald and Endgame alloys. Remember ReForging's conflict-free single-key controls: V toggles Engine, H toggles Hover!",
+    {
+      "type": "recipe",
+      "recipe": "ironjetpacks:strap",
+      "align": "center"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "ironjetpacks:strap",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "ironjetpacks:basic_coil",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 20,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 3,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

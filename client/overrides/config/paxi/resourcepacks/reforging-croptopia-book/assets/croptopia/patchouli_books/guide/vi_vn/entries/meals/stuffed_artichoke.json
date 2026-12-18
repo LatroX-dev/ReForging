@@ -1,0 +1,11 @@
+{
+  "name": "Atisô nhồi",
+  "icon": "croptopia:stuffed_artichoke",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:stuffed_artichoke"
+    }
+  ]
+}

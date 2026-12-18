@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#reforging:ingredients/raw_pecan",
+    "minecraft:sugar",
+    "minecraft:egg",
+    "#c:flour",
+    "#c:doughs",
+    "croptopia:frying_pan"
+  ],
+  "result": {
+    "id": "croptopia:pecan_pie"
+  }
+}

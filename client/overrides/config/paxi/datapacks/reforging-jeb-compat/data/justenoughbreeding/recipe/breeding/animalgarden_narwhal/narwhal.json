@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "animalgarden_narwhal"
+    }
+  ],
+  "type": "justenoughbreeding:breeding",
+  "mod": "animalgarden_narwhal",
+  "input_entity": "animalgarden_narwhal:narwhal",
+  "inputs": "#animalgarden_narwhal:food_items",
+  "spawn_eggs": "animalgarden_narwhal:mob_spawn_egg"
+}

@@ -1,0 +1,281 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "rematter:analyzer",
+      "required": false
+    },
+    {
+      "id": "rematter:decomposer",
+      "required": false
+    },
+    {
+      "id": "rematter:material_synthesizer",
+      "required": false
+    },
+    {
+      "id": "rematter:chemical_processor",
+      "required": false
+    },
+    {
+      "id": "rematter:matter_terminal",
+      "required": false
+    },
+    {
+      "id": "rematter:chemical_reactor_controller",
+      "required": false
+    },
+    {
+      "id": "rematter:matter_drive",
+      "required": false
+    },
+    {
+      "id": "rematter:material_preparator",
+      "required": false
+    },
+    {
+      "id": "rematter:matter_cell_4m",
+      "required": false
+    },
+    {
+      "id": "rematter:matter_cell_16m",
+      "required": false
+    },
+    {
+      "id": "rematter:matter_cell_64m",
+      "required": false
+    },
+    {
+      "id": "rematter:hand_preparator",
+      "required": false
+    },
+    {
+      "id": "rematter:preparation_reactor_controller",
+      "required": false
+    },
+    {
+      "id": "rematter:network_interface",
+      "required": false
+    },
+    {
+      "id": "rematter:recovered_matter",
+      "required": false
+    },
+    {
+      "id": "rematter:automation_pattern",
+      "required": false
+    },
+    {
+      "id": "rematter:sinter_furnace",
+      "required": false
+    },
+    {
+      "id": "rematter:primal_converter",
+      "required": false
+    },
+    {
+      "id": "rematter:crystal_generator",
+      "required": false
+    },
+    {
+      "id": "rematter:industrial_crystal_generator",
+      "required": false
+    },
+    {
+      "id": "rematter:energy_cube",
+      "required": false
+    },
+    {
+      "id": "rematter:reinforced_energy_cube",
+      "required": false
+    },
+    {
+      "id": "rematter:resonant_energy_cube",
+      "required": false
+    },
+    {
+      "id": "rematter:primal_energy_cube",
+      "required": false
+    },
+    {
+      "id": "rematter:cell_transfer_station",
+      "required": false
+    },
+    {
+      "id": "rematter:configuration_card",
+      "required": false
+    },
+    {
+      "id": "rematter:wireless_access_point",
+      "required": false
+    },
+    {
+      "id": "rematter:wireless_matter_terminal",
+      "required": false
+    },
+    {
+      "id": "rematter:matter_cell_256m",
+      "required": false
+    },
+    {
+      "id": "rematter:void_matter_cell",
+      "required": false
+    },
+    {
+      "id": "rematter:portable_energy_cell",
+      "required": false
+    },
+    {
+      "id": "rematter:reinforced_portable_energy_cell",
+      "required": false
+    },
+    {
+      "id": "rematter:resonant_portable_energy_cell",
+      "required": false
+    },
+    {
+      "id": "rematter:primal_portable_energy_cell",
+      "required": false
+    },
+    {
+      "id": "rematter:matter_level_emitter",
+      "required": false
+    },
+    {
+      "id": "rematter:matter_monitor",
+      "required": false
+    },
+    {
+      "id": "rematter:pressurized_tank",
+      "required": false
+    },
+    {
+      "id": "rematter:reinforced_pressurized_tank",
+      "required": false
+    },
+    {
+      "id": "rematter:resonant_pressurized_tank",
+      "required": false
+    },
+    {
+      "id": "rematter:primal_pressurized_tank",
+      "required": false
+    },
+    {
+      "id": "rematter:matter_cable_relay",
+      "required": false
+    },
+    {
+      "id": "rematter:pipe_valve",
+      "required": false
+    },
+    {
+      "id": "rematter:spatial_anchor",
+      "required": false
+    },
+    {
+      "id": "rematter:entangled_link",
+      "required": false
+    },
+    {
+      "id": "rematter:dimensional_entangled_link",
+      "required": false
+    },
+    {
+      "id": "rematter:pressurized_canister",
+      "required": false
+    },
+    {
+      "id": "rematter:reinforced_pressurized_canister",
+      "required": false
+    },
+    {
+      "id": "rematter:resonant_pressurized_canister",
+      "required": false
+    },
+    {
+      "id": "rematter:primal_pressurized_canister",
+      "required": false
+    },
+    {
+      "id": "rematter:atmospheric_collector",
+      "required": false
+    },
+    {
+      "id": "rematter:deep_extractor",
+      "required": false
+    },
+    {
+      "id": "rematter:decomposer_reactor_controller",
+      "required": false
+    },
+    {
+      "id": "rematter:synthesizer_reactor_controller",
+      "required": false
+    },
+    {
+      "id": "rematter:transmutation_reactor_controller",
+      "required": false
+    },
+    {
+      "id": "rematter:primal_reactor_controller",
+      "required": false
+    },
+    {
+      "id": "rematter:energy_matrix_controller",
+      "required": false
+    },
+    {
+      "id": "rematter:energy_reactor_controller",
+      "required": false
+    },
+    {
+      "id": "rematter:thermal_gradient_generator",
+      "required": false
+    },
+    {
+      "id": "rematter:photovoltaic_generator",
+      "required": false
+    },
+    {
+      "id": "rematter:wind_generator",
+      "required": false
+    },
+    {
+      "id": "rematter:resonance_generator",
+      "required": false
+    },
+    {
+      "id": "rematter:research_disk",
+      "required": false
+    },
+    {
+      "id": "rematter:storage_bin",
+      "required": false
+    },
+    {
+      "id": "rematter:reinforced_storage_bin",
+      "required": false
+    },
+    {
+      "id": "rematter:resonant_storage_bin",
+      "required": false
+    },
+    {
+      "id": "rematter:primal_storage_bin",
+      "required": false
+    },
+    {
+      "id": "rematter:fluid_pump",
+      "required": false
+    },
+    {
+      "id": "rematter:charging_pad",
+      "required": false
+    },
+    {
+      "id": "rematter:matter_void",
+      "required": false
+    }
+  ]
+}

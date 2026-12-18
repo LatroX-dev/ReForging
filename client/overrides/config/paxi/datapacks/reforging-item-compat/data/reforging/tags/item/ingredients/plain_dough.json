@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "bakeries:whole_wheat_dough",
+    "croptopia:dough",
+    "farmersdelight:wheat_dough",
+    "refurbished_furniture:dough"
+  ]
+}

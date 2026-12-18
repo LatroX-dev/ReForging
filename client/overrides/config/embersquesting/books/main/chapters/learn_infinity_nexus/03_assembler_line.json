@@ -1,0 +1,79 @@
+{
+  "title": "Industrial Assembler Line",
+  "subtitle": "Build the Assembler to automate casings and Advanced Circuits.",
+  "icon": "infinity_nexus_mod:assembler",
+  "x": -0.5,
+  "y": -0.5,
+  "size": 1.0,
+  "shape": "octagon",
+  "deps": {
+    "all": [
+      "learn_infinity_nexus/02_crusher_and_compactor"
+    ]
+  },
+  "description": [
+    "Group your Battery, Crusher, Compactor, and Assembler into one clean production bay for casings and Advanced Circuits.",
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "BCKA"
+        ]
+      ],
+      "key": {
+        "B": "infinity_nexus_mod:battery",
+        "C": "infinity_nexus_mod:crusher",
+        "K": "infinity_nexus_mod:compactor",
+        "A": "infinity_nexus_mod:assembler"
+      },
+      "slice": "off",
+      "height": 148,
+      "yaw": -135,
+      "pitch": 26,
+      "interactive": true,
+      "controls": true,
+      "world_preview": true,
+      "materials": true,
+      "frame": true,
+      "loop": false,
+      "steps": [
+        {
+          "ticks": 55,
+          "caption": "Feed power from the Battery across Crusher, Compactor, and Assembler."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "infinity_nexus_mod:assembler",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "infinity_nexus_mod:advanced_circuit",
+      "count": 2,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 25,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 3,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

@@ -1,0 +1,57 @@
+{
+  "title": "Measure the Ore Batch",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Understand the yield of the exact raw material you are processing.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Look up the uses of one raw ore or ore block, then follow its current enrichment recipe.",
+    "2. Process a small counted batch through the Enrichment Chamber and Energized Smelter.",
+    "3. Compare input and output counts. Raw ore, ore blocks and other forms can have different ratios.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Self-check: a counted ore batch completed and I can explain its displayed recipe yield."
+  ],
+  "icon": "mekanism:enrichment_chamber",
+  "x": 1.38,
+  "y": -2.07,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "a counted ore batch completed and I can explain its displayed recipe yield."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_mekanism/q_77fa41b7d313f39c"
+    ]
+  },
+  "subtitle": "Understand the yield of the exact raw material you are processing."
+}

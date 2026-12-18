@@ -1,0 +1,30 @@
+#O Mod Infinity Nexus Machines esta istalado?
+as_infinity_mod_installed = false
+#Define ao minerar o componente de perderá durabilidade (se o componente não for um item duravel ele será consumido)
+miner_mining_cost_component_durability = true
+#Define o nivel maximo de fortuna da Mineradora
+# Default: 9
+# Range: 1 ~ 9
+max_fortune_level = 9
+#Define a quantidade de energia que a Mineradora vai armazenar
+# Default: 150000
+# Range: > 1
+miner_energy_capacity = 150000
+#Define a quantidade de energia que a Mineradora vai transferir
+# Default: 100000
+# Range: > 1
+miner_energy_transfer = 100000
+#Define o valor que a Mineradora vai multiplicar a geração de combustível. Ex: Carvão == 1600 * miner_fuel_multiplier = Energia que um caravão vai gerar
+# Default: 5
+# Range: > 1
+miner_fuel_multiplier = 5
+#Define a quantidade de energia que a Mineradora consumirá por operação (a base para os calculos)
+# Default: 100
+# Range: > 1
+miner_energy_per_operation = 100
+#Define a se a Mineradora pode ou não pegar minerios com Toque Suave
+miner_can_be_use_silk_touch = false
+#Define a qauntidade necessaria para o Data Core funcionar na mineradora compacta
+# Default: 256
+# Range: > 1
+max_core_data_ores = 256

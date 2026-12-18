@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:bowl",
+    "#c:lettuce",
+    "#reforging:ingredients/raw_spinach",
+    "#c:kale"
+  ],
+  "result": {
+    "id": "croptopia:leafy_salad"
+  }
+}

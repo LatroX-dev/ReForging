@@ -1,0 +1,60 @@
+{
+  "title": "Catch a Real Harvest",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Prove that the collection layout catches the bed output.",
+    {
+      "type": "label",
+      "text": "Build and test",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Let one growing cycle finish while leaving empty crate slots.",
+    "2. Check that the dropped crop enters the crate; adjust distance or collection settings if it stays on the ground.",
+    "3. A crate collects nearby item entities, including items you drop yourself. Keep unrelated valuables out of its collection area.",
+    "Self-check: An AT2 Crate collected a harvest from my Raised Bed.",
+    {
+      "type": "item",
+      "items": [
+        "agritechtwo:oak_crate"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "agritechtwo:oak_crate",
+  "x": 1.38,
+  "y": -1.93,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "An AT2 Crate collected a harvest from my Raised Bed."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_agritech_at2/q_at2_first_growth",
+      "learn_agritech_at2/q_at2_crate"
+    ]
+  },
+  "subtitle": "Prove that the collection layout catches the bed output."
+}

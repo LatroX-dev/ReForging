@@ -1,0 +1,178 @@
+{
+  "name": "Moon Mission",
+  "category": "patchouli:welt",
+  "icon": "stellaris:rocket",
+  "sortnum": 21,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "anchor": "start",
+      "title": "Your Space Project",
+      "text": "Prepare a Moon mission: powered base, rocket, fuel, complete space suit, oxygen, provisions and a return plan.$(br2)Find $(bold)Stellaris: Moon Mission$() with $(k:key.embersquesting.open).$(br2)$(c:/reforgingquests learn_stellaris)$(bold)$(underline)[ Open Stellaris quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "power",
+      "title": "1. Power and Metals",
+      "text": "Gather titanium and power your base. Use EMI to check each machine's ingredients.",
+      "recipe": "stellaris:coal_generator"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "power_more",
+      "recipe": "stellaris:cable_t1"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "engineering",
+      "title": "2. Mission Workbench",
+      "text": "The Engineering Station separates Rocket, Upgrade and Space Station work. Assemble the rocket in its rocket tab; fit suit and vehicle modules through the Upgrade tab.",
+      "recipe": "stellaris:engineering_station"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "components",
+      "title": "3. Rocket Components",
+      "text": "Prepare the nose, fins, engine and titanium. The final rocket uses the Engineering Station, so follow its recipe in EMI rather than a crafting table layout.",
+      "recipe": "stellaris:rocket_nose_cone"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "components_more",
+      "recipe": "stellaris:rocket_engine"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "rocket",
+      "title": "Your Rocket",
+      "text": "Complete the assembly at the Engineering Station. Before loading passengers, prepare a clear launch site, fuel and life support. Keep enough supplies for the return trip.",
+      "item": "stellaris:rocket"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "launchpad",
+      "title": "4. Launch Site",
+      "text": "Placing a Launch Pad creates its 3 by 3 platform. Place the rocket at the center and leave the sky above it clear. Check your mission equipment before the countdown.",
+      "recipe": "stellaris:rocket_launch_pad"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "oil",
+      "title": "5. Find and Refine Oil",
+      "text": "Locate Stellaris oil with the Oil Finder and extract it with a Pumpjack. The refinery produces both Fuel and Diesel. The standard rocket uses Fuel.",
+      "recipe": "stellaris:oil_finder"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "oil_more",
+      "recipe": "stellaris:pumpjack"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "fuel",
+      "title": "Fuel for Both Trips",
+      "text": "A standard launch uses 1,000 mB of Stellaris Fuel. Refine Stellaris oil and carry enough fuel for the return trip.",
+      "recipe": "stellaris:fuel_refinery"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "oxygen",
+      "title": "6. Produce Oxygen",
+      "text": "The Electrolyzer turns water into Stellaris oxygen and hydrogen. Fill storage with the oxygen fluid; Mekanism chemicals do not fit these tanks.",
+      "recipe": "stellaris:electrolyzer"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "oxygen_more",
+      "recipe": "stellaris:fluid_cell"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "suit",
+      "title": "7. Complete Suit",
+      "text": "Wear helmet, chestplate, leggings and boots. An ordinary Space Suit Helmet has no oxygen capacity until an Oxygen Module is installed. A helmet alone is not a complete suit.",
+      "recipe": "stellaris:space_suit_helmet"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "suit_more",
+      "recipe": "stellaris:space_suit_chestplate",
+      "title": "Suit Chestplate"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "boots",
+      "title": "Finish Your Suit",
+      "text": "Complete the suit with leggings and boots. Wear all four pieces for a vacuum trip.",
+      "recipe": "stellaris:space_suit_leggings"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "boots_more",
+      "recipe": "stellaris:space_suit_boots"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "module",
+      "title": "Fit and Fill the Helmet",
+      "text": "Install the Oxygen Module in your helmet through the Engineering Station's Upgrade tab, then fill it with Stellaris oxygen.",
+      "recipe": "stellaris:space_suit_oxygen_module_tier_1"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "food",
+      "title": "8. Space Provisions",
+      "text": "Pack food within the Vacuumator can's capacity. Eating one uses 100 mB of water from a carried Fluid Cell, or a potion held in the other hand.",
+      "recipe": "stellaris:vacuumator"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "food_more",
+      "recipe": "stellaris:lime_can",
+      "text": "Cans retain food value and saturation, but not the dish's special effects or quality. Keep special meals separately."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "checklist",
+      "title": "Launch Checklist",
+      "text": "Before departure: four suit pieces, installed and filled Oxygen Module, return fuel, food cans and water.$(br2)Ordinary meals cannot be eaten on airless planets, even in an oxygenated area. Moon berries are an exception."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "controls",
+      "title": "Flight Controls",
+      "text": "Open the $(bold)Equipment & Tech$() OmniWheel with $(bold)K$() (or $(k:key.omniwheel.open_wheel) -> Equipment), then open $(bold)Suits, Relics & More$() and click the Stellaris action you need.$(br2)Launch Rocket works while seated in your rocket. Jet Mode and Night Vision control the matching suit features. Movement and jumping keep your usual keys."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "outpost",
+      "title": "9. Moon Outpost",
+      "text": "The Moon has no breathable atmosphere. Establish power and oxygen support, and keep a reserve for emergencies. The Oxygen Distributor and Propagator support your base; neither replaces the complete travel checklist.",
+      "recipe": "stellaris:oxygen_distributor"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "outpost_more",
+      "recipe": "stellaris:oxygen_propagator"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "farm",
+      "title": "Grow the Outpost",
+      "text": "Expand the outpost with a Space Farm once you have reliable power, oxygen and a return route.",
+      "recipe": "stellaris:space_farm"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "launch_readiness",
+      "title": "Before You Launch",
+      "text": "Mark your launch site and pack emergency fuel, oxygen, food and water. Use the recipe pages to find any missing equipment."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "return_and_expand",
+      "title": "Return, Then Expand",
+      "text": "Bring samples home after your first trip. Once the return journey is reliable, build a permanent outpost."
+    }
+  ]
+}

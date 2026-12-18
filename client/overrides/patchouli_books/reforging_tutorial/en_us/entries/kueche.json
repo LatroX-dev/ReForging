@@ -1,0 +1,100 @@
+{
+  "name": "A Proper Kitchen",
+  "category": "patchouli:leben",
+  "icon": "minecraft:textures/item/baked_potato.png",
+  "sortnum": 12,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Grow crops, store ingredients and set up cooking stations. Cooking for Blockheads helps you cook from your supplies.$(br2)A Farmer's Delight Cooking Pot needs the right heat source and serving containers.$(br2)For crops, use the Croptopia guide. For sushi stations and techniques, read Becoming an Itamae.$(br2)$(c:/reforgingquests learn_culinary)$(bold)$(underline)[ Open Farmer's Delight quests ]$(/c)$()$(br)$(c:/reforgingquests food)$(bold)$(underline)[ Open Culinary Routes quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Sushi Counter",
+      "text": "Add raw rice, water and fuel to the Sushi Rice Cooker. Prepare avocado, cucumber and fish with a knife on its Cutting Board. Ferment soybeans with water for sauce, or milk for cheese."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Measured Ingredients",
+      "text": "The Roller uses measured portions. Prepare Croptopia shrimp and Croptopia/Bakeries cheese on the Sushi Cutting Board before adding them."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Discover Your Recipe",
+      "text": "Adjust ingredient weights in the Roller to discover sushi recipes and their food effects. Its perfection bonus is separate from Quality Food stars, which can also improve the finished roll."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Keep Your Quality",
+      "text": "Cutting and boiling retain ingredient quality. Mixed rice grades use the lowest grade, so separate your batches.$(br2)The Cooler Box combines only matching portions; keep different grades apart."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "A Varied Sushi Menu",
+      "text": "Rice provides carbohydrates, fish provides protein, and vegetables add other nutrients. Combine sushi with other meals for a balanced menu."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "visual_fd_pot",
+      "title": "Cooking Pot",
+      "text": "Place it over a suitable heat source. Add ingredients and any required serving containers; use EMI for the meal recipe.",
+      "recipe": "farmersdelight:cooking_pot"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "visual_fd_knife",
+      "title": "Kitchen Knife",
+      "text": "Use a knife with the correct Cutting Board. Different boards have different recipes; check the workstation in EMI.",
+      "recipe": "farmersdelight:iron_knife"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "visual_sushi_cooker",
+      "title": "Sushi Rice Cooker",
+      "text": "Add raw rice, water and fuel. Its measured rice portions feed the Roller. Empty the output before the next batch.",
+      "recipe": "sushigocrafting:rice_cooker"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "visual_sushi_board",
+      "title": "Sushi Cutting Board",
+      "text": "Put a supported whole ingredient on this board and use a knife. Prepared portions keep their ingredient quality.",
+      "recipe": "sushigocrafting:cutting_board"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "visual_sushi_roller",
+      "title": "Sushi Roller",
+      "text": "Choose a roll, add prepared ingredients and adjust their weights to discover combinations.",
+      "recipe": "sushigocrafting:roller"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "visual_meal_example",
+      "title": "A Meal to Pack",
+      "text": "A finished meal for your travels. Build a varied menu and check its nutrients and quality instead of eating only raw ingredients.",
+      "item": "farmersdelight:chicken_sandwich"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "meal_production_loop",
+      "title": "A Kitchen Production Loop",
+      "text": "Give growing, ingredient preparation and cooking their own steps. Supply the required heat, tools and containers, and route finished food to storage.$(br2)Keep reusable tools out of export filters and prepare several complementary meals."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "matrix_culinary_routes",
+      "title": "Culinary: Two Menus",
+      "recipe": "reforging_milestones:culinary",
+      "text": "Choose either Culinary Keystone menu. Follow its exact dishes and quality requirements.",
+      "recipe2": "reforging_milestones:culinary_world_menu"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "croptopia_delight_jam",
+      "title": "Apricot Jam",
+      "text": "Croptopia Delight also brings Croptopia dishes and seed-cutting routes to the Farmer's Delight Cooking Pot and Cutting Board. For example, cook apricot and sugar with a glass bottle in a heated cooking pot.$(br2)$(c:/reforgingquests food)$(bold)$(underline)[ Open Food quests ]$(/c)$()",
+      "item": "croptopia:apricot_jam"
+    }
+  ]
+}

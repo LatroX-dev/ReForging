@@ -1,0 +1,15 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 1.0,
+  "ingredients": [
+    "#reforging:ingredients/raw_rice",
+    "#c:eggs",
+    "#c:crops/carrot",
+    "#reforging:ingredients/raw_onion"
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "farmersdelight:fried_rice"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "vibrantparrots"
+    }
+  ],
+  "type": "justenoughbreeding:taming",
+  "mod": "vibrantparrots",
+  "input_entity": "vibrantparrots:parrot",
+  "inputs": "#minecraft:parrot_food",
+  "spawn_eggs": "minecraft:parrot_spawn_egg"
+}

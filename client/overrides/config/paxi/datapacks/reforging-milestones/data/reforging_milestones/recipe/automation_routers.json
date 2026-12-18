@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABC",
+    "DSD",
+    "CBA"
+  ],
+  "key": {
+    "A": "modularrouters:modular_router",
+    "B": "pipez:ultimate_upgrade",
+    "C": "laserio:overclocker_node",
+    "D": "enderio:z_logic_controller",
+    "S": "functionalstorage:netherite_upgrade"
+  },
+  "result": {
+    "id": "kubejs:reforging_automation_keystone",
+    "count": 1
+  }
+}

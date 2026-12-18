@@ -1,0 +1,11 @@
+{
+  "name": "Кокосово-лимонный батончик",
+  "icon": "croptopia:lemon_coconut_bar",
+  "category": "croptopia:desserts",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:lemon_coconut_bar"
+    }
+  ]
+}

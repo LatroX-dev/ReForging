@@ -1,0 +1,57 @@
+{
+  "title": "Check the Forge Inputs",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Prepare the full resource cost of a forge operation.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Check the Forbidden and Arcanus guide for the required forge level, ingredients and supplies.",
+    "2. Fill or provide the needed resources before placing rare ingredients.",
+    "3. Run a small operation to check the forge layout and supplies before expanding.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Self-check: I inspected a complete forge recipe and its resource requirements."
+  ],
+  "icon": "forbidden_arcanus:test_tube",
+  "x": 1.38,
+  "y": -2.08,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "I inspected a complete forge recipe and its resource requirements."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_forbidden/q_047dc9c17c67234f"
+    ]
+  },
+  "subtitle": "Prepare the full resource cost of a forge operation."
+}

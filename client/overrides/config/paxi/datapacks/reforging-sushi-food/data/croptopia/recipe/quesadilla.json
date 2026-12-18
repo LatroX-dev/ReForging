@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:tortillas",
+    "#c:tortillas",
+    "#c:cheeses",
+    "#reforging:ingredients/raw_avocado",
+    "#croptopia:chicken_replacements",
+    "croptopia:frying_pan"
+  ],
+  "result": {
+    "count": 2,
+    "id": "croptopia:quesadilla"
+  }
+}

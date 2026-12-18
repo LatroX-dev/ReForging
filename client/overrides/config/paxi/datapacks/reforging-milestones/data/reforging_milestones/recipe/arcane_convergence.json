@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABC",
+    "DSD",
+    "CBA"
+  ],
+  "key": {
+    "A": "occultism:marid_essence",
+    "B": "occultism:iesnium_block",
+    "C": "forbidden_arcanus:deorum_block",
+    "D": "forbidden_arcanus:stellarite_block",
+    "S": "occultism:dimensional_matrix"
+  },
+  "result": {
+    "id": "kubejs:reforging_arcane_keystone",
+    "count": 1
+  }
+}

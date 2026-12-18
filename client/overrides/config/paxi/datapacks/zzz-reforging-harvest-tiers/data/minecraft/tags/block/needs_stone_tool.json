@@ -1,0 +1,286 @@
+{
+  "values": [
+    {
+      "id": "croptopia:salt_ore",
+      "required": false
+    },
+    {
+      "id": "ftbic:constantan_block",
+      "required": false
+    },
+    {
+      "id": "ftbic:nickel_block",
+      "required": false
+    },
+    {
+      "id": "ftbic:nickel_deepslate_ore",
+      "required": false
+    },
+    {
+      "id": "ftbic:nickel_raw_block",
+      "required": false
+    },
+    {
+      "id": "ftbic:nickel_stone_ore",
+      "required": false
+    },
+    {
+      "id": "mekanism:block_fluorite",
+      "required": false
+    },
+    {
+      "id": "mekanism:block_osmium",
+      "required": false
+    },
+    {
+      "id": "mekanism:block_raw_osmium",
+      "required": false
+    },
+    {
+      "id": "mekanism:block_salt",
+      "required": false
+    },
+    {
+      "id": "mekanism:deepslate_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "mekanism:deepslate_osmium_ore",
+      "required": false
+    },
+    {
+      "id": "mekanism:fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "mekanism:osmium_ore",
+      "required": false
+    },
+    {
+      "id": "oritech:deepslate_nickel_ore",
+      "required": false
+    },
+    {
+      "id": "oritech:nickel",
+      "required": false
+    },
+    {
+      "id": "oritech:nickel_ore",
+      "required": false
+    },
+    {
+      "id": "oritech:raw_nickel_block",
+      "required": false
+    },
+    {
+      "id": "resourceunified:deepslate_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "resourceunified:deepslate_nickel_ore",
+      "required": false
+    },
+    {
+      "id": "resourceunified:deepslate_osmium_ore",
+      "required": false
+    },
+    {
+      "id": "resourceunified:end_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "resourceunified:end_nickel_ore",
+      "required": false
+    },
+    {
+      "id": "resourceunified:end_osmium_ore",
+      "required": false
+    },
+    {
+      "id": "resourceunified:fluorite_block",
+      "required": false
+    },
+    {
+      "id": "resourceunified:fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "resourceunified:nether_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "resourceunified:nether_nickel_ore",
+      "required": false
+    },
+    {
+      "id": "resourceunified:nether_osmium_ore",
+      "required": false
+    },
+    {
+      "id": "resourceunified:nickel_block",
+      "required": false
+    },
+    {
+      "id": "resourceunified:nickel_ore",
+      "required": false
+    },
+    {
+      "id": "resourceunified:osmium_block",
+      "required": false
+    },
+    {
+      "id": "resourceunified:osmium_ore",
+      "required": false
+    },
+    {
+      "id": "resourceunified:other_fluorite_ore",
+      "required": false
+    },
+    {
+      "id": "resourceunified:other_nickel_ore",
+      "required": false
+    },
+    {
+      "id": "resourceunified:other_osmium_ore",
+      "required": false
+    },
+    {
+      "id": "resourceunified:raw_nickel_block",
+      "required": false
+    },
+    {
+      "id": "resourceunified:raw_osmium_block",
+      "required": false
+    }
+  ],
+  "remove": [
+    {
+      "id": "ftbic:silver_block",
+      "required": false
+    },
+    {
+      "id": "ftbic:silver_deepslate_ore",
+      "required": false
+    },
+    {
+      "id": "ftbic:silver_raw_block",
+      "required": false
+    },
+    {
+      "id": "ftbic:silver_stone_ore",
+      "required": false
+    },
+    {
+      "id": "ftbic:uranium_block",
+      "required": false
+    },
+    {
+      "id": "ftbic:uranium_deepslate_ore",
+      "required": false
+    },
+    {
+      "id": "ftbic:uranium_raw_block",
+      "required": false
+    },
+    {
+      "id": "ftbic:uranium_stone_ore",
+      "required": false
+    },
+    {
+      "id": "infinity_nexus_mod:deepslate_silver_ore",
+      "required": false
+    },
+    {
+      "id": "infinity_nexus_mod:silver_block",
+      "required": false
+    },
+    {
+      "id": "infinity_nexus_mod:silver_ore",
+      "required": false
+    },
+    {
+      "id": "mekanism:block_raw_uranium",
+      "required": false
+    },
+    {
+      "id": "mekanism:block_uranium",
+      "required": false
+    },
+    {
+      "id": "mekanism:deepslate_uranium_ore",
+      "required": false
+    },
+    {
+      "id": "mekanism:uranium_ore",
+      "required": false
+    },
+    {
+      "id": "mekmm:block_raw_silver",
+      "required": false
+    },
+    {
+      "id": "mekmm:block_silver",
+      "required": false
+    },
+    {
+      "id": "mekmm:deepslate_silver_ore",
+      "required": false
+    },
+    {
+      "id": "mekmm:silver_ore",
+      "required": false
+    },
+    {
+      "id": "occultism:raw_silver_block",
+      "required": false
+    },
+    {
+      "id": "occultism:silver_block",
+      "required": false
+    },
+    {
+      "id": "occultism:silver_ore",
+      "required": false
+    },
+    {
+      "id": "occultism:silver_ore_deepslate",
+      "required": false
+    },
+    {
+      "id": "oritech:raw_uranium_block",
+      "required": false
+    },
+    {
+      "id": "resourceunified:deepslate_silver_ore",
+      "required": false
+    },
+    {
+      "id": "resourceunified:end_silver_ore",
+      "required": false
+    },
+    {
+      "id": "resourceunified:nether_silver_ore",
+      "required": false
+    },
+    {
+      "id": "resourceunified:other_silver_ore",
+      "required": false
+    },
+    {
+      "id": "resourceunified:raw_silver_block",
+      "required": false
+    },
+    {
+      "id": "resourceunified:salt_deposit",
+      "required": false
+    },
+    {
+      "id": "resourceunified:silver_block",
+      "required": false
+    },
+    {
+      "id": "resourceunified:silver_ore",
+      "required": false
+    }
+  ]
+}

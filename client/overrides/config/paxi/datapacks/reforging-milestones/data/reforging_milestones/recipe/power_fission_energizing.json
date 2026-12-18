@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABA",
+    "CSC",
+    "DBD"
+  ],
+  "key": {
+    "A": "mekanism:pellet_polonium",
+    "B": "powah:nitro_crystal_block",
+    "C": "mekanism:ultimate_control_circuit",
+    "D": "mekanism:pellet_plutonium",
+    "S": "powah:energy_cell_nitro"
+  },
+  "result": {
+    "id": "kubejs:reforging_power_keystone",
+    "count": 1
+  }
+}

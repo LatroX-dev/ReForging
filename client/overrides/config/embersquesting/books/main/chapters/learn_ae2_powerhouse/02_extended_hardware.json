@@ -1,0 +1,54 @@
+{
+  "title": "Extended Drives & Pattern Providers",
+  "subtitle": "Double drive bay density and quadruple pattern capacity per block.",
+  "icon": "extendedae:ex_pattern_provider",
+  "x": -4.25,
+  "y": -2.1,
+  "size": 0.95,
+  "shape": "hexagon",
+  "deps": {
+    "all": [
+      "learn_ae2_powerhouse/01_entro_crystals"
+    ]
+  },
+  "description": [
+    "Extended Drives hold 20 cells per channel, while Extended Pattern Providers hold 36 patterns—dramatically shrinking large factory rooms.",
+    {
+      "type": "recipe",
+      "recipe": "extendedae:ex_pattern_provider",
+      "align": "center"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "extendedae:ex_pattern_provider",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "extendedae:ex_drive",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 20,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

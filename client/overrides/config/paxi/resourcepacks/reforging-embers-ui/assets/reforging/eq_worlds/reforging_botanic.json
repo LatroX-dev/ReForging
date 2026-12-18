@@ -1,0 +1,82 @@
+{
+  "name": "Botanic Terrace",
+  "form": "island",
+  "sky": {
+    "colors": [
+      "#1A332B",
+      "#3A6B54",
+      "#284F3F",
+      "#1B382D",
+      "#0E1E19"
+    ],
+    "daylit": true,
+    "clouds": {
+      "color": "#D4EBE0",
+      "opacity": 0.55
+    }
+  },
+  "terrain": {
+    "top": "minecraft:moss_block",
+    "under": "minecraft:dirt",
+    "deep": "minecraft:stone",
+    "tip": "minecraft:cobblestone",
+    "patches": [
+      "minecraft:grass_block",
+      "minecraft:rooted_dirt",
+      "minecraft:coarse_dirt"
+    ],
+    "ores": [
+      "minecraft:honeycomb_block",
+      "minecraft:emerald_ore",
+      "minecraft:clay"
+    ],
+    "seams": [],
+    "plinth": "minecraft:mossy_stone_bricks",
+    "bed": "minecraft:clay"
+  },
+  "land": {
+    "relief": 0.6,
+    "spread": 0.4,
+    "ponds": -0.35,
+    "river": 0.0,
+    "pond_clear": 2.3
+  },
+  "paths": {
+    "laid": "minecraft:spruce_planks",
+    "marker": "minecraft:mossy_stone_bricks",
+    "loose": "minecraft:dirt_path"
+  },
+  "pedestal": {
+    "post": "minecraft:mossy_stone_brick_wall",
+    "cap": "minecraft:spruce_slab",
+    "goal": "minecraft:chiseled_stone_bricks",
+    "challenge": "minecraft:verdant_froglight",
+    "pad": "minecraft:lodestone"
+  },
+  "banner": "green",
+  "decorations": [
+    {
+      "type": "feature",
+      "id": "embersquesting:meadow"
+    }
+  ],
+  "mobs": [
+    {
+      "type": "minecraft:bee",
+      "move": "fly",
+      "per": 100,
+      "max": 4
+    },
+    {
+      "type": "minecraft:fox",
+      "move": "walk",
+      "per": 220,
+      "max": 2
+    }
+  ],
+  "particles": {
+    "style": "fireflies",
+    "count": 36,
+    "color": "#B4E86C"
+  }
+}

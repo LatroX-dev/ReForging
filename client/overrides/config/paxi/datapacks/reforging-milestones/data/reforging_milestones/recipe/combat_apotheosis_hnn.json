@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABC",
+    "DSD",
+    "CBA"
+  ],
+  "key": {
+    "A": "apotheosis:godforged_pearl",
+    "B": "hostilenetworks:end_prediction",
+    "C": "hostilenetworks:loot_fabricator",
+    "D": "minecraft:netherite_ingot",
+    "S": "minecraft:nether_star"
+  },
+  "result": {
+    "id": "kubejs:reforging_combat_keystone",
+    "count": 1
+  }
+}

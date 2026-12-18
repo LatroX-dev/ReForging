@@ -1,0 +1,71 @@
+{
+  "title": "Plan a Week of Different Meals",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Turn variety and nutrition into a useful habit.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Read the current food and nutrition displays; compare filling meals with lighter foods.",
+    "2. Choose several recipes with different ingredients and keep their renewable inputs available.",
+    "3. Rotate the menu and check the actual reward/status display rather than assuming every new item name grants the same benefit.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Self-check: I prepared a varied repeatable menu and checked its actual nutrition and variety effects.",
+    {
+      "type": "spoiler",
+      "title": "Nutrition Buff Tip",
+      "lines": [
+        "Pair a protein main (Farmer's Delight or Sushi), a baked grain (Bakeries), and fresh fruit/vegetables (Croptopia / Fruitful Fun) to keep all nutrition bars above 80%."
+      ]
+    }
+  ],
+  "icon": "minecraft:golden_carrot",
+  "x": -0.5,
+  "y": 0.6,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "I prepared a varied repeatable menu and checked its actual nutrition and variety effects."
+    },
+    {
+      "type": "eat",
+      "tag": "c:foods",
+      "count": 14,
+      "optional": true,
+      "title": "Eat 14 meals across your adventures"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "food/q_68e14c28ae0207b2"
+    ]
+  },
+  "subtitle": "Turn variety and nutrition into a useful habit."
+}

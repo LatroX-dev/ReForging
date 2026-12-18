@@ -1,0 +1,47 @@
+{
+  "name": "Factory Templates",
+  "category": "patchouli:technik",
+  "icon": "minecraft:textures/item/brick.png",
+  "sortnum": 101,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Building Gadgets Extra adds mirrored templates and reusable structures.$(br2)Hold the Builder's Multitool and open $(k:key.buildinggadgets2.settings_menu). Copy a small section and inspect the preview before placing it.$(br2)Survival building still needs materials and energy. Check copied machine connections and inventories."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "reacharound",
+      "title": "Reacharound Placement",
+      "text": "Bridging Mod helps place blocks beside, above or below existing blocks when the target face is hidden. Hold a block, aim past an edge and follow the placement outline, then use your normal Place Block control.$(br2)Toggle this assistance with $(k:key.bridgingmod.toggle_bridging). Survival placement uses the blocks you are holding."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "framed_ultimine",
+      "title": "Matching Frames",
+      "text": "Hold $(k:key.ftbultimine.default.ftbultimine) while right-clicking a Framed Block with a block, hammer or wrench to apply that operation to matching frames. Check the selected area before using materials.$(br2)For mining, shapeless Ultimine can follow an ore through normal and deepslate variants, and glass blocks and panes drop themselves without Silk Touch."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "camera_album",
+      "title": "Photos and Albums",
+      "text": "Keep paper in your inventory to snap photos with the Camera, display them in resizable Image Frames, or bind shots into an Album that can be placed on a Lectern.",
+      "recipe": "camera:camera",
+      "recipe2": "camera:image_frame"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "notice_board",
+      "title": "Leave a Note",
+      "text": "Place a notice board near a junction or supply room to display an item note or map.$(br2)$(c:/reforgingquests life)$(bold)$(underline)[ Open Life quests ]$(/c)$()",
+      "recipe": "supplementaries:notice_board"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "chalk_marks",
+      "title": "Chalk Marks",
+      "text": "Combine calcite with a slime ball or honey bottle to craft White Chalk, and dye it into 16 colors. Click a block face to leave directional arrow or dot marks in caves and factory corridors.",
+      "recipe": "reforging:calcite_to_chalk/chalk_from_calcite_slime",
+      "recipe2": "reforging:calcite_to_chalk/chalk_from_calcite_honey"
+    }
+  ]
+}

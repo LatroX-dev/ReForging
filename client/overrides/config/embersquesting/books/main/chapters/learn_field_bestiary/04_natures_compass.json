@@ -1,0 +1,47 @@
+{
+  "title": "Chart Rare Biomes",
+  "description": [
+    "Pair your Field Guide and Bestiary with **Nature's Compass** to locate rare biomes from Regions Unexplored, Biomes O' Plenty, and Terralith on demand.",
+    {
+      "type": "item",
+      "items": [
+        "naturescompass:naturescompass"
+      ],
+      "size": 20,
+      "align": "center"
+    }
+  ],
+  "icon": "naturescompass:naturescompass",
+  "x": 1.4,
+  "y": -1.18,
+  "shape": "pentagon",
+  "size": 1.0,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "naturescompass:naturescompass",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 4,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 45,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_field_bestiary/02_optical_lens"
+    ]
+  },
+  "subtitle": "Pair your Field Guide and Bestiary with **Nature's Compass** to locate rare."
+}

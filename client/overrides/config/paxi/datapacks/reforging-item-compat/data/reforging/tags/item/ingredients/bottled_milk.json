@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "bakeries:bottle_milk",
+    "croptopia:milk_bottle",
+    "easy_mob_farm:milk_bottle",
+    "farmersdelight:milk_bottle"
+  ]
+}

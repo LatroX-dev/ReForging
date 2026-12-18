@@ -1,0 +1,75 @@
+{
+  "title": "A Shared Brew Supply",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Supply nearby chemtech devices from a shared brew store.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Research the Chem Carboy at the Lab Bench and craft it at the Awakened Workbench. Each flask holds one brew.",
+    "2. Place it within five blocks of the devices it should supply, fill it and keep their outputs clear. Burners and braziers do not automatically draw refined shimmer.",
+    "3. Use pipes, vials or a nearby Crucible for filling. Read its comparator or Jade display before expanding the supply line.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "hextale:chem_carboy",
+        "hextale:chem_still",
+        "hextale:chem_tank"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "hextale:chem_carboy",
+  "x": -0.33,
+  "y": 1.08,
+  "size": 0.88,
+  "shape": "diamond",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "hextale:chem_carboy",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "checkmark",
+      "title": "I supplied a nearby chemtech device from a Carboy."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_hextale/q_hextale_refined_shimmer"
+    ]
+  },
+  "aliases": [
+    "magic/q_hextale_carboy"
+  ],
+  "subtitle": "Supply nearby chemtech devices from a shared brew store."
+}

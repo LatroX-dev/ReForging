@@ -1,0 +1,45 @@
+{
+  "title": "Rice Is Rice",
+  "description": [
+    "Gather eight raw rice. Rice from different mods can count together; seeds and cooked dishes are different ingredients."
+  ],
+  "icon": "farmersdelight:rice",
+  "x": -4.5,
+  "y": -4.95,
+  "size": 0.88,
+  "shape": "heart",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "title": "8x Raw Rice (any supported mod)",
+      "icon": "farmersdelight:rice",
+      "count": 8,
+      "mode": "detect",
+      "tag": "reforging:ingredients/raw_rice"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_culinary/q_38b4e80213a40e78"
+    ]
+  },
+  "subtitle": "Gather eight raw rice."
+}

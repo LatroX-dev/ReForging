@@ -1,0 +1,5 @@
+{
+  "type": "emi:info",
+  "stacks": ["item:productivefarming:pollen"],
+  "text": ["emi.info.reforging.productive_farming_pollen.process"]
+}

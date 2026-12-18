@@ -1,0 +1,37 @@
+{
+  "title": "Leave a Message",
+  "description": [
+    "Craft a notice board and place it where the next visitor will see it. Use it to display a note about the farm or the nearest supply chest."
+  ],
+  "icon": "supplementaries:notice_board",
+  "x": -2.5,
+  "y": -1.59,
+  "size": 0.88,
+  "shape": "heart",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "supplementaries:notice_board",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "life/q_4753dea41ad04fb2"
+    ]
+  },
+  "subtitle": "Craft a notice board and place it where the next visitor will see it."
+}

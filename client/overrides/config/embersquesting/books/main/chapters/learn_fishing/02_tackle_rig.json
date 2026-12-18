@@ -1,0 +1,60 @@
+{
+  "title": "Hooks, Bobbers & Bait",
+  "description": [
+    "Customize your Starcatcher Rod inside a Tackle Box! Swap Hooks for bonus speed or treasure luck, Steady Bobbers for easier minigame rings, and Worms to boost bite rates.",
+    {
+      "type": "item",
+      "items": [
+        "starcatcher:tackle_box",
+        "starcatcher:steady_bobber",
+        "starcatcher:shiny_hook",
+        "starcatcher:worm"
+      ],
+      "size": 20,
+      "align": "center"
+    }
+  ],
+  "icon": "starcatcher:tackle_box",
+  "x": -4.1,
+  "y": -1.76,
+  "shape": "pentagon",
+  "size": 1.0,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "starcatcher:tackle_box",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "starcatcher:bobber",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "starcatcher:hook",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 3,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 35,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_fishing/01_starcatcher_start"
+    ]
+  },
+  "subtitle": "Customize your Starcatcher Rod inside a Tackle Box!"
+}

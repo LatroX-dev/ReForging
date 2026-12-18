@@ -1,0 +1,68 @@
+{
+  "title": "Prepare the Ritual Altar",
+  "description": [
+    "Research and build the Ritual Altar and Pedestals. Arrange them with labelled essence jars as the diary shows, then prepare a complete infusion recipe.",
+    "Sneak-use the Altar with an empty hand to start or stop it. Make a Cutting Disc for the next step. Rune Steles belong around a separate Rune Circle when you want to write runes onto equipment.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "hextale:hextech_altar",
+        "hextale:pedestal"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "hextale:hextech_altar",
+  "x": 6.67,
+  "y": -1.47,
+  "size": 0.88,
+  "shape": "diamond",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "hextale:hextech_altar"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "hextale:pedestal"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 18,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_hextale/q_3c693099a5937bb2"
+    ]
+  },
+  "aliases": [
+    "magic/q_660ac21c21a9676f"
+  ],
+  "subtitle": "Research and build the Ritual Altar and Pedestals."
+}

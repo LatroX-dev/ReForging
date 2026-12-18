@@ -1,0 +1,12 @@
+# ReForging: prevent automatic terrain conversion; preserve natural Void progression and all other native 1.4.0 defaults.
+minOrbs = 1
+maxOrbs = 1
+chainRadius = 5
+maxChain = 125
+thinning = true
+thinningRate = 1.0
+breachCooldownMinutes = 20
+blightChangesBlocks = false
+voidMitesSpawn = true
+voidlingsSpawn = true
+breaches = true

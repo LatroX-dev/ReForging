@@ -1,0 +1,15 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "#reforging:ingredients/raw_tomato",
+    "#croptopia:chicken_replacements",
+    "#reforging:ingredients/raw_lemon",
+    "croptopia:chile_pepper"
+  ],
+  "result": {
+    "id": "croptopia:lemon_chicken",
+    "count": 1
+  }
+}

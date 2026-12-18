@@ -1,0 +1,81 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "wildcreatures:raw_crab_meat",
+      "required": false
+    },
+    {
+      "id": "wildcreatures:raw_crocodile_meat",
+      "required": false
+    },
+    {
+      "id": "wildcreatures:raw_duck_meat",
+      "required": false
+    },
+    {
+      "id": "wildcreatures:raw_mussel_meat",
+      "required": false
+    },
+    {
+      "id": "wildcreatures:raw_shark_meat",
+      "required": false
+    },
+    {
+      "id": "wildcreatures:raw_snake_meat",
+      "required": false
+    },
+    {
+      "id": "wildcreatures:raw_wild_meat",
+      "required": false
+    },
+    {
+      "id": "livingthings:crab",
+      "required": false
+    },
+    {
+      "id": "livingthings:elephant",
+      "required": false
+    },
+    {
+      "id": "livingthings:giraffe",
+      "required": false
+    },
+    {
+      "id": "livingthings:lion",
+      "required": false
+    },
+    {
+      "id": "livingthings:ostrich",
+      "required": false
+    },
+    {
+      "id": "ecologics:crab_meat",
+      "required": false
+    },
+    {
+      "id": "hybrid_birds:duck",
+      "required": false
+    },
+    {
+      "id": "hybrid_birds:goose",
+      "required": false
+    },
+    {
+      "id": "hybrid_birds:puffin",
+      "required": false
+    },
+    {
+      "id": "hybrid_birds:turkey",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:kangaroo_meat",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:raw_catfish",
+      "required": false
+    }
+  ]
+}

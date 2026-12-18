@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "cookingtime": 20,
+  "experience": 0.1,
+  "ingredient": "#reforging:ingredients/raw_walnut",
+  "result": {
+    "id": "productivetrees:roasted_walnut"
+  }
+}

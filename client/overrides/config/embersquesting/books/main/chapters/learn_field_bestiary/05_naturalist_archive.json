@@ -1,0 +1,52 @@
+{
+  "title": "Master Naturalist's Archive",
+  "description": [
+    "Combine Field Guide pages with your Bestiary intel and Nature's Compass routes to map out rare habitats, mob farms, and expedition targets across every dimension.",
+    {
+      "type": "item",
+      "items": [
+        "fieldguide:field_guide",
+        "minecraft:spyglass",
+        "araxers_bestiary:bestiary_book"
+      ],
+      "size": 20,
+      "align": "center"
+    }
+  ],
+  "icon": "fieldguide:page",
+  "x": 5.2,
+  "y": -0.36,
+  "shape": "star",
+  "size": 1.25,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "minecraft:writable_book",
+      "count": 1,
+      "title": "Craft a Book & Quill for Expedition Field Notes"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 6,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 70,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "any": [
+      "learn_field_bestiary/04_natures_compass",
+      "learn_field_bestiary/03_bestiary_book"
+    ]
+  },
+  "progression": "free",
+  "subtitle": "Combine Field Guide pages with your Bestiary intel and Nature's Compass."
+}

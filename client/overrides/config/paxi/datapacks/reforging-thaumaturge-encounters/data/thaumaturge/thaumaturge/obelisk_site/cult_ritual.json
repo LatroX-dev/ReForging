@@ -1,0 +1,32 @@
+{
+  "awakening": {
+    "entity": "thaumaturge:eldritch_guardian",
+    "interval": 200,
+    "radius": 32
+  },
+  "behavior": {
+    "type": "thaumaturge:cult_ritual",
+    "activation_range": 12,
+    "guards": [
+      {
+        "data": "thaumaturge:cultist_knight",
+        "weight": 3
+      },
+      {
+        "data": "thaumaturge:cultist_cleric",
+        "weight": 1
+      }
+    ],
+    "max_guards": 3,
+    "reinforcements": 4,
+    "ritualists": 2
+  },
+  "labyrinths": [
+    {
+      "data": "thaumaturge:eldritch",
+      "weight": 1
+    }
+  ],
+  "processors": "thaumaturge:obelisk/weathering",
+  "template": "thaumaturge:obelisk/site_cult"
+}

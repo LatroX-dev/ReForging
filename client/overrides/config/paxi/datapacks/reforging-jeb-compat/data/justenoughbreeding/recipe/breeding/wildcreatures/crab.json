@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "wildcreatures"
+    }
+  ],
+  "type": "justenoughbreeding:breeding",
+  "mod": "wildcreatures",
+  "input_entity": "wildcreatures:crab",
+  "inputs": [
+    "minecraft:kelp",
+    "minecraft:seagrass"
+  ],
+  "spawn_eggs": "wildcreatures:crab_spawn_egg"
+}

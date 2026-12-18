@@ -1,0 +1,120 @@
+#The control station itself.
+[station]
+	#FE the station can hold. It pays for prospecting and for the chunks it
+	#keeps loaded, which is a trickle; the drones fly on the silo's tank, not
+	#on this one. It was ten times this while the station also had to charge a
+	#whole swarm at once.
+	# Default: 200000
+	# Range: > 1000
+	energyCapacity = 200000
+	#FE per tick the station accepts from cables.
+	# Default: 10000
+	# Range: > 1
+	maxInput = 10000
+	#How many drones one station may have deployed at once.
+	# Default: 8
+	# Range: 1 ~ 64
+	maxDrones = 8
+	#Whether a station may hold chunks loaded while its swarm is out.
+	#Turn this off and drones only work in chunks something else already keeps loaded.
+	allowChunkLoading = true
+	#Whether stations are allowed to hold their own chunk loaded at all.
+	#This is the server's permission, not the player's choice: each station
+	#has its own switch, and this decides whether that switch does anything.
+	#Turn it off and no station holds a chunk, whatever its own setting says.
+	#Every held chunk is a real, permanent server cost.
+	allowAlwaysLoaded = true
+	#Ceiling on the radius in chunks a station may search and hold loaded.
+	#Stations start at 0 - their own chunk - and climb towards this with range
+	#modules. 2 means a fully upgraded station holds a 5x5 area, which is 25
+	#chunks kept alive per station: raise it knowing what it costs.
+	# Default: 2
+	# Range: 0 ~ 4
+	chunkLoadRadius = 2
+	#Base FE per second for each chunk a switched-on station holds loaded.
+	#Multiplied by moduleCostGrowth like every other cost.
+	# Default: 20
+	# Range: > 0
+	chunkEnergyPerSecond = 20
+	#Every module fitted in a station multiplies ALL of its energy costs by this.
+	#A bare station is cheap because it earns little; each upgrade makes it earn
+	#more and cost more. At 1.15: 5 modules cost 2x, 12 modules 5.4x, 18 modules 12.4x.
+	#The type of ore never changes the price - only the modules do.
+	# Default: 1.15
+	# Range: 1.0 ~ 3.0
+	moduleCostGrowth = 1.15
+
+#The drones.
+[drones]
+	#Base FE per block mined - the same for every ore. Multiplied by moduleCostGrowth.
+	#This is the whole price of a swarm: flying costs nothing, and a drone pays the
+	#silo for each block as it breaks it.
+	# Default: 60
+	# Range: > 0
+	miningEnergyPerBlock = 60
+	#How much a drone carries before it must come home, counted in items.
+	#576 is nine full stacks. Counted in items rather than slots because
+	#slots are a lie here: nine slots of raw iron is nine items, and a drone
+	#that came home with nine items looked like it had turned round for
+	#nothing. The number wants to be large - the round trip should be worth
+	#flying, not something a drone does every few blocks.
+	# Default: 576
+	# Range: 1 ~ 2304
+	holdItems = 576
+	#Base FE a smelter module charges for each item it cooks in flight.
+	#Multiplied by moduleCostGrowth, and the smelter is itself a module.
+	# Default: 40
+	# Range: > 0
+	smeltingEnergyPerItem = 40
+	#Blocks per tick a drone travels.
+	# Default: 0.18
+	# Range: 0.01 ~ 1.0
+	speed = 0.18
+
+#The handheld.
+[tablet]
+	#FE a tablet holds on a full charge.
+	# Default: 40000
+	# Range: > 100
+	energyCapacity = 40000
+	#FE the tablet burns per second while it is the item in your hand.
+	#Set to 0 for a tablet that never needs charging.
+	# Default: 20
+	# Range: > 0
+	drainPerSecond = 20
+
+#The launch silo.
+[silo]
+	#How far a silo will look for a station to serve, in blocks.
+	#It adopts the nearest one it finds and keeps it.
+	# Default: 16
+	# Range: 1 ~ 128
+	linkRange = 16
+	#FE the silo core holds. This is the swarm's fuel: every block a drone cuts
+	#is paid for out of here, as it cuts it. Run a cable to the core. Flying
+	#costs nothing, so the tank only has to keep up with the digging.
+	# Default: 1000000
+	# Range: > 1000
+	energyCapacity = 1000000
+	#FE per tick the silo core accepts from cables.
+	# Default: 10000
+	# Range: > 1
+	maxInput = 10000
+	#FE to work the blast doors once. Small on purpose: it is the noise the
+	#silo makes, not a cost meant to be budgeted for.
+	# Default: 500
+	# Range: > 0
+	doorEnergy = 500
+
+#Ore prospecting. These are the knobs that decide the server cost of a swarm.
+[scanning]
+	#Chunk sections a station may examine per tick.
+	#Sections are filtered by their block palette first, so most cost almost nothing;
+	#this caps the ones that do.
+	# Default: 4
+	# Range: 1 ~ 64
+	sectionsPerTick = 4
+	#Base FE per chunk section actually searched. Multiplied by moduleCostGrowth.
+	# Default: 4
+	# Range: > 0
+	scanEnergyPerSection = 4

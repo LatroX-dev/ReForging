@@ -1,0 +1,62 @@
+{
+  "title": "Quantum Computer Core",
+  "subtitle": "Unify massive parallel crafting CPUs into one Advanced AE Quantum Computer.",
+  "icon": "advanced_ae:quantum_core",
+  "x": 7.0,
+  "y": -0.5,
+  "size": 1.25,
+  "shape": "star",
+  "deps": {
+    "all": [
+      "learn_ae2_powerhouse/06_reaction_chamber"
+    ]
+  },
+  "description": [
+    "Build a Quantum Computer around the Quantum Core to run dozens of simultaneous endgame crafting jobs without starving for co-processors.",
+    {
+      "type": "callout",
+      "kind": "tip",
+      "title": "Pair with ReMatter & Keystones",
+      "text": "A Quantum Computer plus ReMatter's Network Interface lets you order complex ApeX Keystone chains in a single click."
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "advanced_ae:quantum_core",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "advanced_ae:quantum_crafter",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 45,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 7,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "table",
+      "table": "rematter_reserve",
+      "mode": "random",
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

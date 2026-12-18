@@ -1,0 +1,30 @@
+{
+  "chemical_input": {
+    "amount": 1,
+    "chemical": "mekanism:hydrogen_chloride"
+  },
+  "item_input": {
+    "count": 3,
+    "ingredient": "#c:raw_materials/silver"
+  },
+  "neoforge:conditions": [
+    {
+      "modid": "resourceunified",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "mekmm",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "mekanism",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "output": {
+    "count": 8,
+    "id": "mekmm:shard_silver"
+  },
+  "per_tick_usage": true,
+  "type": "mekanism:injecting"
+}

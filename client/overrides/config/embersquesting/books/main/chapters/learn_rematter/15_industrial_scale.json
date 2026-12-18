@@ -1,0 +1,67 @@
+{
+  "title": "Decomposer & Synthesizer Reactors",
+  "description": [
+    "Scale high-volume item and fluid recycling or synthesis with the Decomposer Reactor and Synthesizer Reactor multiblocks. Both use ReMatter's modular 3x3x5 to 9x9x9 chambers with mixed glass/casing shells, interactive 3D Blueprint previews, claim-safe Auto-Build, and lossless Matter Wrench Dismantle.",
+    "Both machines run at 2x base speed and support up to four simultaneous lanes with Speed, Efficiency and Parallel Upgrades, while Decomposer Reactors also unlock ReMatter's exclusive chemical leaching modes (default Off: choose Auto or O2 / HCl at Field 4 / H2SO4 at Field 8 for up to 5x yield on metal ore blocks and 3x on raw and mineral ores, overriding any Enrichment Upgrade without stacking). The Synthesizer Reactor also includes built-in Tier 2 crystallization pressure for diamond and dense crystal outputs without requiring a separate Pressure Module.",
+    "From here you can also scale into ReMatter's endgame multiblocks — the 64-bit Energy Matrix, multi-fuel Energy Reactor, Transmutation Reactor, Primal Reactor, and Deep-Core Extractor — all guided inside the ReMatter Guide.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "rematter:decomposer_reactor_controller",
+        "rematter:synthesizer_reactor_controller",
+        "rematter:parallel_upgrade"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "rematter:synthesizer_reactor_controller",
+  "x": 6.1,
+  "y": -1.6,
+  "size": 0.9,
+  "shape": "octagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "rematter:decomposer_reactor_controller"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "rematter:synthesizer_reactor_controller"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 15,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 2
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_rematter/09_reserve"
+    ]
+  },
+  "subtitle": "Scale high-volume item and fluid recycling or synthesis with the Decomposer."
+}

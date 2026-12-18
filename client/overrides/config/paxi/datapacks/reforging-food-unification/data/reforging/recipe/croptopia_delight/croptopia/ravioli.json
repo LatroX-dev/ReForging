@@ -1,0 +1,13 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "croptopia:cheese",
+    "croptopia:noodle"
+  ],
+  "result": {
+    "id": "croptopia:ravioli",
+    "count": 2
+  }
+}

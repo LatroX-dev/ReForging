@@ -1,0 +1,8 @@
+{
+  "type": "bakeries:dough_crafting_table",
+  "ingredient": "#reforging:ingredients/plain_dough",
+  "result": {
+    "count": 4,
+    "id": "bakeries:whole_wheat_bagel_dough"
+  }
+}

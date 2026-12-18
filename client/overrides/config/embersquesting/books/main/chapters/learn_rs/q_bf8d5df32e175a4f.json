@@ -1,0 +1,57 @@
+{
+  "title": "Request Your First Pattern",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Turn an encoded recipe into an actual autocrafting result.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Encode a simple crafting pattern and place it in the Autocrafter.",
+    "2. Make the required ingredients visible to the network and request one result.",
+    "3. Use the Autocrafting Monitor to understand any waiting ingredient or stalled step.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Self-check: one new RS pattern completed a requested craft."
+  ],
+  "icon": "refinedstorage:autocrafter",
+  "x": 7.88,
+  "y": -0.7,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "one new RS pattern completed a requested craft."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_rs/q_0c59d719513ac41e"
+    ]
+  },
+  "subtitle": "Turn an encoded recipe into an actual autocrafting result."
+}

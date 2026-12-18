@@ -1,0 +1,97 @@
+{
+  "title": "Power Has a Direction",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Power one machine from a buffer you can inspect.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Connect generation to an input face of the Energy Cube and the machine to an output face.",
+    "2. Check the cube side configuration and the machine energy bar before adding upgrades.",
+    "3. Run one job and watch whether stored energy recovers afterwards.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Check that energy reaches the machine before expanding the line.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "mekanism:basic_energy_cube",
+        "mekanism:basic_universal_cable"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "mekanism:transmitter/universal_cable/basic",
+      "align": "center"
+    }
+  ],
+  "icon": "mekanism:basic_energy_cube",
+  "x": -2.38,
+  "y": -5.22,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "mekanism:basic_energy_cube",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "mekanism:basic_universal_cable",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 1,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_mekanism/q_68da9ea907dd6b19"
+    ]
+  },
+  "subtitle": "Power one machine from a buffer you can inspect."
+}

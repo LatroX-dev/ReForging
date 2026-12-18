@@ -1,0 +1,48 @@
+{
+  "title": "Cast Your First Line",
+  "description": [
+    "Begin your angler's journey with **Starcatcher**! Craft the Starcatcher Rod and open the Starcatcher Guide to see biome-specific fish, weather windows, and minigame catch timing.",
+    {
+      "type": "item",
+      "items": [
+        "starcatcher:starcatcher_rod",
+        "starcatcher:starcatcher_guide"
+      ],
+      "size": 20,
+      "align": "center"
+    }
+  ],
+  "icon": "starcatcher:starcatcher_rod",
+  "x": -7.7,
+  "y": -0.88,
+  "shape": "pentagon",
+  "size": 1.0,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "starcatcher:starcatcher_rod",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "starcatcher:starcatcher_guide",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 25,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "subtitle": "Begin your angler's journey with **Starcatcher**!"
+}

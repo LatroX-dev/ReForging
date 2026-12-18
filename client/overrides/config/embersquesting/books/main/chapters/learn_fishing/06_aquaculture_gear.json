@@ -1,0 +1,55 @@
+{
+  "title": "Aquaculture 2 Tackle",
+  "description": [
+    "**Aquaculture 2** adds dozens of regional fish, upgradeable Iron/Gold/Diamond/Neptunium rods, custom hooks, and Fillet Knives for turning big catches into generous seafood fillets.",
+    {
+      "type": "item",
+      "items": [
+        "aquaculture:iron_fishing_rod",
+        "aquaculture:diamond_fishing_rod",
+        "aquaculture:diamond_fillet_knife",
+        "aquaculture:fish_mount"
+      ],
+      "size": 20,
+      "align": "center"
+    }
+  ],
+  "icon": "aquaculture:diamond_fishing_rod",
+  "x": -4.1,
+  "y": 0.59,
+  "shape": "pentagon",
+  "size": 1.0,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "aquaculture:iron_fishing_rod",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "aquaculture:fish_mount",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 3,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 40,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_fishing/01_starcatcher_start"
+    ]
+  },
+  "subtitle": "**Aquaculture 2** adds dozens of regional fish."
+}

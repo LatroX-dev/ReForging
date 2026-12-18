@@ -1,0 +1,49 @@
+{
+  "title": "Room for More Recipes",
+  "description": [
+    "Add an ExtendedAE provider or interface addon when you need more room. Each offers 36 pattern or stock slots.",
+    "More slots help organize a larger production line. They do not remove the need for machine power, channels, ingredients and output space."
+  ],
+  "icon": "applied_oritech:me_extended_pattern_provider_addon",
+  "x": 6.16,
+  "y": 4.9,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "title": "Either ExtendedAE machine addon",
+      "icon": "applied_oritech:me_extended_pattern_provider_addon",
+      "count": 1,
+      "mode": "detect",
+      "tag": "reforging:quests/alternatives/ao_extended_0"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 15,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_ae2/ao_q_1957120e77296299"
+    ]
+  },
+  "aliases": [
+    "learn_applied_oritech/q_0b0571e5600d4c57"
+  ],
+  "subtitle": "Add an ExtendedAE provider or interface addon when you need more room."
+}

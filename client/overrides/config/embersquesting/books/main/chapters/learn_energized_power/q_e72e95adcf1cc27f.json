@@ -1,0 +1,57 @@
+{
+  "title": "A Short Cable Run",
+  "description": [
+    "Connect the Coal Engine to the future machine position with Tin Cable. Check the cable tooltip and machine energy bar before extending the run.",
+    "Generation, transfer and consumption are separate limits. More cable does not increase the engine's power output.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "energizedpower:tin_cable"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "recipe",
+      "recipe": "energizedpower:crafting/tin_cable",
+      "align": "center"
+    }
+  ],
+  "icon": "energizedpower:tin_cable",
+  "x": 3.25,
+  "y": 1.07,
+  "size": 0.85,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "energizedpower:tin_cable",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_energized_power/q_f5a3f810d57eab67"
+    ]
+  },
+  "subtitle": "Connect the Coal Engine to the future machine position with Tin Cable."
+}

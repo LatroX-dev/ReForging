@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "refurbished_furniture"
+    }
+  ],
+  "type": "refurbished_furniture:workbench_constructing",
+  "result": {
+    "id": "refurbished_furniture:pale_oak_hedge",
+    "count": 1
+  },
+  "materials": [
+    {
+      "ingredient": "minecraft:pale_oak_leaves",
+      "count": 6
+    }
+  ]
+}

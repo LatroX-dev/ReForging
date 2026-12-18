@@ -1,0 +1,60 @@
+{
+  "name": "Essence & Industry",
+  "category": "patchouli:technik",
+  "icon": "essenceindustry:field_guide",
+  "sortnum": 34,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Choose a crop farm, a shared Processing Array, or nuclear power. Each is a separate project; start with the one your base needs.$(br2)$(c:/reforgingquests learn_essence_industry)$(bold)$(underline)[ Open Essence & Industry quests ]$(/c)$()$(br2)The $(bold)Essence Industry Field Guide$() has searchable construction layers, operating controls and troubleshooting."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Your Field Guide",
+      "recipe": "essenceindustry:field_guide",
+      "text": "Craft this reusable GuideME book with a book, iron ingot and paper. You can combine it with the Eccentric Tome. Search its sidebar for the machine you are building.",
+      "anchor": "manual"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Seed Base",
+      "recipe": "essenceindustry:seed_crafter",
+      "text": "Store spare MA seeds in a Seed Library. A Seed Crafter runs MA infusion recipes with their usual ingredients, in one block. Keep result and return slots clear.",
+      "anchor": "seeds"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Crop Simulator",
+      "recipe": "essenceindustry:crop_simulator",
+      "text": "Prepare high-tier Vitalized Farmland before this craft. Then provide a supported seed, suitable soil and any required crux. Check the crop status and collect a harvest before adding upgrades.",
+      "anchor": "crops"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Processing Array",
+      "recipe": "essenceindustry:processing_array",
+      "text": "Follow Build an Array in the Field Guide. Start with plain Furnaces, FE, an Input / Pattern Hatch and an Output Port. Install one exact machine type; read Processing limits before trying other machines.",
+      "anchor": "arrays"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "First Reactor",
+      "recipe": "essenceindustry:reactor_controller",
+      "text": "Use the guide's 5 x 5 x 5 starter. Provide fuel input, spent-fuel output and FE extraction. Direct FE mode uses tagged uranium ingots or blocks and needs no water. Adjust rod insertion while watching heat.",
+      "anchor": "reactor"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fuel and Heat",
+      "text": "At 100% rod insertion, fuel stops burning. A thermal trip stops the reactor; let it cool, adjust the setup and reset it.$(br2)Enrichment and fuel recovery are later projects. Keep matching spent-fuel batches separate and store Nuclear Waste. The Field Guide explains each plant's layout and fuel modes.",
+      "anchor": "fuel"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Steam and Power",
+      "recipe": "essenceindustry:turbine_controller",
+      "text": "Build the guide's turbine layout. Stop the reactor before selecting Steam mode, supply water, connect its steam to the turbine and return condensate. Watch steam flow, RPM and FE; stronger coils still need enough steam.",
+      "anchor": "turbine"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "resourceunified:salt_dust",
+    "bakeries:salt",
+    "croptopia:salt",
+    "mekanism:salt",
+    "nautec:salt",
+    "refurbished_furniture:sea_salt"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "title": "One Station, Two Orders",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Make a baking station repeat its work before building a full menu.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Choose one Blender or Oven recipe and inspect the ingredient states and quantities.",
+    "2. Prepare two separate orders, including any containers or intermediate dough.",
+    "3. Finish both and inspect output space before attaching continuous ingredient supply.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Self-check: two planned bakery orders completed with their ingredients accounted for."
+  ],
+  "icon": "bakeries:baguette",
+  "x": 1.3,
+  "y": -2.05,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "two planned bakery orders completed with their ingredients accounted for."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_bakery/q_5c3192d8a9560a08"
+    ]
+  },
+  "subtitle": "Make a baking station repeat its work before building a full menu."
+}

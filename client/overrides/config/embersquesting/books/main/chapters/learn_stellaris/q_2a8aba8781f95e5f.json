@@ -1,0 +1,104 @@
+{
+  "title": "The Rocket Is an Assembly",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Prepare the mission components before assembling the rocket.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Open the Engineering Station recipe and note every component and count.",
+    "2. Make the engine, fins and nose cone through their actual recipes.",
+    "3. Reserve the complete mission batch instead of spending one of its parts on an unrelated craft.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Check the final rocket recipe for the full quantity of each part.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "stellaris:rocket_engine",
+        "stellaris:rocket_fin",
+        "stellaris:rocket_nose_cone"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "stellaris:rocket_engine",
+      "align": "center"
+    }
+  ],
+  "icon": "stellaris:rocket_engine",
+  "x": -3.85,
+  "y": -2.0,
+  "size": 0.88,
+  "shape": "diamond",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "stellaris:rocket_engine",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "stellaris:rocket_fin",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "stellaris:rocket_nose_cone",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 1,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_stellaris/q_6eb5abca91bfeb21"
+    ]
+  },
+  "subtitle": "Prepare the mission components before assembling the rocket."
+}

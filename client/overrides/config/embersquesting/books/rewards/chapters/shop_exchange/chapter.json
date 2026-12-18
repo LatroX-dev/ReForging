@@ -1,0 +1,158 @@
+{
+  "id": "shop_exchange",
+  "title": "Exchange & Quest Gear",
+  "icon": "embersquesting:quest_port",
+  "order": 8,
+  "scope": "solo",
+  "book": "rewards",
+  "group": "",
+  "visibility": "visible",
+  "shop": {
+    "entries": [
+      {
+        "item": "embersquesting:bounty_board",
+        "count": 1,
+        "price": 10,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false
+      },
+      {
+        "item": "embersquesting:quest_screen",
+        "count": 2,
+        "price": 8,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false
+      },
+      {
+        "item": "embersquesting:quest_port",
+        "count": 1,
+        "price": 16,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false
+      },
+      {
+        "item": "camera:camera",
+        "count": 1,
+        "price": 14,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false
+      },
+      {
+        "item": "camera:album",
+        "count": 1,
+        "price": 6,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false
+      },
+      {
+        "item": "camera:image_frame",
+        "count": 4,
+        "price": 8,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false
+      },
+      {
+        "item": "solcarrot:food_book",
+        "count": 1,
+        "price": 6,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false
+      },
+      {
+        "item": "waystones:warp_stone",
+        "count": 1,
+        "price": 18,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false,
+        "cooldown": 24000,
+        "amount_before_cooldown": 1
+      },
+      {
+        "item": "selling_bin:selling_bin",
+        "count": 1,
+        "price": 16,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false
+      },
+      {
+        "item": "minecraft:diamond",
+        "count": 4,
+        "price": 0,
+        "sell": 3,
+        "lock": "",
+        "singleplayer_only": false,
+        "cooldown": 24000,
+        "amount_before_cooldown": 3
+      },
+      {
+        "item": "minecraft:emerald",
+        "count": 16,
+        "price": 0,
+        "sell": 2,
+        "lock": "",
+        "singleplayer_only": false,
+        "cooldown": 24000,
+        "amount_before_cooldown": 3
+      },
+      {
+        "item": "minecraft:netherite_scrap",
+        "count": 2,
+        "price": 0,
+        "sell": 8,
+        "lock": "",
+        "singleplayer_only": false,
+        "cooldown": 24000,
+        "amount_before_cooldown": 2
+      },
+      {
+        "item": "minecraft:echo_shard",
+        "count": 4,
+        "price": 0,
+        "sell": 6,
+        "lock": "",
+        "singleplayer_only": false,
+        "cooldown": 24000,
+        "amount_before_cooldown": 2
+      },
+      {
+        "item": "minecraft:nether_star",
+        "count": 1,
+        "price": 0,
+        "sell": 12,
+        "lock": "",
+        "singleplayer_only": false,
+        "cooldown": 24000,
+        "amount_before_cooldown": 1
+      },
+      {
+        "item": "minecraft:heart_of_the_sea",
+        "count": 1,
+        "price": 0,
+        "sell": 6,
+        "lock": "",
+        "singleplayer_only": false,
+        "cooldown": 24000,
+        "amount_before_cooldown": 2
+      },
+      {
+        "item": "minecraft:dragon_breath",
+        "count": 4,
+        "price": 0,
+        "sell": 5,
+        "lock": "",
+        "singleplayer_only": false,
+        "cooldown": 24000,
+        "amount_before_cooldown": 2
+      }
+    ]
+  }
+}

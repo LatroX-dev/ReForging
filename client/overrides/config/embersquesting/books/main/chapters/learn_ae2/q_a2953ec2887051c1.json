@@ -1,0 +1,76 @@
+{
+  "title": "Queue Before You Multiply",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Distinguish waiting for ingredients from waiting for a machine.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Request two small jobs and inspect the crafting status of each.",
+    "2. Determine whether the limiting step is a CPU, provider, assembler, processing machine, power supply or ingredient.",
+    "3. Change one bottleneck, then compare the same pair of jobs again.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Self-check: I identified a real bottleneck and tested one improvement."
+  ],
+  "icon": "ae2:import_bus",
+  "x": -0.34,
+  "y": 2.35,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "I identified a real bottleneck and tested one improvement."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_ae2/q_738013efb0a7a662",
+      "learn_ae2/q_10edb7386e31e6ee"
+    ]
+  },
+  "routes": {
+    "learn_ae2/q_738013efb0a7a662": {
+      "points": [
+        {
+          "x": 3.41,
+          "y": 1.6,
+          "in": [
+            1.82,
+            0.0
+          ],
+          "out": [
+            -1.82,
+            0.0
+          ]
+        }
+      ]
+    }
+  },
+  "subtitle": "Distinguish waiting for ingredients from waiting for a machine."
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:porkchop",
+    "#c:tortillas",
+    "#c:cabbage",
+    "#reforging:ingredients/raw_onion",
+    "croptopia:frying_pan"
+  ],
+  "result": {
+    "id": "croptopia:carnitas"
+  }
+}

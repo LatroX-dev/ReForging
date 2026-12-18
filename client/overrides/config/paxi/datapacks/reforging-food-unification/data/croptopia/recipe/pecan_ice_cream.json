@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#reforging:ingredients/raw_pecan",
+    "minecraft:sugar",
+    "minecraft:egg",
+    "#c:milks",
+    "croptopia:cooking_pot"
+  ],
+  "result": {
+    "id": "croptopia:pecan_ice_cream"
+  }
+}

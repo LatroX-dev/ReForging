@@ -1,0 +1,15 @@
+{
+  "type": "emi:info",
+  "stacks": [
+    "item:minecraft:leather",
+    "item:minecraft:beef",
+    "item:minecraft:chicken",
+    "item:minecraft:feather",
+    "item:minecraft:egg",
+    "item:minecraft:armadillo_scute"
+  ],
+  "text": [
+    "emi.info.reforging.hextale_herdkeeper_produce.source",
+    "emi.info.reforging.hextale_herdkeeper_produce.setup"
+  ]
+}

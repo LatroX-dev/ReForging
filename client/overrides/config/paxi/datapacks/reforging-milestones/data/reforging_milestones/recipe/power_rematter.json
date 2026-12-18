@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABA",
+    "CSC",
+    "ABA"
+  ],
+  "key": {
+    "A": "rematter:industrial_crystal_generator",
+    "B": "rematter:resonant_energy_cube",
+    "C": "rematter:primal_crystal",
+    "S": "rematter:energy_matrix_controller"
+  },
+  "result": {
+    "id": "kubejs:reforging_power_keystone",
+    "count": 1
+  }
+}

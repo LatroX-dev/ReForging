@@ -1,0 +1,13 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "minecraft:cocoa_beans",
+    "croptopia:butter"
+  ],
+  "result": {
+    "id": "croptopia:chocolate",
+    "count": 4
+  }
+}

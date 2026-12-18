@@ -1,0 +1,43 @@
+{
+  "title": "Spend Your First Point",
+  "icon": "minecraft:experience_bottle",
+  "x": -2.25,
+  "y": -3.34,
+  "description": [
+    "Open the Skill Tree (Alt+K with the pack bindings). Read the effect of an available node before spending your first point.",
+    {
+      "type": "callout",
+      "kind": "tip",
+      "title": "Match your weapon",
+      "text": "Compare the class and weapon trees. Pick a node that benefits an action you already use. If you changed your keys, look up the Skill Tree binding in Controls."
+    }
+  ],
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "I opened the Skill Tree and spent my first available point."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_rpg/03_practice"
+    ]
+  },
+  "subtitle": "Open the Skill Tree (Alt+K with the pack bindings).",
+  "shape": "rsquare"
+}

@@ -1,0 +1,56 @@
+{
+  "title": "Coastal Drowned Sweep",
+  "description": [
+    "Clear Drowned raiders prowling coastlines and ocean ruins."
+  ],
+  "icon": "minecraft:trident",
+  "x": 6.8,
+  "y": -1.2,
+  "shape": "shield",
+  "size": 0.95,
+  "bounty": {
+    "weight": 10
+  },
+  "tasks": [
+    {
+      "type": "kill",
+      "entity": "minecraft:drowned",
+      "count": 12,
+      "title": "Defeat 12 Drowned"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 40,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "reputation",
+      "id": "hunter_guild",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "optional": true,
+  "story": false,
+  "visibility": "full",
+  "progression": "flexible",
+  "accept": true,
+  "abandon": true,
+  "repeat": {
+    "reset": "daily",
+    "time": "00:00",
+    "zone": "UTC"
+  },
+  "subtitle": "Clear Drowned raiders prowling coastlines and ocean ruins."
+}

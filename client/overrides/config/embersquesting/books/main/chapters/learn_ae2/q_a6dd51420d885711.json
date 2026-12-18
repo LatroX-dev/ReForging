@@ -1,0 +1,136 @@
+{
+  "title": "Power, Drive and a Visible Network",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Build the smallest network you can troubleshoot.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Power an Energy Acceptor, connect a Drive and terminal, and insert one storage cell.",
+    "2. Store and retrieve a small stack before connecting machines.",
+    "3. Check device power and cable connectivity first when the terminal is empty; a cell alone is not a complete network.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "The hardware task is preparation. Perform the store-and-retrieve test yourself.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "ae2:energy_acceptor",
+        "ae2:drive",
+        "ae2:fluix_glass_cable"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "ae2:network/blocks/energy_energy_acceptor",
+      "align": "center"
+    },
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "ECDG"
+        ]
+      ],
+      "key": {
+        "E": "ae2:energy_acceptor",
+        "C": "ae2:controller",
+        "D": "ae2:drive",
+        "G": "ae2:charger"
+      },
+      "height": 145,
+      "yaw": -140,
+      "pitch": 26,
+      "slice": "off",
+      "materials": true,
+      "world_preview": true,
+      "frame": true,
+      "controls": true,
+      "steps": [
+        {
+          "ticks": 45,
+          "caption": "Feed FE into an Energy Acceptor connected to your ME Controller."
+        },
+        {
+          "ticks": 50,
+          "caption": "Attach an ME Drive for storage cells and a Charger for Certus Quartz & AE2 tools."
+        }
+      ]
+    }
+  ],
+  "icon": "ae2:energy_acceptor",
+  "x": -8.62,
+  "y": -2.08,
+  "size": 0.88,
+  "shape": "octagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "ae2:energy_acceptor",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "ae2:drive",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "ae2:fluix_glass_cable",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 1,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_ae2/q_02c3c0e1b9698a39"
+    ]
+  },
+  "subtitle": "Build the smallest network you can troubleshoot."
+}

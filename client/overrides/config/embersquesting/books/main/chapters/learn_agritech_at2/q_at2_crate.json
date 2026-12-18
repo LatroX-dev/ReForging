@@ -1,0 +1,67 @@
+{
+  "title": "Put a Crate Beside the Bed",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Give loose harvests a collection point before they despawn.",
+    {
+      "type": "label",
+      "text": "Build and test",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Craft any AT2 Crate and place it close to the bed.",
+    "2. The crate provides 54 slots and can collect dropped items in its nearby 5 by 5 area.",
+    "3. Open the Crate and enable harvest collection.",
+    {
+      "type": "item",
+      "items": [
+        "agritechtwo:oak_crate"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "recipe",
+      "recipe": "agritechtwo:oak_crate",
+      "align": "center"
+    }
+  ],
+  "icon": "agritechtwo:oak_crate",
+  "x": -2.38,
+  "y": -1.93,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "tag": "reforging:quests/alternatives/at2_crates",
+      "icon": "agritechtwo:oak_crate",
+      "title": "Any AT2 Crate",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 8,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_agritech_at2/q_at2_raised_bed"
+    ]
+  },
+  "subtitle": "Give loose harvests a collection point before they despawn."
+}

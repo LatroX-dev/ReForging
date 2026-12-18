@@ -1,0 +1,172 @@
+{
+  "title": "Power Keystone",
+  "description": [
+    "Craft a ReForging Power Keystone using Mekanism, Powah, Oritech, ReMatter or a mixed recipe in EMI. Save it for the ReForging ApeX.",
+    "Choose one complete recipe in EMI. Carry the finished Keystone or the ApeX to record this milestone.",
+    {
+      "type": "callout",
+      "kind": "tip",
+      "title": "8 Power Keystone Routes in EMI",
+      "text": "Craft the Power Keystone via Mekanism, Oritech, Powah, ReMatter, Fission+Powah, Oritech+Powah, Power Grid (Flux Networks + Energized Power + FTB Industrial + Ender IO + Colossal Reactors Turbine), or Power Alloy (Just Dire Things + Colossal Reactors + FTB Industrial + Energized Power)."
+    },
+    {
+      "type": "divider",
+      "style": "line",
+      "color": "#91C846"
+    },
+    {
+      "type": "label",
+      "text": "All Crafting Routes (8 alternative recipes)",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "label",
+      "text": "Route 1: Mekanism",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:power_mekanism",
+      "align": "center"
+    },
+    {
+      "type": "label",
+      "text": "Route 2: Powah",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:power_powah",
+      "align": "center"
+    },
+    {
+      "type": "label",
+      "text": "Route 3: Oritech",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:power_oritech",
+      "align": "center"
+    },
+    {
+      "type": "label",
+      "text": "Route 4: ReMatter",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:power_rematter",
+      "align": "center"
+    },
+    {
+      "type": "label",
+      "text": "Route 5: Mekanism + Powah",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:power_fission_energizing",
+      "align": "center"
+    },
+    {
+      "type": "label",
+      "text": "Route 6: Oritech + Powah",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:power_atomic_energizing",
+      "align": "center"
+    },
+    {
+      "type": "label",
+      "text": "Route 7: Power Grid (Flux Networks + Energized Power + FTBIC + Ender IO + Colossal Reactors)",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:power_grid",
+      "align": "center"
+    },
+    {
+      "type": "label",
+      "text": "Route 8: Power Alloy (Just Dire Things + Colossal Reactors + FTBIC + Energized Power)",
+      "color": "#C2D1D8",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "reforging_milestones:power_alloy",
+      "align": "center"
+    },
+    {
+      "type": "button",
+      "buttons": [
+        {
+          "label": "Open ReForging ApeX",
+          "icon": "kubejs:reforging_apex",
+          "click": {
+            "action": "open_chapter",
+            "value": "core"
+          }
+        }
+      ],
+      "align": "center"
+    }
+  ],
+  "icon": "kubejs:reforging_power_keystone",
+  "x": 7.1,
+  "y": -1.17,
+  "size": 1.5,
+  "shape": "star",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "progression": "free",
+  "tasks": [
+    {
+      "type": "item",
+      "title": "1x Power Keystone or ReForging ApeX",
+      "icon": "kubejs:reforging_power_keystone",
+      "count": 1,
+      "mode": "detect",
+      "tag": "reforging:quests/alternatives/power_keystone_0"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "kubejs:reforging_power_trophy",
+      "count": 1,
+      "auto": "manual",
+      "team_reward": false,
+      "components": "{\"minecraft:item_name\": {\"text\": \"Power Keystone Trophy\", \"color\": \"#D97BFF\", \"italic\": false}}"
+    }
+  ],
+  "deps": {
+    "any": [
+      "power/q_094b9d4ff4f63ba6",
+      "power/q_451ba8604654933c",
+      "learn_rematter/13_energy_cubes",
+      "power/q_5a2f6924406333d2",
+      "power/q_5614d03b6f9c8f16",
+      "learn_flux/06_flux_controller"
+    ]
+  },
+  "hints": [
+    {
+      "text": "Pin one complete Power Keystone recipe in EMI. Produce spare components for it so your working power system can stay assembled while you gather the ingredients.",
+      "cost": 0
+    }
+  ],
+  "subtitle": "Craft a ReForging Power Keystone using Mekanism."
+}

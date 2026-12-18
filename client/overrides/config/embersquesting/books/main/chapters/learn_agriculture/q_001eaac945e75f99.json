@@ -1,0 +1,72 @@
+{
+  "title": "Awakened Essence",
+  "description": [
+    "Continue Mystical Agriculture from Inferium to Awakened Supremium Essence. Prepare the listed essence, Supremium Blocks and Fertilized Essence for the agriculture route to the Life Keystone. Preserve seeds and enough resources to restart production.",
+    "Keep these endgame ingredients ready to craft the Keystone. Choose one complete recipe route in EMI.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "mysticalagriculture:awakened_supremium_essence",
+        "mysticalagriculture:supremium_block",
+        "mysticalagriculture:fertilized_essence"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "mysticalagriculture:awakened_supremium_essence",
+  "x": -6.12,
+  "y": 1.07,
+  "size": 0.88,
+  "shape": "heart",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 4,
+      "mode": "detect",
+      "item": "mysticalagriculture:awakened_supremium_essence"
+    },
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "mysticalagriculture:supremium_block"
+    },
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "mysticalagriculture:fertilized_essence"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 20,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 2
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_agriculture/q_75b705a8bc672f58"
+    ]
+  },
+  "subtitle": "Continue Mystical Agriculture from Inferium to Awakened Supremium Essence."
+}

@@ -1,0 +1,10 @@
+{
+  "type": "energizedpower:compressor",
+  "ingredient": {
+    "count": 16,
+    "ingredient": "#reforging:ingredients/stone_pebble"
+  },
+  "result": {
+    "id": "minecraft:cobblestone"
+  }
+}

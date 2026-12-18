@@ -1,0 +1,70 @@
+{
+  "name": "Ender IO",
+  "category": "patchouli:technik",
+  "icon": "enderio:alloy_smelter",
+  "sortnum": 50,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "anchor": "start",
+      "title": "A Compact Machine Cell",
+      "text": "Build a compact Ender IO line: chassis and capacitors, a generator, alloy processing, grinding and energy conduits.$(br2)$(c:/reforgingquests learn_enderio)$(bold)$(underline)[ Open Ender IO quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "foundations",
+      "title": "Machine Foundations",
+      "recipe": "enderio:void_chassis",
+      "text": "Prepare a chassis, then inspect the Basic Capacitor recipe in the browser. Machines reporting a missing capacitor need one in their own slot."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "power",
+      "title": "Start with Fuel",
+      "recipe": "enderio:stirling_generator",
+      "text": "Start with a small fuel batch and one nearby consumer. Open the generator and check its energy bar and capacitor slot before adding more machines."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "alloy",
+      "title": "The Alloy Station",
+      "recipe": "enderio:alloy_smelter",
+      "text": "Install a capacitor, supply energy and choose a supported alloy recipe. Conductive alloy is a useful next target for an energy conduit."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "grinding",
+      "title": "The SAG Mill",
+      "recipe": "enderio:sag_mill",
+      "text": "Run a small supported input through the mill and compare its output with the recipe browser. Leave grinding-ball optimization until the basic machine works."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "binder",
+      "title": "Prepare the Binder",
+      "recipe": "enderio:conduit_binder_composite",
+      "text": "Smelt Binder Composite into Conduit Binder. Keep enough conductive alloy for the next connection."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "conduit",
+      "title": "Choose the Energy Variant",
+      "recipe": "enderio:energy_conduit",
+      "text": "Choose the energy-conduit recipe. Other conduit types look similar but carry different resources."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "check",
+      "title": "Connect the Machines",
+      "recipe": "enderio:yeta_wrench",
+      "text": "Use the wrench to check machine sides and connections. If processing stalls, check power, capacitors and redstone settings."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "capacitor_banks_and_me",
+      "title": "Buffers and ME Conduits",
+      "recipe": "enderio:basic_capacitor_bank",
+      "text": "Capacitor Banks form expandable FE buffers; upgrade tiers when demand grows. ME Conduits carry AE2 channels in shared conduit bundles."
+    }
+  ]
+}

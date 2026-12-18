@@ -1,0 +1,37 @@
+{
+  "title": "Made on Request",
+  "description": [
+    "Request one inexpensive component from your AE2 or Refined Storage system. Let the request finish, inspect the result and check that inputs and by-products are in the right places."
+  ],
+  "icon": "minecraft:crafting_table",
+  "x": 5.73,
+  "y": 7.13,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "One requested craft finished correctly"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 15,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "any": [
+      "storage/q_1c211e871f441b77",
+      "learn_ae2/q_445aefea23933b4e",
+      "learn_rs/q_0c59d719513ac41e"
+    ]
+  },
+  "subtitle": "Request one inexpensive component from your AE2 or Refined Storage system."
+}

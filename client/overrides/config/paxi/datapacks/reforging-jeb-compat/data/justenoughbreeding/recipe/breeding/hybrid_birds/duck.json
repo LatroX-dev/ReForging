@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "hybrid_birds"
+    }
+  ],
+  "type": "justenoughbreeding:breeding",
+  "mod": "hybrid_birds",
+  "input_entity": "hybrid_birds:duck",
+  "inputs": [
+    "minecraft:wheat",
+    "minecraft:cod"
+  ],
+  "spawn_eggs": "hybrid_birds:duck_spawn_egg"
+}

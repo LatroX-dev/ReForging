@@ -1,0 +1,8 @@
+{
+  "pack": {
+    "description": "ReForging Overworld ore placements for Peridot, Ruby, Sapphire, and Sulfur (ReSource native blocks, zero ATO)",
+    "max_format": 101,
+    "min_format": 101,
+    "pack_format": 101
+  }
+}

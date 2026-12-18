@@ -1,0 +1,14 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "#croptopia:fishes",
+    "#reforging:ingredients/raw_rice",
+    "minecraft:seagrass"
+  ],
+  "result": {
+    "id": "croptopia:sushi",
+    "count": 1
+  }
+}

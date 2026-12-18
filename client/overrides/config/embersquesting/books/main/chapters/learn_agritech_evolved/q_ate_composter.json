@@ -1,0 +1,65 @@
+{
+  "title": "Compost the Surplus",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Convert spare organic material without consuming the food or seeds you still need.",
+    {
+      "type": "label",
+      "text": "Build and test",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Keep a crop reserve first, then put supported organic inputs into the ATE Composter.",
+    "2. It can work without energy; supplying energy speeds the process up.",
+    "3. Watch the output rather than treating this machine as a vanilla bone-meal composter. Its biomass is useful for fertilizer, fuel and soil upgrades.",
+    {
+      "type": "item",
+      "items": [
+        "agritechevolved:composter"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "recipe",
+      "recipe": "agritechevolved:composter",
+      "align": "center"
+    }
+  ],
+  "icon": "agritechevolved:composter",
+  "x": -2.25,
+  "y": -3.97,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "agritechevolved:composter",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 8,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_agritech_evolved/q_ate_first_growth"
+    ]
+  },
+  "subtitle": "Convert spare organic material without consuming the food or seeds you still need."
+}

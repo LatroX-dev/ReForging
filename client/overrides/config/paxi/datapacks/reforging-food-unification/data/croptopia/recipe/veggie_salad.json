@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:bowl",
+    "#reforging:ingredients/raw_cucumber",
+    "minecraft:carrot",
+    "#c:corn",
+    "#c:lettuce"
+  ],
+  "result": {
+    "id": "croptopia:veggie_salad"
+  }
+}

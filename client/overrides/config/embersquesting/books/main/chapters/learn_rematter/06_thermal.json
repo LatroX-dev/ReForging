@@ -1,0 +1,83 @@
+{
+  "title": "Finish the Lava Chain",
+  "description": [
+    "Use cobblestone decomposition, Mineral blending in a Chemical Processor, Mineral melting in a Chemical Processor, then Lava synthesis. The final Synthesizer is required to release 1,000 mB into a tank.",
+    "The full base cost is 192,000 FE. Heating stored material does not create a filled bucket by itself. Steam and condensation also use the Chemical Processor; every complete route pays FE.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "rematter:chemical_processor",
+        "minecraft:lava_bucket"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "rematter:chemical_processor",
+  "x": -0.5,
+  "y": -0.5,
+  "size": 0.9,
+  "shape": "octagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "rematter:chemical_processor"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "minecraft:lava_bucket"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_rematter/03_glass"
+    ]
+  },
+  "subtitle": "Use cobblestone decomposition.",
+  "routes": {
+    "learn_rematter/03_glass": {
+      "points": [
+        {
+          "x": -3.3,
+          "y": -0.99,
+          "in": [
+            -1.8,
+            0.0
+          ],
+          "out": [
+            1.8,
+            0.0
+          ]
+        }
+      ]
+    }
+  }
+}

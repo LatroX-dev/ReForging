@@ -1,0 +1,70 @@
+{
+  "title": "A Darker Star",
+  "description": [
+    "Clibano alloying makes Stygian Steel from copper, iron, gold and Asterite material. Supply all four pools and check the actual material units in the recipe before increasing the batch.",
+    "Four Stygian Steel Ingots around a Nether Star craft a Dark Nether Star. This star is a manufactured component; it does not replace the ordinary Nether Star at the center of the Keystone recipe.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "forbidden_arcanus:stygian_steel_ingot",
+        "forbidden_arcanus:dark_nether_star"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "forbidden_arcanus:stygian_steel_ingot_from_stygian_steel_block",
+      "align": "center"
+    }
+  ],
+  "icon": "forbidden_arcanus:stygian_steel_ingot",
+  "x": -2.38,
+  "y": 1.07,
+  "size": 0.88,
+  "shape": "diamond",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 4,
+      "mode": "detect",
+      "item": "forbidden_arcanus:stygian_steel_ingot"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "forbidden_arcanus:dark_nether_star"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_forbidden/q_2320068a8e280083"
+    ]
+  },
+  "subtitle": "Clibano alloying makes Stygian Steel from copper, iron, gold and Asterite material."
+}

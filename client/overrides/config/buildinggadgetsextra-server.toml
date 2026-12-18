@@ -1,0 +1,17 @@
+#Maximum Copy/Paste selection and native structure import volume, including air. Applies to native BG2 gadgets and the Builder's Multitool.
+#Forge 1.16.5 world copying uses Building Gadgets' own Max Copy Dimensions setting. Cut/Paste limits are separate.
+#Larger templates use more server memory and can pause copying/rendering. Existing byte budgets still apply.
+# Default: 100000
+# Range: 1 ~ 1000000
+maxCopyVolume = 100000
+#Maximum Build/Exchange range for the Builder's Multitool. Native Building Gadgets 2 gadgets keep their own range limit.
+#0 follows multitoolRangeMultiplier; positive values override the Build/Exchange cap.
+# Default: 0
+# Range: 0 ~ 64
+multitoolMaxRange = 0
+#Multitool range multiplier for targeting (all profiles), Build To Me, Build/Exchange and destruction dimensions. Template size and transfer limits are separate.
+# Default: 2.0
+# Range: 1.0 ~ 4.0
+multitoolRangeMultiplier = 2.0
+#Emit detailed, rate-limited Builder's Multitool diagnostic instrumentation. Disabled by default.
+debugInstrumentation = false

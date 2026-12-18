@@ -1,0 +1,55 @@
+{
+  "title": "Spice of Life Food Book",
+  "subtitle": "Track every unique dish you have eaten toward permanent extra hearts.",
+  "icon": "solcarrot:food_book",
+  "x": 3.25,
+  "y": -0.5,
+  "size": 0.95,
+  "shape": "heart",
+  "deps": {
+    "all": [
+      "learn_culinary_brewing/04_tavern_brewing"
+    ]
+  },
+  "description": [
+    "Craft the Spice of Life Food Book to inspect which meals you have already tasted and how many unique dishes remain until your next permanent heart milestone.",
+    {
+      "type": "recipe",
+      "recipe": "solcarrot:food_book",
+      "align": "center"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "solcarrot:food_book",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "eat",
+      "tag": "c:foods",
+      "count": 10,
+      "optional": true,
+      "title": "Bonus: Eat 10 meals while exploring"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 20,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 3,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

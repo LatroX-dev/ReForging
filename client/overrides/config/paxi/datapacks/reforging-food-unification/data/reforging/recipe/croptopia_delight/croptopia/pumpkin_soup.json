@@ -1,0 +1,20 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  },
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "farmersdelight:pumpkin_slice",
+    "#reforging:ingredients/raw_garlic",
+    "croptopia:pepper",
+    "#reforging:ingredients/raw_onion",
+    "#reforging:ingredients/culinary_salt"
+  ],
+  "result": {
+    "id": "croptopia:pumpkin_soup",
+    "count": 1
+  }
+}

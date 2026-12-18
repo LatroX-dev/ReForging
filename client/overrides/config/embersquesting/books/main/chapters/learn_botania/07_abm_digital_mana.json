@@ -1,0 +1,77 @@
+{
+  "title": "Digital Mana",
+  "description": [
+    "Bridge Botania directly into Applied Energistics 2 with Applied Botanical Machinery. Place a Fluix Mana Pool linked to your ME network and install ME Mana Storage Cells in an ME Drive.",
+    "Mana flows seamlessly between Botania pools, sparks, and digital ME storage for clean autocrafting.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "appliedbotanicalmachinery:fluix_mana_pool",
+        "appliedbotanicalmachinery:mana_cell_1k",
+        "appliedbotanicalmachinery:mana_cell_4k"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "Key recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "appliedbotanicalmachinery:fluix_mana_pool",
+      "align": "center"
+    }
+  ],
+  "icon": "appliedbotanicalmachinery:fluix_mana_pool",
+  "x": -0.5,
+  "y": 2.5,
+  "size": 0.9,
+  "shape": "diamond",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "appliedbotanicalmachinery:fluix_mana_pool"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "appliedbotanicalmachinery:mana_cell_1k"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 18,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 2
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_botania/04_manasteel_and_runes"
+    ]
+  },
+  "subtitle": "Bridge Botania directly into Applied Energistics 2 with Applied Botanical Machinery."
+}

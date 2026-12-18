@@ -1,0 +1,21 @@
+{
+  "level": 3,
+  "chance": 0.005,
+  "weight": 3,
+  "min_weight": 1.75,
+  "nutrition_multiplier": 1.75,
+  "saturation_multiplier": 1.5,
+  "duration_multiplier": 1.75,
+  "probability_multiplier": 1,
+  "amplifier_modifier": 0,
+  "crafting_bonus": 0.7,
+  "cooking_bonus": 2,
+  "crop_multiplier": 0.75,
+  "seed_multiplier": 0.75,
+  "potential_bonus": 0.2,
+  "icon": "quality_food:quality_icon/diamond",
+  "name": {
+    "color": "aqua",
+    "translate": "quality_type.quality_food.diamond"
+  }
+}

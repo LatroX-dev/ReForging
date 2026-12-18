@@ -1,0 +1,59 @@
+{
+  "title": "Pulp Processing & Specimens",
+  "subtitle": "Begin Embers of Extinction by crafting a Pulp Processor and Specimen Container.",
+  "icon": "embers_of_extinction:pulp_processor",
+  "x": -0.5,
+  "y": -0.5,
+  "size": 0.95,
+  "shape": "pentagon",
+  "deps": {
+    "all": [
+      "learn_wildlife_expedition/02_wild_encounters"
+    ]
+  },
+  "description": [
+    "Embers of Extinction lets you recover ancient fossils, extract DNA samples, and hatch extinct species right inside your laboratory.",
+    {
+      "type": "item",
+      "items": [
+        "embers_of_extinction:pulp_processor",
+        "embers_of_extinction:specimen_container",
+        "embers_of_extinction:dodo_fossil"
+      ],
+      "size": 22,
+      "align": "center"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "embers_of_extinction:pulp_processor",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "embers_of_extinction:specimen_container",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 20,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 3,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

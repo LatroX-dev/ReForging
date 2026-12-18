@@ -1,0 +1,23 @@
+{
+  "name": "Cargo Routes by Boat",
+  "category": "patchouli:technik",
+  "icon": "minecraft:textures/item/oak_boat.png",
+  "sortnum": 100,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Cargo Boats moves items or fluids between docks with powered motorboats.$(br2)Build two docks, supply the boat with energy through a dock, and record the route with a Motorboat Programmer. Use buoys for waypoints along longer journeys.$(br2)Use the Cargo Merchant's Guide for dock and route details.$(br2)$(c:/reforgingquests projects)$(bold)$(underline)[ Open Expedition Routes quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Keep the waterway clear and use separate loading and unloading connections. If a boat stops, check its energy, cargo space and dock order.$(br2)Each boat keeps nearby chunks active, even while parked."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "storage_boats",
+      "title": "Load a Storage Boat",
+      "text": "Use the oak storage boat recipe in EMI to build a boat with Sophisticated Storage. Use the Cargo Boats guide when you need powered docks and programmed routes.",
+      "item": "sophisticatedstorageinmotion:storage_boat"
+    }
+  ]
+}

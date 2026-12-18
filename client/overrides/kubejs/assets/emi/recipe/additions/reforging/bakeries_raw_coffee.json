@@ -1,0 +1,9 @@
+{
+  "type": "emi:info",
+  "stacks": [
+    "item:bakeries:raw_coffee_bean"
+  ],
+  "text": [
+    "emi.info.reforging.bakeries_raw_coffee.process"
+  ]
+}

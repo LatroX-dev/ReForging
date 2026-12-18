@@ -1,0 +1,52 @@
+{
+  "title": "Make Room for Upgrades",
+  "description": [
+    "Craft an Oak Expansion Box for your advanced hive and follow the hive layout shown by Productive Bees. Plan access for upgrades and output collection before surrounding the apiary with more machines.",
+    "The hive still needs suitable bees and their correct pollination resource. An expansion is useful infrastructure, not a substitute for learning the species you are keeping.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "productivebees:expansion_box_oak"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "productivebees:expansion_box_oak",
+  "x": 5.12,
+  "y": -3.65,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "productivebees:expansion_box_oak"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_bees/q_cb5ec2ada19057f5"
+    ]
+  },
+  "subtitle": "Craft an Oak Expansion Box for your advanced hive and follow the hive layout."
+}

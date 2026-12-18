@@ -1,0 +1,11 @@
+{
+  "name": "Bánh gối",
+  "icon": "croptopia:cornish_pasty",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:cornish_pasty"
+    }
+  ]
+}

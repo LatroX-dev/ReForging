@@ -1,0 +1,13 @@
+{
+  "pack": {
+    "min_format": [
+      101,
+      1
+    ],
+    "max_format": [
+      101,
+      1
+    ],
+    "description": "ReForging: balance RPG Series vanilla & Repurposed Structures village pool weights (limit 1 per village)"
+  }
+}

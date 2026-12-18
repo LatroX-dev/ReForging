@@ -1,0 +1,15 @@
+{
+	"crystal_geodes": {
+		"deepslate_crystal_geode": true,
+		"stone_crystal_geode": true
+	},
+	"research_outposts": {
+		"research_outpost": true
+	},
+	"ruins_1": {
+		"ruins_1": true
+	},
+	"underwater_gateways": {
+		"underwater_gateway": true
+	}
+}

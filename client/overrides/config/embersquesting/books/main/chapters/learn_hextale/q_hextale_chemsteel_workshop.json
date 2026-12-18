@@ -1,0 +1,72 @@
+{
+  "title": "Temper the Next Toolset",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Make a Chem-Steel Ingot and plan fuel-powered equipment.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Research the Chem Vat at the Lab Bench. Follow the diary's multiblock diagram, build it over a Chem Burner and seal it with acid.",
+    "2. Supply the acid and refined shimmer bath, light its burner with a suitable fuel vial, and use EMI to check the metal inputs. Take out the finished Chem-Steel Ingot.",
+    "3. Continue the Lab Bench research toward a Chem Tank and chem-steel tools or armour. This equipment uses tank fuel instead of durability and takes no runes; an empty tank leaves it much weaker. The Tank Chestplate combines armour and fuel storage.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "hextale:chem_vat",
+        "hextale:chem_steel_ingot",
+        "hextale:chem_tank",
+        "hextale:chem_steel_tank_chestplate"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "hextale:chem_steel_ingot",
+  "x": -0.33,
+  "y": 3.62,
+  "size": 0.88,
+  "shape": "diamond",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "hextale:chem_steel_ingot",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_hextale/q_hextale_refined_shimmer"
+    ]
+  },
+  "aliases": [
+    "magic/q_hextale_chemsteel_workshop"
+  ],
+  "subtitle": "Make a Chem-Steel Ingot and plan fuel-powered equipment."
+}

@@ -1,0 +1,18 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  },
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "croptopia:dough",
+    "#c:crops/chile_pepper",
+    "minecraft:chicken"
+  ],
+  "result": {
+    "id": "croptopia:chicken_and_dumplings",
+    "count": 1
+  }
+}

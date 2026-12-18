@@ -1,0 +1,244 @@
+{
+  "title": "Utility, Travel & Quest Tech",
+  "icon": "camera:camera",
+  "order": 1,
+  "scope": "team",
+  "visibility": "visible",
+  "group": "learn_utility",
+  "world": "workshop",
+  "world_reveal": false,
+  "defaults": {
+    "progression": "flexible",
+    "hide_lock_icon": true,
+    "lines_in": "always",
+    "lines_out": "always"
+  },
+  "links": [],
+  "decorations": [
+    {
+      "x": -10.75,
+      "y": -6.4,
+      "width": 21.5,
+      "height": 2.2,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "image",
+        "texture": "reforging:textures/gui/chapter_header_sapphire.png",
+        "width": 512,
+        "height": 96,
+        "align": "center",
+        "opacity": 1.0
+      }
+    },
+    {
+      "x": -10.05,
+      "y": -6.02,
+      "width": 20.1,
+      "height": 0.72,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§lUTILITY, TRAVEL & QUEST TECH",
+        "align": "center",
+        "scale": 1.04,
+        "shadow": false,
+        "color": "#91C846"
+      }
+    },
+    {
+      "x": -10.05,
+      "y": -5.2,
+      "width": 20.1,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Photography, upgradable storage, Iron Jetpacks, Mining Dimension, Waystones & In-World Quest Blocks",
+        "align": "center",
+        "scale": 0.72,
+        "shadow": false,
+        "color": "#B9C8CF"
+      }
+    },
+    {
+      "x": -8.78,
+      "y": -0.95,
+      "width": 2.55,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§l▶ Camera & Frames",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#C8F088"
+      }
+    },
+    {
+      "x": -8.64,
+      "y": 2.45,
+      "width": 2.29,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Smart Storage",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#DCE7EC"
+      }
+    },
+    {
+      "x": -4.89,
+      "y": -0.95,
+      "width": 2.29,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Iron Jetpacks",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#DCE7EC"
+      }
+    },
+    {
+      "x": -5.09,
+      "y": 2.45,
+      "width": 2.68,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Mining Dimension",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#DCE7EC"
+      }
+    },
+    {
+      "x": -1.15,
+      "y": 0.65,
+      "width": 2.29,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Compact Farms",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#DCE7EC"
+      }
+    },
+    {
+      "x": 2.65,
+      "y": 0.65,
+      "width": 2.2,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Waystones",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#DCE7EC"
+      }
+    },
+    {
+      "x": 6.29,
+      "y": 0.65,
+      "width": 2.42,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§l★ Quest Hardware",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#FFE27A"
+      }
+    },
+    {
+      "x": -10.75,
+      "y": 3.65,
+      "width": 21.5,
+      "height": 0.3,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "divider",
+        "style": "line",
+        "color": "#374B56"
+      }
+    },
+    {
+      "x": -5.28,
+      "y": 4.3,
+      "width": 4.9,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "welcome"
+      },
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Getting Started",
+            "icon": "minecraft:compass",
+            "click": {
+              "action": "open_chapter",
+              "value": "welcome"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": 0.38,
+      "y": 4.3,
+      "width": 4.9,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "shop_exchange"
+      },
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Exchange Shop",
+            "icon": "embersquesting:quest_port",
+            "click": {
+              "action": "open_chapter",
+              "value": "shop_exchange"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Sculpt Rockwork & Foliage",
+  "description": [
+    "Shape realistic enclosure cliffs, boulders, and custom-trimmed greenery using Nature Workshop's landscaping tools.",
+    "Combine Rockwork with Plant Clippers and a Trowel to turn bare dirt pens into living exhibits.",
+    {
+      "type": "item",
+      "items": [
+        "natureworkshop:rockwork",
+        "natureworkshop:trowel",
+        "natureworkshop:plant_clippers"
+      ],
+      "size": 20,
+      "align": "center"
+    }
+  ],
+  "icon": "natureworkshop:rockwork",
+  "x": 4.6,
+  "y": 0.24,
+  "shape": "heart",
+  "size": 1.0,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "natureworkshop:rockwork",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "natureworkshop:trowel",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "natureworkshop:plant_clippers",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 3,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 35,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_nature_workshop/q_0c199be2808f9c65"
+    ]
+  },
+  "subtitle": "Shape realistic enclosure cliffs."
+}

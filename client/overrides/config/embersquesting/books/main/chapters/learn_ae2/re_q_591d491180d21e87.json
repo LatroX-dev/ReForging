@@ -1,0 +1,49 @@
+{
+  "title": "An AE2 Processor before the Furnace",
+  "description": [
+    "Combine a binding with the matching material, silicon and redstone to make a raw AE2 processor through RefinedEnergistics.",
+    "Logic, Calculation and Engineering each keep their own material recipe. This is an alternative to AE2's printed-processor route, which remains available."
+  ],
+  "icon": "re:raw_logic_processor",
+  "x": -5.38,
+  "y": -3.35,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "title": "Any RefinedEnergistics raw AE2 processor",
+      "icon": "re:raw_logic_processor",
+      "count": 1,
+      "mode": "detect",
+      "tag": "reforging:quests/alternatives/rfe_raw_0"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 15,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_ae2/re_q_7d944e5938fa2dfd"
+    ]
+  },
+  "aliases": [
+    "learn_refined_energistics/q_591d491180d21e87"
+  ],
+  "subtitle": "Combine a binding with the matching material."
+}

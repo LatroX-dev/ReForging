@@ -1,0 +1,5 @@
+{
+  "type": "emi:info",
+  "stacks": ["item:bakeries:bottle_cream", "item:bakeries:bottle_butter"],
+  "text": ["emi.info.reforging.bakeries_shaking.process"]
+}

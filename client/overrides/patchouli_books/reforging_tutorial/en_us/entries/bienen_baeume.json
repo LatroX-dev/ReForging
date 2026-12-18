@@ -1,0 +1,38 @@
+{
+  "name": "Bees and Trees",
+  "category": "patchouli:leben",
+  "icon": "minecraft:textures/item/honeycomb.png",
+  "sortnum": 17,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Productive Bees, Productive Trees, and Productive Farming offer breeding, orchards, and resource production. Use the Big Book of Bees and Big Book of Trees for species and breeding details.$(br2)Start small, label your breeding areas and keep some original stock. Leave room for production and storage.$(br2)$(c:/reforgingquests learn_bees)$(bold)$(underline)[ Open Productive Bees quests ]$(/c)$()$(br)$(c:/reforgingquests learn_productive_flora)$(bold)$(underline)[ Open Productive Flora quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "feeding_and_alloys",
+      "title": "Supply the Conversion",
+      "text": "A Feeding Slab can hold flowering materials for bees. When a bee converts an item or block in the slab, it consumes the input; keep conversion supplies replenished.$(br2)For Energetic Alloy, Redstone Alloy and Vibrant Alloy bees, follow the Alloy Smelter recipes in EMI. Their source bees match the ingredients used for the corresponding Ender IO alloys."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "maple_syrup",
+      "title": "Tap a Maple Tree",
+      "item": "ecologics:spile",
+      "text": "Place a Spile on a Sappy Maple Log and attach an empty bucket. Wait until it fills before collecting the Maple Sap Bucket.$(br2)Pour sap into a heated cauldron, let it finish boiling, then collect Maple Syrup with a glass bottle. Open the ingredients in EMI for the process."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "maple_automation",
+      "title": "Automate the Syrup",
+      "text": "Dispensers can place and collect buckets at a Spile, pour sap into a cauldron and bottle fully boiled syrup.$(br2)Comparators report fill levels at the Spile and sap cauldron. Use those signals to time your dispensers and separate empty containers from finished syrup.$(br2)$(c:/reforgingquests life)$(bold)$(underline)[ Open Life Routes quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "orchards_farming",
+      "title": "Life Keystone: Orchards",
+      "recipe": "reforging_milestones:life_orchard",
+      "text": "Productive Trees (Pollen Sifter, Sawmill, Time Traveller Display) and Productive Farming (Farm Controller) now unlock their own complete Life Keystone route."
+    }
+  ]
+}

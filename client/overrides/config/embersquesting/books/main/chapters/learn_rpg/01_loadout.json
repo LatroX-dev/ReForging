@@ -1,0 +1,52 @@
+{
+  "title": "Choose a Discipline",
+  "icon": "rogues:flint_dagger",
+  "x": -9.25,
+  "y": -0.44,
+  "description": [
+    "Claim one starter for the discipline you want to try. The acolyte wand supports the paladin path, the novice wand starts wizardry, the spear gives an archer reach, and the dagger suits close-range rogue attacks."
+  ],
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "I have chosen a discipline and am ready to pick my starter."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "choice",
+      "options": [
+        {
+          "type": "item",
+          "item": "paladins:acolyte_wand",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "item": "wizards:wand_novice",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "item": "archers:flint_spear",
+          "count": 1
+        },
+        {
+          "type": "item",
+          "item": "rogues:flint_dagger",
+          "count": 1
+        }
+      ],
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "subtitle": "Claim one starter for the discipline you want to try.",
+  "shape": "rsquare"
+}

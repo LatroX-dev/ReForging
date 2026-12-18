@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABC",
+    "DSD",
+    "CBA"
+  ],
+  "key": {
+    "A": "hostilenetworks:end_prediction",
+    "B": "productivebees:draconic_chunk",
+    "C": "agritechevolved:capacitor_tier3",
+    "D": "productivelib:upgrade_productivity_3",
+    "S": "productivebees:gene_indexer"
+  },
+  "result": {
+    "id": "kubejs:reforging_life_keystone",
+    "count": 1
+  }
+}

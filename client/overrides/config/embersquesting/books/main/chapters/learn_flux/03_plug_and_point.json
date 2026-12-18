@@ -1,0 +1,53 @@
+{
+  "title": "Flux Plug & Flux Point",
+  "description": [
+    "Attach a **Flux Plug** directly to your generator or induction matrix to feed energy into your network, then place **Flux Points** anywhere—even across dimensions—to deliver instant wireless power!",
+    {
+      "type": "item",
+      "items": [
+        "fluxnetworks:flux_plug",
+        "fluxnetworks:flux_point"
+      ],
+      "size": 20,
+      "align": "center"
+    }
+  ],
+  "icon": "fluxnetworks:flux_plug",
+  "x": -0.5,
+  "y": -0.5,
+  "shape": "gear",
+  "size": 1.0,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "fluxnetworks:flux_plug",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "fluxnetworks:flux_point",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 4,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 45,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_flux/02_flux_cores"
+    ]
+  },
+  "subtitle": "Attach a **Flux Plug** directly to your generator or induction matrix to feed."
+}

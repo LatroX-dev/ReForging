@@ -1,0 +1,60 @@
+{
+  "name": "Oritech Meets ME",
+  "category": "patchouli:technik",
+  "icon": "applied_oritech:me_dock",
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "anchor": "start",
+      "title": "Machine Routes",
+      "text": "Connect Oritech machines to a powered AE2 network with an ME Dock. The dock and its attached addons share one channel.$(br2)Find the $(bold)Applied Oritech$() lessons with $(k:key.embersquesting.open).$(br2)For AE2 network fundamentals, use the AE2 Guide.$(br2)$(c:/reforgingquests learn_ae2)$(bold)$(underline)[ Open Applied Oritech quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "dock",
+      "title": "1. Connect Machines",
+      "text": "Fit the dock in a machine addon slot, connect ME power and a channel, then attach an addon to the dock. Check that the dock is online before encoding jobs.",
+      "recipe": "applied_oritech:me_dock"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "provider",
+      "title": "2. Machine Patterns",
+      "text": "The provider addon sends pattern ingredients to machine inputs. Encode a processing pattern with the real input and output amounts, then request one craft. Keep the machine powered.",
+      "recipe": "applied_oritech:me_pattern_provider_addon"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "return",
+      "title": "3. Close the Loop",
+      "text": "Open the addon menu and enable Automatic Output Return with the button beside priority. Hover over it to check its state.$(br2)Keep room in ME storage for the result. Before making a Heart of the Machine, read $(l:applied_oritech#heart_conversion)the conversion notes$(/l)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "interface",
+      "title": "4. Stock Inputs",
+      "text": "The interface addon keeps configured inputs in stock and can request crafting. Its Automatic Output Return button sends machine outputs back to ME independently of stocking. Start with a small stock target.",
+      "recipe": "applied_oritech:me_interface_addon"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "extended",
+      "title": "5. Expand the Setup",
+      "text": "ExtendedAE variants offer 36 pattern or stock slots and the same Automatic Output Return control. Expand after a small job works reliably. Use $(l:flow_analytics#applied)ME flow analytics$(/l) to compare production and consumption.",
+      "recipe": "applied_oritech:me_extended_pattern_provider_addon"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "extended_more",
+      "recipe": "applied_oritech:me_extended_interface_addon",
+      "title": "Extended Interface"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "heart_conversion",
+      "title": "Heart of the Machine",
+      "text": "A Heart consumes extenders and the ME Dock.$(br2)ME Interface and Pattern Provider addons, including extended variants, return as items. Their stored items, patterns and upgrade cards also drop.$(br2)Collect the drops, reconnect ME, then check the machine and output before another batch."
+    }
+  ]
+}

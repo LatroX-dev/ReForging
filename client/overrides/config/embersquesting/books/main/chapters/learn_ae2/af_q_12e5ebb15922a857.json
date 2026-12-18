@@ -1,0 +1,39 @@
+{
+  "title": "Upgrade the Actual Bottleneck",
+  "description": [
+    "Self-check: use the measurements to choose one improvement: more input, faster processing, more output capacity or a different stock target. Compare the same time window afterwards.",
+    "Use the readings to find and improve your next bottleneck."
+  ],
+  "icon": "minecraft:redstone_lamp",
+  "x": 10.88,
+  "y": -3.35,
+  "size": 0.88,
+  "shape": "circle",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Self-check: I changed one bottleneck and compared the result"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 20,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_ae2/af_q_11d2c0bbcd10e6e6"
+    ]
+  },
+  "aliases": [
+    "learn_analytics/q_12e5ebb15922a857"
+  ],
+  "subtitle": "Self-check: use the measurements to choose one improvement: more input."
+}

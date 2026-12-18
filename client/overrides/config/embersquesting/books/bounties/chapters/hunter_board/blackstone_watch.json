@@ -1,0 +1,79 @@
+{
+  "title": "Blackstone Watch",
+  "icon": "minecraft:stone_sword",
+  "x": -4.15,
+  "y": 2.85,
+  "description": [
+    "Track down wither skeletons and bring the patrol route back under control.",
+    {
+      "type": "entity",
+      "entity": "minecraft:wither_skeleton",
+      "pose": "idle",
+      "height": 72,
+      "spin": true
+    },
+    "Accept the hunt before engaging the targets. Three hunts are offered each day at 00:00 UTC."
+  ],
+  "optional": true,
+  "story": false,
+  "visibility": "full",
+  "progression": "flexible",
+  "accept": true,
+  "abandon": true,
+  "repeat": {
+    "reset": "daily",
+    "time": "00:00",
+    "zone": "UTC"
+  },
+  "bounty": {
+    "weight": 2,
+    "when": [
+      {
+        "type": "quest",
+        "quest": "learn_rpg/08_hunt"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "type": "kill",
+      "entity": "minecraft:wither_skeleton",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 4,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "type": "item",
+          "item": "minecraft:arrow",
+          "count": 8
+        },
+        {
+          "type": "item",
+          "item": "minecraft:cooked_beef",
+          "count": 2
+        }
+      ],
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "reputation",
+      "id": "hunter_guild",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "size": 0.95,
+  "shape": "shield",
+  "subtitle": "Track down wither skeletons and bring the patrol route back under control."
+}

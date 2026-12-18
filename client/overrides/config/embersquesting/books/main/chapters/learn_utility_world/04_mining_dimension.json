@@ -1,0 +1,54 @@
+{
+  "title": "Just Another Mining Dimension",
+  "subtitle": "Craft a Mining Portal Block to quarry cleanly without scarring your Overworld.",
+  "icon": "jamd:portal_block",
+  "x": -4.25,
+  "y": 1.3,
+  "size": 0.95,
+  "shape": "pentagon",
+  "deps": {
+    "all": [
+      "learn_utility_world/02_sophisticated_storage"
+    ]
+  },
+  "description": [
+    "Place the JAMD Mining Portal Block and right-click to visit a flat, sunlit Mining Dimension made for quarries, digital miners, and deep resource strips.",
+    {
+      "type": "recipe",
+      "recipe": "jamd:portal_block",
+      "align": "center"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "jamd:portal_block",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "location",
+      "dimension": "jamd:mining",
+      "optional": true,
+      "title": "Bonus: Step into the Mining Dimension"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 20,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 3,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

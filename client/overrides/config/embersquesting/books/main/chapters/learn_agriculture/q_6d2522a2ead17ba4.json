@@ -1,0 +1,73 @@
+{
+  "title": "Four Elemental Crops",
+  "description": [
+    "Create the Air, Earth, Water and Fire resource seeds through their infusion recipes and grow a sample of each essence. These four supplies serve the Awakening Altar through separate Essence Vessels.",
+    "A mixed chest does not fill the vessels for you. Label the four supply lines and keep a seed reserve for every element; awakening needs the combination of resources.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "mysticalagriculture:air_essence",
+        "mysticalagriculture:earth_essence",
+        "mysticalagriculture:water_essence",
+        "mysticalagriculture:fire_essence"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "mysticalagriculture:air_essence",
+  "x": 5.12,
+  "y": 1.07,
+  "size": 0.88,
+  "shape": "heart",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 4,
+      "mode": "detect",
+      "item": "mysticalagriculture:air_essence"
+    },
+    {
+      "type": "item",
+      "count": 4,
+      "mode": "detect",
+      "item": "mysticalagriculture:earth_essence"
+    },
+    {
+      "type": "item",
+      "count": 4,
+      "mode": "detect",
+      "item": "mysticalagriculture:water_essence"
+    },
+    {
+      "type": "item",
+      "count": 4,
+      "mode": "detect",
+      "item": "mysticalagriculture:fire_essence"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_agriculture/q_705250d07a0d9fa5"
+    ]
+  },
+  "subtitle": "Create the Air, Earth, Water and Fire resource seeds through their infusion."
+}

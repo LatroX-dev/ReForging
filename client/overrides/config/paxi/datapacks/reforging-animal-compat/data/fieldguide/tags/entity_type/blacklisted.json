@@ -1,0 +1,309 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "arcadia_lib:staff_beuzed",
+      "required": false
+    },
+    {
+      "id": "arcadia_lib:staff_darkdiamons",
+      "required": false
+    },
+    {
+      "id": "arcadia_lib:staff_fricadelle",
+      "required": false
+    },
+    {
+      "id": "arcadia_lib:staff_fufu",
+      "required": false
+    },
+    {
+      "id": "arcadia_lib:staff_gaspich",
+      "required": false
+    },
+    {
+      "id": "arcadia_lib:staff_healeuras",
+      "required": false
+    },
+    {
+      "id": "arcadia_lib:staff_jlpopeye",
+      "required": false
+    },
+    {
+      "id": "arcadia_lib:staff_loldragman",
+      "required": false
+    },
+    {
+      "id": "arcadia_lib:staff_nathinator",
+      "required": false
+    },
+    {
+      "id": "arcadia_lib:staff_netorse",
+      "required": false
+    },
+    {
+      "id": "arcadia_lib:staff_nokhxyr",
+      "required": false
+    },
+    {
+      "id": "arcadia_lib:staff_not_found",
+      "required": false
+    },
+    {
+      "id": "arcadia_lib:staff_rayser",
+      "required": false
+    },
+    {
+      "id": "arcadia_lib:staff_royalf",
+      "required": false
+    },
+    {
+      "id": "arcadia_lib:staff_sea",
+      "required": false
+    },
+    {
+      "id": "arcadia_lib:staff_siriust",
+      "required": false
+    },
+    {
+      "id": "arcadia_lib:staff_skaizenn",
+      "required": false
+    },
+    {
+      "id": "arcadia_lib:staff_tyvrax",
+      "required": false
+    },
+    {
+      "id": "arcadia_lib:staff_vyrriox",
+      "required": false
+    },
+    {
+      "id": "arcadia_lib:staff_yoto",
+      "required": false
+    },
+    {
+      "id": "arcadia_lib:staff_youpax",
+      "required": false
+    },
+    {
+      "id": "arcadia_pets:staff_beuzed",
+      "required": false
+    },
+    {
+      "id": "arcadia_pets:staff_darkdiamons",
+      "required": false
+    },
+    {
+      "id": "arcadia_pets:staff_flypiwhite",
+      "required": false
+    },
+    {
+      "id": "arcadia_pets:staff_fricadelle",
+      "required": false
+    },
+    {
+      "id": "arcadia_pets:staff_fufu",
+      "required": false
+    },
+    {
+      "id": "arcadia_pets:staff_gaspich",
+      "required": false
+    },
+    {
+      "id": "arcadia_pets:staff_healeuras",
+      "required": false
+    },
+    {
+      "id": "arcadia_pets:staff_jlpopeye",
+      "required": false
+    },
+    {
+      "id": "arcadia_pets:staff_loldragman",
+      "required": false
+    },
+    {
+      "id": "arcadia_pets:staff_nathinator",
+      "required": false
+    },
+    {
+      "id": "arcadia_pets:staff_netorse",
+      "required": false
+    },
+    {
+      "id": "arcadia_pets:staff_nokhxyr",
+      "required": false
+    },
+    {
+      "id": "arcadia_pets:staff_not_found",
+      "required": false
+    },
+    {
+      "id": "arcadia_pets:staff_rayser",
+      "required": false
+    },
+    {
+      "id": "arcadia_pets:staff_royalf",
+      "required": false
+    },
+    {
+      "id": "arcadia_pets:staff_sea",
+      "required": false
+    },
+    {
+      "id": "arcadia_pets:staff_siriust",
+      "required": false
+    },
+    {
+      "id": "arcadia_pets:staff_skaizenn",
+      "required": false
+    },
+    {
+      "id": "arcadia_pets:staff_tyvrax",
+      "required": false
+    },
+    {
+      "id": "arcadia_pets:staff_voraxfr",
+      "required": false
+    },
+    {
+      "id": "arcadia_pets:staff_vyrriox",
+      "required": false
+    },
+    {
+      "id": "arcadia_pets:staff_yoto",
+      "required": false
+    },
+    {
+      "id": "arcadia_pets:staff_youpax",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:anaconda_part",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:cachalot_part",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:cachalot_echo",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:centipede_body",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:centipede_tail",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:giant_squid_part",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:tendon_segment",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:squid_grapple",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:fart",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:gust",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:mosquito_spit",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:mud_ball",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:pollen_ball",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:sand_shot",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:tossed_item",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:vine_lasso",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:void_portal",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:void_worm_shot",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:enderiophage_rocket",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:shark_tooth_arrow",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:cockroach_egg",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:crocodile_egg",
+      "required": false
+    },
+    {
+      "id": "wildcreatures:duck_egg_projectile",
+      "required": false
+    },
+    {
+      "id": "wildcreatures:owl_feather_arrow",
+      "required": false
+    },
+    {
+      "id": "wildcreatures:shark_tooth_arrow",
+      "required": false
+    },
+    {
+      "id": "wildcreatures:venom_arrow",
+      "required": false
+    },
+    {
+      "id": "jagmkiwis:laser_beam",
+      "required": false
+    },
+    {
+      "id": "jagmkiwis:kiwi_egg",
+      "required": false
+    },
+    {
+      "id": "livingthings:thrown_ostrich_egg",
+      "required": false
+    },
+    {
+      "id": "vibrantparrots:parrot_egg",
+      "required": false
+    },
+    {
+      "id": "friendsandfoes:ice_chunk",
+      "required": false
+    },
+    {
+      "id": "friendsandfoes:player_illusion",
+      "required": false
+    }
+  ]
+}

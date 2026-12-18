@@ -1,0 +1,79 @@
+{
+  "title": "Ender Stalkers",
+  "icon": "minecraft:ender_pearl",
+  "x": 6.8,
+  "y": 2.85,
+  "description": [
+    "Hunt endermen and claim one supply bundle when you return.",
+    {
+      "type": "entity",
+      "entity": "minecraft:enderman",
+      "pose": "idle",
+      "height": 72,
+      "spin": true
+    },
+    "Accept the hunt before engaging the targets. Three hunts are offered each day at 00:00 UTC."
+  ],
+  "optional": true,
+  "story": false,
+  "visibility": "full",
+  "progression": "flexible",
+  "accept": true,
+  "abandon": true,
+  "repeat": {
+    "reset": "daily",
+    "time": "00:00",
+    "zone": "UTC"
+  },
+  "bounty": {
+    "weight": 2,
+    "when": [
+      {
+        "type": "quest",
+        "quest": "learn_rpg/08_hunt"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "type": "kill",
+      "entity": "minecraft:enderman",
+      "count": 6
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 3,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "type": "item",
+          "item": "minecraft:arrow",
+          "count": 8
+        },
+        {
+          "type": "item",
+          "item": "minecraft:cooked_beef",
+          "count": 2
+        }
+      ],
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "reputation",
+      "id": "hunter_guild",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "size": 0.95,
+  "shape": "shield",
+  "subtitle": "Hunt endermen and claim one supply bundle when you return."
+}

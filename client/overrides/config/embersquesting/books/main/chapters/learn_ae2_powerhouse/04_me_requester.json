@@ -1,0 +1,54 @@
+{
+  "title": "Auto-Stock with ME Requester",
+  "subtitle": "Keep alloys, circuits, and catalysts stocked automatically in ME.",
+  "icon": "merequester:requester",
+  "x": -4.25,
+  "y": 1.3,
+  "size": 0.95,
+  "shape": "hexagon",
+  "deps": {
+    "all": [
+      "learn_ae2_powerhouse/01_entro_crystals"
+    ]
+  },
+  "description": [
+    "The ME Requester monitors stock levels and schedules autocrafting batches whenever an item drops below your target threshold.",
+    {
+      "type": "recipe",
+      "recipe": "merequester:requester",
+      "align": "center"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "merequester:requester",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "merequester:requester_terminal",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 20,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

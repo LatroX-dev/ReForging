@@ -1,0 +1,35 @@
+{
+  "title": "A Companion of Your Own",
+  "description": [
+    "Find an Arcadia Pet Crate or buy one with ReForging Coins in the Shop. Open it to discover your new companion.",
+    "Open your crate, then use the Pet Panel in Help and Progress to inspect your companion."
+  ],
+  "icon": "arcadia_pets:common_pet_bag",
+  "x": -4.3,
+  "y": -2.05,
+  "size": 0.88,
+  "shape": "heart",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "title": "Any Pet Crate or stored Pet",
+      "icon": "arcadia_pets:common_pet_bag",
+      "count": 1,
+      "mode": "detect",
+      "tag": "reforging:quests/alternatives/arcadia_first_companion_0"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "subtitle": "Find an Arcadia Pet Crate or buy one with ReForging Coins in the Shop."
+}

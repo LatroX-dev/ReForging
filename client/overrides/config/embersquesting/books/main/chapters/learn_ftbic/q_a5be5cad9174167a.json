@@ -1,0 +1,104 @@
+{
+  "title": "A Stable LV Setup",
+  "description": [
+    "Add an LV Battery Box and observe charging and discharge in the same low-voltage network. Confirm that both machines still receive power.",
+    "Before connecting a different mod's generator, read the Energy Rectifiers chapter in the FTBIC guide. Keep the adapter and voltage choices deliberate.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "ftbic:lv_battery_box"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "recipe",
+      "recipe": "ftbic:shaped/lv_battery_box",
+      "align": "center"
+    },
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "GBMC"
+        ]
+      ],
+      "key": {
+        "G": "ftbic:basic_generator",
+        "B": "ftbic:lv_battery_box",
+        "M": "ftbic:macerator",
+        "C": "ftbic:compressor"
+      },
+      "slice": "off",
+      "height": 146,
+      "yaw": -135,
+      "pitch": 26,
+      "interactive": true,
+      "controls": true,
+      "world_preview": true,
+      "materials": true,
+      "frame": true,
+      "loop": false,
+      "steps": [
+        {
+          "ticks": 55,
+          "caption": "Keep all four blocks at Low Voltage (LV) to avoid cable and machine overvoltage."
+        }
+      ]
+    }
+  ],
+  "icon": "ftbic:lv_battery_box",
+  "x": -4.25,
+  "y": 1.07,
+  "size": 0.85,
+  "shape": "octagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "ftbic:lv_battery_box",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "checkmark",
+      "title": "I tested the generator, LV storage and processing pair together"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "table",
+      "table": "tech_supply_cache",
+      "mode": "random",
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_ftbic/q_6c3b759bf322e558"
+    ]
+  },
+  "subtitle": "Add an LV Battery Box and observe charging and discharge in the same."
+}

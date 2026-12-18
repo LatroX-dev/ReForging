@@ -1,0 +1,89 @@
+{
+  "title": "Decide Who Holds the Keys",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Distinguish access from management when sharing a network.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Review owner, manager and member roles in the Network Controller.",
+    "2. Bind the Member Connector to the intended network; check its identity before sharing it.",
+    "3. Give your teammate only the permissions they need. Treat bound terminals as keys and check access together.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "beyonddimensions:net_member_inviter"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "beyonddimensions:net_member_inviter",
+      "align": "center"
+    }
+  ],
+  "icon": "beyonddimensions:net_member_inviter",
+  "x": 5.73,
+  "y": -5.95,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "beyonddimensions:net_member_inviter",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 1,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "storage/q_38400c8d7c157c1f"
+    ]
+  },
+  "subtitle": "Distinguish access from management when sharing a network."
+}

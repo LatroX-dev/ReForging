@@ -1,0 +1,86 @@
+{
+  "title": "Chloride Before Crystals",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Extend a working ore line with a verified chemical supply.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Inspect the Hydrogen Chloride recipe and trace its required gases back to your water and brine systems.",
+    "2. Supply the Chemical Injection Chamber, then connect its output to the purification line.",
+    "3. Prove the gas supply can keep up with one machine before upgrading all processing stages.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Keep the existing simpler ore line usable until the new supply chain works.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "mekanism:chemical_injection_chamber",
+        "mekanism:chemical_infuser"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "mekanism:chemical_injection_chamber",
+  "x": -2.38,
+  "y": 4.22,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "mekanism:chemical_injection_chamber",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "mekanism:chemical_infuser",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 1,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_mekanism/q_c5ae892d51195b8d"
+    ]
+  },
+  "subtitle": "Extend a working ore line with a verified chemical supply."
+}

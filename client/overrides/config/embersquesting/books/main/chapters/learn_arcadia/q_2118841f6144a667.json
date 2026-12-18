@@ -1,0 +1,60 @@
+{
+  "title": "A Small Treat",
+  "description": [
+    "Prepare eight Pet Treats. Craft them using EMI or buy them in the Shop.",
+    "Right-click your own companion with a Pet Treat to feed and train it. Pet Snacks grant more skill experience. Ordinary food also restores hunger and adds bond; favourite foods give extra bond.",
+    "Summoned and shoulder pets get hungry over time; pets stored in the collection do not. Check the pet panel before a long trip, and keep suitable food with you.",
+    "This task checks your supplies, not pet level. The eight treats remain yours.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "arcadia_pets:pet_treat"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "arcadia_pets:pet_treat",
+  "x": -0.5,
+  "y": -2.05,
+  "size": 0.88,
+  "shape": "heart",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 8,
+      "mode": "detect",
+      "item": "arcadia_pets:pet_treat"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_arcadia/q_158f5385a1781d1d"
+    ]
+  },
+  "subtitle": "Prepare eight Pet Treats."
+}

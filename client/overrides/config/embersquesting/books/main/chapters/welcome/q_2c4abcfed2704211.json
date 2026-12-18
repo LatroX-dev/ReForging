@@ -1,0 +1,73 @@
+{
+  "title": "Ready to Explore",
+  "description": [
+    "Make a compass and pack spare tools, food and lighting before a trip. A compass alone does not point to a custom waypoint; use the map to mark discoveries.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "minecraft:compass"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "callout",
+      "kind": "note",
+      "title": "Journal Features",
+      "text": "Toggle the World button in the top bar to explore chapters as interactive 3D islands, or use the search bar to jump straight to any mod, block, or item."
+    },
+    {
+      "type": "locate",
+      "kind": "structure",
+      "ref": "#minecraft:village",
+      "radius": 2500,
+      "label": "Locate Nearest Village",
+      "coords": true,
+      "waypoint": true,
+      "remove_on_complete": false
+    }
+  ],
+  "icon": "minecraft:compass",
+  "x": 5.12,
+  "y": -0.5,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "minecraft:compass"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "deps": {
+    "all": [
+      "welcome/q_797db740164ef734"
+    ]
+  },
+  "subtitle": "Make a compass and pack spare tools, food and lighting before a trip."
+}

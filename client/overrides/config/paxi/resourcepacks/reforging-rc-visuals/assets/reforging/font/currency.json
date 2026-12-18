@@ -1,0 +1,19 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "reforging:font/rc_coin.png",
+      "height": 10,
+      "ascent": 8,
+      "chars": [
+        "\ue9f0"
+      ]
+    },
+    {
+      "type": "space",
+      "advances": {
+        " ": 4
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Bacon",
+  "icon": "croptopia:bacon",
+  "category": "croptopia:ingredients",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:bacon"
+    }
+  ]
+}

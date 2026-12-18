@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABA",
+    "CSC",
+    "ABA"
+  ],
+  "key": {
+    "A": "forbidden_arcanus:deorum_block",
+    "B": "forbidden_arcanus:dark_nether_star",
+    "C": "forbidden_arcanus:stellarite_block",
+    "S": "forbidden_arcanus:eternal_stella"
+  },
+  "result": {
+    "id": "kubejs:reforging_arcane_keystone",
+    "count": 1
+  }
+}

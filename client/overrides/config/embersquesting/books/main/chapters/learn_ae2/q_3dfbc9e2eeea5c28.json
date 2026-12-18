@@ -1,0 +1,57 @@
+{
+  "title": "Request One Real Craft",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Join the pattern, provider, assembler and crafting CPU into a working job.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Encode one simple crafting recipe and place the pattern in a powered provider facing a Molecular Assembler.",
+    "2. Ensure a valid crafting CPU is available and the network can see all ingredients.",
+    "3. Request one output. If it stalls, inspect the missing ingredients and CPU status before adding more machines.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Self-check: one newly encoded AE2 crafting request completed."
+  ],
+  "icon": "ae2:1k_crafting_storage",
+  "x": 10.88,
+  "y": -0.8,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "one newly encoded AE2 crafting request completed."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_ae2/q_1e57f4cffebda996"
+    ]
+  },
+  "subtitle": "Join the pattern, provider, assembler and crafting CPU into a working job."
+}

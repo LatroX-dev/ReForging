@@ -1,0 +1,31 @@
+{
+  "configVersion": 3,
+  "blurContainers": true,
+  "blurBooks": true,
+  "blurSigns": true,
+  "blurCommandBlocks": true,
+  "blurDeathScreen": false,
+  "blurTitleScreen": false,
+  "darkenTitleScreen": false,
+  "reduceInGameBlur": false,
+  "showScreenID": false,
+  "forceEnabledScreens": [
+    "dev.emi.emi.screen.RecipeScreen",
+    "mezz.jei.gui.recipes.RecipesGui",
+    "me.shedaniel.rei.impl.client.gui.screen.DefaultDisplayViewingScreen"
+  ],
+  "forceDisabledScreens": [
+    "net.irisshaders.iris.gui.screen.ShaderPackScreen"
+  ],
+  "useGradient": true,
+  "gradientStart": "#0B1116",
+  "gradientStartAlpha": 72,
+  "gradientEnd": "#070B0E",
+  "gradientEndAlpha": 96,
+  "gradientRotation": 0,
+  "rainbowMode": false,
+  "fadeTimeMillis": 160,
+  "fadeOutTimeMillis": 120,
+  "blurAnimationCurve": "CUBIC",
+  "backgroundAnimationCurve": "CUBIC"
+}

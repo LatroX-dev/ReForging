@@ -1,0 +1,82 @@
+{
+  "id": "shop_logistics",
+  "title": "Logistics & Building",
+  "icon": "buildinggadgets2:gadget_building",
+  "order": 6,
+  "scope": "solo",
+  "book": "rewards",
+  "group": "",
+  "visibility": "visible",
+  "shop": {
+    "entries": [
+      {
+        "item": "buildinggadgets2:gadget_building",
+        "count": 1,
+        "price": 24,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false,
+        "cooldown": 24000,
+        "amount_before_cooldown": 1
+      },
+      {
+        "item": "buildinggadgets2:gadget_copy_paste",
+        "count": 1,
+        "price": 30,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false,
+        "cooldown": 24000,
+        "amount_before_cooldown": 1
+      },
+      {
+        "item": "buildinggadgets2:gadget_exchanging",
+        "count": 1,
+        "price": 26,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false,
+        "cooldown": 24000,
+        "amount_before_cooldown": 1
+      },
+      {
+        "item": "integrateddynamics:cable",
+        "count": 8,
+        "price": 4,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false
+      },
+      {
+        "item": "laserio:card_holder",
+        "count": 1,
+        "price": 8,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false,
+        "cooldown": 24000,
+        "amount_before_cooldown": 1
+      },
+      {
+        "item": "pipez:universal_pipe",
+        "count": 16,
+        "price": 6,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false,
+        "cooldown": 24000,
+        "amount_before_cooldown": 2
+      },
+      {
+        "item": "modularrouters:modular_router",
+        "count": 1,
+        "price": 14,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false,
+        "cooldown": 24000,
+        "amount_before_cooldown": 1
+      }
+    ]
+  }
+}

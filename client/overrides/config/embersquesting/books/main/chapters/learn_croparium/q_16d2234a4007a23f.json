@@ -1,0 +1,36 @@
+{
+  "title": "Harvest without Replanting",
+  "description": [
+    "Self-check: let one plant mature, then right-click it with right-click harvesting enabled. Collect the original AE2 material while leaving the plant in place.",
+    "Check the soil and its required environment if growth stalls. Start with one visible plant before building a large field. Croparium crops are not ordinary vanilla CropBlock plants, so test other mods' harvesters separately."
+  ],
+  "icon": "ae2:certus_quartz_crystal",
+  "x": 4.9,
+  "y": -2.0,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Self-check: one mature plant produces its expected AE2 material"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 15,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_croparium/q_5de5e4470d65dd0a"
+    ]
+  },
+  "subtitle": "Self-check: let one plant mature."
+}

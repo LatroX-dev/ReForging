@@ -1,0 +1,49 @@
+{
+  "title": "Read More than the Stored Total",
+  "description": [
+    "Connect a Flow Grid to RS or a Flow Terminal to ME. Use the addon for your chosen network; the two systems keep separate histories.",
+    "Stored amount tells you what is left. Flow analytics compares what enters and leaves over time. You do not need to build both storage systems for this route."
+  ],
+  "icon": "appliedflowanalytics:flow_terminal",
+  "x": -5.38,
+  "y": -5.9,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "title": "Either network flow screen",
+      "icon": "refinedflowanalytics:flow_grid",
+      "count": 1,
+      "mode": "detect",
+      "tag": "reforging:quests/alternatives/analytics_terminal_0"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 15,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_ae2/q_a6dd51420d885711"
+    ]
+  },
+  "aliases": [
+    "learn_analytics/q_7edbab997ddb17ea"
+  ],
+  "subtitle": "Connect a Flow Grid to RS or a Flow Terminal to ME."
+}

@@ -1,0 +1,17 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "#reforging:ingredients/raw_garlic",
+    "#reforging:ingredients/raw_broccoli",
+    "#c:crops/bellpepper",
+    "#c:crops/greenonion",
+    "#c:olive_oils",
+    "minecraft:carrot"
+  ],
+  "result": {
+    "id": "croptopia:stir_fry",
+    "count": 1
+  }
+}

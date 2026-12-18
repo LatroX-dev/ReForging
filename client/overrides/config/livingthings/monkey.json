@@ -1,0 +1,9 @@
+{
+	"canAttack": true,
+	"health": 6.0,
+	"movementSpeed": 0.23,
+	"attackDamage": 3.0,
+	"temptRange": 10.0,
+	"maxSpawnedInChunk": 7,
+	"spawnBiomes": []
+}

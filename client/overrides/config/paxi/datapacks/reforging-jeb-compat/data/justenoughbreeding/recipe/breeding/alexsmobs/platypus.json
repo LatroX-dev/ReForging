@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "alexsmobs"
+    }
+  ],
+  "type": "justenoughbreeding:breeding",
+  "mod": "alexsmobs",
+  "input_entity": "alexsmobs:platypus",
+  "inputs": "#alexsmobs:platypus_breedables",
+  "outputs": "alexsmobs:platypus_egg",
+  "spawn_eggs": "alexsmobs:spawn_egg_platypus"
+}

@@ -1,0 +1,56 @@
+{
+  "title": "Infinity Ore Miner",
+  "subtitle": "Construct the multiblock Ore Miner with crystal tiers for massive yields.",
+  "icon": "infinity_nexus_miner:miner",
+  "x": 3.25,
+  "y": 1.1,
+  "size": 1.0,
+  "shape": "gear",
+  "deps": {
+    "all": [
+      "learn_infinity_nexus/03_assembler_line"
+    ]
+  },
+  "description": [
+    "Assemble a tiered Infinity Ore Miner frame with Structural Blocks and Crystal tiers, then connect item extraction straight into your storage network.",
+    {
+      "type": "callout",
+      "kind": "tip",
+      "title": "Upgradeable Structure",
+      "text": "Start with Stone or Iron structural rings and step up through Gold, Diamond, and Netherite tiers as your FE budget grows."
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "infinity_nexus_miner:miner",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "observe",
+      "block": "infinity_nexus_miner:miner",
+      "ticks": 15,
+      "optional": true,
+      "title": "Bonus: Inspect your placed Ore Miner"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 30,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 4,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

@@ -1,0 +1,41 @@
+{
+  "title": "An End-Material Crop",
+  "description": [
+    "Charged Certus Quartz, Ender Dust and Fluix Pearl seeds use End Embryo Shards and End Stone Farmland. Gather the original resource before crafting its seed.",
+    "End Stone Farmland needs Croparium's Dragon Breath fluid nearby instead of water. Set up a separate field with the right soil and fluid."
+  ],
+  "icon": "cp_ae2:charged_certus_quartz_crystal_seeds",
+  "x": 4.9,
+  "y": 1.0,
+  "size": 0.88,
+  "shape": "heart",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "title": "Any End-type AE2 resource seed",
+      "icon": "cp_ae2:charged_certus_quartz_crystal_seeds",
+      "count": 1,
+      "mode": "detect",
+      "tag": "reforging:quests/alternatives/cp_end_seeds_0"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 15,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_croparium/q_5de5e4470d65dd0a",
+      "learn_croparium/q_16d2234a4007a23f"
+    ]
+  },
+  "subtitle": "Charged Certus Quartz, Ender Dust and Fluix Pearl seeds use End Embryo Shards."
+}

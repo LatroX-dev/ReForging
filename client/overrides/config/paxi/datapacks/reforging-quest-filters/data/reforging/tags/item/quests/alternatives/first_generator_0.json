@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "mekanismgenerators:heat_generator",
+    "oritech:basic_generator",
+    "energizedpower:coal_engine",
+    "powah:furnator_starter"
+  ]
+}

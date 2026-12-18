@@ -1,0 +1,13 @@
+{
+  "pack": {
+    "min_format": [
+      84,
+      0
+    ],
+    "max_format": [
+      84,
+      0
+    ],
+    "description": "ReForging: native item-model definitions for legacy upstream model resources"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "title": "Take Flight",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Add powered flight to your chemtech equipment.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Research Chem Jets at the Lab Bench and make two Jet Nozzles. Upgrade a Chem Tank at the Awakened Workbench; the fuel stays in it.",
+    "2. Equip and fuel the Jet Tank. Hold Jump in the air to climb and use the hover key to hold height. Check Controls for your chosen binding.",
+    "3. Practice a short flight near a landing area, then compare fuels before a longer trip.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "hextale:chem_jet_tank",
+        "hextale:jet_nozzle",
+        "hextale:chem_tank"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "hextale:chem_jet_tank",
+  "x": -3.83,
+  "y": 3.62,
+  "size": 0.88,
+  "shape": "diamond",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "hextale:chem_jet_tank",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "checkmark",
+      "title": "I completed a short powered flight and landed."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_hextale/q_hextale_chemsteel_workshop"
+    ]
+  },
+  "aliases": [
+    "magic/q_hextale_chem_jets"
+  ],
+  "subtitle": "Add powered flight to your chemtech equipment."
+}

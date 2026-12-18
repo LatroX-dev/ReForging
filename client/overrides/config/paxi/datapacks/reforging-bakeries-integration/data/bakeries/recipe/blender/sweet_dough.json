@@ -1,0 +1,18 @@
+{
+  "type": "bakeries:blender",
+  "ingredients": [
+    "#reforging:ingredients/refined_wheat_flour",
+    "#reforging:ingredients/refined_wheat_flour",
+    "#reforging:ingredients/refined_wheat_flour",
+    "#reforging:ingredients/refined_wheat_flour",
+    "minecraft:sugar",
+    "#reforging:ingredients/bottled_milk",
+    "bakeries:bottle_yeast",
+    "#c:salt",
+    "#c:butter"
+  ],
+  "result": {
+    "count": 1,
+    "id": "bakeries:sweet_dough"
+  }
+}

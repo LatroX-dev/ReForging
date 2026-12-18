@@ -1,0 +1,47 @@
+{
+  "title": "A Patient Experiment",
+  "description": [
+    "Craft an Unstable Space-Time Fragment using a Nether Star and carry it until it stabilises. The tooltip shows the remaining cycles; the default takes about one hour at normal game speed.",
+    "Create a Beyond Dimensions network with an AE2 256k Cell Component or an RS 64k Storage Part. Gather the Netherite Ingots, Ender Pearls and stable fragment shown in the Generator recipe.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "beyonddimensions:stable_space_time_fragment"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "beyonddimensions:stable_space_time_fragment",
+  "x": -10.88,
+  "y": -7.35,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "beyonddimensions:stable_space_time_fragment"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "subtitle": "Craft an Unstable Space-Time Fragment using a Nether Star and carry it until."
+}

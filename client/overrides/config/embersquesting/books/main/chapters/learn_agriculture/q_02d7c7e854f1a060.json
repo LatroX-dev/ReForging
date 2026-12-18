@@ -1,0 +1,77 @@
+{
+  "title": "Assemble the Awakening Site",
+  "description": [
+    "Place the Awakening Altar and follow its in-world placement guide for four pedestals and four Essence Vessels. Fill the vessels with the elemental essences specified by the recipe.",
+    "The altar, pedestals and vessels have different roles. Place the item ingredients in their correct positions, then activate the completed setup with redstone or the mod's wand.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "mysticalagriculture:awakening_altar",
+        "mysticalagriculture:awakening_pedestal",
+        "mysticalagriculture:essence_vessel"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "mysticalagriculture:awakening_altar",
+      "align": "center"
+    }
+  ],
+  "icon": "mysticalagriculture:awakening_altar",
+  "x": 1.38,
+  "y": 1.07,
+  "size": 0.88,
+  "shape": "heart",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "mysticalagriculture:awakening_altar"
+    },
+    {
+      "type": "item",
+      "count": 4,
+      "mode": "detect",
+      "item": "mysticalagriculture:awakening_pedestal"
+    },
+    {
+      "type": "item",
+      "count": 4,
+      "mode": "detect",
+      "item": "mysticalagriculture:essence_vessel"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_agriculture/q_6d2522a2ead17ba4"
+    ]
+  },
+  "subtitle": "Place the Awakening Altar and follow its in-world placement guide for four."
+}

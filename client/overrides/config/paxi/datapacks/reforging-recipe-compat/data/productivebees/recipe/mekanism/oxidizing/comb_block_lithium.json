@@ -1,0 +1,27 @@
+{
+  "type": "mekanism:oxidizing",
+  "input": {
+    "count": 1,
+    "ingredient": {
+      "neoforge:ingredient_type": "productivebees:component",
+      "components": {
+        "productivebees:bee_type": "productivebees:mekanism/lithium"
+      },
+      "items": "productivebees:configurable_comb"
+    }
+  },
+  "output": {
+    "id": "mekanism:lithium",
+    "amount": 100
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mekanism"
+    },
+    {
+      "type": "productivebees:bee_exists",
+      "bee": "productivebees:mekanism/lithium"
+    }
+  ]
+}

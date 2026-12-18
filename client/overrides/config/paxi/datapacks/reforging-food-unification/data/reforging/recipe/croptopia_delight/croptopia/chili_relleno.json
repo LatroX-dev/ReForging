@@ -1,0 +1,16 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "#c:crops/chile_pepper",
+    "croptopia:flour",
+    "minecraft:egg",
+    "#reforging:ingredients/culinary_salt",
+    "#c:olive_oils"
+  ],
+  "result": {
+    "id": "croptopia:chili_relleno",
+    "count": 1
+  }
+}

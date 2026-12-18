@@ -1,0 +1,57 @@
+{
+  "title": "Build the Basic Generator",
+  "description": [
+    "Build a Basic Generator from the shown battery, metal and Iron Furnace ingredients. Fuel it and inspect its energy output.",
+    "Keep the first network at low voltage. Higher-tier generators are later projects, not a drop-in replacement on an LV cable.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "ftbic:basic_generator"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "recipe",
+      "recipe": "ftbic:shaped/basic_generator",
+      "align": "center"
+    }
+  ],
+  "icon": "ftbic:basic_generator",
+  "x": -0.5,
+  "y": -2.08,
+  "size": 0.85,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "ftbic:basic_generator",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_ftbic/q_070c4597d00b01aa"
+    ]
+  },
+  "subtitle": "Build a Basic Generator from the shown battery, metal and Iron Furnace ingredients."
+}

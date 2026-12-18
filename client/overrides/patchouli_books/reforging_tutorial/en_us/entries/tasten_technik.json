@@ -1,0 +1,36 @@
+{
+  "name": "Controls: Equipment",
+  "category": "patchouli:hilfe",
+  "icon": "minecraft:textures/item/iron_chestplate.png",
+  "sortnum": 22,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Backpack: $(k:key.sophisticatedbackpacks.open_backpack) · Tool Pouch: $(k:key.toolpouch.open_tool_pouch)$(li)ReMatter Terminal: $(k:key.rematter.open_wireless_terminal) · Lens: $(k:key.rematter.toggle_discovery_lens)$(li)Forsaken Relics (hover/hand): $(k:key.forsaken_relics.relic_screen)$(li)Building Gadgets Menu: $(k:key.buildinggadgets2.settings_menu)$(li)Oritech Augments: $(k:key.oritech.augment_screen)$(li)Universal Grid Mode (GUI): $(k:key.universalgrid.switch_wireless_universal_grid_type)$(li)Jetpack engine / hover: $(k:keybind.ironjetpacks.engine) / $(k:keybind.ironjetpacks.hover)$(br2)Open Curios from the inventory button or the $(bold)K$() Equipment OmniWheel."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Tool Pouch & Belt Lantern$(reset)$(br2)Open your Tool Pouch and hover over a slot. Press $(k:key.toolpouch.bind_slot_toggle), then the key you want to use. That key switches the slot's tool function on or off; a red slot is disabled.$(br2)$(bold)Traveler's Lantern:$() Equip a vanilla or soul lantern in the Curios $(bold)Belt$() slot for hands-free dynamic lighting."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Tech, RPG & Companions",
+      "text": "Rare equipment toggles and sub-menus live inside $(bold)Omni Wheel$() ($(k:key.omniwheel.open_wheel)):$(br2)$(li)$(bold)G$(): AE2, RS, Beyond, Bags & Upgrades$(li)$(bold)K$(): Curios, Mekanism, Quantum, Flight & Relics$(li)$(bold)R$(): Building Gadgets, Just Dire & Mining$(li)$(bold)P$(): Shaders, Sound Muffler, HUDs, Pets & Familiars$(br2)$(bold)RPG Series:$() Open the Skill Tree with $(k:key.puffish_skills.open), hold $(k:keybindings.spell_engine.tooltip_details) for spell details or to bypass the spell hotbar, and craft class gear, runes, and jewelry."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "reforging:textures/gui/tutorial_emblem.png"
+      ],
+      "title": "LatroX",
+      "border": false,
+      "text": ""
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "quiver_controls",
+      "title": "Quiver Controls",
+      "text": "The Supplementaries Quiver key stays unbound by default so $(k:keybind.ironjetpacks.engine) remains dedicated to your jetpack engine.$(br2)If you carry a quiver, assign $(bold)Quiver$() a free physical key in Controls and hold-and-release that key to use the quiver selector."
+    }
+  ]
+}

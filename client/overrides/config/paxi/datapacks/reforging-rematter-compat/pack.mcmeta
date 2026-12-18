@@ -1,0 +1,29 @@
+{
+  "pack": {
+    "min_format": [
+      101,
+      1
+    ],
+    "max_format": [
+      101,
+      1
+    ],
+    "description": "ReForging: ReMatter coexistence safeguards"
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "^occultism$",
+        "path": "^recipe/crafting/gray_paste/obsidian\\.json$"
+      },
+      {
+        "namespace": "^occultism$",
+        "path": "^recipe/crystallize/obsidian\\.json$"
+      },
+      {
+        "namespace": "^netherite$",
+        "path": "^recipe/netherite\\.json$"
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "title": "Lexica Botania & Petal Apothecary",
+  "description": [
+    "Begin your botanical journey with Mystical Flowers, which generate naturally in newly generated terrain and can be grown anywhere in existing worlds using Floral Fertilizer.",
+    "Craft the Lexica Botania (supported in the Eccentric Tome) for complete in-game mechanics, and place a Petal Apothecary filled with water to craft functional and generating flora.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "botania:lexicon",
+        "botania:apothecary_default",
+        "botania:fertilizer"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "Key recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "botania:apothecary_default",
+      "align": "center"
+    }
+  ],
+  "icon": "botania:lexicon",
+  "x": -4.25,
+  "y": -3.5,
+  "size": 0.9,
+  "shape": "diamond",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "botania:lexicon"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "botania:apothecary_default"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "deps": {},
+  "subtitle": "Begin your botanical journey with Mystical Flowers."
+}

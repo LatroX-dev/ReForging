@@ -1,0 +1,13 @@
+{
+  "pack": {
+    "description": "ReSource processing artwork for ReForging",
+    "max_format": [
+      84,
+      0
+    ],
+    "min_format": [
+      84,
+      0
+    ]
+  }
+}

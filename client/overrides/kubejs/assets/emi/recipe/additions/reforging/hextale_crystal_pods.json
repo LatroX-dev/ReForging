@@ -1,0 +1,12 @@
+{
+  "type": "emi:info",
+  "stacks": [
+    "item:hextale:crystal_pod",
+    "item:hextale:crystal_cane"
+  ],
+  "text": [
+    "emi.info.reforging.hextale_crystal_pods.grow",
+    "emi.info.reforging.hextale_crystal_pods.harvest",
+    "emi.info.reforging.hextale_crystal_pods.use"
+  ]
+}

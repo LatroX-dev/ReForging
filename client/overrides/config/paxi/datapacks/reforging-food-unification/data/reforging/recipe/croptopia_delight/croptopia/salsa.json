@@ -1,0 +1,20 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  },
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "#reforging:ingredients/raw_tomato",
+    "#c:crops/chile_pepper",
+    "#c:crops/tomatillo",
+    "#reforging:ingredients/raw_lime",
+    "#reforging:ingredients/culinary_salt"
+  ],
+  "result": {
+    "id": "croptopia:salsa",
+    "count": 4
+  }
+}

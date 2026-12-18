@@ -1,0 +1,57 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "livingthings:cooked_crab",
+      "required": false
+    },
+    {
+      "id": "livingthings:cooked_elephant",
+      "required": false
+    },
+    {
+      "id": "livingthings:cooked_giraffe",
+      "required": false
+    },
+    {
+      "id": "livingthings:cooked_lion",
+      "required": false
+    },
+    {
+      "id": "livingthings:cooked_ostrich",
+      "required": false
+    },
+    {
+      "id": "hybrid_birds:cooked_duck",
+      "required": false
+    },
+    {
+      "id": "hybrid_birds:cooked_goose",
+      "required": false
+    },
+    {
+      "id": "hybrid_birds:cooked_puffin",
+      "required": false
+    },
+    {
+      "id": "hybrid_birds:cooked_turkey",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:cooked_kangaroo_meat",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:cooked_moose_ribs",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:cooked_catfish",
+      "required": false
+    },
+    {
+      "id": "alexsmobs:cooked_lobster_tail",
+      "required": false
+    }
+  ]
+}

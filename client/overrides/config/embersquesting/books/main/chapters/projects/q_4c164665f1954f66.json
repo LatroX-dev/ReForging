@@ -1,0 +1,69 @@
+{
+  "title": "Another Body, Another Plan",
+  "description": [
+    "Craft a NeoSync Shell Constructor. Read the guide before genetic sampling: it can deal fatal damage. Prepare at a safe base; each body has its own inventory and experience.",
+    "Name your Shell Constructor or Shell Storage in an anvil before placing it. The selector uses that name and shows the location when you hover over the shell. The name survives picking the block back up.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "neosync:shell_constructor"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "neosync:shell_constructor",
+      "align": "center"
+    }
+  ],
+  "icon": "neosync:shell_constructor",
+  "x": 3.3,
+  "y": 3.56,
+  "size": 0.88,
+  "shape": "pentagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "neosync:shell_constructor"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 20,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 2
+    }
+  ],
+  "deps": {
+    "all": [
+      "projects/q_4d8b1d38f38cb849"
+    ]
+  },
+  "subtitle": "Craft a NeoSync Shell Constructor."
+}

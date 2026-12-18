@@ -1,0 +1,90 @@
+{
+  "id": "shop_companions",
+  "title": "Companions & Caches",
+  "icon": "arcadia_pets:common_pet_bag",
+  "order": 7,
+  "scope": "solo",
+  "book": "rewards",
+  "group": "",
+  "visibility": "visible",
+  "shop": {
+    "entries": [
+      {
+        "item": "arcadia_pets:common_pet_bag",
+        "count": 1,
+        "price": 8,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false,
+        "cooldown": 24000,
+        "amount_before_cooldown": 1
+      },
+      {
+        "item": "arcadia_pets:rare_pet_bag",
+        "count": 1,
+        "price": 24,
+        "sell": 0,
+        "lock": "learn_arcadia/q_158f5385a1781d1d",
+        "singleplayer_only": false,
+        "cooldown": 72000,
+        "amount_before_cooldown": 1
+      },
+      {
+        "item": "arcadia_pets:pet_treat",
+        "count": 4,
+        "price": 4,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false
+      },
+      {
+        "item": "arcadialootbox:lootbox_chest",
+        "count": 1,
+        "price": 12,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false,
+        "components": "{\"minecraft:custom_data\":{\"LootboxID\":\"reforging_companion\"},\"minecraft:item_name\":{\"text\":\"LX Companion Cache\",\"color\":\"#91C846\",\"italic\":false}}",
+        "cooldown": 48000,
+        "amount_before_cooldown": 1
+      },
+      {
+        "item": "arcadialootbox:lootbox_chest",
+        "count": 1,
+        "price": 14,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false,
+        "components": "{\"minecraft:custom_data\":{\"LootboxID\":\"reforging_workshop\"},\"minecraft:item_name\":{\"text\":\"LX Supply Cache\",\"color\":\"#91C846\",\"italic\":false}}",
+        "cooldown": 48000,
+        "amount_before_cooldown": 1
+      },
+      {
+        "item": "minecraft:music_disc_otherside",
+        "count": 1,
+        "price": 14,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false,
+        "components": "{\"minecraft:item_name\":{\"text\":\"Otherside - Music Disc\",\"italic\":false}}"
+      },
+      {
+        "item": "minecraft:music_disc_creator",
+        "count": 1,
+        "price": 18,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false,
+        "components": "{\"minecraft:item_name\":{\"text\":\"Creator - Music Disc\",\"italic\":false}}"
+      },
+      {
+        "item": "minecraft:name_tag",
+        "count": 4,
+        "price": 6,
+        "sell": 0,
+        "lock": "",
+        "singleplayer_only": false
+      }
+    ]
+  }
+}

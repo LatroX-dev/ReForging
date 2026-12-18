@@ -1,0 +1,43 @@
+{
+  "title": "Animal Dictionary",
+  "subtitle": "Craft Alex's Mobs Animal Dictionary to learn habitats, taming and drops.",
+  "icon": "alexsmobs:animal_dictionary",
+  "x": -8.0,
+  "y": -0.5,
+  "size": 0.95,
+  "shape": "pentagon",
+  "description": [
+    "Alex's Mobs populates every biome—from desert roadrunners to deep-sea cachalot whales. Craft the Animal Dictionary before heading out on safari.",
+    {
+      "type": "recipe",
+      "recipe": "alexsmobs:animal_dictionary",
+      "align": "center"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "alexsmobs:animal_dictionary",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 15,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

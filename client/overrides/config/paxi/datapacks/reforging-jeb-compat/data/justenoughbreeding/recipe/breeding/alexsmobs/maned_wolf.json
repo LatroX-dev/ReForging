@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "alexsmobs"
+    }
+  ],
+  "type": "justenoughbreeding:breeding",
+  "mod": "alexsmobs",
+  "input_entity": "alexsmobs:maned_wolf",
+  "inputs": "#alexsmobs:maned_wolf_breedables",
+  "spawn_eggs": "alexsmobs:spawn_egg_maned_wolf"
+}

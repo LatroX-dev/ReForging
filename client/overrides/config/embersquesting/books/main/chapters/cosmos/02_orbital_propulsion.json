@@ -1,0 +1,66 @@
+{
+  "title": "Orbital Propulsion",
+  "description": [
+    "Craft a Stellaris Rocket Engine and prepare fuel refining for off-world missions.",
+    "Rocket Engines and orbital alloys anchor both the Stellaris route and the Orbital Convergence route for the Cosmos Keystone.",
+    {
+      "type": "recipe",
+      "recipe": "stellaris:rocket_engine",
+      "align": "center"
+    }
+  ],
+  "icon": "stellaris:rocket_engine",
+  "x": -0.5,
+  "y": -3.35,
+  "size": 0.95,
+  "shape": "diamond",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "stellaris:rocket_engine",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "location",
+      "dimension": "stellaris:earth_orbit",
+      "optional": true,
+      "title": "Reach Earth Orbit"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 25,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "locate",
+      "kind": "structure",
+      "ref": "#minecraft:eye_of_ender_located",
+      "radius": 4000,
+      "label": "Stronghold Signal",
+      "coords": true,
+      "waypoint": true,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "cosmos/01_space_program"
+    ]
+  },
+  "subtitle": "Craft a Stellaris Rocket Engine and prepare fuel refining for off-world missions."
+}

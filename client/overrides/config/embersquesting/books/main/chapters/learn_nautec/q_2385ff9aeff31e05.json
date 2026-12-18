@@ -1,0 +1,36 @@
+{
+  "title": "Meet All Forging Conditions",
+  "description": [
+    "Flawless Prismarine needs a Resonant Shard, purity 2.0 and Y -20 or lower. Deep Steel Plating needs Aquarine Steel, purity 2.5 and Y -40 or lower. Build the base deep enough for the recipes you intend to run.",
+    "Check the forge's water column, acid and beam readouts. A Pressure Synthesizer can replace the water column; the Atlantean version can also remove the height restriction. This is a practical setup check before collecting the final parts."
+  ],
+  "icon": "nautec:pressure_forge",
+  "x": 7.0,
+  "y": 1.07,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "I checked depth, water, acid and beam conditions on the Pressure Forge"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_nautec/q_0ccd24487c1aaf69"
+    ]
+  },
+  "subtitle": "Flawless Prismarine needs a Resonant Shard, purity 2."
+}

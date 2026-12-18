@@ -1,0 +1,75 @@
+{
+  "name": "Orbital Deck",
+  "form": "island",
+  "sky": {
+    "colors": [
+      "#050814",
+      "#101B38",
+      "#0A1228",
+      "#070C1C",
+      "#03050C"
+    ],
+    "daylit": false,
+    "clouds": {
+      "color": "#1E2D52",
+      "opacity": 0.45
+    }
+  },
+  "terrain": {
+    "top": "minecraft:smooth_basalt",
+    "under": "minecraft:deepslate_bricks",
+    "deep": "minecraft:deepslate",
+    "tip": "minecraft:tuff",
+    "patches": [
+      "minecraft:tuff",
+      "minecraft:calcite"
+    ],
+    "ores": [
+      "minecraft:amethyst_block",
+      "minecraft:iron_block",
+      "minecraft:deepslate_lapis_ore"
+    ],
+    "seams": [],
+    "plinth": "minecraft:polished_diorite",
+    "bed": "minecraft:tuff"
+  },
+  "land": {
+    "relief": 0.45,
+    "spread": 0.4,
+    "ponds": -0.5,
+    "river": 0.0,
+    "pond_clear": 2.3
+  },
+  "paths": {
+    "laid": "minecraft:iron_block",
+    "marker": "minecraft:light_blue_concrete",
+    "loose": "minecraft:polished_andesite"
+  },
+  "pedestal": {
+    "post": "minecraft:diorite_wall",
+    "cap": "minecraft:polished_diorite_slab",
+    "goal": "minecraft:chiseled_quartz_block",
+    "challenge": "minecraft:sea_lantern",
+    "pad": "minecraft:lodestone"
+  },
+  "banner": "light_blue",
+  "decorations": [
+    {
+      "type": "feature",
+      "id": "embersquesting:stars"
+    }
+  ],
+  "mobs": [
+    {
+      "type": "minecraft:allay",
+      "move": "fly",
+      "per": 130,
+      "max": 3
+    }
+  ],
+  "particles": {
+    "style": "motes",
+    "count": 36,
+    "color": "#82B8FF"
+  }
+}

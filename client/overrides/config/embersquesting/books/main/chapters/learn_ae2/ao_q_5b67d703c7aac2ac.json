@@ -1,0 +1,39 @@
+{
+  "title": "A Useful Factory Connection",
+  "description": [
+    "Self-check: use the connection for a material your factory actually consumes. Compare a request with the production and return path, then choose one improvement.",
+    "Flow Analytics can show whether supply is keeping up with demand. Continue toward existing AE2/Oritech goals or the Automation Keystone whenever you want."
+  ],
+  "icon": "appliedflowanalytics:flow_terminal",
+  "x": 2.91,
+  "y": 4.9,
+  "size": 0.88,
+  "shape": "circle",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Self-check: a useful processing route works repeatedly"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 20,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_ae2/ao_q_0b0571e5600d4c57"
+    ]
+  },
+  "aliases": [
+    "learn_applied_oritech/q_5b67d703c7aac2ac"
+  ],
+  "subtitle": "Self-check: use the connection for a material your factory actually consumes."
+}

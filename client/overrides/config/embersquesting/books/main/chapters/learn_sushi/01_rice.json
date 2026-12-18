@@ -1,0 +1,34 @@
+{
+  "title": "Plant the First Paddy",
+  "icon": "sushigocrafting:rice",
+  "x": -4.25,
+  "y": -2.08,
+  "description": [
+    "Grow Sushi Go Crafting rice from its seeds. Keep some seed for the next harvest and bring a portion of raw rice back to the kitchen."
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "sushigocrafting:rice",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "subtitle": "Grow Sushi Go Crafting rice from its seeds.",
+  "shape": "heart"
+}

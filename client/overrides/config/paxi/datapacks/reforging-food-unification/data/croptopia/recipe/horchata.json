@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#reforging:ingredients/raw_rice",
+    "#reforging:ingredients/raw_almond",
+    "#reforging:ingredients/raw_lime",
+    "#c:water_bottles",
+    "minecraft:sugar",
+    "croptopia:cinnamon"
+  ],
+  "result": {
+    "id": "croptopia:horchata"
+  }
+}

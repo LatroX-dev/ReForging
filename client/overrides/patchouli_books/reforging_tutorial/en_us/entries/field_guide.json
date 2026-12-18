@@ -1,0 +1,29 @@
+{
+  "name": "Field Guide & Bestiary",
+  "category": "patchouli:leben",
+  "icon": "fieldguide:field_guide",
+  "sortnum": 38,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "anchor": "start",
+      "title": "Discover the World",
+      "text": "Use a Spyglass to study animals, monsters and plants for your $(bold)Field Guide$(). Keep a subject in view until the scan completes, then read its unlocked details.$(br2)Open Field Guide with $(k:key.fieldguide.open), or carry its book in an $(l:anleitungen#tome)Eccentric Tome$(/l).$(br2)$(c:/reforgingquests learn_field_bestiary)$(bold)$(underline)[ Open Field Guide & Bestiary quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "equipment",
+      "title": "Field Guide Equipment",
+      "recipe": "minecraft:spyglass",
+      "recipe2": "fieldguide:field_guide",
+      "text": "Keep a Spyglass for scanning; crafting the book consumes one."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "bestiary",
+      "title": "Araxer's Bestiary",
+      "recipe": "araxers_bestiary:bestiary_book_shapeless",
+      "text": "Araxer's Bestiary tracks mob encounters, spawn biomes, loot drop chances, and hunter ranks separately from the Field Guide. Open it with $(k:key.bestiary.open) or craft the Bestiary Book."
+    }
+  ]
+}

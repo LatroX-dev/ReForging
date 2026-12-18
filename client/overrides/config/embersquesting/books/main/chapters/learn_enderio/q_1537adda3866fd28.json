@@ -1,0 +1,57 @@
+{
+  "title": "Process One Stack Carefully",
+  "description": [
+    "Add a SAG Mill after the alloy station. Choose one supported input in the recipe browser, run a small sample and compare the actual output with its recipe.",
+    "Grinding balls and upgrades are later experiments. Establish a working input, power and output path before optimizing it.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "enderio:sag_mill"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "recipe",
+      "recipe": "enderio:sag_mill",
+      "align": "center"
+    }
+  ],
+  "icon": "enderio:sag_mill",
+  "x": 3.25,
+  "y": 1.07,
+  "size": 0.85,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "enderio:sag_mill",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_enderio/q_e0a0bfa180ac4dcc"
+    ]
+  },
+  "subtitle": "Add a SAG Mill after the alloy station."
+}

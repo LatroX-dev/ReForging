@@ -1,0 +1,72 @@
+{
+  "title": "Prehistoric Sanctuary",
+  "subtitle": "Celebrate your thriving wildlife reserve and claim an Expedition Kit.",
+  "icon": "embers_of_extinction:dodo_egg",
+  "x": 7.0,
+  "y": -0.5,
+  "size": 1.25,
+  "shape": "star",
+  "deps": {
+    "all": [
+      "learn_wildlife_expedition/04_genetic_lab",
+      "learn_wildlife_expedition/05_artificial_womb"
+    ]
+  },
+  "description": [
+    "Build separate enclosures for your revived animals and modern wildlife. Give an Animal Garden hippo a pool and photograph the exhibit from a safe viewing deck.",
+    "Keep pets clear of the enclosures. Friendly Fire helps prevent accidental hits, but crouching can bypass protection. Companion helps injured pets retreat to you. Leave a safe spot at your side.",
+    {
+      "type": "button",
+      "align": "center",
+      "buttons": [
+        {
+          "label": "Camera & Utility",
+          "icon": "camera:camera",
+          "click": {
+            "action": "open_chapter",
+            "value": "learn_utility_world"
+          }
+        },
+        {
+          "label": "Nature Workshop",
+          "icon": "natureworkshop:zoo_catalogue",
+          "click": {
+            "action": "open_chapter",
+            "value": "learn_nature_workshop"
+          }
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Establish a wildlife or prehistoric sanctuary in your world"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 40,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 6,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "table",
+      "table": "expedition_kit",
+      "mode": "random",
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

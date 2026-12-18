@@ -1,0 +1,44 @@
+{
+  "title": "Auto-Compacting Drawers",
+  "description": [
+    "Store Nuggets, Ingots, and Blocks simultaneously in one **Compacting Drawer**! Withdraw whichever form a crafting recipe needs—automatically converted on demand.",
+    {
+      "type": "recipe",
+      "recipe": "functionalstorage:compacting_drawer",
+      "align": "center"
+    }
+  ],
+  "icon": "functionalstorage:compacting_drawer",
+  "x": -4.1,
+  "y": -1.63,
+  "shape": "hexagon",
+  "size": 1.0,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "functionalstorage:compacting_drawer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 3,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 35,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_drawers/01_first_drawers"
+    ]
+  },
+  "subtitle": "Store Nuggets, Ingots, and Blocks simultaneously in one **Compacting Drawer**!"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "버터 완두콩",
+  "icon": "croptopia:buttered_green_beans",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:buttered_green_beans"
+    }
+  ]
+}

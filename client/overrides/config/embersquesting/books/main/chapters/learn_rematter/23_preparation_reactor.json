@@ -1,0 +1,90 @@
+{
+  "title": "Preparation Reactor & Modules",
+  "description": [
+    "Scale crystal, powder, and blend preparation into a modular multiblock with the Preparation Reactor (3x4 floor, 5 blocks high, rotatable, up to 9x9x9 shell with at least two Ports). Use the built-in 3D Blueprint Planner and claim-safe Auto-Build just like the larger chemistry reactors.",
+    "Mount interior modules on the inside floor or ceiling: each Resonance Cutter and Confluence Basin adds 2x base processing rate, while Phase Filters reduce FE cost per batch for high-volume crystal and alloy lines.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "rematter:preparation_reactor_controller",
+        "rematter:grinding_unit",
+        "rematter:mixing_basin",
+        "rematter:separation_unit"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "Key recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "rematter:preparation_reactor_controller",
+      "align": "center"
+    }
+  ],
+  "icon": "rematter:preparation_reactor_controller",
+  "x": -3.8,
+  "y": 2.3,
+  "size": 0.9,
+  "shape": "octagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "rematter:preparation_reactor_controller"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "rematter:grinding_unit"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "rematter:mixing_basin"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "rematter:separation_unit"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 20,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 2
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_rematter/03_glass"
+    ]
+  },
+  "subtitle": "Scale crystal, powder, and blend preparation into a modular multiblock."
+}

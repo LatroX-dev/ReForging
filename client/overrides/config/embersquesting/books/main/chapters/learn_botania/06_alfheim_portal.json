@@ -1,0 +1,160 @@
+{
+  "title": "Portal to Alfheim",
+  "description": [
+    "Build the Elven Gateway Core framed in Livingwood with Natura Pylons over two Mana Pools to open the Portal to Alfheim.",
+    "Toss your Lexica Botania through first to unlock Elven Knowledge, then trade Livingwood, Manasteel, Mana Pearls, and Mana Diamonds for Dreamwood, Elementium, Pixie Dust, and Dragonstones.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "botania:alfheim_portal"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "Key recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "botania:alfheim_portal",
+      "align": "center"
+    },
+    {
+      "type": "scene",
+      "layers": [
+        [
+          " LCL ",
+          "     ",
+          "P   P"
+        ],
+        [
+          "G   G",
+          "     ",
+          "Y   Y"
+        ],
+        [
+          "L   L",
+          "     ",
+          "     "
+        ],
+        [
+          "G   G",
+          "     ",
+          "     "
+        ],
+        [
+          " LGL ",
+          "     ",
+          "     "
+        ]
+      ],
+      "key": {
+        "C": "botania:alfheim_portal",
+        "L": "botania:livingwood_log",
+        "G": "botania:glimmering_livingwood_log",
+        "P": "botania:mana_pool",
+        "Y": "botania:natura_pylon"
+      },
+      "height": 175,
+      "yaw": -145,
+      "pitch": 22,
+      "slice": "upto",
+      "materials": true,
+      "world_preview": true,
+      "frame": true,
+      "controls": true,
+      "timeline": {
+        "duration": 140,
+        "mode": "loop",
+        "reveal": {
+          "layers": [
+            {
+              "y": 0,
+              "t": 0
+            },
+            {
+              "y": 1,
+              "t": 24
+            },
+            {
+              "y": 2,
+              "t": 48
+            },
+            {
+              "y": 3,
+              "t": 68
+            },
+            {
+              "y": 4,
+              "t": 88
+            }
+          ],
+          "length": 10
+        },
+        "captions": [
+          {
+            "t": 0,
+            "until": 48,
+            "text": "Place the Elven Gateway Core at the bottom center and two Mana Pools with Natura Pylons in front."
+          },
+          {
+            "t": 48,
+            "until": 96,
+            "text": "Complete the Livingwood & Glimmering Livingwood frame."
+          },
+          {
+            "t": 96,
+            "until": 140,
+            "text": "Fill both Mana Pools and right-click the Core with a Wand of the Forest."
+          }
+        ]
+      }
+    }
+  ],
+  "icon": "botania:alfheim_portal",
+  "x": -4.25,
+  "y": -0.35,
+  "size": 0.9,
+  "shape": "octagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "botania:alfheim_portal"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 20,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 2
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_botania/05_terrasteel_and_sparks"
+    ]
+  },
+  "subtitle": "Build the Elven Gateway Core framed in Livingwood with Natura Pylons over two."
+}

@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "#agritechevolved:basic_planter_items",
+    "#reforging:quests/alternatives/at2_raised_beds"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "name": "Processor Routes",
+  "category": "patchouli:technik",
+  "icon": "re:raw_logic_processor",
+  "sortnum": 24,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "anchor": "start",
+      "title": "Production Routes",
+      "text": "RefinedEnergistics offers alternative recipes for AE2 and RS components. It does not connect their storage networks.$(br2)Find $(bold)RefinedEnergistics$() lessons with $(k:key.embersquesting.open).$(br2)$(c:/reforgingquests learn_ae2)$(bold)$(underline)[ Open RefinedEnergistics quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "binding",
+      "title": "Processor Binding",
+      "text": "Craft raw AE2 processors with binding, silicon, redstone and the processor material. Either RS or RefinedEnergistics binding works.",
+      "recipe": "re:processor_binding"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "binding_more",
+      "recipe": "re:processor_binding_alt"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "raw",
+      "title": "Raw Processors",
+      "text": "These are unfinished processors. After crafting, smelt each raw processor in a furnace to obtain its normal AE2 counterpart. Engineering uses the same route with its own raw recipe.",
+      "recipe": "re:raw_logic_processor"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "raw_more",
+      "recipe": "re:raw_calculation_processor",
+      "title": "Raw Calculation"
+    },
+    {
+      "type": "patchouli:smelting",
+      "anchor": "smelt",
+      "title": "Finish in the Furnace",
+      "text": "Smelt the raw processor into its AE2 counterpart. You can also use the Inscriber or Universal Press routes.",
+      "recipe": "re:logic_processor",
+      "recipe2": "re:engineering_processor"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "rs_inscriber",
+      "title": "Inscriber: RS Chips",
+      "text": "The alternative Inscriber recipes make basic, improved and advanced RS processors from iron, gold or diamond plus silicon and redstone. All three ingredients are consumed. Open the item recipes in EMI for the exact machine layout.",
+      "item": "refinedstorage:advanced_processor"
+    }
+  ]
+}

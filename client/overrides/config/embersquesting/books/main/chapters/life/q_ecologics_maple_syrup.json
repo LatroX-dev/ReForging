@@ -1,0 +1,86 @@
+{
+  "title": "Ecologics: From Sap to Syrup",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Make maple syrup, then plan a repeatable collection line.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Put a Spile on a Sappy Maple Log and attach an empty bucket. Wait for a full bucket before collecting the sap.",
+    "2. Pour sap into a heated cauldron and let it boil completely. Use a glass bottle to collect the finished syrup.",
+    "3. Dispensers can handle buckets and bottles. Use comparator signals to time collection and separate empty containers from finished syrup.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "ecologics:spile",
+        "ecologics:maple_sap_bucket",
+        "ecologics:maple_syrup_bottle"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "ecologics:maple_syrup_bottle",
+  "x": 1.5,
+  "y": -2.87,
+  "size": 0.88,
+  "shape": "heart",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "ecologics:maple_syrup_bottle",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "life/q_4753dea41ad04fb2"
+    ]
+  },
+  "subtitle": "Make maple syrup, then plan a repeatable collection line.",
+  "routes": {
+    "life/q_4753dea41ad04fb2": {
+      "points": [
+        {
+          "x": -2.0,
+          "y": -4.47,
+          "in": [
+            -1.8,
+            0.0
+          ],
+          "out": [
+            1.8,
+            0.0
+          ]
+        }
+      ]
+    }
+  }
+}

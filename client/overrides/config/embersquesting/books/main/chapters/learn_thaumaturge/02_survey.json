@@ -1,0 +1,39 @@
+{
+  "title": "Read the World",
+  "icon": "thaumaturge:thaumometer",
+  "x": -4.25,
+  "y": -2.08,
+  "description": [
+    "Use the thaumometer on different materials in your base. Compare their aspects before choosing ingredients for your first crucible batch."
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "thaumaturge:thaumometer",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_thaumaturge/01_notes"
+    ]
+  },
+  "subtitle": "Use the thaumometer on different materials in your base.",
+  "shape": "diamond"
+}

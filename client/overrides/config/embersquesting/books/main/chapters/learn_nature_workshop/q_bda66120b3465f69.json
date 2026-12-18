@@ -1,0 +1,92 @@
+{
+  "title": "Transport a Test Resident",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Prepare an animal move without treating every entity as interchangeable.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Build the destination first, with suitable room and surroundings.",
+    "2. Test the Cryo Cell on an ordinary eligible creature; the pack excludes the Wither and Ender Dragon.",
+    "3. Release the test resident and inspect its state before moving valuable, named or tamed animals. Obtain the owner's permission for shared animals.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "terrariums:cryo_cell"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "terrariums:cryo_cell",
+      "align": "center"
+    }
+  ],
+  "icon": "terrariums:cryo_cell",
+  "x": -2.2,
+  "y": 1.08,
+  "size": 0.88,
+  "shape": "heart",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "terrariums:cryo_cell",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 1,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_nature_workshop/q_192bc02d814eee45"
+    ]
+  },
+  "aliases": [
+    "life/q_bda66120b3465f69"
+  ],
+  "subtitle": "Prepare an animal move without treating every entity as interchangeable."
+}

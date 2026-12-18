@@ -1,0 +1,17 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "croptopia:cheese",
+    "croptopia:chile_pepper",
+    "croptopia:corn",
+    "croptopia:blackbean",
+    "#reforging:ingredients/raw_rice",
+    "#croptopia:beef_replacements"
+  ],
+  "result": {
+    "id": "croptopia:stuffed_poblanos",
+    "count": 1
+  }
+}

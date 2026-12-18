@@ -1,0 +1,70 @@
+{
+  "title": "Portal to Adventure",
+  "description": [
+    "Craft Gilded Portal Blocks and a Portal Keyhole to assemble a Dimensional Dungeons gateway anywhere in your base. Combine a Name Tag and Blaze Rod into a Blank Portal Key, activate it on an End Portal Frame, and step through whenever you want an opt-in procedural dungeon run.",
+    {
+      "type": "callout",
+      "kind": "note",
+      "title": "Opt-In Portal Dungeons",
+      "text": "Dimensional Dungeons adds zero Overworld clutter—build your gilded portal frame right inside your base and charge keys whenever you want a procedural dungeon run."
+    }
+  ],
+  "icon": "dimdungeons:block_portal_keyhole",
+  "x": 3.3,
+  "y": 5.74,
+  "size": 0.88,
+  "shape": "pentagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "dimdungeons:block_portal_keyhole",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "dimdungeons:item_portal_key",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "location",
+      "dimension": "dimdungeons:dungeon_dimension",
+      "optional": true,
+      "title": "Step inside a Dimensional Dungeon"
+    },
+    {
+      "type": "observe",
+      "block": "dimdungeons:block_portal_keyhole",
+      "ticks": 10,
+      "optional": true,
+      "title": "Inspect your assembled Portal Keyhole"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "item",
+      "item": "dimdungeons:item_homeward_pearl",
+      "count": 1,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "projects/q_4d8b1d38f38cb849"
+    ]
+  },
+  "subtitle": "Craft Gilded Portal Blocks and a Portal Keyhole to assemble a Dimensional.",
+  "since": 2
+}

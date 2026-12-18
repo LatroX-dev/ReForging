@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "bakeries:salt_water_bucket",
+    "nautec:saltwater_bucket"
+  ]
+}

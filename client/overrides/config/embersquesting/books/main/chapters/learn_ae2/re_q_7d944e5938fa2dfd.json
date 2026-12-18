@@ -1,0 +1,43 @@
+{
+  "title": "A Shared Binding Material",
+  "description": [
+    "RefinedEnergistics adds more ways to make AE2 and RS processors. Its Processor Binding and the RS binding are interchangeable in these recipes.",
+    "Choose a binding recipe in EMI. This addon changes production options; it does not join the two storage networks."
+  ],
+  "icon": "re:processor_binding",
+  "x": -8.62,
+  "y": -4.62,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "title": "Either compatible processor binding",
+      "icon": "re:processor_binding",
+      "count": 1,
+      "mode": "detect",
+      "tag": "reforging:quests/alternatives/rfe_binding_0"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 15,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_ae2/q_02c3c0e1b9698a39"
+    ]
+  },
+  "aliases": [
+    "learn_refined_energistics/q_7d944e5938fa2dfd"
+  ],
+  "subtitle": "RefinedEnergistics adds more ways to make AE2 and RS processors."
+}

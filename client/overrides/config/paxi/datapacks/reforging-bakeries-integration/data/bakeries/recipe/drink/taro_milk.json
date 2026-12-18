@@ -1,0 +1,12 @@
+{
+  "type": "bakeries:drink",
+  "ingredients": [
+    "minecraft:ice",
+    "#reforging:ingredients/bottled_milk",
+    "bakeries:mashed_taro"
+  ],
+  "result": {
+    "count": 1,
+    "id": "bakeries:taro_milk"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "animalgarden_manatee"
+    }
+  ],
+  "type": "justenoughbreeding:breeding",
+  "mod": "animalgarden_manatee",
+  "input_entity": "animalgarden_manatee:manatee",
+  "inputs": "#animalgarden_manatee:food_items",
+  "spawn_eggs": "animalgarden_manatee:mob_spawn_egg"
+}

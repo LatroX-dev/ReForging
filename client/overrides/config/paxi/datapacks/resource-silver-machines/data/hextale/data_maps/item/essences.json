@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "modid": "hextale",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "values": {
+    "#c:ingots/silver": {
+      "essences": {
+        "metal": 2,
+        "ore": 3
+      },
+      "tier": 1
+    }
+  }
+}

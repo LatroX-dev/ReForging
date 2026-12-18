@@ -1,0 +1,27 @@
+{
+  "type": "modonomicon:viewer_recipe",
+  "condition": {
+    "type": "modonomicon:none"
+  },
+  "id": "crafting",
+  "sort_number": 4,
+  "title1": "Datura Seeds",
+  "recipe1": {
+    "input": [
+      {
+        "type": "item_stack",
+        "value": {
+          "id": "occultism:datura"
+        }
+      }
+    ],
+    "output": [
+      {
+        "type": "item_stack",
+        "value": {
+          "id": "occultism:datura_seeds"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+ReForging Croptopia recipe-link compatibility overlay
+
+Independent minimal recipe pages created for ReForging. These files contain
+functional item names, identifiers, categories and current recipe references.
+No original Croptopia prose, textures or implementation classes are included.
+Croptopia is created by iThonk/thethonk and contributors.
+Original project: https://www.curseforge.com/minecraft/mc-mods/croptopia
+Tested artifact: croptopia-neoforge-26.1.2-4.3.2.jar
+
+Only obsolete links are replaced. No crafting recipes, item results, progression
+or Original-JAR contents are changed.

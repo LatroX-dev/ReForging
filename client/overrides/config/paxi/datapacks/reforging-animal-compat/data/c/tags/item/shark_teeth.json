@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alexsmobs:shark_tooth",
+      "required": false
+    },
+    {
+      "id": "livingthings:shark_tooth",
+      "required": false
+    },
+    {
+      "id": "wildcreatures:shark_tooth",
+      "required": false
+    }
+  ]
+}

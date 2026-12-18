@@ -1,0 +1,99 @@
+{
+  "title": "In-World Quest Tech",
+  "subtitle": "Craft the Bounty Board, Quest Screen, and Quest Port to bring quests into your base.",
+  "icon": "embersquesting:quest_port",
+  "x": 7.0,
+  "y": -0.5,
+  "size": 1.25,
+  "shape": "star",
+  "deps": {
+    "all": [
+      "learn_utility_world/06_waystones_network"
+    ]
+  },
+  "description": [
+    "Ember's Questing includes three interactive blocks for your base: mount a Bounty Board for quick contract access, tile Quest Screens into a live progress display wall, and hook a Quest Port to pipes/FE cables/ME networks for automated quest submission!",
+    {
+      "type": "recipe",
+      "recipe": "embersquesting:quest_port",
+      "align": "center"
+    },
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "BPP"
+        ],
+        [
+          "SSS"
+        ]
+      ],
+      "key": {
+        "B": "embersquesting:bounty_board",
+        "P": "embersquesting:quest_port",
+        "S": "embersquesting:quest_screen"
+      },
+      "slice": "upto",
+      "height": 152,
+      "yaw": -140,
+      "pitch": 25,
+      "interactive": true,
+      "controls": true,
+      "world_preview": true,
+      "materials": true,
+      "frame": true,
+      "loop": false,
+      "steps": [
+        {
+          "ticks": 55,
+          "caption": "Combine Bounty Board, Quest Port, and tiled Quest Screens into a live command center."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "embersquesting:bounty_board",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "embersquesting:quest_screen",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "embersquesting:quest_port",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 40,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 6,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "table",
+      "table": "expedition_kit",
+      "mode": "random",
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

@@ -1,0 +1,63 @@
+{
+  "name": "Energized Power",
+  "category": "patchouli:technik",
+  "icon": "energizedpower:coal_engine",
+  "sortnum": 51,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "anchor": "start",
+      "title": "Fuel, Power and Processing",
+      "text": "Start with manual metalwork and a fuel-fired Alloy Furnace. Add a Coal Engine, cable, Crusher and Battery Box for powered processing.$(br2)Use the Energized Power Book for machine operation and power rules.$(br2)$(c:/reforgingquests learn_energized_power)$(bold)$(underline)[ Open Energized Power quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "manual",
+      "title": "The Handbook",
+      "recipe": "energizedpower:crafting/energized_power_book",
+      "text": "Craft the handbook for more machine and power details."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "metalwork",
+      "title": "Prepare Plates",
+      "recipe": "energizedpower:crafting/wooden_hammer",
+      "text": "Use the hammer recipes in EMI to prepare plates for your first machines."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "alloys",
+      "title": "Fuel-fired Alloys",
+      "recipe": "energizedpower:crafting/alloy_furnace",
+      "text": "The Alloy Furnace burns fuel. Its top and bottom accept fuel; ingredient input uses other faces. Start manually before configuring insertion and extraction."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "generation",
+      "title": "A Coal Engine",
+      "recipe": "energizedpower:crafting/coal_engine",
+      "text": "Burn a small item batch and watch the energy bar. Connect only the first consumer while you learn the available supply."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "cable",
+      "title": "Connect Your Base",
+      "recipe": "energizedpower:crafting/tin_cable",
+      "text": "Connect the engine to the machine with cable. Check its transfer limit before expanding."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "crusher",
+      "title": "The First Powered Recipe",
+      "recipe": "energizedpower:crafting/crusher",
+      "text": "Use the powered Crusher to turn cobblestone into gravel."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "buffer",
+      "title": "Watch Stored Energy",
+      "recipe": "energizedpower:crafting/battery_box",
+      "text": "A Battery Box stores energy for your machines. Keep generation high enough to meet their ongoing demand."
+    }
+  ]
+}

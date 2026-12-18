@@ -1,0 +1,70 @@
+{
+  "title": "Chassis and Capacitors",
+  "description": [
+    "Prepare a Void Chassis and a Basic Capacitor. Use EMI to find Grains of Infinity and the machines that need them.",
+    "Ender IO machines can require a capacitor in their internal slot. A charged cable alone does not resolve a missing-capacitor status.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "enderio:void_chassis",
+        "enderio:basic_capacitor"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "recipe",
+      "recipe": "enderio:void_chassis",
+      "align": "center"
+    },
+    {
+      "type": "recipe",
+      "recipe": "enderio:basic_capacitor",
+      "align": "center"
+    }
+  ],
+  "icon": "enderio:void_chassis",
+  "x": -4.25,
+  "y": -2.08,
+  "size": 0.85,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "enderio:void_chassis",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "enderio:basic_capacitor",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "subtitle": "Prepare a Void Chassis and a Basic Capacitor."
+}

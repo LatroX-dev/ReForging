@@ -1,0 +1,53 @@
+{
+  "title": "Entro Crystals & Circuit Cutter",
+  "subtitle": "Cultivate Entro Crystals and slice silicon/processor prints in bulk.",
+  "icon": "extendedae:circuit_cutter",
+  "x": -8.0,
+  "y": -0.5,
+  "size": 0.95,
+  "shape": "hexagon",
+  "description": [
+    "ExtendedAE replaces slow single-press bottlenecks with the Circuit Cutter and Entro Crystal machinery.",
+    {
+      "type": "item",
+      "items": [
+        "extendedae:entro_crystal",
+        "extendedae:circuit_cutter"
+      ],
+      "size": 22,
+      "align": "center"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "extendedae:entro_crystal",
+      "count": 4,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "extendedae:circuit_cutter",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 20,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

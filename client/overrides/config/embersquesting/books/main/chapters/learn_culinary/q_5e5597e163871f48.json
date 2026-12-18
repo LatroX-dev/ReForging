@@ -1,0 +1,35 @@
+{
+  "title": "Read Your Plate",
+  "description": [
+    "Open the nutrition screen and compare a raw ingredient with a cooked dish. Use the food finder to choose a meal for a nutrient you need, then hold it to preview the change before eating. Hover Well Nourished in your inventory to inspect its active benefits."
+  ],
+  "icon": "minecraft:apple",
+  "x": 8.12,
+  "y": -2.0,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "I compared foods and checked my nutrition"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 5,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_culinary/q_128a0ac7f885a98e"
+    ]
+  },
+  "subtitle": "Open the nutrition screen and compare a raw ingredient with a cooked dish."
+}

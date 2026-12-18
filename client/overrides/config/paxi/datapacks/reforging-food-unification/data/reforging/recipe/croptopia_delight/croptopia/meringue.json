@@ -1,0 +1,17 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "#c:crops/vanilla",
+    "#reforging:ingredients/culinary_salt",
+    "minecraft:sugar",
+    "minecraft:egg",
+    "minecraft:egg",
+    "minecraft:egg"
+  ],
+  "result": {
+    "id": "croptopia:meringue",
+    "count": 2
+  }
+}

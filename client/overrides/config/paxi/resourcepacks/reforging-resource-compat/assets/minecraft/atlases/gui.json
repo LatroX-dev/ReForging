@@ -1,0 +1,9 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:single",
+      "resource": "jei:gui/sprites/recipe_preview_background_v2",
+      "sprite": "jei:recipe_preview_background"
+    }
+  ]
+}

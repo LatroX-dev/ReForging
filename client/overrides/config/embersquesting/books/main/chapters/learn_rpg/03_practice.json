@@ -1,0 +1,55 @@
+{
+  "title": "Read Your Range",
+  "icon": "minecraft:bow",
+  "x": -5.75,
+  "y": -2.67,
+  "description": [
+    "Defeat three skeletons. Use the time between their shots to learn how far you can engage safely.",
+    {
+      "type": "entity",
+      "entity": "minecraft:skeleton",
+      "pose": "idle",
+      "height": 72,
+      "spin": true
+    },
+    {
+      "type": "spoiler",
+      "title": "Practice by discipline",
+      "lines": [
+        "Paladin: close behind cover and time your approach between shots.",
+        "Wizard: break line of sight while your next cast becomes available.",
+        "Archer: shoot from cover and reposition before the return shot.",
+        "Rogue: circle an obstacle and close the gap from the side."
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "type": "kill",
+      "entity": "minecraft:skeleton",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_rpg/01_loadout"
+    ]
+  },
+  "subtitle": "Defeat three skeletons.",
+  "shape": "shield"
+}

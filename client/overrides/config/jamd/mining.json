@@ -1,0 +1,3328 @@
+{
+  "oreMultiplier": 1,
+  "ores": [
+    {
+      "discard_on_air_chance": 1.0,
+      "modifiers": [
+        {
+          "count": 4,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "above_bottom": 80
+            },
+            "min_inclusive": {
+              "above_bottom": -80
+            },
+            "type": "minecraft:trapezoid"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 8,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:diamond_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "minecraft:deepslate_diamond_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.5,
+      "modifiers": [
+        {
+          "count": 2,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": -4
+            },
+            "min_inclusive": {
+              "absolute": -64
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 8,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:diamond_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "minecraft:deepslate_diamond_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 10,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 72
+            },
+            "min_inclusive": {
+              "absolute": -64
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 4,
+      "targets": [
+        {
+          "reforging:provider": {
+            "output": "resourceunified:aluminum_ore",
+            "source": "ftbic:aluminum_stone_ore"
+          },
+          "state": {
+            "Name": "resourceunified:aluminum_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "reforging:provider": {
+            "output": "resourceunified:deepslate_aluminum_ore",
+            "source": "ftbic:aluminum_deepslate_ore"
+          },
+          "state": {
+            "Name": "resourceunified:deepslate_aluminum_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.7,
+      "modifiers": [
+        {
+          "chance": 12,
+          "type": "minecraft:rarity_filter"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 16
+            },
+            "min_inclusive": {
+              "absolute": -64
+            },
+            "type": "minecraft:trapezoid"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 12,
+      "targets": [
+        {
+          "state": {
+            "Name": "ftbic:iridium_stone_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "ftbic:iridium_deepslate_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 5,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "above_bottom": 80
+            },
+            "min_inclusive": {
+              "above_bottom": -80
+            },
+            "type": "minecraft:trapezoid"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 10,
+      "targets": [
+        {
+          "state": {
+            "Name": "rematter:deepslate_primal_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.5,
+      "modifiers": [
+        {
+          "count": 3,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 2
+            },
+            "min_inclusive": {
+              "absolute": -64
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 5,
+      "targets": [
+        {
+          "state": {
+            "Name": "forbidden_arcanus:runic_stone"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "forbidden_arcanus:runic_deepslate"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "forbidden_arcanus:runic_darkstone"
+          },
+          "target": {
+            "block": "forbidden_arcanus:darkstone",
+            "predicate_type": "minecraft:block_match"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 16,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 64
+            },
+            "min_inclusive": {
+              "absolute": -32
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 8,
+      "targets": [
+        {
+          "state": {
+            "Name": "mysticalagriculture:inferium_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "mysticalagriculture:deepslate_inferium_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 10,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 72
+            },
+            "min_inclusive": {
+              "absolute": -64
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 4,
+      "targets": [
+        {
+          "reforging:provider": {
+            "output": "resourceunified:lead_ore",
+            "source": "ftbic:lead_stone_ore"
+          },
+          "state": {
+            "Name": "resourceunified:lead_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "reforging:provider": {
+            "output": "resourceunified:deepslate_lead_ore",
+            "source": "ftbic:lead_deepslate_ore"
+          },
+          "state": {
+            "Name": "resourceunified:deepslate_lead_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 10,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 40
+            },
+            "min_inclusive": {
+              "absolute": -64
+            },
+            "type": "minecraft:trapezoid"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 20,
+      "targets": [
+        {
+          "reforging:provider": {
+            "output": "resourceunified:uranium_ore",
+            "source": "colossal_reactors:uranium_ore"
+          },
+          "state": {
+            "Name": "resourceunified:uranium_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "reforging:provider": {
+            "output": "resourceunified:deepslate_uranium_ore",
+            "source": "colossal_reactors:deep_uranium_ore"
+          },
+          "state": {
+            "Name": "resourceunified:deepslate_uranium_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 2,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 42
+            },
+            "min_inclusive": {
+              "absolute": -44
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 3,
+      "targets": [
+        {
+          "state": {
+            "Name": "forbidden_arcanus:stella_arcanum"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "forbidden_arcanus:stella_arcanum"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.5,
+      "modifiers": [
+        {
+          "count": {
+            "max_inclusive": 1,
+            "min_inclusive": 0,
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": -48
+            },
+            "min_inclusive": {
+              "absolute": -64
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 9,
+      "targets": [
+        {
+          "reforging:provider": {
+            "output": "resourceunified:uranium_ore",
+            "source": "ftbic:uranium_stone_ore"
+          },
+          "state": {
+            "Name": "resourceunified:uranium_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "reforging:provider": {
+            "output": "resourceunified:deepslate_uranium_ore",
+            "source": "ftbic:uranium_deepslate_ore"
+          },
+          "state": {
+            "Name": "resourceunified:deepslate_uranium_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 90,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 384
+            },
+            "min_inclusive": {
+              "absolute": 80
+            },
+            "type": "minecraft:trapezoid"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 9,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:iron_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "minecraft:deepslate_iron_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.5,
+      "modifiers": [
+        {
+          "count": 5,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 16
+            },
+            "min_inclusive": {
+              "absolute": -64
+            },
+            "type": "minecraft:trapezoid"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 4,
+      "targets": [
+        {
+          "state": {
+            "Name": "ftbic:iridium_stone_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "ftbic:iridium_deepslate_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.5,
+      "modifiers": [
+        {
+          "count": 4,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 32
+            },
+            "min_inclusive": {
+              "absolute": -64
+            },
+            "type": "minecraft:trapezoid"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 9,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:gold_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "minecraft:deepslate_gold_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.7,
+      "modifiers": [
+        {
+          "chance": 9,
+          "type": "minecraft:rarity_filter"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "above_bottom": 80
+            },
+            "min_inclusive": {
+              "above_bottom": -80
+            },
+            "type": "minecraft:trapezoid"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 12,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:diamond_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "minecraft:deepslate_diamond_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.5,
+      "modifiers": [
+        {
+          "count": 2,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 32
+            },
+            "min_inclusive": {
+              "absolute": -64
+            },
+            "type": "minecraft:trapezoid"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 9,
+      "targets": [
+        {
+          "reforging:provider": {
+            "output": "resourceunified:uranium_ore",
+            "source": "ftbic:uranium_stone_ore"
+          },
+          "state": {
+            "Name": "resourceunified:uranium_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "reforging:provider": {
+            "output": "resourceunified:deepslate_uranium_ore",
+            "source": "ftbic:uranium_deepslate_ore"
+          },
+          "state": {
+            "Name": "resourceunified:deepslate_uranium_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 10,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 56
+            },
+            "min_inclusive": {
+              "absolute": -24
+            },
+            "type": "minecraft:trapezoid"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 9,
+      "targets": [
+        {
+          "reforging:provider": {
+            "output": "resourceunified:tin_ore",
+            "source": "ftbic:tin_stone_ore"
+          },
+          "state": {
+            "Name": "resourceunified:tin_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "reforging:provider": {
+            "output": "resourceunified:deepslate_tin_ore",
+            "source": "ftbic:tin_deepslate_ore"
+          },
+          "state": {
+            "Name": "resourceunified:deepslate_tin_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 4,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 40
+            },
+            "min_inclusive": {
+              "absolute": -65
+            },
+            "type": "minecraft:trapezoid"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 16,
+      "targets": [
+        {
+          "reforging:provider": {
+            "output": "resourceunified:nickel_ore",
+            "source": "oritech:nickel_ore"
+          },
+          "state": {
+            "Name": "resourceunified:nickel_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "reforging:provider": {
+            "output": "resourceunified:deepslate_nickel_ore",
+            "source": "oritech:deepslate_nickel_ore"
+          },
+          "state": {
+            "Name": "resourceunified:deepslate_nickel_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 6,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 20
+            },
+            "min_inclusive": {
+              "above_bottom": 0
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 4,
+      "targets": [
+        {
+          "state": {
+            "Name": "powah:uraninite_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "powah:deepslate_uraninite_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 90,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 384
+            },
+            "min_inclusive": {
+              "absolute": 80
+            },
+            "type": "minecraft:trapezoid"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 9,
+      "targets": [
+        {
+          "reforging:provider": {
+            "output": "resourceunified:tin_ore",
+            "source": "ftbic:tin_stone_ore"
+          },
+          "state": {
+            "Name": "resourceunified:tin_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "reforging:provider": {
+            "output": "resourceunified:deepslate_tin_ore",
+            "source": "ftbic:tin_deepslate_ore"
+          },
+          "state": {
+            "Name": "resourceunified:deepslate_tin_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 1.0,
+      "modifiers": [
+        {
+          "count": 3,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 16
+            },
+            "min_inclusive": {
+              "absolute": -64
+            },
+            "type": "minecraft:trapezoid"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 8,
+      "targets": [
+        {
+          "state": {
+            "Name": "ftbic:iridium_stone_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "ftbic:iridium_deepslate_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 10,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 56
+            },
+            "min_inclusive": {
+              "absolute": -24
+            },
+            "type": "minecraft:trapezoid"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 9,
+      "targets": [
+        {
+          "reforging:provider": {
+            "output": "resourceunified:nickel_ore",
+            "source": "ftbic:nickel_stone_ore"
+          },
+          "state": {
+            "Name": "resourceunified:nickel_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "reforging:provider": {
+            "output": "resourceunified:deepslate_nickel_ore",
+            "source": "ftbic:nickel_deepslate_ore"
+          },
+          "state": {
+            "Name": "resourceunified:deepslate_nickel_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 16,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 80
+            },
+            "min_inclusive": {
+              "absolute": 25
+            },
+            "type": "minecraft:trapezoid"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 8,
+      "targets": [
+        {
+          "reforging:provider": {
+            "output": "resourceunified:tin_ore",
+            "source": "energizedpower:tin_ore"
+          },
+          "state": {
+            "Name": "resourceunified:tin_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "reforging:provider": {
+            "output": "resourceunified:deepslate_tin_ore",
+            "source": "energizedpower:deepslate_tin_ore"
+          },
+          "state": {
+            "Name": "resourceunified:deepslate_tin_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 5,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 64
+            },
+            "min_inclusive": {
+              "absolute": -64
+            },
+            "type": "minecraft:trapezoid"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 14,
+      "targets": [
+        {
+          "state": {
+            "Name": "colossal_reactors:boron_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "colossal_reactors:deep_boron_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 90,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 384
+            },
+            "min_inclusive": {
+              "absolute": 80
+            },
+            "type": "minecraft:trapezoid"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 9,
+      "targets": [
+        {
+          "reforging:provider": {
+            "output": "resourceunified:aluminum_ore",
+            "source": "ftbic:aluminum_stone_ore"
+          },
+          "state": {
+            "Name": "resourceunified:aluminum_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "reforging:provider": {
+            "output": "resourceunified:deepslate_aluminum_ore",
+            "source": "ftbic:aluminum_deepslate_ore"
+          },
+          "state": {
+            "Name": "resourceunified:deepslate_aluminum_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 10,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 72
+            },
+            "min_inclusive": {
+              "above_bottom": 0
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 4,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:iron_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "minecraft:deepslate_iron_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 2,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 40
+            },
+            "min_inclusive": {
+              "absolute": -15
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        },
+        {
+          "type": "minecraft:biome"
+        }
+      ],
+      "ore_size": 5,
+      "targets": [
+        {
+          "state": {
+            "Name": "rftoolsbase:dimensionalshard_overworld"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 8,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "above_bottom": 32
+            },
+            "min_inclusive": {
+              "above_bottom": -32
+            },
+            "type": "minecraft:trapezoid"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 8,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:redstone_ore",
+            "Properties": {
+              "lit": "false"
+            }
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "minecraft:deepslate_redstone_ore",
+            "Properties": {
+              "lit": "false"
+            }
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.3,
+      "modifiers": [
+        {
+          "count": 5,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": -20
+            },
+            "min_inclusive": {
+              "absolute": -60
+            },
+            "type": "minecraft:trapezoid"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 5,
+      "targets": [
+        {
+          "state": {
+            "Name": "oritech:deepslate_platinum_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "oritech:endstone_platinum_ore"
+          },
+          "target": {
+            "block": "minecraft:end_stone",
+            "predicate_type": "minecraft:block_match"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 3,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 0
+            },
+            "min_inclusive": {
+              "above_bottom": 0
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 3,
+      "targets": [
+        {
+          "state": {
+            "Name": "powah:uraninite_ore_dense"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "powah:deepslate_uraninite_ore_dense"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 4,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 15
+            },
+            "min_inclusive": {
+              "above_bottom": 0
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 8,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:redstone_ore",
+            "Properties": {
+              "lit": "false"
+            }
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "minecraft:deepslate_redstone_ore",
+            "Properties": {
+              "lit": "false"
+            }
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 28,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "above_bottom": 13
+            },
+            "min_inclusive": {
+              "above_bottom": 0
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 20,
+      "targets": [
+        {
+          "state": {
+            "Name": "forbidden_arcanus:darkstone"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "forbidden_arcanus:darkstone"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 10,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 8
+            },
+            "min_inclusive": {
+              "absolute": -56
+            },
+            "type": "minecraft:trapezoid"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 10,
+      "targets": [
+        {
+          "reforging:provider": {
+            "output": "resourceunified:deepslate_silver_ore",
+            "source": "occultism:silver_ore_deepslate"
+          },
+          "state": {
+            "Name": "resourceunified:deepslate_silver_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.5,
+      "modifiers": [
+        {
+          "count": {
+            "max_inclusive": 1,
+            "min_inclusive": 0,
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": -48
+            },
+            "min_inclusive": {
+              "absolute": -64
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 9,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:gold_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "minecraft:deepslate_gold_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 10,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 72
+            },
+            "min_inclusive": {
+              "absolute": -64
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 4,
+      "targets": [
+        {
+          "reforging:provider": {
+            "output": "resourceunified:tin_ore",
+            "source": "ftbic:tin_stone_ore"
+          },
+          "state": {
+            "Name": "resourceunified:tin_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "reforging:provider": {
+            "output": "resourceunified:deepslate_tin_ore",
+            "source": "ftbic:tin_deepslate_ore"
+          },
+          "state": {
+            "Name": "resourceunified:deepslate_tin_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 6,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 72
+            },
+            "min_inclusive": {
+              "absolute": -64
+            },
+            "type": "minecraft:trapezoid"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 16,
+      "targets": [
+        {
+          "reforging:provider": {
+            "output": "resourceunified:lead_ore",
+            "source": "colossal_reactors:lead_ore"
+          },
+          "state": {
+            "Name": "resourceunified:lead_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "reforging:provider": {
+            "output": "resourceunified:deepslate_lead_ore",
+            "source": "colossal_reactors:deep_lead_ore"
+          },
+          "state": {
+            "Name": "resourceunified:deepslate_lead_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 90,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 384
+            },
+            "min_inclusive": {
+              "absolute": 80
+            },
+            "type": "minecraft:trapezoid"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 9,
+      "targets": [
+        {
+          "reforging:provider": {
+            "output": "resourceunified:lead_ore",
+            "source": "ftbic:lead_stone_ore"
+          },
+          "state": {
+            "Name": "resourceunified:lead_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "reforging:provider": {
+            "output": "resourceunified:deepslate_lead_ore",
+            "source": "ftbic:lead_deepslate_ore"
+          },
+          "state": {
+            "Name": "resourceunified:deepslate_lead_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 30,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "below_top": 0
+            },
+            "min_inclusive": {
+              "absolute": 136
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 17,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:coal_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "minecraft:deepslate_coal_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 10,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 72
+            },
+            "min_inclusive": {
+              "absolute": -64
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 4,
+      "targets": [
+        {
+          "reforging:provider": {
+            "output": "resourceunified:nickel_ore",
+            "source": "ftbic:nickel_stone_ore"
+          },
+          "state": {
+            "Name": "resourceunified:nickel_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "reforging:provider": {
+            "output": "resourceunified:deepslate_nickel_ore",
+            "source": "ftbic:nickel_deepslate_ore"
+          },
+          "state": {
+            "Name": "resourceunified:deepslate_nickel_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 8,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 64
+            },
+            "min_inclusive": {
+              "above_bottom": 0
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 5,
+      "targets": [
+        {
+          "state": {
+            "Name": "powah:uraninite_ore_poor"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "powah:deepslate_uraninite_ore_poor"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 1.0,
+      "modifiers": [
+        {
+          "count": 4,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 64
+            },
+            "min_inclusive": {
+              "above_bottom": 0
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 7,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:lapis_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "minecraft:deepslate_lapis_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 5,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 56
+            },
+            "min_inclusive": {
+              "absolute": -64
+            },
+            "type": "minecraft:trapezoid"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 14,
+      "targets": [
+        {
+          "state": {
+            "Name": "colossal_reactors:chromium_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "colossal_reactors:deep_chromium_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 12,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 24
+            },
+            "min_inclusive": {
+              "absolute": -60
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 8,
+      "targets": [
+        {
+          "state": {
+            "Name": "mysticalagriculture:prosperity_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "mysticalagriculture:deepslate_prosperity_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 2,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 32
+            },
+            "min_inclusive": {
+              "absolute": -32
+            },
+            "type": "minecraft:trapezoid"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 7,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:lapis_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "minecraft:deepslate_lapis_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 10,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 56
+            },
+            "min_inclusive": {
+              "absolute": -24
+            },
+            "type": "minecraft:trapezoid"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 9,
+      "targets": [
+        {
+          "reforging:provider": {
+            "output": "resourceunified:aluminum_ore",
+            "source": "ftbic:aluminum_stone_ore"
+          },
+          "state": {
+            "Name": "resourceunified:aluminum_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "reforging:provider": {
+            "output": "resourceunified:deepslate_aluminum_ore",
+            "source": "ftbic:aluminum_deepslate_ore"
+          },
+          "state": {
+            "Name": "resourceunified:deepslate_aluminum_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.5,
+      "modifiers": [
+        {
+          "count": 7,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "above_bottom": 80
+            },
+            "min_inclusive": {
+              "above_bottom": -80
+            },
+            "type": "minecraft:trapezoid"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 4,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:diamond_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "minecraft:deepslate_diamond_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 3,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 14
+            },
+            "min_inclusive": {
+              "absolute": -40
+            },
+            "type": "minecraft:trapezoid"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 5,
+      "targets": [
+        {
+          "state": {
+            "Name": "forbidden_arcanus:arcane_crystal_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "forbidden_arcanus:deepslate_arcane_crystal_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 10,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 56
+            },
+            "min_inclusive": {
+              "absolute": -24
+            },
+            "type": "minecraft:trapezoid"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 9,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:iron_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "minecraft:deepslate_iron_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.5,
+      "modifiers": [
+        {
+          "count": 20,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 192
+            },
+            "min_inclusive": {
+              "absolute": 0
+            },
+            "type": "minecraft:trapezoid"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 17,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:coal_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "minecraft:deepslate_coal_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 16,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 112
+            },
+            "min_inclusive": {
+              "absolute": -16
+            },
+            "type": "minecraft:trapezoid"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 10,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:copper_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "minecraft:deepslate_copper_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 10,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 56
+            },
+            "min_inclusive": {
+              "absolute": -24
+            },
+            "type": "minecraft:trapezoid"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 9,
+      "targets": [
+        {
+          "reforging:provider": {
+            "output": "resourceunified:lead_ore",
+            "source": "ftbic:lead_stone_ore"
+          },
+          "state": {
+            "Name": "resourceunified:lead_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "reforging:provider": {
+            "output": "resourceunified:deepslate_lead_ore",
+            "source": "ftbic:lead_deepslate_ore"
+          },
+          "state": {
+            "Name": "resourceunified:deepslate_lead_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 6,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 40
+            },
+            "min_inclusive": {
+              "absolute": -15
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        },
+        {
+          "type": "minecraft:biome"
+        }
+      ],
+      "ore_size": 5,
+      "targets": [
+        {
+          "state": {
+            "Name": "rftoolsbase:dimensionalshard_overworld"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 7,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 92
+            },
+            "min_inclusive": {
+              "absolute": -8
+            },
+            "type": "minecraft:trapezoid"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 5,
+      "targets": [
+        {
+          "reforging:provider": {
+            "output": "resourceunified:silver_ore",
+            "source": "occultism:silver_ore"
+          },
+          "state": {
+            "Name": "resourceunified:silver_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 30,
+          "type": "minecraft:count"
+        },
+        {
+          "count": 50,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "noise_factor": 275.0,
+          "noise_offset": 0.2,
+          "noise_to_count_ratio": 1,
+          "type": "minecraft:noise_based_count"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 61
+            },
+            "min_inclusive": {
+              "absolute": 50
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 50,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:sand"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "terralith:soil_and_gravel"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 14,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "below_top": 0
+            },
+            "min_inclusive": {
+              "above_bottom": 0
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 33,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:gravel"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:base_stone_overworld"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 7,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 160
+            },
+            "min_inclusive": {
+              "absolute": 0
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 33,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:dirt"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:base_stone_overworld"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "chance": 3,
+          "type": "minecraft:rarity_filter"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 62
+            },
+            "min_inclusive": {
+              "absolute": 57
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 50,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:clay"
+          },
+          "target": {
+            "block": "minecraft:sand",
+            "predicate_type": "minecraft:block_match"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 0,
+          "type": "minecraft:count"
+        },
+        {
+          "chance": 1,
+          "type": "minecraft:rarity_filter"
+        }
+      ],
+      "ore_size": 64,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:granite"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:base_stone_overworld"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 100,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 480
+            },
+            "min_inclusive": {
+              "absolute": -16
+            },
+            "type": "minecraft:trapezoid"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 3,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:emerald_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "minecraft:deepslate_emerald_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 2,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 0
+            },
+            "min_inclusive": {
+              "above_bottom": 0
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 64,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:tuff"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:base_stone_overworld"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 0,
+          "type": "minecraft:count"
+        },
+        {
+          "chance": 1,
+          "type": "minecraft:rarity_filter"
+        }
+      ],
+      "ore_size": 64,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:diorite"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:base_stone_overworld"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 0,
+          "type": "minecraft:count"
+        },
+        {
+          "chance": 2,
+          "type": "minecraft:rarity_filter"
+        }
+      ],
+      "ore_size": 64,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:diorite"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:base_stone_overworld"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 0,
+          "type": "minecraft:count"
+        },
+        {
+          "chance": 1,
+          "type": "minecraft:rarity_filter"
+        }
+      ],
+      "ore_size": 64,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:andesite"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:base_stone_overworld"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 0,
+          "type": "minecraft:count"
+        },
+        {
+          "chance": 2,
+          "type": "minecraft:rarity_filter"
+        }
+      ],
+      "ore_size": 64,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:andesite"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:base_stone_overworld"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 0,
+          "type": "minecraft:count"
+        },
+        {
+          "chance": 2,
+          "type": "minecraft:rarity_filter"
+        }
+      ],
+      "ore_size": 64,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:granite"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:base_stone_overworld"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 46,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 256
+            },
+            "min_inclusive": {
+              "above_bottom": 0
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 33,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:clay"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:base_stone_overworld"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 50,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 256
+            },
+            "min_inclusive": {
+              "absolute": 32
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 9,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:gold_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "minecraft:deepslate_gold_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 256,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "heightmap": "OCEAN_FLOOR",
+          "type": "minecraft:heightmap"
+        }
+      ],
+      "ore_size": 64,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:cobbled_deepslate"
+          },
+          "target": {
+            "block": "minecraft:stone",
+            "predicate_type": "minecraft:block_match"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 50,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 160
+            },
+            "min_inclusive": {
+              "absolute": -32
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 17,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:coal_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "minecraft:deepslate_coal_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 16,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 112
+            },
+            "min_inclusive": {
+              "absolute": -16
+            },
+            "type": "minecraft:trapezoid"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 20,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:copper_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "minecraft:deepslate_copper_ore"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 50,
+          "type": "minecraft:count"
+        },
+        {
+          "count": 10,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "noise_factor": 110.0,
+          "noise_offset": 0.0,
+          "noise_to_count_ratio": 20,
+          "type": "minecraft:noise_based_count"
+        },
+        {
+          "chance": 50,
+          "type": "minecraft:rarity_filter"
+        },
+        {
+          "heightmap": "OCEAN_FLOOR_WG",
+          "type": "minecraft:heightmap"
+        }
+      ],
+      "ore_size": 50,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:tuff"
+          },
+          "target": {
+            "block": "minecraft:dirt",
+            "predicate_type": "minecraft:random_block_match",
+            "probability": 0.2
+          }
+        },
+        {
+          "state": {
+            "Name": "minecraft:tuff"
+          },
+          "target": {
+            "block": "minecraft:grass_block",
+            "predicate_type": "minecraft:random_block_match",
+            "probability": 0.13
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 16,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 112
+            },
+            "min_inclusive": {
+              "above_bottom": 0
+            },
+            "type": "minecraft:trapezoid"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 20,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:redstone_ore",
+            "Properties": {
+              "lit": "false"
+            }
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:stone_ore_replaceables"
+          }
+        },
+        {
+          "state": {
+            "Name": "minecraft:deepslate_redstone_ore",
+            "Properties": {
+              "lit": "false"
+            }
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:deepslate_ore_replaceables"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "chance": 4,
+          "type": "minecraft:rarity_filter"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "height": {
+            "max_inclusive": {
+              "absolute": 128
+            },
+            "min_inclusive": {
+              "absolute": 64
+            },
+            "type": "minecraft:uniform"
+          },
+          "type": "minecraft:height_range"
+        }
+      ],
+      "ore_size": 64,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:diorite"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "minecraft:base_stone_overworld"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 150,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "noise_factor": 75.0,
+          "noise_offset": 0.6,
+          "noise_to_count_ratio": 1,
+          "type": "minecraft:noise_based_count"
+        },
+        {
+          "noise_factor": 75.0,
+          "noise_offset": 0.2,
+          "noise_to_count_ratio": -1,
+          "type": "minecraft:noise_based_count"
+        },
+        {
+          "heightmap": "WORLD_SURFACE_WG",
+          "type": "minecraft:heightmap"
+        }
+      ],
+      "ore_size": 45,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:diorite"
+          },
+          "target": {
+            "block": "minecraft:stone",
+            "predicate_type": "minecraft:block_match"
+          }
+        }
+      ]
+    },
+    {
+      "discard_on_air_chance": 0.0,
+      "modifiers": [
+        {
+          "count": 150,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:in_square"
+        },
+        {
+          "noise_factor": 75.0,
+          "noise_offset": 1.0,
+          "noise_to_count_ratio": 1,
+          "type": "minecraft:noise_based_count"
+        },
+        {
+          "noise_factor": 75.0,
+          "noise_offset": 0.5,
+          "noise_to_count_ratio": -1,
+          "type": "minecraft:noise_based_count"
+        },
+        {
+          "heightmap": "WORLD_SURFACE_WG",
+          "type": "minecraft:heightmap"
+        }
+      ],
+      "ore_size": 45,
+      "targets": [
+        {
+          "state": {
+            "Name": "minecraft:calcite"
+          },
+          "target": {
+            "predicate_type": "minecraft:tag_match",
+            "tag": "terralith:stone_diorite"
+          }
+        }
+      ]
+    }
+  ]
+}

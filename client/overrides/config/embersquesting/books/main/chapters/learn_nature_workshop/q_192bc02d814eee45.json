@@ -1,0 +1,57 @@
+{
+  "title": "A Home in Miniature",
+  "description": [
+    "Craft either a basic Terrarium or Aquarium. Prepare a suitable habitat with your own materials. Automatic terrain generation and terrain-preset loading are disabled in ReForging to prevent free resources.",
+    "Try a butterfly house. Plant flowers behind glass and leave space above the blooms. In a flower forest, use an Avian Net on an untamed adult Animal Garden butterfly. Sneak and right-click a block inside to release it.",
+    {
+      "type": "item",
+      "items": [
+        "animal_pen:bird_catcher"
+      ],
+      "size": 20,
+      "align": "center"
+    }
+  ],
+  "icon": "terrariums:terrarium",
+  "x": -5.6,
+  "y": -0.42,
+  "size": 0.88,
+  "shape": "heart",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "title": "1x Terrarium or Aquarium",
+      "icon": "terrariums:terrarium",
+      "count": 1,
+      "mode": "detect",
+      "tag": "reforging:quests/alternatives/nature_workshop_habitat"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_nature_workshop/q_0a947b2c1651512c"
+    ]
+  },
+  "aliases": [
+    "life/q_192bc02d814eee45"
+  ],
+  "subtitle": "Craft either a basic Terrarium or Aquarium."
+}

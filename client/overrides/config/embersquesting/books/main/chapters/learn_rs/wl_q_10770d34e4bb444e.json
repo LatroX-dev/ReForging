@@ -1,0 +1,43 @@
+{
+  "title": "A Charged Grid on the Move",
+  "description": [
+    "Use a Refined Storage Wireless Grid, Quartz Arsenal Wireless Crafting Grid or Universal Grid. Link it to the correct network and keep it charged.",
+    "These cards add inventory behavior. Network range still comes from your wireless network setup; the cards do not replace a range or dimension upgrade."
+  ],
+  "icon": "refinedstorage:wireless_grid",
+  "x": -2.18,
+  "y": -3.35,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "title": "Any supported RS wireless grid",
+      "icon": "refinedstorage:wireless_grid",
+      "count": 1,
+      "mode": "detect",
+      "tag": "reforging:quests/alternatives/wireless_grid_ready_0"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 15,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_rs/q_6061219eae8c641f"
+    ]
+  },
+  "aliases": [
+    "learn_wireless/q_10770d34e4bb444e"
+  ],
+  "subtitle": "Use a Refined Storage Wireless Grid."
+}

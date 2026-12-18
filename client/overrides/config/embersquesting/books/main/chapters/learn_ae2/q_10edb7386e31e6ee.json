@@ -1,0 +1,70 @@
+{
+  "title": "Scale Components, Not Guesswork",
+  "description": [
+    "Follow the storage-component recipes upward: larger components consume smaller components and additional processors. Teach those sub-recipes to autocrafting so one request can manufacture the lower tiers it needs.",
+    "Keep these as components for the next tier. A component inside a finished storage cell is a different item; the Keystone preparation requires loose 256k components, not filled cells containing your belongings.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "ae2:cell_component_16k",
+        "ae2:cell_component_64k"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "ae2:network/cells/item_storage_components_cell_16k_part",
+      "align": "center"
+    }
+  ],
+  "icon": "ae2:cell_component_16k",
+  "x": 2.91,
+  "y": 2.35,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "ae2:cell_component_16k"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "ae2:cell_component_64k"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_ae2/q_738013efb0a7a662"
+    ]
+  },
+  "subtitle": "Follow the storage-component recipes upward."
+}

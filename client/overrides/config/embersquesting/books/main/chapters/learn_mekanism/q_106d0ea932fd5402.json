@@ -1,0 +1,103 @@
+{
+  "title": "Supply Oxygen First",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Keep a Purification Chamber supplied without blocking the separator.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Pump water into the Electrolytic Separator.",
+    "2. Identify oxygen and hydrogen in its interface; connect the oxygen output with Pressurized Tubes.",
+    "3. Provide a deliberate destination or appropriate excess setting for the other product, then test sustained production.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Watch both product buffers to make sure the oxygen line keeps running.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "mekanism:electric_pump",
+        "mekanism:electrolytic_separator"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "mekanism:electric_pump",
+      "align": "center"
+    }
+  ],
+  "icon": "mekanism:electric_pump",
+  "x": -6.12,
+  "y": -2.07,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "mekanism:electric_pump",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "mekanism:electrolytic_separator",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 1,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_mekanism/q_549696bec5b62b85"
+    ]
+  },
+  "hints": [
+    {
+      "text": "If oxygen stops, check the other separator buffer too. A full hydrogen buffer can stop both products. Use Pressurized Tubes for the chemical output, not fluid pipes.",
+      "cost": 0
+    }
+  ],
+  "subtitle": "Keep a Purification Chamber supplied without blocking the separator."
+}

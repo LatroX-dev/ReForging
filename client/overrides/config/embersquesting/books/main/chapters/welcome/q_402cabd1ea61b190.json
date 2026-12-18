@@ -1,0 +1,29 @@
+{
+  "title": "One Project at a Time",
+  "description": [
+    "Pick your next project: electricity, a better kitchen, storage, a living farm or magic. You can change direction at any time. Keep the tutorial nearby for the concepts and controls.",
+    "Open a quest and use Pin to track it on your HUD, or Unpin to remove it. The tracker focuses on unfinished tasks; adjust its size and position in journal Settings. To share a quest in chat, right-click its node on the chapter map and choose Share.",
+    "Search with is:available for your next step or is:ready for rewards waiting to be claimed. Add @learn_ae2, for example, to narrow the results to AE2 Storage."
+  ],
+  "icon": "minecraft:map",
+  "x": 1.38,
+  "y": -4.78,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "I have chosen my next project"
+    }
+  ],
+  "rewards": [],
+  "deps": {
+    "all": [
+      "welcome/q_09dc663f6c3b51ad"
+    ]
+  },
+  "subtitle": "Pick your next project: electricity."
+}

@@ -1,0 +1,52 @@
+{
+  "title": "Start with Simple Metalwork",
+  "description": [
+    "Make the Wooden Hammer and inspect its available plate recipes. Prepare only the plates needed for your first machine.",
+    "Use the Energized Power book for machine layouts, connections and operating requirements.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "energizedpower:wooden_hammer"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "recipe",
+      "recipe": "energizedpower:crafting/wooden_hammer",
+      "align": "center"
+    }
+  ],
+  "icon": "energizedpower:wooden_hammer",
+  "x": -4.25,
+  "y": -2.08,
+  "size": 0.85,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "energizedpower:wooden_hammer",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "subtitle": "Make the Wooden Hammer and inspect its available plate recipes."
+}

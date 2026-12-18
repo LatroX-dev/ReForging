@@ -1,0 +1,140 @@
+{
+  "name": "AE2 or RS?",
+  "category": "patchouli:technik",
+  "icon": "minecraft:textures/block/barrel_side.png",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Both AE2 and Refined Storage are available. Start with either one and add more features later.$(br2)Pair $(l:drawers_bulk)Drawers & Bulk Storage$(/l) with high-priority storage buses for bulk materials so your drives stay clean for unique items and autocrafting.$(br2)$(c:/reforgingquests learn_ae2)$(bold)$(underline)[ Open AE2 quests ]$(/c)$()$(br)$(c:/reforgingquests learn_rs)$(bold)$(underline)[ Open Refined Storage quests ]$(/c)$()$(br)$(c:/reforgingquests learn_drawers)$(bold)$(underline)[ Open Drawers quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Wireless terminals still need the right device and a working connection. A keybind alone does not replace those requirements.$(br2)Later, $(l:beyond_dimensions)Beyond Dimensions$(/l) can add a shared dimensional store through either AE2 or RS. It is an optional expansion."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "visual_ae_energy",
+      "title": "AE2 Power Input",
+      "text": "An Energy Acceptor powers a small ME network. Connect the storage and terminal, then expand when you need more channels.",
+      "recipe": "ae2:network/blocks/energy_energy_acceptor"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "visual_ae_drive",
+      "title": "ME Drive",
+      "text": "Holds ME storage cells. The drive alone has no item capacity: craft suitable cells and connect it to your powered network.",
+      "recipe": "ae2:network/blocks/storage_drive"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "visual_ae_terminal",
+      "title": "Crafting Terminal",
+      "text": "Access stored items and craft from them. This is a manual crafting interface; automated production needs more devices.",
+      "recipe": "ae2:network/parts/terminals_crafting"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "visual_rs_controller",
+      "title": "RS Controller",
+      "text": "Start a Refined Storage network with power. A controller, storage and a grid are separate parts of the same system.",
+      "recipe": "refinedstorage:controller"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "visual_rs_grid",
+      "title": "RS Grid",
+      "text": "Browse and move items in the connected storage. Upgrade later to a Crafting Grid if you want a crafting table in this interface.",
+      "recipe": "refinedstorage:grid"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "visual_rs_drive",
+      "title": "RS Disk Drive",
+      "text": "Insert compatible storage disks, then connect the drive to your powered controller. Choose RS or AE2 at your own pace.",
+      "recipe": "refinedstorage:disk_drive"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "addon_rs_fluids",
+      "title": "Fluids in RS Patterns",
+      "text": "For a recipe using filled buckets, encode a $(bold)Fluid Substitution Pattern$() in the Pattern Grid. RS can use full bucket amounts from stored fluid, including through $(bold)Step Crafter$() and Extra Storage; Step Crafter can also fall back to filled buckets when stored fluid runs short.$(br2)This does not create spare empty buckets; follow the recipe's container requirements."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "addon_rs_convenience",
+      "title": "Search and Deposit",
+      "text": "The $(bold)history button$() in an RS Grid recalls earlier searches.$(br2)Quick Deposit uses a backpack held in your main hand on an active RS Grid. It tries $(bold)every internal slot$(); backpack deposit and reserve filters are ignored. Move items you want to keep out first. Items the network cannot accept stay in the backpack."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "pattern_linker",
+      "title": "Linking Machine Ports",
+      "recipe": "nep:linker",
+      "text": "Use the Linker on a Machine Hub. Use it in the air to choose a role, then use it on each machine port to record it. Use it on the hub again to apply the plan. Green lines mark inputs and red lines mark outputs."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "remote_smelting",
+      "title": "Smelting on the Move",
+      "item": "sophisticated_backpacks_digital_storages_expansion:remote_auto_smelting_upgrade",
+      "text": "Fit the Remote Auto-Smelting Upgrade in a Sophisticated Backpack and link it to your storage network. Put raw ore in the backpack, choose where to draw fuel, then send the ingots back to the backpack or into the network."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "crafting_contract",
+      "title": "Storage and Autocrafting",
+      "text": "Add a simple crafting pattern, then connect machine-processing patterns. Encode the correct amounts, secondary ingredients and returned containers.$(br2)Keep room for outputs. Store food quality grades as separate variants."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "matrix_storage_choices",
+      "title": "Automation: AE2 or RS",
+      "recipe": "reforging_milestones:automation_ae2",
+      "text": "Choose the AE2 or RS Automation Keystone route; either network can complete it.",
+      "recipe2": "reforging_milestones:automation_rs"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "matrix_two_networks",
+      "title": "Mixed or ReMatter",
+      "recipe": "reforging_milestones:automation_two_networks",
+      "recipe2": "reforging_milestones:automation_rematter",
+      "text": "Combine both AE2 and RS, or use ReMatter's Network Interface, Optical Circuits and 64M Matter Cells."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "rs_recipe_selection",
+      "title": "Recipe Choice",
+      "text": "When several recipes share the same inputs, use the recipe selector in the RS Crafting or Pattern Grid.$(br2)New crafting patterns remember their selected recipe, even when only one currently matches. Put a tagged pattern back into the Pattern Grid to restore its choice. Machine-processing patterns still need the correct inputs and outputs."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "sophisticated_tanks",
+      "title": "Stackable Fluid Tanks",
+      "recipe": "sophisticatedstorage:tank",
+      "text": "Stack up to five blocks tall, upgrade tiers in place and link columns to a Storage Controller. Pump, magnet and void upgrades fit inside."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "me_pulverizer",
+      "title": "ME Pulverizer",
+      "item": "extendedae:pulverizer",
+      "text": "Assemble an ME Pulverizer in the Crystal Assembler to crush crystals, ores and dusts directly on an ME network. Check EMI for its supported inputs."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "storage_in_motion",
+      "title": "Storage on Rails",
+      "text": "A storage minecart carries Sophisticated Storage on rails. Combine a chest minecart with a redstone torch for an oak storage cart. $(c:/reforgingquests storage)$(bold)$(underline)[ Open Storage quests ]$(/c)$()",
+      "item": "sophisticatedstorageinmotion:storage_minecart"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "ae2_wcwt",
+      "title": "AE2 WCWT",
+      "item": "wcwt:wireless_comprehensive_work_terminal",
+      "text": "AE2 WCWT provides a wireless comprehensive work terminal for linked ME networks, combining crafting, pattern encoding and access, tool slots, and optional upgrade cards (including Curios integration and the Drive Card for opening network drives and the cell workbench drawer).$(br2)Craft the terminal or upgrade an existing Universal Wireless Terminal in a crafting grid."
+    }
+  ]
+}

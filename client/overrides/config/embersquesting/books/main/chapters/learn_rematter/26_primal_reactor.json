@@ -1,0 +1,84 @@
+{
+  "title": "Primal Reactor & Condenser Core",
+  "description": [
+    "Master ReMatter's pinnacle singularity multiblock. Form a 5x5x5 to 9x9x9 Primal Reactor shell fitted with Particle Emitters, Primal Condenser Cores, and a Singularity Seed inside the cavity.",
+    "Use Primal Condensation to collapse 3-phase matter and extreme FE into renewable 4M Primal Cells for peak Primal Energy Reactors — or run Manifestation to spend stored Primal Matter and deposit known elements in bulk directly into your Matter Network.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "rematter:primal_reactor_controller",
+        "rematter:primal_condenser_core",
+        "rematter:particle_emitter",
+        "rematter:primal_cell_4m"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "Key recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "rematter:primal_reactor_controller",
+      "align": "center"
+    }
+  ],
+  "icon": "rematter:primal_reactor_controller",
+  "x": 12.7,
+  "y": -3.79,
+  "size": 0.9,
+  "shape": "octagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "rematter:primal_reactor_controller"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "rematter:primal_condenser_core"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "rematter:particle_emitter"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 30,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 3
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_rematter/19_endgame_reactors"
+    ]
+  },
+  "subtitle": "Master ReMatter's pinnacle singularity multiblock."
+}

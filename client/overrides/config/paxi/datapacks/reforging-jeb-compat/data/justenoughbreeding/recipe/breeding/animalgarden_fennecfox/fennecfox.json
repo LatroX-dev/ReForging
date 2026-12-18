@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "animalgarden_fennecfox"
+    }
+  ],
+  "type": "justenoughbreeding:breeding",
+  "mod": "animalgarden_fennecfox",
+  "input_entity": "animalgarden_fennecfox:fennecfox",
+  "inputs": [
+    "minecraft:sweet_berries",
+    "minecraft:glow_berries",
+    "minecraft:chicken",
+    "minecraft:rabbit"
+  ],
+  "spawn_eggs": "animalgarden_fennecfox:mob_spawn_egg"
+}

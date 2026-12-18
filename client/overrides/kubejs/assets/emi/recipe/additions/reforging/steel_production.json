@@ -1,0 +1,22 @@
+{
+  "stacks": [
+    "item:resourceunified:steel_ingot",
+    "item:resourceunified:steel_dust",
+    "item:mekanism:enriched_iron",
+    "item:minecraft:iron_ingot",
+    "item:resourceunified:iron_dust",
+    "item:mekanism:enriched_carbon",
+    "item:minecraft:coal",
+    "item:minecraft:charcoal"
+  ],
+  "text": [
+    "emi.info.reforging.steel_production.materials",
+    "emi.info.reforging.steel_production.links",
+    "emi.info.reforging.steel_production.enriched_iron",
+    "emi.info.reforging.steel_production.dust",
+    "emi.info.reforging.steel_production.smelting",
+    "emi.info.reforging.steel_production.carbon",
+    "emi.info.reforging.steel_production.enrichment"
+  ],
+  "type": "emi:info"
+}

@@ -1,0 +1,48 @@
+{
+  "title": "Farming for Blockheads Market",
+  "subtitle": "Trade emeralds for seeds and saplings from across every farming mod.",
+  "icon": "farmingforblockheads:market",
+  "x": -4.25,
+  "y": -2.1,
+  "size": 0.95,
+  "shape": "heart",
+  "deps": {
+    "all": [
+      "learn_culinary_brewing/01_multiblock_kitchen"
+    ]
+  },
+  "description": [
+    "The Market stalls a friendly trader who sells seeds and saplings from Croptopia, Farmer's Delight, Fruitful Fun, and more—no endless biome hunting needed.",
+    {
+      "type": "recipe",
+      "recipe": "farmingforblockheads:market",
+      "align": "center"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "farmingforblockheads:market",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 15,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

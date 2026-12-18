@@ -1,0 +1,21 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  },
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "minecraft:beetroot",
+    "minecraft:beetroot",
+    "minecraft:beetroot",
+    "#reforging:ingredients/raw_lemon",
+    "croptopia:cheese",
+    "#c:crops/lettuce"
+  ],
+  "result": {
+    "id": "croptopia:beetroot_salad",
+    "count": 1
+  }
+}

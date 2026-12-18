@@ -1,0 +1,56 @@
+{
+  "title": "Silk Patrol",
+  "icon": "minecraft:string",
+  "x": -0.5,
+  "y": -1.2,
+  "description": [
+    "Clear the spiders gathering above the mine paths.",
+    {
+      "type": "entity",
+      "entity": "minecraft:spider",
+      "pose": "idle",
+      "height": 72,
+      "spin": true
+    },
+    "Accept the hunt before engaging the targets. Three hunts are offered each day at 00:00 UTC."
+  ],
+  "optional": true,
+  "story": false,
+  "visibility": "full",
+  "progression": "flexible",
+  "accept": true,
+  "abandon": true,
+  "repeat": {
+    "reset": "daily",
+    "time": "00:00",
+    "zone": "UTC"
+  },
+  "bounty": {
+    "weight": 2
+  },
+  "tasks": [
+    {
+      "type": "kill",
+      "entity": "minecraft:spider",
+      "count": 10
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "reputation",
+      "id": "hunter_guild",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "size": 0.95,
+  "shape": "shield",
+  "subtitle": "Clear the spiders gathering above the mine paths."
+}

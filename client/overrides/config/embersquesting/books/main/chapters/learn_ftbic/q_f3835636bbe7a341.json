@@ -1,0 +1,57 @@
+{
+  "title": "Wire at Low Voltage",
+  "description": [
+    "Connect the generator with LV Cable. Match cable and machine tiers, and consult the energy guide before mixing voltages.",
+    "Too much voltage can burn cables and machines. Begin with a short, visible test network so a failed connection is easy to find.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "ftbic:lv_cable"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "recipe",
+      "recipe": "ftbic:shaped/lv_cable",
+      "align": "center"
+    }
+  ],
+  "icon": "ftbic:lv_cable",
+  "x": 3.25,
+  "y": -2.08,
+  "size": 0.85,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "ftbic:lv_cable",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_ftbic/q_30998b60c5323b7e"
+    ]
+  },
+  "subtitle": "Connect the generator with LV Cable."
+}

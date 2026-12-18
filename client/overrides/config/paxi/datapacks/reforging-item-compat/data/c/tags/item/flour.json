@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "bakeries:flour",
+    "croptopia:flour",
+    "refurbished_furniture:wheat_flour"
+  ]
+}

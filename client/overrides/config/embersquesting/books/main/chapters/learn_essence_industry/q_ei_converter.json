@@ -1,0 +1,57 @@
+{
+  "title": "Store and Convert Essence",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Organize essence tiers before connecting a large resource farm.",
+    {
+      "type": "label",
+      "text": "Build and try",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Craft an Essence Converter and try it with a small amount of MA essence.",
+    "2. Inspect its tier amounts and reserve controls before taking higher-tier essence or enabling ME transfer.",
+    "3. Keep enough lower-tier essence for your planned recipes instead of committing the whole supply at once.",
+    {
+      "type": "recipe",
+      "recipe": "essenceindustry:essence_converter",
+      "align": "center"
+    }
+  ],
+  "icon": "essenceindustry:essence_converter",
+  "x": -6.12,
+  "y": -0.5,
+  "size": 0.88,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "essenceindustry:essence_converter",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_essence_industry/q_ei_guide"
+    ]
+  },
+  "subtitle": "Organize essence tiers before connecting a large resource farm."
+}

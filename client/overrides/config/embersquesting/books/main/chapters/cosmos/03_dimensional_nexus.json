@@ -1,0 +1,40 @@
+{
+  "title": "Dimensional Nexus",
+  "description": [
+    "Create your Beyond Dimensions network to store and bridge matter across space-time.",
+    "Use the Net Creater to initialize a shared dimensional network, then build Space-Time Stable Frames."
+  ],
+  "icon": "beyonddimensions:net_creater",
+  "x": -4.25,
+  "y": 0.93,
+  "size": 0.95,
+  "shape": "diamond",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "beyonddimensions:net_creater",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 20,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {},
+  "subtitle": "Create your Beyond Dimensions network to store and bridge matter across space-time."
+}

@@ -1,0 +1,41 @@
+{
+  "title": "Crush Redstone into Flux",
+  "description": [
+    "Begin **Flux Networks** by dropping Redstone Dust onto Obsidian beneath a block of Obsidian (or Bedrock) and left-clicking the upper Obsidian to smash it into **Flux Dust**!",
+    {
+      "type": "callout",
+      "kind": "tip",
+      "title": "First-Batch Tip",
+      "text": "Drop a whole stack of Redstone Dust at once—one smash converts the entire stack into Flux Dust cleanly."
+    }
+  ],
+  "icon": "fluxnetworks:flux_dust",
+  "x": -8.0,
+  "y": -0.5,
+  "shape": "gear",
+  "size": 1.0,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "fluxnetworks:flux_dust",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 25,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "obtainable": true,
+  "subtitle": "Begin **Flux Networks** by dropping Redstone Dust onto Obsidian beneath."
+}

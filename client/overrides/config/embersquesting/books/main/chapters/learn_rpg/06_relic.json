@@ -1,0 +1,40 @@
+{
+  "title": "Inspect a Relic",
+  "icon": "relics_rpgs:greater_perk_melee_stun",
+  "x": 4.75,
+  "y": -1.68,
+  "description": [
+    "Find a relic for any discipline. Read its activation condition and choose a situation where you can tell when its effect triggers."
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "tag": "relics_rpgs:all",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_rpg/05_jewelry"
+    ]
+  },
+  "optional": true,
+  "subtitle": "Find a relic for any discipline.",
+  "shape": "shield"
+}

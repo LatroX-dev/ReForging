@@ -1,0 +1,39 @@
+{
+  "title": "A Supply You Can Repeat",
+  "description": [
+    "Choose bees, trees, crops or another renewable system. Run it long enough to collect one useful output twice. Keep seed or breeding reserves and check that storage will not back up.",
+    "Productive Farming can improve the stats of supported modded seeds over repeated harvests, even when gains are slow. Keep promising seeds for replanting and use EMI's mutation recipes to choose your next cross, including Chocolate Pear Tomato."
+  ],
+  "icon": "minecraft:wheat",
+  "x": 1.5,
+  "y": -5.05,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "My chosen renewable setup produced two batches"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 15,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "any": [
+      "learn_bees/q_035e0e47db1182dd",
+      "life/q_53403b21fc5c0078",
+      "life/q_0fbb4923502630a8",
+      "learn_agriculture/q_6619cabb7f5ba12c"
+    ]
+  },
+  "subtitle": "Choose bees, trees, crops or another renewable system."
+}

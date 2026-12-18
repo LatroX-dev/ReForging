@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": {"model": "kubejs:block/reforging_cosmos_trophy", "y": 0},
+    "facing=east":  {"model": "kubejs:block/reforging_cosmos_trophy", "y": 90},
+    "facing=south": {"model": "kubejs:block/reforging_cosmos_trophy", "y": 180},
+    "facing=west":  {"model": "kubejs:block/reforging_cosmos_trophy", "y": 270}
+  }
+}

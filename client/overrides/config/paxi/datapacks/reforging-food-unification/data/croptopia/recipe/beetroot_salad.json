@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "1": "minecraft:beetroot",
+    "4": "#c:cheeses",
+    "5": "#reforging:ingredients/raw_lemon",
+    "6": "croptopia:cooking_pot",
+    "7": "#c:lettuce"
+  },
+  "pattern": [
+    "111",
+    "745",
+    " 6 "
+  ],
+  "result": {
+    "id": "croptopia:beetroot_salad"
+  }
+}

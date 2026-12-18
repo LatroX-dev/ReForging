@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABC",
+    "DSD",
+    "CBA"
+  ],
+  "key": {
+    "A": "beyonddimensions:space_time_stable_frame",
+    "B": "neosync:sync_core",
+    "C": "justdirethings:eclipsealloy_block",
+    "D": "tesseract:tesseract",
+    "S": "beyonddimensions:net_control"
+  },
+  "result": {
+    "id": "kubejs:reforging_cosmos_keystone",
+    "count": 1
+  }
+}

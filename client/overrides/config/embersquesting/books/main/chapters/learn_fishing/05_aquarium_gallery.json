@@ -1,0 +1,90 @@
+{
+  "title": "Aquarium & Fish Plaques",
+  "description": [
+    "Turn your pier into an angler's museum! Display prized catches live inside an Aquarium, mount record-sized specimens on Fish Plaques, or set up a Starcatcher Display.",
+    {
+      "type": "item",
+      "items": [
+        "starcatcher:aquarium",
+        "starcatcher:oak_fish_plaque",
+        "starcatcher:display"
+      ],
+      "size": 20,
+      "align": "center"
+    },
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "PPP"
+        ],
+        [
+          "TAD"
+        ]
+      ],
+      "key": {
+        "P": "minecraft:oak_planks",
+        "T": "starcatcher:tackle_box",
+        "A": "starcatcher:aquarium",
+        "D": "starcatcher:display"
+      },
+      "height": 140,
+      "yaw": -135,
+      "pitch": 28,
+      "interactive": true,
+      "controls": true,
+      "world_preview": true,
+      "materials": true,
+      "frame": true,
+      "slice": "upto",
+      "steps": [
+        {
+          "ticks": 60,
+          "caption": "Lay an oak pier deck along the water's edge."
+        },
+        {
+          "ticks": 80,
+          "caption": "Set up a Tackle Box, Aquarium, and Starcatcher Display on top."
+        }
+      ]
+    }
+  ],
+  "icon": "starcatcher:aquarium",
+  "x": -0.5,
+  "y": -0.5,
+  "shape": "octagon",
+  "size": 1.0,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "starcatcher:aquarium",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "starcatcher:display",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 4,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 50,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_fishing/02_tackle_rig"
+    ]
+  },
+  "subtitle": "Turn your pier into an angler's museum!"
+}

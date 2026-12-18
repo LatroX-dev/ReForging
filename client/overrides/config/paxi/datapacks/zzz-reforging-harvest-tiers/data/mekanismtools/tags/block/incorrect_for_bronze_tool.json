@@ -1,0 +1,93 @@
+{
+  "values": [],
+  "remove": [
+    {
+      "id": "mekanism:block_osmium",
+      "required": false
+    },
+    {
+      "id": "mekanism:block_raw_osmium",
+      "required": false
+    },
+    {
+      "id": "mekanism:deepslate_osmium_ore",
+      "required": false
+    },
+    {
+      "id": "mekanism:osmium_ore",
+      "required": false
+    },
+    {
+      "id": "oritech:deepslate_platinum_ore",
+      "required": false
+    },
+    {
+      "id": "oritech:endstone_platinum_ore",
+      "required": false
+    },
+    {
+      "id": "oritech:platinum",
+      "required": false
+    },
+    {
+      "id": "oritech:raw_platinum_block",
+      "required": false
+    },
+    {
+      "id": "resourceunified:deepslate_osmium_ore",
+      "required": false
+    },
+    {
+      "id": "resourceunified:deepslate_platinum_ore",
+      "required": false
+    },
+    {
+      "id": "resourceunified:end_osmium_ore",
+      "required": false
+    },
+    {
+      "id": "resourceunified:end_platinum_ore",
+      "required": false
+    },
+    {
+      "id": "resourceunified:nether_osmium_ore",
+      "required": false
+    },
+    {
+      "id": "resourceunified:nether_platinum_ore",
+      "required": false
+    },
+    {
+      "id": "resourceunified:osmium_block",
+      "required": false
+    },
+    {
+      "id": "resourceunified:osmium_ore",
+      "required": false
+    },
+    {
+      "id": "resourceunified:other_osmium_ore",
+      "required": false
+    },
+    {
+      "id": "resourceunified:other_platinum_ore",
+      "required": false
+    },
+    {
+      "id": "resourceunified:platinum_block",
+      "required": false
+    },
+    {
+      "id": "resourceunified:platinum_ore",
+      "required": false
+    },
+    {
+      "id": "resourceunified:raw_osmium_block",
+      "required": false
+    },
+    {
+      "id": "resourceunified:raw_platinum_block",
+      "required": false
+    }
+  ]
+}

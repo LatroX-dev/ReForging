@@ -1,0 +1,22 @@
+{
+  "name": "Welcome to ReForging",
+  "category": "patchouli:start",
+  "icon": "minecraft:textures/block/grass_block_side.png",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Build your own technology adventure with machines, storage, farming and good food.$(br2)Choose the mods and projects you enjoy. Use this book for a starting point, EMI for recipes and mod manuals for deeper detail.$(br2)$(c:/reforgingquests welcome)$(bold)$(underline)[ Open Getting Started quests ]$(/c)$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Open the optional journal with $(k:key.embersquesting.open). Follow a route, finish milestones and claim ReForging Coins for the Shop.$(br2)Normal crafting works without completing quests. The $(l:spaete_ziele)ReForging ApeX$(/l) is a long-term goal, and your adventure continues afterwards."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "guide_and_journal",
+      "title": "Two Useful Views",
+      "text": "$(bold)Journal:$() follow lessons, track goals and claim rewards. $(bold)Shop:$() spend your Coins.$(br2)$(bold)Tutorial:$() browse recipes and practical mod help. Open it from an unlocked quest; Escape returns to that quest. Opening the book directly uses its normal navigation."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Terrasteel & Spark Transfer",
+  "description": [
+    "Construct the Livingrock and Lapis Lazuli platform beneath a Terrestrial Agglomeration Plate and place Sparks above both the Plate and your Mana Pools for rapid mana transfer.",
+    "Drop one Manasteel Ingot, Mana Pearl, and Mana Diamond onto the plate to forge Terrasteel.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "botania:terra_plate",
+        "botania:spark",
+        "botania:terrasteel_ingot"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "Key recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "botania:terra_plate",
+      "align": "center"
+    }
+  ],
+  "icon": "botania:terrasteel_ingot",
+  "x": -0.5,
+  "y": -0.35,
+  "size": 0.9,
+  "shape": "diamond",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "botania:terra_plate"
+    },
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "detect",
+      "item": "botania:spark"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "botania:terrasteel_ingot"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 20,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 2
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_botania/04_manasteel_and_runes"
+    ]
+  },
+  "subtitle": "Construct the Livingrock and Lapis Lazuli platform beneath a Terrestrial."
+}

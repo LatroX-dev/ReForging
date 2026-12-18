@@ -1,0 +1,49 @@
+{
+  "title": "Botanical Arboretums",
+  "description": [
+    "Craft the decorative **Time Traveller Display** to showcase your rare tree genetics and specialty crops—linking your orchards straight into the **Life Keystone**!",
+    {
+      "type": "item",
+      "items": [
+        "productivetrees:time_traveller_display"
+      ],
+      "size": 20,
+      "align": "center"
+    }
+  ],
+  "icon": "productivetrees:time_traveller_display",
+  "x": 6.7,
+  "y": -0.33,
+  "shape": "star",
+  "size": 1.25,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "productivetrees:time_traveller_display",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 6,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 75,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "any": [
+      "learn_productive_flora/04_sap_and_rubber",
+      "learn_productive_flora/06_troughs_and_care"
+    ]
+  },
+  "progression": "free",
+  "subtitle": "Craft the decorative **Time Traveller Display** to showcase your rare tree."
+}

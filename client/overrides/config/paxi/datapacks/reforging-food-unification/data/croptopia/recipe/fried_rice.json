@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#reforging:ingredients/raw_rice",
+    "#c:soy_sauces",
+    "#croptopia:fried_rice_ingredients",
+    "#c:salts"
+  ],
+  "result": {
+    "id": "croptopia:fried_rice"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "emi:info",
+  "stacks": [
+    "item:bakeries:cheese_cocoa_toast",
+    "item:bakeries:mould_cheese_cocoa_toast"
+  ],
+  "text": [
+    "emi.info.reforging.bakeries_demould.place",
+    "emi.info.reforging.bakeries_demould.held"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "title": "09. Supply a Moon Outpost",
+  "description": [
+    "The Moon has no breathable atmosphere. Prepare power and oxygen support for an outpost, and keep an emergency travel reserve.",
+    "Use an Oxygen Distributor or Propagator to supply your outpost. Check the breathable area before removing your suit, then consider a Space Farm for supplies.",
+    "Continue with a dependable return route or a larger lunar base. The Expedition Keystone and other projects remain separate choices.",
+    {
+      "type": "callout",
+      "kind": "tip",
+      "title": "Touchdown on the Moon",
+      "text": "Double-check your Oxygen Tank, Launch Pad fuel, and a Waystone or Dimensional Link before liftoff so your Moon outpost stays linked to your home base."
+    }
+  ],
+  "icon": "stellaris:oxygen_distributor",
+  "x": -3.85,
+  "y": 1.0,
+  "size": 0.88,
+  "shape": "diamond",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "title": "Either outpost oxygen support block",
+      "icon": "stellaris:oxygen_distributor",
+      "count": 1,
+      "mode": "detect",
+      "tag": "reforging:quests/alternatives/st_outpost_0"
+    },
+    {
+      "type": "location",
+      "dimension": "stellaris:moon",
+      "optional": true,
+      "title": "Land on the Moon"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 15,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_stellaris/q_3055a42d2baa021c"
+    ]
+  },
+  "subtitle": "The Moon has no breathable atmosphere."
+}

@@ -1,0 +1,17 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "croptopia:water_bottle",
+    "minecraft:sugar",
+    "#reforging:ingredients/raw_rice",
+    "#reforging:ingredients/raw_almond",
+    "#reforging:ingredients/raw_lime",
+    "croptopia:cinnamon"
+  ],
+  "result": {
+    "id": "croptopia:horchata",
+    "count": 3
+  }
+}

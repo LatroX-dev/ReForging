@@ -1,0 +1,60 @@
+{
+  "title": "Study before Distilling",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Produce a known essence instead of treating every ingredient as free fuel.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Use your diary to study the intended ingredient before distillation.",
+    "2. Provide the Alembic with its required water and heat, and prepare labelled receiving storage.",
+    "3. Compare the resulting essence with your notes; avoid mixing an unknown output into a valuable reserve.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Self-check: I distilled a studied ingredient and identified its output."
+  ],
+  "icon": "hextale:alembic",
+  "x": 4.75,
+  "y": -4.62,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "I distilled a studied ingredient and identified its output."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_hextale/q_1ce90b9e2ec66fe3"
+    ]
+  },
+  "aliases": [
+    "magic/q_8549fe78b35e5c82"
+  ],
+  "subtitle": "Produce a known essence instead of treating every ingredient as free fuel."
+}

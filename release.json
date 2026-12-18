@@ -1,0 +1,52 @@
+{
+  "version": "0.84.0",
+  "minecraft": "26.1.2",
+  "loader": "neoforge-26.1.2.130",
+  "project": 1772500,
+  "references": 479,
+  "serverMods": 407,
+  "integrations": {
+    "companion": {
+      "version": "1.0.31",
+      "project": 1772417,
+      "file": 10282602
+    },
+    "rematter": {
+      "version": "0.58.0",
+      "project": 1819845,
+      "file": 10315489
+    }
+  },
+  "client": {
+    "fileId": 10315937,
+    "page": "https://www.curseforge.com/minecraft/modpacks/latroxs-xtreme-tech-reforging/files/10315937",
+    "filename": "LatroX's Xtreme - Tech ReForging-0.84.0.zip",
+    "entries": 3784,
+    "bytes": 17240940,
+    "sha256": "1c5d41a417dde203f4c1150686a8a42b2a5a6a5ff6a946024d3ad129526e14c2",
+    "timestamp": [
+      2026,
+      12,
+      15,
+      0,
+      15,
+      0
+    ]
+  },
+  "server": {
+    "fileId": 10315991,
+    "page": "https://www.curseforge.com/minecraft/modpacks/latroxs-xtreme-tech-reforging/files/10315991",
+    "filename": "LatroX's Xtreme - Tech ReForging-0.84.0-Server.zip",
+    "entries": 2873,
+    "bytes": 10127903,
+    "sha256": "213f31c19255c4dd7d25055bbcabcba4fc616217ac960dc8d384cac5ea4cf2aa",
+    "timestamp": [
+      2026,
+      12,
+      15,
+      0,
+      15,
+      0
+    ]
+  }
+}

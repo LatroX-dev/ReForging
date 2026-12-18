@@ -1,0 +1,100 @@
+{
+  "id": "shop_rpg",
+  "title": "RPG & Combat",
+  "icon": "archers:small_quiver",
+  "order": 4,
+  "scope": "solo",
+  "book": "rewards",
+  "group": "",
+  "visibility": "visible",
+  "shop": {
+    "entries": [
+      {
+        "item": "archers:small_quiver",
+        "count": 1,
+        "price": 12,
+        "sell": 0,
+        "lock": "learn_rpg/01_loadout",
+        "singleplayer_only": false,
+        "cooldown": 24000,
+        "amount_before_cooldown": 1
+      },
+      {
+        "item": "rogues:iron_dagger",
+        "count": 1,
+        "price": 10,
+        "sell": 0,
+        "lock": "learn_rpg/01_loadout",
+        "singleplayer_only": false
+      },
+      {
+        "item": "paladins:iron_kite_shield",
+        "count": 1,
+        "price": 12,
+        "sell": 0,
+        "lock": "learn_rpg/01_loadout",
+        "singleplayer_only": false
+      },
+      {
+        "item": "runes:small_rune_pouch",
+        "count": 1,
+        "price": 10,
+        "sell": 0,
+        "lock": "learn_rpg/01_loadout",
+        "singleplayer_only": false,
+        "cooldown": 24000,
+        "amount_before_cooldown": 1
+      },
+      {
+        "item": "runes:arcane_stone",
+        "count": 16,
+        "price": 4,
+        "sell": 0,
+        "lock": "learn_rpg/01_loadout",
+        "singleplayer_only": false,
+        "cooldown": 24000,
+        "amount_before_cooldown": 2
+      },
+      {
+        "item": "runes:fire_stone",
+        "count": 16,
+        "price": 4,
+        "sell": 0,
+        "lock": "learn_rpg/01_loadout",
+        "singleplayer_only": false,
+        "cooldown": 24000,
+        "amount_before_cooldown": 2
+      },
+      {
+        "item": "runes:frost_stone",
+        "count": 16,
+        "price": 4,
+        "sell": 0,
+        "lock": "learn_rpg/01_loadout",
+        "singleplayer_only": false,
+        "cooldown": 24000,
+        "amount_before_cooldown": 2
+      },
+      {
+        "item": "runes:healing_stone",
+        "count": 16,
+        "price": 4,
+        "sell": 0,
+        "lock": "learn_rpg/01_loadout",
+        "singleplayer_only": false,
+        "cooldown": 24000,
+        "amount_before_cooldown": 2
+      },
+      {
+        "item": "jewelry:jewelers_kit",
+        "count": 1,
+        "price": 14,
+        "sell": 0,
+        "lock": "learn_rpg/01_loadout",
+        "singleplayer_only": false,
+        "cooldown": 24000,
+        "amount_before_cooldown": 1
+      }
+    ]
+  }
+}

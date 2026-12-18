@@ -1,0 +1,11 @@
+{
+  "name": "Жареная тыква",
+  "icon": "croptopia:roasted_squash",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:roasted_squash"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "title": "Run a Small Ender IO Cell",
+  "description": [
+    "Use the Yeta Wrench to inspect the short generator-to-machine connection. Check connection directions, machine side settings, capacitors and any redstone control.",
+    "Run one alloy batch, retrieve it, then stop the supply and check that the machine pauses normally. This completes an introduction; Ender IO has many further machines and conduit types.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "enderio:yeta_wrench"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "recipe",
+      "recipe": "enderio:yeta_wrench",
+      "align": "center"
+    },
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "GBAS"
+        ]
+      ],
+      "key": {
+        "G": "enderio:stirling_generator",
+        "B": "enderio:basic_capacitor_bank",
+        "A": "enderio:alloy_smelter",
+        "S": "enderio:sag_mill"
+      },
+      "slice": "off",
+      "height": 146,
+      "yaw": -135,
+      "pitch": 26,
+      "interactive": true,
+      "controls": true,
+      "world_preview": true,
+      "materials": true,
+      "frame": true,
+      "loop": false,
+      "steps": [
+        {
+          "ticks": 55,
+          "caption": "Stirling Generator -> Capacitor Bank -> Alloy Smelter & SAG Mill."
+        }
+      ]
+    }
+  ],
+  "icon": "enderio:yeta_wrench",
+  "x": -4.25,
+  "y": 1.07,
+  "size": 0.85,
+  "shape": "octagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "enderio:yeta_wrench",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "checkmark",
+      "title": "I ran and stopped a small Ender IO processing cell"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "table",
+      "table": "tech_supply_cache",
+      "mode": "random",
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_enderio/q_b95234ff3150c1d7"
+    ]
+  },
+  "subtitle": "Use the Yeta Wrench to inspect the short generator-to-machine connection."
+}

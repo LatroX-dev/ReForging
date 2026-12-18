@@ -1,0 +1,25 @@
+{
+  "pack": {
+    "min_format": [
+      101,
+      1
+    ],
+    "max_format": [
+      101,
+      1
+    ],
+    "description": "ReForging: repair Croparium seed collection and exclude unusable optional recipe unlocks"
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "cp_lib",
+        "path": "recipe/(everrose_gold_craft|qa_rosegold_seeds_craft|qarium_seeds_craft)\\.json"
+      },
+      {
+        "namespace": "cp_lib",
+        "path": "advancement/recipes/(everrose_gold_craft|qa_rosegold_seeds_craft|qarium_seeds_craft)\\.json"
+      }
+    ]
+  }
+}

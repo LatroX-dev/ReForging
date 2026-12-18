@@ -1,0 +1,77 @@
+{
+  "title": "Builder's Order",
+  "icon": "minecraft:bricks",
+  "x": 4.38,
+  "y": -1.2,
+  "description": [
+    "Prepare building supplies for a new base.",
+    "Accept this order, then Submit its supplies. Submitted items are consumed. Claim your RC after completing every delivery.",
+    "Four offers each day. Started orders carry over.",
+    {
+      "type": "button",
+      "align": "center",
+      "buttons": [
+        {
+          "label": "Browse Rewards",
+          "icon": "minecraft:chest",
+          "click": {
+            "action": "open_chapter",
+            "value": "shop_gear"
+          }
+        }
+      ]
+    }
+  ],
+  "optional": true,
+  "story": false,
+  "visibility": "full",
+  "progression": "flexible",
+  "accept": true,
+  "abandon": true,
+  "repeat": {
+    "reset": "daily",
+    "time": "00:00",
+    "zone": "UTC"
+  },
+  "bounty": {
+    "weight": 1
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "minecraft:stone",
+      "count": 128,
+      "mode": "consume"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:glass",
+      "count": 64,
+      "mode": "consume"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:bricks",
+      "count": 32,
+      "mode": "consume"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 1,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "reputation",
+      "id": "supply_guild",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "size": 0.95,
+  "shape": "rsquare",
+  "subtitle": "Prepare building supplies for a new base."
+}

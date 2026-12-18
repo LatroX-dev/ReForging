@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "aba",
+    " a "
+  ],
+  "key": {
+    "a": "#reforging:ingredients/raw_olive",
+    "b": "minecraft:glass_bottle"
+  },
+  "result": {
+    "id": "bakeries:olive_oil",
+    "count": 1
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "title": "01. Materials and Power",
+  "description": [
+    "Gather titanium and prepare a small powered base. The Coal Generator and tier-one cable are a starting point for Stellaris machinery.",
+    "Check which metal variants EMI accepts before spending rare materials.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "stellaris:coal_generator",
+        "stellaris:cable_t1"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "stellaris:coal_generator",
+      "align": "center"
+    }
+  ],
+  "icon": "stellaris:coal_generator",
+  "x": -10.55,
+  "y": -2.0,
+  "size": 0.88,
+  "shape": "diamond",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "stellaris:coal_generator"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "stellaris:cable_t1"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 15,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "subtitle": "Gather titanium and prepare a small powered base."
+}

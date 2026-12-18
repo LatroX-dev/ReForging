@@ -1,0 +1,57 @@
+{
+  "title": "Test Life Support at Home",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Make the launch checklist a real test rather than a list of owned machines.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Check the complete suit, its actual oxygen supply and any required filling procedure.",
+    "2. Verify that the oxygen equipment is powered and producing the intended fluid.",
+    "3. Prepare supplies for the return journey and keep an emergency plan that does not depend on a single untested device.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Self-check: I checked actual suit oxygen and the refill process before launch."
+  ],
+  "icon": "stellaris:space_suit_helmet",
+  "x": 6.2,
+  "y": 1.0,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "I checked actual suit oxygen and the refill process before launch."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_stellaris/q_237980a82e4f49ed"
+    ]
+  },
+  "subtitle": "Make the launch checklist a real test rather than a list of owned machines."
+}

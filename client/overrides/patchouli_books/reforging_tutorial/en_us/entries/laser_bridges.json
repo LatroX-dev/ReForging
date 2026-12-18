@@ -1,0 +1,16 @@
+{
+  "name": "Laser Bridges",
+  "category": "patchouli:technik",
+  "icon": "minecraft:textures/item/redstone.png",
+  "sortnum": 102,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Laser Bridges & Doors adds colored bridges, doors, and fences controlled by redstone.$(br2)Place a laser source and power it. Signal strength controls the projected length. Dyes change the color of the source."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Use a lever or redstone circuit to deploy a bridge or open a door.$(br2)Keep a safe landing and a way back: the projection disappears when its signal stops."
+    }
+  ]
+}

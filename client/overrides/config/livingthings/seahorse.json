@@ -1,0 +1,26 @@
+{
+	"health": 4.0,
+	"movementSpeed": 0.2,
+	"maxSpawnedInChunk": 4,
+	"spawnBiomes": [
+		{
+			"weight": 8,
+			"minGroupSize": 2,
+			"maxGroupSize": 4,
+			"biomes": [
+				"minecraft:warm_ocean",
+				"minecraft:lukewarm_ocean",
+				"minecraft:deep_lukewarm_ocean",
+				"minecraft:ocean",
+				"minecraft:deep_ocean"
+			]
+		}
+	],
+	"colorWeights": {
+		"colorRedWeight": 20,
+		"colorBlueWeight": 20,
+		"colorGreenWeight": 20,
+		"colorYellowWeight": 20,
+		"colorPurpleWeight": 20
+	}
+}

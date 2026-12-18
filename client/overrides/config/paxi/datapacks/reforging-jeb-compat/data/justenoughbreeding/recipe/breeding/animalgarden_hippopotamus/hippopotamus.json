@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "animalgarden_hippopotamus"
+    }
+  ],
+  "type": "justenoughbreeding:breeding",
+  "mod": "animalgarden_hippopotamus",
+  "input_entity": "animalgarden_hippopotamus:hippopotamus",
+  "inputs": "#animalgarden_hippopotamus:food_items",
+  "spawn_eggs": "animalgarden_hippopotamus:mob_spawn_egg"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Bánh kem mứt",
+  "icon": "croptopia:eton_mess",
+  "category": "croptopia:desserts",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:eton_mess"
+    }
+  ]
+}

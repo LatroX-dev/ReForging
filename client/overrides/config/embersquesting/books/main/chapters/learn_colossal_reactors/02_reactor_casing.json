@@ -1,0 +1,111 @@
+{
+  "title": "Reactor Frame & Controller",
+  "subtitle": "Assemble a 3x3x3 starter frame with Controller, Glass, Rods and Power Port.",
+  "icon": "colossal_reactors:reactor_controller",
+  "x": -4.25,
+  "y": -0.5,
+  "size": 1.0,
+  "shape": "octagon",
+  "deps": {
+    "all": [
+      "learn_colossal_reactors/01_uranium_and_graphite"
+    ]
+  },
+  "description": [
+    "Start with a compact 3x3x3 reactor shell using Reactor Casings on edges, Reactor Glass on faces, a Reactor Controller, and a Power Port.",
+    {
+      "type": "recipe",
+      "recipe": "colossal_reactors:crafting/reactor_controller",
+      "align": "center"
+    },
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "CCC",
+          "CCC",
+          "CCC"
+        ],
+        [
+          "CGC",
+          "KRG",
+          "CPC"
+        ],
+        [
+          "CCC",
+          "CTC",
+          "CCC"
+        ]
+      ],
+      "key": {
+        "C": "colossal_reactors:reactor_casing",
+        "G": "colossal_reactors:reactor_glass",
+        "K": "colossal_reactors:reactor_controller",
+        "R": "colossal_reactors:reactor_rod",
+        "P": "colossal_reactors:power_port",
+        "T": "colossal_reactors:rod_controller"
+      },
+      "slice": "upto",
+      "height": 162,
+      "yaw": -135,
+      "pitch": 28,
+      "interactive": true,
+      "controls": true,
+      "world_preview": true,
+      "materials": true,
+      "frame": true,
+      "loop": false,
+      "steps": [
+        {
+          "ticks": 45,
+          "caption": "Lay the solid Reactor Casing floor."
+        },
+        {
+          "ticks": 50,
+          "caption": "Place Fuel Rod inside with Controller, Glass, and Power Port on the walls."
+        },
+        {
+          "ticks": 55,
+          "caption": "Cap each Fuel Rod column with a Rod Controller on the roof.",
+          "camera": {
+            "yaw": -70,
+            "pitch": 34,
+            "ticks": 20
+          }
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "colossal_reactors:reactor_controller",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "colossal_reactors:reactor_glass",
+      "count": 4,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 20,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "since": 2,
+  "visibility": "full",
+  "optional": true
+}

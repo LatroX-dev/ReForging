@@ -1,0 +1,57 @@
+{
+  "title": "Raw Rice Is Not a Cooked Meal",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Use shared ingredients while respecting different processing states.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Find a raw-rice recipe in EMI and check the rice varieties it accepts.",
+    "2. Use an available compatible raw rice in that recipe.",
+    "3. Keep raw grains, cooked rice and prepared dishes separate: sharing a crop name does not make all processing stages interchangeable.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Self-check: a shared-ingredient recipe worked with my chosen raw rice."
+  ],
+  "icon": "farmersdelight:rice",
+  "x": -0.5,
+  "y": -4.1,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "a shared-ingredient recipe worked with my chosen raw rice."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "food/q_30727e26cf2a8812"
+    ]
+  },
+  "subtitle": "Use shared ingredients while respecting different processing states."
+}

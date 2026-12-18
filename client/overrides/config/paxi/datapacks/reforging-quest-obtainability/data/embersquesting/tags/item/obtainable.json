@@ -1,0 +1,33 @@
+{
+  "replace": false,
+  "values": [
+    "beyonddimensions:stable_space_time_fragment",
+    "ecologics:maple_syrup_bottle",
+    "hextale:cutting_disc",
+    "hextale:hex_vault",
+    "hextale:hextech_crystal",
+    "mekanism:alloy_atomic",
+    "mekanism:alloy_infused",
+    "mekanism:alloy_reinforced",
+    "mekanism:basic_control_circuit",
+    "mekanism:enriched_diamond",
+    "mekanism:enriched_redstone",
+    "mekanism:enriched_refined_obsidian",
+    "mekanism:pellet_plutonium",
+    "mekanism:pellet_polonium",
+    "mekanism:yellow_cake_uranium",
+    "mysticalagriculture:air_essence",
+    "mysticalagriculture:cognizant_dust",
+    "mysticalagriculture:earth_essence",
+    "mysticalagriculture:fertilized_essence",
+    "mysticalagriculture:fire_essence",
+    "mysticalagriculture:water_essence",
+    "nautec:deep_steel_plating",
+    "nautec:flawless_prismarine_crystal",
+    "occultism:chalk_white",
+    "oritech:enderic_compound",
+    "oritech:flux_gate",
+    "oritech:heisenberg_compensator",
+    "oritech:processing_unit"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "title": "Binder and Energy Conduits",
+  "description": [
+    "Make Binder Composite and smelt it into Conduit Binder. The energy-conduit recipe combines binder with conductive alloy.",
+    "Craft the Energy Conduit shown in the recipe. Other conduit types carry different resources, including ME Conduits for AE2 channels in shared bundles, while Capacitor Banks provide expandable FE buffers.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "enderio:conduit_binder"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "recipe",
+      "recipe": "enderio:conduit_binder_composite",
+      "align": "center"
+    },
+    {
+      "type": "recipe",
+      "recipe": "enderio:energy_conduit",
+      "align": "center"
+    }
+  ],
+  "icon": "enderio:conduit_binder",
+  "x": -0.5,
+  "y": 1.07,
+  "size": 0.85,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "enderio:conduit_binder",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_enderio/q_1537adda3866fd28"
+    ]
+  },
+  "subtitle": "Make Binder Composite and smelt it into Conduit Binder."
+}

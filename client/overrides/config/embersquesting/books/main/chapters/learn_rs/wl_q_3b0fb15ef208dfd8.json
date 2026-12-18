@@ -1,0 +1,49 @@
+{
+  "title": "Send or Restock",
+  "description": [
+    "Choose Insert to send configured inventory contents into RS, or Export to refill selected resources from RS. Put the card in the grid's upgrade controls.",
+    "Choose the slots to fill and set a small filter. Match quality and other item details exactly when stocking food or special items."
+  ],
+  "icon": "rsinsertexportupgrade:insert_upgrade",
+  "x": 1.17,
+  "y": -3.35,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "title": "An Insert or Export upgrade",
+      "icon": "rsinsertexportupgrade:insert_upgrade",
+      "count": 1,
+      "mode": "detect",
+      "tag": "reforging:quests/alternatives/wireless_transfer_0"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 15,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_rs/wl_q_10770d34e4bb444e"
+    ]
+  },
+  "aliases": [
+    "learn_wireless/q_3b0fb15ef208dfd8"
+  ],
+  "subtitle": "Choose Insert to send configured inventory contents into RS."
+}

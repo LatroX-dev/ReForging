@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABC",
+    "DSD",
+    "CBA"
+  ],
+  "key": {
+    "A": "stellaris:rocket_engine",
+    "B": "stellaris:autopilot_module",
+    "C": "stellaris:desh_block",
+    "D": "stellaris:engineering_station",
+    "S": "stellaris:rocket_nose_cone"
+  },
+  "result": {
+    "id": "kubejs:reforging_cosmos_keystone",
+    "count": 1
+  }
+}

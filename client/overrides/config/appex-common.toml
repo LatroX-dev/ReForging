@@ -1,0 +1,13 @@
+["Experience Converter"]
+	#Defines de Experience Converter capacity in XP Points
+	# Default: 2147483647
+	# Range: 1 ~ 2147483647
+	capacity = 2147483647
+	#Defines the amount(mB) necessary per XP point
+	# Default: 250
+	# Range: > 1
+	rate = 250
+	#Defines the amount of items to extract each tick at max
+	# Default: 1
+	# Range: > 1
+	amount = 1

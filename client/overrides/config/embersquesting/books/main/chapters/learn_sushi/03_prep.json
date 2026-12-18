@@ -1,0 +1,45 @@
+{
+  "title": "Slice and Steam",
+  "icon": "sushigocrafting:salmon_fillet",
+  "x": 3.25,
+  "y": -2.08,
+  "description": [
+    "Place salmon on the cutting board and use the cleaver to slice it. Supply the rice cooker with rice, water and fuel. Bring a salmon fillet and cooked rice to the roller."
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "sushigocrafting:salmon_fillet",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "item",
+      "item": "sushigocrafting:cooked_rice",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_sushi/02_counter"
+    ]
+  },
+  "subtitle": "Place salmon on the cutting board and use the cleaver to slice it.",
+  "shape": "heart"
+}

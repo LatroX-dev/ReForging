@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABA",
+    "CSC",
+    "ABA"
+  ],
+  "key": {
+    "A": "ae2:cell_component_256k",
+    "B": "ae2:engineering_processor",
+    "C": "ae2:molecular_assembler",
+    "S": "ae2:quantum_ring"
+  },
+  "result": {
+    "id": "kubejs:reforging_automation_keystone",
+    "count": 1
+  }
+}

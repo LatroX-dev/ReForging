@@ -1,0 +1,62 @@
+{
+  "title": "Crush a Controlled Sample",
+  "description": [
+    "Build the Crusher and test the displayed cobblestone-to-gravel recipe. Recover the output before feeding a full chest.",
+    "The advanced crusher has different fluid handling. This introductory test uses the ordinary Crusher; do not assume every similarly named machine accepts the same setup.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "energizedpower:crusher"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "recipe",
+      "recipe": "energizedpower:crafting/crusher",
+      "align": "center"
+    },
+    {
+      "type": "recipe",
+      "recipe": "energizedpower:crusher/gravel_from_crushing_cobblestone",
+      "align": "center"
+    }
+  ],
+  "icon": "energizedpower:crusher",
+  "x": -0.5,
+  "y": 1.07,
+  "size": 0.85,
+  "shape": "gear",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "energizedpower:crusher",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_energized_power/q_e72e95adcf1cc27f"
+    ]
+  },
+  "subtitle": "Build the Crusher and test the displayed cobblestone-to-gravel recipe."
+}

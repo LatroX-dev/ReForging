@@ -1,0 +1,7 @@
+{
+  "criteria": {
+    "disabled_legacy_loot_delivery": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

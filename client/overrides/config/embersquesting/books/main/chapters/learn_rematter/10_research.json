@@ -1,0 +1,66 @@
+{
+  "title": "Catalog Without Losing Samples",
+  "description": [
+    "Place an Analyzer on your Matter Network when you only have one copy of a rare crystal, alloy or mineral. It teaches the sample's material family without consuming the item, paying twice the decomposition FE and four times the duration.",
+    "Add a Matter Terminal on the same owned cable run to inspect stored solids, liquids and gases in one list, filter by symbol or name, pin favorites and review full synthesis matter plans (including asymmetric synthesis pricing where rare alloys or dense items cost more to craft than decomposing recovers) before queuing batches.",
+    "Open the Analyzer Research tab to check family progress, share knowledge across your team and use Derive when you already hold every constituent substance. Save a Discovery Lens and Primal Matter for locked natural families you have not found in the world yet.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "rematter:analyzer",
+        "rematter:matter_terminal"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "rematter:analyzer",
+  "x": 2.8,
+  "y": -4.76,
+  "size": 0.9,
+  "shape": "octagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "rematter:analyzer"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "rematter:matter_terminal"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 10,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_rematter/07_crystals"
+    ]
+  },
+  "subtitle": "Place an Analyzer on your Matter Network when you only have one copy."
+}

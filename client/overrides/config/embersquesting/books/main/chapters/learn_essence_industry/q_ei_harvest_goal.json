@@ -1,0 +1,64 @@
+{
+  "title": "Prove the Crop Supply",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Supply a useful craft from the simulator while keeping the farm ready to run again.",
+    {
+      "type": "label",
+      "text": "Build and try",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Collect two batches of the chosen crop output; use normal item transport or enable its ME output on a working network.",
+    "2. Use the output in a recipe you actually need and keep a reserve of seeds and materials.",
+    "3. Only then add upgrades. Check output rate, remaining space and the crop status after each change.",
+    "Self-check: My Crop Simulator supplied two useful batches and is ready for the next one."
+  ],
+  "icon": "essenceindustry:crop_simulator",
+  "x": 8.88,
+  "y": -0.5,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "My Crop Simulator supplied two useful batches and is ready for the next one."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "table",
+      "table": "tech_supply_cache",
+      "mode": "random",
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_essence_industry/q_ei_simulator"
+    ]
+  },
+  "subtitle": "Supply a useful craft from the simulator while keeping the farm ready to run again."
+}

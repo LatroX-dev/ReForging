@@ -1,0 +1,59 @@
+{
+  "name": "Help and Guides",
+  "category": "patchouli:hilfe",
+  "icon": "minecraft:textures/item/book.png",
+  "sortnum": 23,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Use this guide for a starting point and each mod's handbook for deeper instructions. Find the books and their recipes in EMI.$(br2)Useful examples include the ReMatter Guide, AE2 Guide, Lexica Botania, Researcher's Diary, Dictionary of Spirits, NauTec 2 Guide, Starcatcher Guide, Big Book of Trees, and Bestiary Book.$(br2)Collect them in an $(l:anleitungen#tome)Eccentric Tome$(/l), your portable library."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "reforging:tutorial_book",
+      "text": "Craft a replacement guide with a book and a sheet of paper."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "reforging:textures/gui/tutorial_emblem.png"
+      ],
+      "title": "LatroX",
+      "border": false,
+      "text": ""
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "live_recipe_browser",
+      "title": "Recipes and Uses",
+      "text": "Hover an item to open its recipes or uses in EMI. Backspace returns to the book page. The pack configures PF-EMI to sort the item index $(bold)A-Z by Mod$() by default; run $(bold)/reforging defaults$() to apply or inspect pack defaults.$(br2)If you opened this guide from a quest, Escape returns to that quest. Follow each recipe's machine and research requirements."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "tome",
+      "title": "Your Portable Library",
+      "recipe": "eccentrictome:tome",
+      "text": "Craft an Eccentric Tome with a book and a bookshelf. Add the manuals you want to carry."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "anchor": "tome_controls",
+      "title": "Using the Tome",
+      "item": "eccentrictome:tome",
+      "text": "Craft the Tome together with one compatible handbook to add it. Repeat for more books.$(br2)Right-click the Tome in the air and select a book. Right-click again to read it.$(br2)After closing the book, left-click empty air while holding it to return to the Tome. Your stored books stay inside."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "exploration_performance",
+      "title": "Exploring New Terrain",
+      "text": "Generating fresh terrain takes more work than revisiting a known route. Lower render and simulation distances if exploration becomes uneven; 12 and 8 chunks are a starting point, then adjust for your computer.$(br2)Chunky is available for world owners who want to generate a chosen area in advance. It starts no job automatically. Back up the world and choose the area before starting a job."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "transmog_table",
+      "title": "Change an Appearance",
+      "text": "Build the Transmogrification Table with a void fragment, glass and amethyst blocks, then bring amethyst shards as fuel to restyle worn armor and held tools or weapons (Curios accessory slots are not affected).$(br2)$(c:/reforgingquests projects)$(bold)$(underline)[ Open Expedition Routes quests ]$(/c)$()",
+      "recipe": "transmog:transmogrification_table"
+    }
+  ]
+}

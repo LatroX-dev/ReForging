@@ -1,0 +1,11 @@
+{
+  "type": "emi:info",
+  "stacks": [
+    "item:bakeries:raw_salt_block",
+    "item:bakeries:salt_water_bucket"
+  ],
+  "text": [
+    "emi.info.reforging.bakeries_salt.well",
+    "emi.info.reforging.bakeries_salt.dry"
+  ]
+}

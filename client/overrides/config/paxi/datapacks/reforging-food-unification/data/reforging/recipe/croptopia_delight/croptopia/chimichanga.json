@@ -1,0 +1,13 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "croptopia:burrito",
+    "croptopia:flour"
+  ],
+  "result": {
+    "id": "croptopia:chimichanga",
+    "count": 1
+  }
+}

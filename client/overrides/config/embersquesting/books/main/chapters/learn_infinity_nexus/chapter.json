@@ -1,0 +1,228 @@
+{
+  "title": "Infinity Nexus & Miners",
+  "icon": "infinity_nexus_miner:miner",
+  "order": 14,
+  "scope": "team",
+  "visibility": "visible",
+  "group": "learn_power_and_processing",
+  "world": "reforging:reforging_foundry",
+  "world_reveal": false,
+  "defaults": {
+    "progression": "flexible",
+    "hide_lock_icon": true,
+    "lines_in": "always",
+    "lines_out": "always"
+  },
+  "links": [],
+  "decorations": [
+    {
+      "x": -10.75,
+      "y": -6.4,
+      "width": 21.5,
+      "height": 2.2,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "image",
+        "texture": "reforging:textures/gui/chapter_header_frame.png",
+        "width": 512,
+        "height": 96,
+        "align": "center",
+        "opacity": 1.0
+      }
+    },
+    {
+      "x": -10.05,
+      "y": -6.02,
+      "width": 20.1,
+      "height": 0.72,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§lINFINITY NEXUS & MINERS",
+        "align": "center",
+        "scale": 1.04,
+        "shadow": false,
+        "color": "#9CD34E"
+      }
+    },
+    {
+      "x": -10.05,
+      "y": -5.2,
+      "width": 20.1,
+      "height": 0.62,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Automate circuit assembly lines and deploy tiered void Ore Miners",
+        "align": "center",
+        "scale": 0.72,
+        "shadow": false,
+        "color": "#B9C8CF"
+      }
+    },
+    {
+      "x": -8.71,
+      "y": 0.65,
+      "width": 2.42,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§l▶ Nexus Circuits",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#C8F088"
+      }
+    },
+    {
+      "x": -5.29,
+      "y": 0.65,
+      "width": 3.07,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Crusher & Compactor",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#DCE7EC"
+      }
+    },
+    {
+      "x": -1.21,
+      "y": 0.65,
+      "width": 2.42,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§b[3D] §rAssembler Line",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#E8EFF2"
+      }
+    },
+    {
+      "x": 2.6,
+      "y": -0.95,
+      "width": 2.29,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Compact Miner",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#DCE7EC"
+      }
+    },
+    {
+      "x": 2.54,
+      "y": 2.25,
+      "width": 2.42,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "Infinity Miner",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#DCE7EC"
+      }
+    },
+    {
+      "x": 6.4,
+      "y": 0.65,
+      "width": 2.2,
+      "height": 0.54,
+      "locked": true,
+      "front": true,
+      "content": {
+        "type": "label",
+        "text": "§l★ Solar Core",
+        "align": "center",
+        "scale": 0.7,
+        "shadow": false,
+        "color": "#FFE27A"
+      }
+    },
+    {
+      "x": -10.75,
+      "y": 3.45,
+      "width": 21.5,
+      "height": 0.3,
+      "locked": true,
+      "front": false,
+      "content": {
+        "type": "divider",
+        "style": "line",
+        "color": "#374B56"
+      }
+    },
+    {
+      "x": -5.28,
+      "y": 4.1,
+      "width": 4.9,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "power"
+      },
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "Power & Tech Route",
+            "icon": "kubejs:reforging_power_keystone",
+            "click": {
+              "action": "open_chapter",
+              "value": "power"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "x": 0.38,
+      "y": 4.1,
+      "width": 4.9,
+      "height": 1.12,
+      "locked": true,
+      "front": true,
+      "click": {
+        "action": "open_chapter",
+        "value": "core"
+      },
+      "content": {
+        "type": "button",
+        "align": "center",
+        "buttons": [
+          {
+            "label": "ReForging ApeX",
+            "icon": "kubejs:reforging_apex",
+            "click": {
+              "action": "open_chapter",
+              "value": "core"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "title": "Face the Prosector",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Prepare an optional challenge beyond your base.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Follow the Void discoveries in the diary, research a Seer's Eye and make it through infusion. Keep it until you are ready for the fight.",
+    "2. Using the eye on the ground consumes it and summons the Prosector. Choose an open area and prepare different damage types; summoning is unavailable on Peaceful.",
+    "3. Destroy the floating Specimens to counter its adaptations and healing. Watch the marked attacks through each phase. This challenge is optional and is not required for the technology routes.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "hextale:seers_eye",
+        "hextale:void_pearl",
+        "hextale:riftmetal_ingot"
+      ],
+      "size": 24,
+      "align": "left"
+    }
+  ],
+  "icon": "hextale:seers_eye",
+  "x": -3.83,
+  "y": 1.08,
+  "size": 0.88,
+  "shape": "diamond",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "hextale:seers_eye",
+      "count": 1,
+      "mode": "detect"
+    },
+    {
+      "type": "checkmark",
+      "title": "I defeated the Prosector."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_hextale/q_hextale_hexcore"
+    ]
+  },
+  "aliases": [
+    "magic/q_hextale_prosector"
+  ],
+  "subtitle": "Prepare an optional challenge beyond your base."
+}

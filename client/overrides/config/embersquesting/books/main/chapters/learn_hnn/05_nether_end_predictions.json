@@ -1,0 +1,45 @@
+{
+  "title": "Hellish & Extraterrestrial Matter",
+  "description": [
+    "Train Nether and End Data Models—especially **Wither Skeletons**, **Blazes**, **Endermen**, and the **Wither**—for effortless Nether Stars, Ender Pearls, and Enchanting XP.",
+    {
+      "type": "callout",
+      "kind": "tip",
+      "title": "Easiest Automated Nether Stars",
+      "text": "Train a Wither Data Model once, then let a Self-Aware Wither model inside a Simulation Chamber + Loot Fabricator print infinite Nether Stars completely lag-free!"
+    }
+  ],
+  "icon": "hostilenetworks:nether_prediction",
+  "x": -0.5,
+  "y": 1.07,
+  "shape": "hexagon",
+  "size": 1.0,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "hostilenetworks:nether_prediction",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "xp",
+      "points": 60,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_hnn/04_loot_fabricator"
+    ]
+  },
+  "subtitle": "Train Nether and End Data Models—especially **Wither Skeletons**."
+}

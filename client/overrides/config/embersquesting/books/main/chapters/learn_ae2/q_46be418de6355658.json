@@ -1,0 +1,96 @@
+{
+  "title": "Return the Processing Output",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Give external processing a complete input-and-output contract.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Encode the exact ingredient and product counts of a machine recipe as a processing pattern.",
+    "2. Let the Pattern Provider deliver inputs, and return outputs through a suitable insertion path or Import Bus.",
+    "3. Request one batch with an empty machine; check that containers and by-products have somewhere to go.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "A processing pattern does not operate the machine or return products by itself.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "ae2:import_bus"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "ae2:network/parts/import_bus",
+      "align": "center"
+    }
+  ],
+  "icon": "ae2:import_bus",
+  "x": 9.41,
+  "y": 2.35,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "ae2:import_bus",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 1,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_ae2/q_3dfbc9e2eeea5c28"
+    ]
+  },
+  "hints": [
+    {
+      "text": "A waiting craft often means its result has not returned to ME storage. Compare the processing pattern with the machine recipe in EMI, then follow the exact expected item back into the network.",
+      "cost": 0
+    }
+  ],
+  "subtitle": "Give external processing a complete input-and-output contract."
+}

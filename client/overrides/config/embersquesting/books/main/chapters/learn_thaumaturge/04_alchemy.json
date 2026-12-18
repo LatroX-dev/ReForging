@@ -1,0 +1,45 @@
+{
+  "title": "Balance the First Batch",
+  "icon": "thaumaturge:alumentum",
+  "x": 3.25,
+  "y": -2.08,
+  "description": [
+    "Research Alumentum. For one batch, supply 10 Ignis, 10 Potentia and 5 Perditio, then add the coal catalyst.",
+    {
+      "type": "callout",
+      "kind": "warning",
+      "title": "Watch the leftovers",
+      "text": "Excess aspects left in the crucible can produce Flux. Count the aspects for one batch before adding material."
+    }
+  ],
+  "tasks": [
+    {
+      "type": "item",
+      "item": "thaumaturge:alumentum",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_thaumaturge/03_crucible"
+    ]
+  },
+  "subtitle": "Research Alumentum.",
+  "shape": "diamond"
+}

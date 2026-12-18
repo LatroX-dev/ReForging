@@ -1,0 +1,13 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    "croptopia:water_bottle",
+    "croptopia:crab"
+  ],
+  "result": {
+    "id": "croptopia:steamed_crab",
+    "count": 1
+  }
+}

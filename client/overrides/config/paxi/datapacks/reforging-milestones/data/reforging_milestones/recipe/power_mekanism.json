@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABA",
+    "CSC",
+    "ABA"
+  ],
+  "key": {
+    "A": "mekanism:pellet_polonium",
+    "B": "mekanism:pellet_plutonium",
+    "C": "mekanism:ultimate_control_circuit",
+    "S": "mekanism:ultimate_induction_provider"
+  },
+  "result": {
+    "id": "kubejs:reforging_power_keystone",
+    "count": 1
+  }
+}

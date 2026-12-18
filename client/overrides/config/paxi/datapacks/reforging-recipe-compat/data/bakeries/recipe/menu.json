@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aca",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": "minecraft:stick",
+    "b": "minecraft:gray_wool",
+    "c": "minecraft:white_dye"
+  },
+  "result": {
+    "id": "bakeries:menu",
+    "count": 1
+  }
+}

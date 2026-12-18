@@ -1,0 +1,84 @@
+{
+  "title": "Fluid Pump, Charging Pad & Void",
+  "description": [
+    "Automate fluid extraction with the Fluid Pump: it extends a 64-block vertical suction pipe to drain water or multi-layer lava pools (safely replacing drained lava with Cobblestone), includes a Pause/Start switch, and connects power and fluid pipes on its LEFT, RIGHT, and BACK faces (the open top pump head has no port).",
+    "Step onto a Charging Pad (powered via its bottom port) to top up FE tools, armor, and Curios automatically, and deploy a Matter Void to safely dispose of surplus items, fluids, gases, or FE using Whitelist/Blacklist filters — it starts Paused by default so nothing is ever lost by accident. Items carrying harmless passive metadata (such as Quality Food tiers, fish weights, or crop traits) also decompose cleanly at 1:1 base matter.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "rematter:fluid_pump",
+        "rematter:charging_pad",
+        "rematter:matter_void",
+        "rematter:pressurized_tank"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "Key recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "rematter:fluid_pump",
+      "align": "center"
+    }
+  ],
+  "icon": "rematter:fluid_pump",
+  "x": -7.1,
+  "y": -4.15,
+  "size": 0.9,
+  "shape": "octagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": true,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "rematter:fluid_pump"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "rematter:charging_pad"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "rematter:matter_void"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 15,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_rematter/21_crystal_generators"
+    ]
+  },
+  "subtitle": "Pump fluids, recharge gear on a Charging Pad, and safely void excess."
+}

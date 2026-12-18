@@ -1,0 +1,90 @@
+{
+  "title": "Storage Priority with a Small Test",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Attach an existing inventory without creating a storage loop.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Place the Storage Bus against a chosen inventory and set intentional access and priority.",
+    "2. Insert a counted test item through the network and inspect where it actually lands.",
+    "3. Avoid exposing a storage system back to itself through another bridge.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Keep bulk materials separate from quality food, filled containers and other items with special properties.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "ae2:storage_bus"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "ae2:network/parts/storage_bus",
+      "align": "center"
+    }
+  ],
+  "icon": "ae2:storage_bus",
+  "x": -2.12,
+  "y": -0.8,
+  "size": 0.88,
+  "shape": "hexagon",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "ae2:storage_bus",
+      "count": 1,
+      "mode": "detect"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 10,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "money",
+      "amount": 1,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_ae2/q_67285a6165e02858"
+    ]
+  },
+  "subtitle": "Attach an existing inventory without creating a storage loop."
+}

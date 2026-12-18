@@ -1,0 +1,11 @@
+{
+  "name": "Пирог с патокой",
+  "icon": "croptopia:treacle_tart",
+  "category": "croptopia:desserts",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:treacle_tart"
+    }
+  ]
+}

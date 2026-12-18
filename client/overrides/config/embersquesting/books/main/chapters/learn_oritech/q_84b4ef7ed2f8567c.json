@@ -1,0 +1,87 @@
+{
+  "title": "Build for the Machine Addons",
+  "description": [
+    {
+      "type": "label",
+      "text": "Goal",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Leave room for the machine layout and its connections.",
+    {
+      "type": "label",
+      "text": "A workable approach",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "1. Read the machine interface and addon placement guide before surrounding it with pipes.",
+    "2. Provide only the needed items, energy and any fluids, then run a small recipe.",
+    "3. Add one improvement at a time and compare operation before extending the factory.",
+    {
+      "type": "label",
+      "text": "What counts",
+      "color": "#91C846",
+      "shadow": false
+    },
+    "Self-check: one Oritech machine operates with its intended addons and input/output route.",
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "MA"
+        ]
+      ],
+      "key": {
+        "M": "oritech:assembler",
+        "A": "oritech:machine_speed_addon"
+      },
+      "height": 140,
+      "yaw": -135,
+      "pitch": 26,
+      "slice": "off",
+      "materials": true,
+      "world_preview": true,
+      "frame": true,
+      "controls": true,
+      "steps": [
+        {
+          "ticks": 45,
+          "caption": "Attach Speed, Efficiency, or Processing Addons directly to Oritech machine addon slots."
+        },
+        {
+          "ticks": 45,
+          "caption": "Use Machine Extenders to chain multiple addons onto one machine."
+        }
+      ]
+    }
+  ],
+  "icon": "oritech:assembler",
+  "x": -2.38,
+  "y": -3.65,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "one Oritech machine operates with its intended addons and input/output route."
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 5,
+      "levels": 0,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_oritech/q_5ee5006227adc438"
+    ]
+  },
+  "subtitle": "Leave room for the machine layout and its connections."
+}

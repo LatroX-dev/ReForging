@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABC",
+    "DSD",
+    "CBA"
+  ],
+  "key": {
+    "A": "neosync:sync_core",
+    "B": "beyonddimensions:space_time_stable_frame",
+    "C": "justdirethings:eclipsealloy_block",
+    "D": "rematter:primal_matrix_core",
+    "S": "rematter:primal_reactor_controller"
+  },
+  "result": {
+    "id": "kubejs:reforging_matter_keystone",
+    "count": 1
+  }
+}

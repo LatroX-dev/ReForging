@@ -1,0 +1,70 @@
+{
+  "title": "A Reactor for the Field",
+  "description": [
+    "Croparium's Reactor Core is a later automation project, not an early seed requirement. Its recipe needs a Nether Star, diamonds and iron.",
+    "Build and supply a Croparium reactor before expanding the field. Keep a separate food farm while learning which crops it supports.",
+    {
+      "type": "label",
+      "text": "Useful items",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "item",
+      "items": [
+        "cp_lib:reactor_core"
+      ],
+      "size": 24,
+      "align": "left"
+    },
+    {
+      "type": "label",
+      "text": "A starting recipe",
+      "color": "#91C846",
+      "shadow": false
+    },
+    {
+      "type": "recipe",
+      "recipe": "cp_lib:reactor_core_craft",
+      "align": "center"
+    }
+  ],
+  "icon": "cp_lib:reactor_core",
+  "x": 1.3,
+  "y": 1.0,
+  "size": 0.88,
+  "shape": "heart",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "detect",
+      "item": "cp_lib:reactor_core"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 15,
+      "levels": 0
+    },
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "money",
+      "amount": 1
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_croparium/q_16d2234a4007a23f",
+      "learn_croparium/q_0fba1bf9165e776f"
+    ]
+  },
+  "subtitle": "Croparium's Reactor Core is a later automation project."
+}

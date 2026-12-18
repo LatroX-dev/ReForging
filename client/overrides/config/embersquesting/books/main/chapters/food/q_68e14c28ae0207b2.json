@@ -1,0 +1,48 @@
+{
+  "title": "Five Different Dishes",
+  "description": [
+    "Eat five different foods that count toward Spice of Life to gain an extra heart. Check food tooltips and your progress; some raw ingredients do not count.",
+    {
+      "type": "callout",
+      "kind": "tip",
+      "title": "Taste Test Counts",
+      "text": "Keep a Lunchbox or Feeding Backpack stocked with varied dishes so every meal builds Spice of Life heart milestones and balanced Dynamic Nutrition."
+    }
+  ],
+  "icon": "minecraft:golden_carrot",
+  "x": -4.5,
+  "y": 1.77,
+  "size": 0.88,
+  "shape": "rsquare",
+  "locked": true,
+  "visibility": "full",
+  "optional": false,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "I tried five different qualifying foods"
+    },
+    {
+      "type": "eat",
+      "tag": "c:foods",
+      "count": 5,
+      "optional": true,
+      "title": "Eat 5 qualifying meals"
+    }
+  ],
+  "rewards": [
+    {
+      "auto": "manual",
+      "team_reward": false,
+      "type": "xp",
+      "points": 5,
+      "levels": 0
+    }
+  ],
+  "deps": {
+    "all": [
+      "learn_culinary/q_128a0ac7f885a98e"
+    ]
+  },
+  "subtitle": "Eat five different foods that count toward Spice of Life to gain an extra heart."
+}

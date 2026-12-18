@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "bakeries:salt_water",
+    "bakeries:flowing_salt_water",
+    "nautec:saltwater",
+    {
+      "id": "nautec:saltwater_flowing",
+      "required": false
+    }
+  ]
+}

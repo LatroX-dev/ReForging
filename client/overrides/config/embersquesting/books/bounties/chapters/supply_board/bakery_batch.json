@@ -1,0 +1,51 @@
+{
+  "title": "Bread for the Road",
+  "icon": "bakeries:baguette",
+  "x": -2.12,
+  "y": 2.85,
+  "description": [
+    "The expedition quartermaster needs baguettes that travel well.",
+    "Accept the order, then use Submit to deliver the listed items. Submitted items are consumed.",
+    "Four offers each day. Started orders carry over."
+  ],
+  "optional": true,
+  "story": false,
+  "visibility": "full",
+  "progression": "flexible",
+  "accept": true,
+  "abandon": true,
+  "repeat": {
+    "reset": "daily",
+    "time": "00:00",
+    "zone": "UTC"
+  },
+  "bounty": {
+    "weight": 2
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "bakeries:baguette",
+      "count": 8,
+      "mode": "consume"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "money",
+      "amount": 2,
+      "auto": "manual",
+      "team_reward": false
+    },
+    {
+      "type": "reputation",
+      "id": "supply_guild",
+      "amount": 5,
+      "auto": "manual",
+      "team_reward": false
+    }
+  ],
+  "size": 0.95,
+  "shape": "rsquare",
+  "subtitle": "The expedition quartermaster needs baguettes that travel well."
+}
