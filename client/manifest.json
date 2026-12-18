@@ -11,7 +11,7 @@
   "manifestType": "minecraftModpack",
   "manifestVersion": 1,
   "name": "LatroX's Xtreme - Tech ReForging",
-  "version": "0.84.0",
+  "version": "0.84.1",
   "author": "",
   "overrides": "overrides",
   "files": [
@@ -1558,6 +1558,12 @@
       "isLocked": false
     },
     {
+      "projectID": 1772417,
+      "fileID": 10326722,
+      "required": true,
+      "isLocked": false
+    },
+    {
       "projectID": 623764,
       "fileID": 9633217,
       "required": true,
@@ -1566,12 +1572,6 @@
     {
       "projectID": 1637623,
       "fileID": 9148547,
-      "required": true,
-      "isLocked": false
-    },
-    {
-      "projectID": 1772417,
-      "fileID": 10282602,
       "required": true,
       "isLocked": false
     },
@@ -1841,7 +1841,7 @@
     },
     {
       "projectID": 1819845,
-      "fileID": 10315489,
+      "fileID": 10326300,
       "required": true,
       "isLocked": false
     },

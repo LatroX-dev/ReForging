@@ -4,11 +4,11 @@
 
 Start with a farm, build an automated workshop or explore magic and distant biomes. The in-game journal offers 544 quests across 65 chapters. The ReForging handbook helps you choose where to begin, and EMI shows the recipes for your next project.
 
-**[Install the client](https://www.curseforge.com/minecraft/modpacks/latroxs-xtreme-tech-reforging/files/10315937)** · **[Download the server pack](https://www.curseforge.com/minecraft/modpacks/latroxs-xtreme-tech-reforging/files/10315991)** · [Server setup](server/README.md) · [Changes](CHANGELOG.md) · [Report a problem](https://github.com/LatroX-dev/ReForging/issues/new/choose)
+**[Install the client](https://www.curseforge.com/minecraft/modpacks/latroxs-xtreme-tech-reforging/files/10326919)** · **[Download the server pack](https://www.curseforge.com/minecraft/modpacks/latroxs-xtreme-tech-reforging/files/10326996)** · [Server setup](server/README.md) · [Changes](CHANGELOG.md) · [Report a problem](https://github.com/LatroX-dev/ReForging/issues/new/choose)
 
 | Release | Minecraft | NeoForge | Companion | ReMatter |
 | --- | --- | --- | --- | --- |
-| 0.84.0 | 26.1.2 | 26.1.2.130 | [1.0.31](https://www.curseforge.com/minecraft/mc-mods/latrox-reforging-compatibility/files/10282602) | [0.58.0](https://www.curseforge.com/minecraft/mc-mods/rematter/files/10315489) |
+| 0.84.1 | 26.1.2 | 26.1.2.130 | [1.0.32](https://www.curseforge.com/minecraft/mc-mods/latrox-reforging-compatibility/files/10326722) | [0.59.1](https://www.curseforge.com/minecraft/mc-mods/rematter/files/10326300) |
 
 ## Play and update
 

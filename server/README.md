@@ -1,12 +1,12 @@
-# LatroX's Xtreme - Tech ReForging 0.84.0 dedicated server
+# LatroX's Xtreme - Tech ReForging 0.84.1 dedicated server
 
-[Download Server Pack 0.84.0](https://www.curseforge.com/minecraft/modpacks/latroxs-xtreme-tech-reforging/files/10315991) · [Download the matching client](https://www.curseforge.com/minecraft/modpacks/latroxs-xtreme-tech-reforging/files/10315937)
+[Download Server Pack 0.84.1](https://www.curseforge.com/minecraft/modpacks/latroxs-xtreme-tech-reforging/files/10326996) · [Download the matching client](https://www.curseforge.com/minecraft/modpacks/latroxs-xtreme-tech-reforging/files/10326919)
 
-This server runs Minecraft 26.1.2 with NeoForge 26.1.2.130. Each player needs the **0.84.0 client modpack** in CurseForge. The host can set up the server in an empty directory on Windows, Linux or macOS.
+This server runs Minecraft 26.1.2 with NeoForge 26.1.2.130. Each player needs the **0.84.1 client modpack** in CurseForge. The host can set up the server in an empty directory on Windows, Linux or macOS.
 
 ## About the download
 
-Use the complete CurseForge server ZIP. Its original README mentions 0.81.0 and 392 mods, and the original credits refer to ReMatter 0.53.0. The correct pairing for this download is ReForging 0.84.0, 407 server mods and ReMatter 0.58.0. The linked file list and the instructions here reflect those versions.
+Use the complete CurseForge server ZIP. Its original README mentions 0.81.0 and 392 mods, and the original credits refer to ReMatter 0.53.0. The correct pairing for this download is ReForging 0.84.1, 407 server mods and ReMatter 0.59.1. The linked file list and the instructions here reflect those versions.
 
 The three mods marked BUNDLED in [server-mods.tsv](server-mods.tsv) come with the official download. The GitHub source tree contains the installer, scripts and [list of shared configuration files](overrides.txt). Those files are stored once under [client/overrides](../client/overrides) and include the journal, handbook and server scripts.
 

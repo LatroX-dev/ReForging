@@ -2793,6 +2793,7 @@ kubejs/server_scripts/reforging_fruitful_native_recipes.js
 kubejs/server_scripts/reforging_glass_drops.js
 kubejs/server_scripts/reforging_infinity_spawn_biome.js
 kubejs/server_scripts/reforging_laser_ingredients.js
+kubejs/server_scripts/reforging_native_conditions.js
 kubejs/server_scripts/reforging_starter_tome.js
 kubejs/server_scripts/reforging_stella_arcanum_safe.js
 kubejs/server_scripts/reforging_world_tier_haven.js
